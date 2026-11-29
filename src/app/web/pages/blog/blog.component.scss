@@ -46,47 +46,4 @@ section.cover {
     }
   }
 
-  h1,
-  p {
-    position: absolute;
-    left: 12vw;
-  }
-
-  h1 {
-    font-size: 8vw;
-    font-weight: bold;
-    top: 24vw;
-    width: 80%;
-
-    @include breakpoint(small, landscape) {
-      font-size: 4vw;
-    }
-
-    @include breakpoint(medium) {
-      font-size: 4vw;
-    }
-  }
-
-  p {
-    top: 35vw;
-    font-size: 4.5vw;
-    width: 80%;
-
-    @include breakpoint(small, landscape) {
-      font-size: 1.8vw;
-      top: 30vw;
-      width: 60%;
-    }
-
-    @include breakpoint(medium) {
-      font-size: 1.8vw;
-      top: 30vw;
-      width: 60%;
-    }
-
-    @include breakpoint(large) {
-      font-size: 1.2vw;
-      width: 40%;
-    }
-  }
 }

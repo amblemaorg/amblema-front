@@ -3,9 +3,9 @@
   <web-cover
     [slides]="coverData.slides"
     [options]="coverData.options"
+    [titleAsHeading]="true"
     *ngIf="coverData.slides"
   ></web-cover>
-  <h1>Padrinos</h1>
   <owl-carousel-o
     *ngIf="sponsorsPageData.testimonials.length > 0"
     [options]="coverCarouselOptions"
