@@ -1,5 +1,9 @@
 <div class="web-cover">
-  <img class="web-cover__overlay-image" *ngIf="overlayImage" [src]="overlayImage" alt="" />
+  <div
+    class="web-cover__signos"
+    *ngIf="overlayImage"
+    [style.background-image]="signosUrl"
+  ></div>
   <!-- Carousel element if more than 1 slide -->
   <owl-carousel-o
     #owlElement
@@ -8,8 +12,8 @@
     [options]="customOptions"
   >
     <ng-template carouselSlide *ngFor="let slide of slides">
-      <div class="web-cover__mobile-image-extended-wrapper web-cover__overlay-green">
-        <picture class="web-cover__image web-cover__image--transparent">
+      <div class="web-cover__mobile-image-extended-wrapper">
+        <picture class="web-cover__image">
           <source [srcset]="slide.image" media="(min-width: 1024px) and (orientation: landscape)" />
           <source [srcset]="slide.image" media="(min-width: 767px) and (orientation: portrait)" />
           <source [srcset]="slide.image" media="(min-width: 320px) and (orientation: landscape)" />
@@ -27,8 +31,8 @@
   </owl-carousel-o>
   <!-- Image element if only 1 slide -->
   <div *ngIf="slides.length == 1">
-    <div class="web-cover__mobile-image-extended-wrapper web-cover__overlay-green">
-      <picture class="web-cover__image web-cover__image--transparent">
+    <div class="web-cover__mobile-image-extended-wrapper">
+      <picture class="web-cover__image">
         <source
           [srcset]="slides[0].image"
           media="(min-width: 1024px) and (orientation: landscape)"
@@ -54,22 +58,37 @@
 <!-- Slide content template -->
 <ng-template #contentTemplate let-title="title" let-description="description">
   <div
-    class="web-cover__content-wrapper"
+    class="web-cover__stripe"
     [ngClass]="{
-      'web-cover__content-wrapper--sponsor-page': sponsorPage,
-      'web-cover__content-wrapper--coordinator-page': coordinatorPage
+      'web-cover__stripe--sponsor-page': sponsorPage,
+      'web-cover__stripe--coordinator-page': coordinatorPage
     }"
     *ngIf="title || description"
   >
-    <p
-      class="web-cover__content-title"
-      [ngClass]="{ 'web-cover__content-title--bold': titleBold }"
-      *ngIf="title"
+    <div
+      class="web-cover__content-wrapper"
+      [ngClass]="{
+        'web-cover__content-wrapper--sponsor-page': sponsorPage,
+        'web-cover__content-wrapper--coordinator-page': coordinatorPage
+      }"
     >
-      {{ title }}
-    </p>
-    <p class="web-cover__content-description" *ngIf="description">
-      {{ description }}
-    </p>
+      <h1
+        class="web-cover__content-title"
+        [ngClass]="{ 'web-cover__content-title--bold': titleBold }"
+        *ngIf="title && titleAsHeading"
+      >
+        {{ title }}
+      </h1>
+      <p
+        class="web-cover__content-title"
+        [ngClass]="{ 'web-cover__content-title--bold': titleBold }"
+        *ngIf="title && !titleAsHeading"
+      >
+        {{ title }}
+      </p>
+      <p class="web-cover__content-description" *ngIf="description">
+        {{ description }}
+      </p>
+    </div>
   </div>
 </ng-template>

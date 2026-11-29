@@ -19,37 +19,24 @@
   overflow: hidden;
   width: 100vw;
 
-  &__overlay-green {
-    background-color: $green;
-    
-    &::before{
-      content: '';
-      width: 100%;
-      height: 100vh;
-      background-color: rgba(129, 176, 62, 0.2);
-      position: absolute;
-      z-index: 1;
-    }
-  }
-
-  &__overlay-image {
-    bottom: 0;
+  &__signos {
     position: absolute;
-    width: 100%;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 20%;
     z-index: 10;
+    background-repeat: repeat-y;
+    background-position: right center;
+    background-size: auto 19%;
+    opacity: 0.38;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 14%, #000 86%, transparent 100%);
+    mask-image: linear-gradient(to bottom, transparent 0%, #000 14%, #000 86%, transparent 100%);
 
-    @include breakpoint(small, landscape) {
-      right: 0;
+    @media (max-width: 590px) {
       width: 45%;
-      bottom: -10vw;
+      background-size: auto 28%;
     }
-
-    @include breakpoint(medium) {
-      right: 0;
-      width: 45%;
-      bottom: -10vw;
-    }
-    
   }
 
   &__mobile-image-extended-wrapper {
@@ -74,60 +61,74 @@
     img {
       width: 100%;
     }
+  }
 
-    &--transparent {
-      img {
-        opacity: 0.85;
-      }
+  &__stripe {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 12;
+    min-height: 40%;
+    padding: 6vw 8vw 3vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    background: linear-gradient(
+      to top,
+      rgba(129, 176, 62, 0.96) 0%,
+      rgba(129, 176, 62, 0.92) 62%,
+      rgba(129, 176, 62, 0.4) 88%,
+      rgba(129, 176, 62, 0) 100%
+    );
+
+    @media (max-width: 590px) {
+      min-height: 38%;
+      padding: 11vw 8vw 7vw;
+    }
+  }
+
+  &__stripe--sponsor-page,
+  &__stripe--coordinator-page {
+    @include breakpoint(small, landscape) {
+      min-height: 48%;
+      padding-left: 42%;
+    }
+
+    @include breakpoint(medium) {
+      min-height: 48%;
+      padding-left: 42%;
+    }
+
+    @media (min-width: 591px) and (max-width: 767px) and (orientation: portrait) {
+      min-height: 48%;
+      padding-left: 43%;
     }
   }
 
   &__content-wrapper {
-    bottom: 80vw;
-    margin: 0 8vw;
-    position: absolute;
-    width: 84vw;
+    position: static;
+    width: 100%;
     z-index: 15;
 
     @include breakpoint(small, landscape) {
       margin: 0;
-      margin-right: 5vw;
-      right: 0;
-      width: 45vw;
-      bottom: 7vw;
+      width: 100%;
     }
 
     @include breakpoint(medium) {
       margin: 0;
-      margin-right: 5vw;
-      right: 0;
-      width: 45vw;
-      bottom: 7vw;
-    }
-    
-    &--sponsor-page,
-    &--coordinator-page {
-      bottom: 10vw;
-      @include breakpoint(small, landscape) {
-        bottom: 18vw;
-      }
-
-      @include breakpoint(medium) {
-        bottom: 18vw;
-      }
-
-      @include breakpoint(large) {
-        bottom: 15vw;
-      }
+      width: 100%;
     }
   }
 
   &__content-title {
     color: white;
     font-size: 7vw;
+    font-weight: normal;
     line-height: 1.2;
     text-align: center;
-    text-shadow: 1px 1px 6px rgba(0,0,0,0.4);
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
 
     @include breakpoint(small, landscape) {
       font-size: 3vw;
@@ -156,9 +157,17 @@
       @include breakpoint(medium) {
         font-size: 3vw;
       }
+
+      @media (min-width: 591px) and (max-width: 767px) and (orientation: portrait) {
+        font-size: 3vw;
+      }
     }
     #{ $self }__content-description {
       text-align: left;
+
+      @media (min-width: 591px) and (max-width: 767px) and (orientation: portrait) {
+        font-size: 1.4vw;
+      }
     }
   }
 
@@ -167,7 +176,7 @@
     font-size: 4.5vw;
     line-height: 1.2;
     text-align: center;
-    text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.25);
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
 
     @include breakpoint(small, landscape) {
       font-size: 2vw;
@@ -185,11 +194,28 @@
   }
 }
 
-@media (max-width: 590px) {
-  .web-cover__content-wrapper{
-    bottom: 7vw;
+:host(.web-cover--home) {
+  .web-cover__content-wrapper {
+    @include breakpoint(small, landscape) {
+      width: 40vw;
+      margin-left: auto;
+    }
+
+    @include breakpoint(medium) {
+      width: 40vw;
+      margin-left: auto;
+    }
   }
-  .web-cover__overlay-image{
-    display: none;
+
+  @include breakpoint(small, landscape) {
+    ::ng-deep owl-carousel-o.web-cover__carousel .owl-item:not(.active) .web-cover__content-wrapper {
+      visibility: hidden;
+    }
+  }
+
+  @include breakpoint(medium) {
+    ::ng-deep owl-carousel-o.web-cover__carousel .owl-item:not(.active) .web-cover__content-wrapper {
+      visibility: hidden;
+    }
   }
 }
