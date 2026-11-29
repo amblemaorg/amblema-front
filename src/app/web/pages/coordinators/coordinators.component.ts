@@ -55,12 +55,11 @@ export class CoordinatorsComponent implements OnInit, OnDestroy {
       coordinatorPage: true,
     },
     slides: [],
-    title: "¿Quién es el Coordinador AmbLeMa?",
-    description:
-      "El coordinador AmbLeMa es la persona encargada de colaborar para la aplicación del método AmbLeMa en una escuela de su comunidad. Es el puente entre la Fundación AmbLeMa, el Padrino y la Escuela. Su función es Hacer Que Suceda (HQS)",
   };
   coordinatorsPageData: CoordinatorPage = {
     backgroundImage: "",
+    title: "",
+    description: "",
     testimonials: [],
     steps: [],
   };
@@ -120,8 +119,8 @@ export class CoordinatorsComponent implements OnInit, OnDestroy {
       this.coordinatorsPageData = data.coordinatorPage;
       this.coverData.slides.push({
         image: this.coordinatorsPageData.backgroundImage,
-        title: this.coverData.title,
-        description: this.coverData.description,
+        title: this.coordinatorsPageData.title,
+        description: this.coordinatorsPageData.description,
       });
       const bgImages = [this.coordinatorsPageData.backgroundImage];
       this.preloadImages(bgImages).then(() => {
