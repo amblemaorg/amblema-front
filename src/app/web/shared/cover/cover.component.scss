@@ -69,8 +69,8 @@
     right: 0;
     bottom: 0;
     z-index: 12;
-    min-height: 40%;
-    padding: 6vw 8vw 3vw;
+    min-height: 24%;
+    padding: 3.5vw 8vw 2vw;
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
@@ -83,25 +83,25 @@
     );
 
     @media (max-width: 590px) {
-      min-height: 38%;
-      padding: 11vw 8vw 7vw;
+      min-height: 24%;
+      padding: 6vw 8vw 4.5vw;
     }
   }
 
   &__stripe--sponsor-page,
   &__stripe--coordinator-page {
     @include breakpoint(small, landscape) {
-      min-height: 48%;
+      min-height: 28%;
       padding-left: 42%;
     }
 
     @include breakpoint(medium) {
-      min-height: 48%;
+      min-height: 28%;
       padding-left: 42%;
     }
 
     @media (min-width: 591px) and (max-width: 767px) and (orientation: portrait) {
-      min-height: 48%;
+      min-height: 28%;
       padding-left: 43%;
     }
   }
@@ -195,6 +195,40 @@
 }
 
 :host(.web-cover--home) {
+  .web-cover__signos {
+    left: 0;
+    right: 0;
+    top: auto;
+    bottom: 0;
+    width: 100%;
+    height: 24%;
+    pointer-events: none;
+    background-repeat: repeat-x;
+    background-position: center bottom;
+    background-size: auto 85%;
+    opacity: 0.28;
+    -webkit-mask-image: linear-gradient(
+      to top,
+      #000 0%,
+      #000 62%,
+      rgba(0, 0, 0, 0.35) 85%,
+      transparent 100%
+    );
+    mask-image: linear-gradient(
+      to top,
+      #000 0%,
+      #000 62%,
+      rgba(0, 0, 0, 0.35) 85%,
+      transparent 100%
+    );
+
+    @media (max-width: 590px) {
+      width: 100%;
+      height: 24%;
+      background-size: auto 75%;
+    }
+  }
+
   .web-cover__content-wrapper {
     @include breakpoint(small, landscape) {
       width: 40vw;
