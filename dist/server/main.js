@@ -430494,9 +430494,9 @@ class FormBlockComponent {
         const students = [];
         const summary = {};
         const sectionByCard = {};
-        parsed.forEach(({ fila, student }) => {
+        parsed.forEach(({ fila, student, invalidTipoDoc }) => {
             const studentName = `${student.nombre} ${student.apellido}`.trim();
-            const dataErrors = this.validateStudentData(fila, student);
+            const dataErrors = this.validateStudentData(fila, student, invalidTipoDoc);
             if (dataErrors.length) {
                 errors.push(...dataErrors);
                 return;
@@ -430542,7 +430542,7 @@ class FormBlockComponent {
         }));
     }
     // Datos que el backend exige: sin ellos descarta la fila en silencio o rechaza toda la carga
-    validateStudentData(fila, student) {
+    validateStudentData(fila, student, invalidTipoDoc = null) {
         const studentName = `${student.nombre} ${student.apellido}`.trim();
         const prefix = `Fila ${fila} (${studentName})`;
         const errors = [];
@@ -430550,6 +430550,12 @@ class FormBlockComponent {
             errors.push(`${prefix}: falta el nombre`);
         if (!student.apellido)
             errors.push(`${prefix}: falta el apellido`);
+        if (!student.documento_de_identidad) {
+            errors.push(`${prefix}: falta la cédula`);
+        }
+        if (invalidTipoDoc) {
+            errors.push(`${prefix}: el tipo de documento/nacionalidad "${invalidTipoDoc}" no es válido (use V, E o déjelo vacío)`);
+        }
         if (!student.fecha_de_nacimiento) {
             errors.push(`${prefix}: falta la fecha de nacimiento`);
         }
@@ -430582,9 +430588,9 @@ class FormBlockComponent {
         const sectionLabel = `${this.parseGrade(section.grade)} - Sección ${section.name}`;
         const errors = [];
         const students = [];
-        parsed.forEach(({ fila, student }) => {
+        parsed.forEach(({ fila, student, invalidTipoDoc }) => {
             const studentName = `${student.nombre} ${student.apellido}`.trim();
-            const dataErrors = this.validateStudentData(fila, student);
+            const dataErrors = this.validateStudentData(fila, student, invalidTipoDoc);
             if (dataErrors.length) {
                 errors.push(...dataErrors);
                 return;
@@ -430856,11 +430862,15 @@ class FormBlockComponent {
                 row[colDocId] !== null
                 ? row[colDocId].toString().trim()
                 : "";
-            let rawTipoDoc = colTipoDoc >= 0 &&
+            const rawTipoDocCell = colTipoDoc >= 0 &&
                 row[colTipoDoc] !== undefined &&
                 row[colTipoDoc] !== null
-                ? row[colTipoDoc].toString().trim().toUpperCase()
+                ? row[colTipoDoc].toString().trim()
                 : "";
+            let rawTipoDoc = rawTipoDocCell.toUpperCase();
+            const invalidTipoDoc = rawTipoDoc !== "" && rawTipoDoc !== "V" && rawTipoDoc !== "E"
+                ? rawTipoDocCell
+                : null;
             if (rawDoc) {
                 const prefixMatch = rawDoc.match(/^([VEve])[-–—\s]?(.*)$/);
                 if (prefixMatch) {
@@ -430871,15 +430881,7 @@ class FormBlockComponent {
                 }
             }
             const cleanDoc = rawDoc.replace(/\D/g, "");
-            let tipoDoc = "1";
-            if (rawTipoDoc === "2" ||
-                rawTipoDoc === "E" ||
-                rawTipoDoc.startsWith("EXTRANJER")) {
-                tipoDoc = "2";
-            }
-            else {
-                tipoDoc = "1";
-            }
+            const tipoDoc = rawTipoDoc === "E" ? "2" : "1";
             const rawFecha = colFechaNac >= 0 ? row[colFechaNac] : "";
             const fecha_de_nacimiento = this.parseDate(rawFecha);
             const rawGenero = colGenero >= 0 &&
@@ -430912,6 +430914,7 @@ class FormBlockComponent {
                 : "";
             parsed.push({
                 fila: r + 1,
+                invalidTipoDoc,
                 student: {
                     nombre,
                     apellido,

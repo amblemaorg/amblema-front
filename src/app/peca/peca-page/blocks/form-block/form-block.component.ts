@@ -350,16 +350,18 @@ export class FormBlockComponent
   }
 
   // Valida que el grado y la sección de cada fila estén registrados en el año escolar
-  private validateMultipleImport(parsed: Array<{ fila: number; student: any }>) {
+  private validateMultipleImport(
+    parsed: Array<{ fila: number; student: any; invalidTipoDoc: string | null }>
+  ) {
     const sections: any[] = this.settings.formsContent["section"].options || [];
     const errors: string[] = [];
     const students: any[] = [];
     const summary = {};
     const sectionByCard = {};
 
-    parsed.forEach(({ fila, student }) => {
+    parsed.forEach(({ fila, student, invalidTipoDoc }) => {
       const studentName = `${student.nombre} ${student.apellido}`.trim();
-      const dataErrors = this.validateStudentData(fila, student);
+      const dataErrors = this.validateStudentData(fila, student, invalidTipoDoc);
       if (dataErrors.length) {
         errors.push(...dataErrors);
         return;
@@ -426,12 +428,24 @@ export class FormBlockComponent
   }
 
   // Datos que el backend exige: sin ellos descarta la fila en silencio o rechaza toda la carga
-  private validateStudentData(fila: number, student: any): string[] {
+  private validateStudentData(
+    fila: number,
+    student: any,
+    invalidTipoDoc: string | null = null
+  ): string[] {
     const studentName = `${student.nombre} ${student.apellido}`.trim();
     const prefix = `Fila ${fila} (${studentName})`;
     const errors: string[] = [];
     if (!student.nombre) errors.push(`${prefix}: falta el nombre`);
     if (!student.apellido) errors.push(`${prefix}: falta el apellido`);
+    if (!student.documento_de_identidad) {
+      errors.push(`${prefix}: falta la cédula`);
+    }
+    if (invalidTipoDoc) {
+      errors.push(
+        `${prefix}: el tipo de documento/nacionalidad "${invalidTipoDoc}" no es válido (use V, E o déjelo vacío)`
+      );
+    }
     if (!student.fecha_de_nacimiento) {
       errors.push(`${prefix}: falta la fecha de nacimiento`);
     } else if (!this.isValidBirthdate(student.fecha_de_nacimiento)) {
@@ -463,15 +477,17 @@ export class FormBlockComponent
 
   // IMPORTAR (una sección): cada fila debe indicar el grado y la sección activos.
   // Para cargar o mover estudiantes de otras secciones está "Importar múltiple".
-  private validateSingleImport(parsed: Array<{ fila: number; student: any }>) {
+  private validateSingleImport(
+    parsed: Array<{ fila: number; student: any; invalidTipoDoc: string | null }>
+  ) {
     const section = this.sectionsArr[this.activeSection];
     const sectionLabel = `${this.parseGrade(section.grade)} - Sección ${section.name}`;
     const errors: string[] = [];
     const students: any[] = [];
 
-    parsed.forEach(({ fila, student }) => {
+    parsed.forEach(({ fila, student, invalidTipoDoc }) => {
       const studentName = `${student.nombre} ${student.apellido}`.trim();
-      const dataErrors = this.validateStudentData(fila, student);
+      const dataErrors = this.validateStudentData(fila, student, invalidTipoDoc);
       if (dataErrors.length) {
         errors.push(...dataErrors);
         return;
@@ -697,7 +713,9 @@ export class FormBlockComponent
   }
 
   // Convierte las filas del Excel de matrícula en estudiantes; `fila` es el número de fila en Excel
-  private parseStudentRows(rows: any[][]): Array<{ fila: number; student: any }> {
+  private parseStudentRows(
+    rows: any[][]
+  ): Array<{ fila: number; student: any; invalidTipoDoc: string | null }> {
     const headerRow: string[] = rows[0].map((h) =>
       h !== null && h !== undefined ? h.toString() : ""
     );
@@ -764,7 +782,7 @@ export class FormBlockComponent
     if (colGrado === -1) colGrado = hasTipoDocCol ? 6 : 5;
     if (colSeccion === -1) colSeccion = hasTipoDocCol ? 7 : 6;
 
-    const parsed: Array<{ fila: number; student: any }> = [];
+    const parsed: Array<{ fila: number; student: any; invalidTipoDoc: string | null }> = [];
 
     for (let r = 1; r < rows.length; r++) {
       const row = rows[r];
@@ -800,12 +818,17 @@ export class FormBlockComponent
         row[colDocId] !== null
           ? row[colDocId].toString().trim()
           : "";
-      let rawTipoDoc =
+      const rawTipoDocCell =
         colTipoDoc >= 0 &&
         row[colTipoDoc] !== undefined &&
         row[colTipoDoc] !== null
-          ? row[colTipoDoc].toString().trim().toUpperCase()
+          ? row[colTipoDoc].toString().trim()
           : "";
+      let rawTipoDoc = rawTipoDocCell.toUpperCase();
+      const invalidTipoDoc =
+        rawTipoDoc !== "" && rawTipoDoc !== "V" && rawTipoDoc !== "E"
+          ? rawTipoDocCell
+          : null;
 
       if (rawDoc) {
         const prefixMatch = rawDoc.match(/^([VEve])[-–—\s]?(.*)$/);
@@ -818,17 +841,7 @@ export class FormBlockComponent
       }
 
       const cleanDoc = rawDoc.replace(/\D/g, "");
-
-      let tipoDoc = "1";
-      if (
-        rawTipoDoc === "2" ||
-        rawTipoDoc === "E" ||
-        rawTipoDoc.startsWith("EXTRANJER")
-      ) {
-        tipoDoc = "2";
-      } else {
-        tipoDoc = "1";
-      }
+      const tipoDoc = rawTipoDoc === "E" ? "2" : "1";
 
       const rawFecha = colFechaNac >= 0 ? row[colFechaNac] : "";
       const fecha_de_nacimiento = this.parseDate(rawFecha);
@@ -869,6 +882,7 @@ export class FormBlockComponent
 
       parsed.push({
         fila: r + 1,
+        invalidTipoDoc,
         student: {
           nombre,
           apellido,
