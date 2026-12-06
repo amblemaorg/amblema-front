@@ -416,6 +416,15 @@ export class PecaComponent implements OnInit, OnDestroy {
         })
       })
       lapseOptions.sort((a, b) => a.order - b.order); 
+      if (i === 3) {
+        lapseOptions.push({
+          title: 'Valoración general de la escuela',
+          icon: 'icn-docentes',
+          link: 'valoracion-coordinador',
+          data: 'teacher_coevaluation',
+          parent: this.menu[i - 1],
+        })
+      }
       this.menu[i - 1].children = lapseOptions
     }
 

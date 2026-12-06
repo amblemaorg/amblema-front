@@ -732,6 +732,8 @@ const i3 = tslib_1.__importStar(__webpack_require__("tKwJ"));
 const i4 = tslib_1.__importStar(__webpack_require__("AB16"));
 const i5 = tslib_1.__importStar(__webpack_require__("4WDQ"));
 const i6 = tslib_1.__importStar(__webpack_require__("iInd"));
+const i7 = tslib_1.__importStar(__webpack_require__("MFOH"));
+const i8 = tslib_1.__importStar(__webpack_require__("EApP"));
 var styles_SchoolDataPageComponent = [];
 var RenderType_SchoolDataPageComponent = i0.ɵcrt({ encapsulation: 2, styles: styles_SchoolDataPageComponent, data: {} });
 exports.RenderType_SchoolDataPageComponent = RenderType_SchoolDataPageComponent;
@@ -758,7 +760,7 @@ function View_SchoolDataPageComponent_7(_l) { return i0.ɵvid(0, [(_l()(), i0.ɵ
 function View_SchoolDataPageComponent_9(_l) { return i0.ɵvid(0, [(_l()(), i0.ɵand(0, null, null, 0))], null, null); }
 function View_SchoolDataPageComponent_0(_l) { return i0.ɵvid(0, [i0.ɵqud(671088640, 1, { container: 0 }), (_l()(), i0.ɵeld(1, 0, null, null, 16, "nb-card", [], [[2, "size-tiny", null], [2, "size-small", null], [2, "size-medium", null], [2, "size-large", null], [2, "size-giant", null], [2, "status-primary", null], [2, "status-info", null], [2, "status-success", null], [2, "status-warning", null], [2, "status-danger", null], [2, "status-basic", null], [2, "status-control", null], [2, "accent", null], [2, "accent-primary", null], [2, "accent-info", null], [2, "accent-success", null], [2, "accent-warning", null], [2, "accent-danger", null], [2, "accent-basic", null], [2, "accent-control", null]], null, null, i2.View_NbCardComponent_0, i2.RenderType_NbCardComponent)), i0.ɵdid(2, 49152, null, 0, i3.NbCardComponent, [], null, null), (_l()(), i0.ɵeld(3, 0, null, 1, 14, "nb-card-body", [["class", "header-title-and-button-container"]], [[2, "comes-from-steps", null], [2, "has-yearbook", null]], null, null, i2.View_NbCardBodyComponent_0, i2.RenderType_NbCardBodyComponent)), i0.ɵdid(4, 49152, null, 0, i3.NbCardBodyComponent, [], null, null), (_l()(), i0.ɵeld(5, 0, null, 0, 4, "div", [["class", "title-style"]], [[2, "col-sm-6", null]], null, null, null, null)), i0.ɵdid(6, 278528, null, 0, i1.NgClass, [i0.IterableDiffers, i0.KeyValueDiffers, i0.ElementRef, i0.Renderer2], { klass: [0, "klass"], ngClass: [1, "ngClass"] }, null), i0.ɵpod(7, { "title-style": 0 }), (_l()(), i0.ɵeld(8, 0, null, null, 1, "h1", [], null, null, null, null, null)), (_l()(), i0.ɵted(9, null, ["", ""])), (_l()(), i0.ɵand(16777216, null, 0, 1, null, View_SchoolDataPageComponent_1)), i0.ɵdid(11, 16384, null, 0, i1.NgIf, [i0.ViewContainerRef, i0.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i0.ɵand(16777216, null, 0, 1, null, View_SchoolDataPageComponent_2)), i0.ɵdid(13, 16384, null, 0, i1.NgIf, [i0.ViewContainerRef, i0.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i0.ɵand(16777216, null, 0, 1, null, View_SchoolDataPageComponent_5)), i0.ɵdid(15, 16384, null, 0, i1.NgIf, [i0.ViewContainerRef, i0.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i0.ɵand(16777216, null, 0, 1, null, View_SchoolDataPageComponent_7)), i0.ɵdid(17, 16384, null, 0, i1.NgIf, [i0.ViewContainerRef, i0.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i0.ɵeld(18, 0, null, null, 4, "nb-card", [], [[2, "size-tiny", null], [2, "size-small", null], [2, "size-medium", null], [2, "size-large", null], [2, "size-giant", null], [2, "status-primary", null], [2, "status-info", null], [2, "status-success", null], [2, "status-warning", null], [2, "status-danger", null], [2, "status-basic", null], [2, "status-control", null], [2, "accent", null], [2, "accent-primary", null], [2, "accent-info", null], [2, "accent-success", null], [2, "accent-warning", null], [2, "accent-danger", null], [2, "accent-basic", null], [2, "accent-control", null]], null, null, i2.View_NbCardComponent_0, i2.RenderType_NbCardComponent)), i0.ɵdid(19, 49152, null, 0, i3.NbCardComponent, [], null, null), (_l()(), i0.ɵeld(20, 0, null, 1, 2, "nb-card-body", [], null, null, null, i2.View_NbCardBodyComponent_0, i2.RenderType_NbCardBodyComponent)), i0.ɵdid(21, 49152, null, 0, i3.NbCardBodyComponent, [], null, null), (_l()(), i0.ɵand(16777216, [[1, 3], ["blocksContainer", 2]], 0, 0, null, View_SchoolDataPageComponent_9))], function (_ck, _v) { var _co = _v.component; var currVal_23 = "title-style"; var currVal_24 = _ck(_v, 7, 0, _co.header.positionTitleLeft); _ck(_v, 6, 0, currVal_23, currVal_24); var currVal_26 = ((_co.header && !_co.header.download) && !_co.header.downloadDiagnostics); _ck(_v, 11, 0, currVal_26); var currVal_27 = (_co.header && _co.header.indexOption); _ck(_v, 13, 0, currVal_27); var currVal_28 = (_co.header && _co.header.download); _ck(_v, 15, 0, currVal_28); var currVal_29 = (_co.header && _co.header.downloadDiagnostics); _ck(_v, 17, 0, currVal_29); }, function (_ck, _v) { var _co = _v.component; var currVal_0 = i0.ɵnov(_v, 2).tiny; var currVal_1 = i0.ɵnov(_v, 2).small; var currVal_2 = i0.ɵnov(_v, 2).medium; var currVal_3 = i0.ɵnov(_v, 2).large; var currVal_4 = i0.ɵnov(_v, 2).giant; var currVal_5 = i0.ɵnov(_v, 2).primary; var currVal_6 = i0.ɵnov(_v, 2).info; var currVal_7 = i0.ɵnov(_v, 2).success; var currVal_8 = i0.ɵnov(_v, 2).warning; var currVal_9 = i0.ɵnov(_v, 2).danger; var currVal_10 = i0.ɵnov(_v, 2).basic; var currVal_11 = i0.ɵnov(_v, 2).control; var currVal_12 = i0.ɵnov(_v, 2).hasAccent; var currVal_13 = i0.ɵnov(_v, 2).primaryAccent; var currVal_14 = i0.ɵnov(_v, 2).infoAccent; var currVal_15 = i0.ɵnov(_v, 2).successAccent; var currVal_16 = i0.ɵnov(_v, 2).warningAccent; var currVal_17 = i0.ɵnov(_v, 2).dangerAccent; var currVal_18 = i0.ɵnov(_v, 2).basicAccent; var currVal_19 = i0.ɵnov(_v, 2).controlAccent; _ck(_v, 1, 1, [currVal_0, currVal_1, currVal_2, currVal_3, currVal_4, currVal_5, currVal_6, currVal_7, currVal_8, currVal_9, currVal_10, currVal_11, currVal_12, currVal_13, currVal_14, currVal_15, currVal_16, currVal_17, currVal_18, currVal_19]); var currVal_20 = _co.isFromSteps; var currVal_21 = (_co.header && (_co.header.download || _co.header.downloadDiagnostics)); _ck(_v, 3, 0, currVal_20, currVal_21); var currVal_22 = ((_co.header && _co.header.title) && (_co.header.download || _co.header.downloadDiagnostics)); _ck(_v, 5, 0, currVal_22); var currVal_25 = ((_co.header == null) ? null : _co.header.title); _ck(_v, 9, 0, currVal_25); var currVal_30 = i0.ɵnov(_v, 19).tiny; var currVal_31 = i0.ɵnov(_v, 19).small; var currVal_32 = i0.ɵnov(_v, 19).medium; var currVal_33 = i0.ɵnov(_v, 19).large; var currVal_34 = i0.ɵnov(_v, 19).giant; var currVal_35 = i0.ɵnov(_v, 19).primary; var currVal_36 = i0.ɵnov(_v, 19).info; var currVal_37 = i0.ɵnov(_v, 19).success; var currVal_38 = i0.ɵnov(_v, 19).warning; var currVal_39 = i0.ɵnov(_v, 19).danger; var currVal_40 = i0.ɵnov(_v, 19).basic; var currVal_41 = i0.ɵnov(_v, 19).control; var currVal_42 = i0.ɵnov(_v, 19).hasAccent; var currVal_43 = i0.ɵnov(_v, 19).primaryAccent; var currVal_44 = i0.ɵnov(_v, 19).infoAccent; var currVal_45 = i0.ɵnov(_v, 19).successAccent; var currVal_46 = i0.ɵnov(_v, 19).warningAccent; var currVal_47 = i0.ɵnov(_v, 19).dangerAccent; var currVal_48 = i0.ɵnov(_v, 19).basicAccent; var currVal_49 = i0.ɵnov(_v, 19).controlAccent; _ck(_v, 18, 1, [currVal_30, currVal_31, currVal_32, currVal_33, currVal_34, currVal_35, currVal_36, currVal_37, currVal_38, currVal_39, currVal_40, currVal_41, currVal_42, currVal_43, currVal_44, currVal_45, currVal_46, currVal_47, currVal_48, currVal_49]); }); }
 exports.View_SchoolDataPageComponent_0 = View_SchoolDataPageComponent_0;
-function View_SchoolDataPageComponent_Host_0(_l) { return i0.ɵvid(0, [(_l()(), i0.ɵeld(0, 0, null, null, 1, "peca-school-data", [], null, null, null, View_SchoolDataPageComponent_0, RenderType_SchoolDataPageComponent)), i0.ɵdid(1, 4440064, null, 0, i4.SchoolDataPageComponent, [i0.ComponentFactoryResolver, i5.GlobalService, i6.ActivatedRoute, i1.Location], null, null)], function (_ck, _v) { _ck(_v, 1, 0); }, null); }
+function View_SchoolDataPageComponent_Host_0(_l) { return i0.ɵvid(0, [(_l()(), i0.ɵeld(0, 0, null, null, 1, "peca-school-data", [], null, null, null, View_SchoolDataPageComponent_0, RenderType_SchoolDataPageComponent)), i0.ɵdid(1, 4440064, null, 0, i4.SchoolDataPageComponent, [i0.ComponentFactoryResolver, i5.GlobalService, i6.ActivatedRoute, i1.Location, i7.TeacherCoevaluationService, i8.ToastrService], null, null)], function (_ck, _v) { _ck(_v, 1, 0); }, null); }
 exports.View_SchoolDataPageComponent_Host_0 = View_SchoolDataPageComponent_Host_0;
 var SchoolDataPageComponentNgFactory = i0.ɵccf("peca-school-data", i4.SchoolDataPageComponent, View_SchoolDataPageComponent_Host_0, {}, {}, []);
 exports.SchoolDataPageComponentNgFactory = SchoolDataPageComponentNgFactory;
@@ -1331,6 +1333,7 @@ const yearbook_page_component_1 = __webpack_require__("yyIe");
 const generic_activity_page_component_1 = __webpack_require__("OrI+");
 const previous_scholar_year_enrollment_page_component_1 = __webpack_require__("dd+x");
 const formato_registro_estudiantes_page_component_1 = __webpack_require__("DYuM");
+const coordinator_evaluation_page_component_1 = __webpack_require__("XzHJ");
 const routes = [
     {
         path: '',
@@ -1411,6 +1414,10 @@ const routes = [
             {
                 path: 'imagenes-escuela',
                 component: school_pictures_page_component_1.SchoolPicturesPageComponent,
+            },
+            {
+                path: 'valoracion-coordinador',
+                component: coordinator_evaluation_page_component_1.CoordinatorEvaluationPageComponent,
             },
             {
                 path: 'anuario-page',
@@ -10639,7 +10646,7 @@ class PDFReport {
                     { fillColor: "#81b03e", text: "" },
                     { fillColor: "#81b03e", text: "" },
                     { fillColor: "#81b03e", color: "#FFF", bold: true, text: "\nMeta\n", rowSpan: 2 },
-                    { fillColor: "#81b03e", color: "#FFF", bold: true, text: "\nPorcentaje de mejora\n", rowSpan: 2 },
+                    { fillColor: "#81b03e", color: "#FFF", bold: true, text: "\nMejora \n(Puntos Porcentuales: pp)\n", rowSpan: 2, alignment: "center" },
                 ];
                 const ThirdHeaderReading = [
                     { fillColor: "#81b03e", color: "#FFF", bold: true, text: "Grado" },
@@ -10690,7 +10697,7 @@ class PDFReport {
                             {
                                 text: `${sec.improvementPercentage !== undefined
                                     ? sec.improvementPercentage.toFixed(2)
-                                    : 0}%`,
+                                    : 0}`,
                             },
                         ];
                         allDataReadingResult.push(prepareDataReadingResult);
@@ -10733,7 +10740,7 @@ class PDFReport {
                     { fillColor: "#81b03e", text: "" },
                     { fillColor: "#81b03e", text: "" },
                     { fillColor: "#81b03e", color: "#FFF", bold: true, text: "\nMeta", rowSpan: 2 },
-                    { fillColor: "#81b03e", color: "#FFF", bold: true, text: "\nPorcentaje de mejora", rowSpan: 2 },
+                    { fillColor: "#81b03e", color: "#FFF", bold: true, text: "\nMejora \n(Puntos Porcentuales: pp)", rowSpan: 2, alignment: "center" },
                 ];
                 const ThirdHeaderMultiplication = [
                     { fillColor: "#81b03e", color: "#FFF", bold: true, text: "Grado" },
@@ -10767,7 +10774,7 @@ class PDFReport {
                             {
                                 text: `${sec.improvementPercentage !== undefined
                                     ? sec.improvementPercentage.toFixed(2)
-                                    : 0}%`,
+                                    : 0}`,
                             },
                         ];
                         allDataMultiplicationResult.push(prepareDataMultiplicationResult);
@@ -10810,7 +10817,7 @@ class PDFReport {
                     { fillColor: "#81b03e", text: "" },
                     { fillColor: "#81b03e", text: "" },
                     { fillColor: "#81b03e", color: "#FFF", bold: true, text: "\nMeta", rowSpan: 2 },
-                    { fillColor: "#81b03e", color: "#FFF", bold: true, text: "\nPorcentaje de mejora", rowSpan: 2 },
+                    { fillColor: "#81b03e", color: "#FFF", bold: true, text: "\nMejora \n(Puntos Porcentuales: pp)", rowSpan: 2, alignment: "center" },
                 ];
                 const ThirdHeaderLogicReasoning = [
                     { fillColor: "#81b03e", color: "#FFF", bold: true, text: "Grado" },
@@ -10844,7 +10851,7 @@ class PDFReport {
                             {
                                 text: `${sec.improvementPercentage !== undefined
                                     ? sec.improvementPercentage.toFixed(2)
-                                    : 0}%`,
+                                    : 0}`,
                             },
                         ];
                         allDataLogicReasoningResult.push(prepareDataLogicReasoningResult);
@@ -11208,89 +11215,95 @@ class PDFReport {
                 }
                 // -- Final result
                 const averagesResults = [
-                    [Object.assign(Object.assign({}, colorRowOne), { text: "Promedio general" })],
+                    [Object.assign(Object.assign({}, colorRowOne), { text: "" })],
                     [{ text: "Lapso 1" }],
                     [{ text: "Lapso 2" }],
                     [{ text: "Lapso 3" }],
-                    [Object.assign(Object.assign({}, colorRowTwo), { text: "Porcentaje de mejora respecto al índice inicial" })],
+                    [Object.assign(Object.assign({}, colorRowTwo), { text: "Mejora en relación al Lapso I\n(Puntos Porcentuales: pp)" })],
                 ];
                 if (report.yearSummary.reading) {
                     averagesResults[0].push(Object.assign(Object.assign({}, colorRowOne), { text: "Diagnóstico de lectura" }));
                     averagesResults[1].push({
-                        text: report.yearSummary.reading.lapse1ResultAverage !== undefined &&
-                            report.yearSummary.reading.lapse1ResultAverage !== null
-                            ? report.yearSummary.reading.lapse1ResultAverage.toFixed(2)
+                        text: report.yearSummary.reading.lapse1IndexAverage !== undefined &&
+                            report.yearSummary.reading.lapse1IndexAverage !== null
+                            ? report.yearSummary.reading.lapse1IndexAverage.toFixed(2)
                             : "-",
                     });
                     averagesResults[2].push({
-                        text: report.yearSummary.reading.lapse2ResultAverage !== undefined &&
-                            report.yearSummary.reading.lapse2ResultAverage !== null
-                            ? report.yearSummary.reading.lapse2ResultAverage.toFixed(2)
+                        text: report.yearSummary.reading.lapse2IndexAverage !== undefined &&
+                            report.yearSummary.reading.lapse2IndexAverage !== null
+                            ? report.yearSummary.reading.lapse2IndexAverage.toFixed(2)
                             : "-",
                     });
                     averagesResults[3].push({
-                        text: report.yearSummary.reading.lapse3ResultAverage !== undefined &&
-                            report.yearSummary.reading.lapse3ResultAverage !== null
-                            ? report.yearSummary.reading.lapse3ResultAverage.toFixed(2)
+                        text: report.yearSummary.reading.lapse3IndexAverage !== undefined &&
+                            report.yearSummary.reading.lapse3IndexAverage !== null
+                            ? report.yearSummary.reading.lapse3IndexAverage.toFixed(2)
                             : "-",
                     });
                     averagesResults[4].push(Object.assign(Object.assign({}, colorRowTwo), { text: `${report.yearSummary.reading.improvementPercentageAverage !== undefined
                             ? report.yearSummary.reading.improvementPercentageAverage.toFixed(2)
-                            : 0}%` }));
+                            : 0}` }));
                 }
                 if (report.yearSummary.math) {
                     averagesResults[0].push(Object.assign(Object.assign({}, colorRowOne), { text: "Diagnóstico de matemática" }));
                     averagesResults[1].push({
-                        text: report.yearSummary.math.lapse1ResultAverage !== undefined &&
-                            report.yearSummary.math.lapse1ResultAverage !== null
-                            ? report.yearSummary.math.lapse1ResultAverage.toFixed(2)
+                        text: report.yearSummary.math.lapse1IndexAverage !== undefined &&
+                            report.yearSummary.math.lapse1IndexAverage !== null
+                            ? report.yearSummary.math.lapse1IndexAverage.toFixed(2)
                             : "-",
                     });
                     averagesResults[2].push({
-                        text: report.yearSummary.math.lapse2ResultAverage !== undefined &&
-                            report.yearSummary.math.lapse2ResultAverage !== null
-                            ? report.yearSummary.math.lapse2ResultAverage.toFixed(2)
+                        text: report.yearSummary.math.lapse2IndexAverage !== undefined &&
+                            report.yearSummary.math.lapse2IndexAverage !== null
+                            ? report.yearSummary.math.lapse2IndexAverage.toFixed(2)
                             : "-",
                     });
                     averagesResults[3].push({
-                        text: report.yearSummary.math.lapse3ResultAverage !== undefined &&
-                            report.yearSummary.math.lapse3ResultAverage !== null
-                            ? report.yearSummary.math.lapse3ResultAverage.toFixed(2)
+                        text: report.yearSummary.math.lapse3IndexAverage !== undefined &&
+                            report.yearSummary.math.lapse3IndexAverage !== null
+                            ? report.yearSummary.math.lapse3IndexAverage.toFixed(2)
                             : "-",
                     });
                     averagesResults[4].push(Object.assign(Object.assign({}, colorRowTwo), { text: `${report.yearSummary.math.improvementPercentageAverage !== undefined
                             ? report.yearSummary.math.improvementPercentageAverage.toFixed(2)
-                            : 0}%` }));
+                            : 0}` }));
                 }
                 if (report.yearSummary.logic) {
                     averagesResults[0].push(Object.assign(Object.assign({}, colorRowOne), { text: "Diagnóstico de logica matemática" }));
                     averagesResults[1].push({
-                        text: report.yearSummary.logic.lapse1ResultAverage !== undefined &&
-                            report.yearSummary.logic.lapse1ResultAverage !== null
-                            ? report.yearSummary.logic.lapse1ResultAverage.toFixed(2)
+                        text: report.yearSummary.logic.lapse1IndexAverage !== undefined &&
+                            report.yearSummary.logic.lapse1IndexAverage !== null
+                            ? report.yearSummary.logic.lapse1IndexAverage.toFixed(2)
                             : "-",
                     });
                     averagesResults[2].push({
-                        text: report.yearSummary.logic.lapse2ResultAverage !== undefined &&
-                            report.yearSummary.logic.lapse2ResultAverage !== null
-                            ? report.yearSummary.logic.lapse2ResultAverage.toFixed(2)
+                        text: report.yearSummary.logic.lapse2IndexAverage !== undefined &&
+                            report.yearSummary.logic.lapse2IndexAverage !== null
+                            ? report.yearSummary.logic.lapse2IndexAverage.toFixed(2)
                             : "-",
                     });
                     averagesResults[3].push({
-                        text: report.yearSummary.logic.lapse3ResultAverage !== undefined &&
-                            report.yearSummary.logic.lapse3ResultAverage !== null
-                            ? report.yearSummary.logic.lapse3ResultAverage.toFixed(2)
+                        text: report.yearSummary.logic.lapse3IndexAverage !== undefined &&
+                            report.yearSummary.logic.lapse3IndexAverage !== null
+                            ? report.yearSummary.logic.lapse3IndexAverage.toFixed(2)
                             : "-",
                     });
                     averagesResults[4].push(Object.assign(Object.assign({}, colorRowTwo), { text: `${report.yearSummary.logic.improvementPercentageAverage !== undefined
                             ? report.yearSummary.logic.improvementPercentageAverage.toFixed(2)
-                            : 0}%` }));
+                            : 0}` }));
                 }
                 if (averagesResults[0].length >= 4) {
                     for (let i = 1; i < averagesResults[4].length; i++) {
                         averagesResults[4][i].margin = [0, 4, 0, 0];
                     }
                 }
+                // Fila de cabecera que abarca todas las columnas del cuadro
+                const averagesColumns = averagesResults[0].length;
+                averagesResults.unshift([
+                    Object.assign(Object.assign({}, colorRowOne), { text: "Promedio general de Índices por lapsos", colSpan: averagesColumns, alignment: "center" }),
+                    ...Array(averagesColumns - 1).fill({}),
+                ]);
                 finalReport.content.push({
                     columns: [
                         { width: "*", text: "" },
@@ -11739,7 +11752,7 @@ class PDFReport {
                 {},
                 { text: "PPM", fillColor: "#00809a", color: "#FFF", bold: true, alignment: "center" },
                 { text: "M2M", fillColor: "#00809a", color: "#FFF", bold: true, alignment: "center" },
-                { text: "L60M", fillColor: "#00809a", color: "#FFF", bold: true, alignment: "center" }
+                { text: "60LM", fillColor: "#00809a", color: "#FFF", bold: true, alignment: "center" }
             ];
             const tableBody = [tableHeadersRow1, tableHeadersRow2];
             let totalEnrollment = 0;
@@ -48516,84 +48529,87 @@ const i22 = tslib_1.__importStar(__webpack_require__("Kico"));
 const i23 = tslib_1.__importStar(__webpack_require__("NvKH"));
 const i24 = tslib_1.__importStar(__webpack_require__("2RWU"));
 const i25 = tslib_1.__importStar(__webpack_require__("lg/D"));
-const i26 = tslib_1.__importStar(__webpack_require__("nvTg"));
-const i27 = tslib_1.__importStar(__webpack_require__("jXVt"));
-const i28 = tslib_1.__importStar(__webpack_require__("5RL4"));
-const i29 = tslib_1.__importStar(__webpack_require__("Im/N"));
-const i30 = tslib_1.__importStar(__webpack_require__("BEUG"));
-const i31 = tslib_1.__importStar(__webpack_require__("m1ag"));
-const i32 = tslib_1.__importStar(__webpack_require__("7MPS"));
-const i33 = tslib_1.__importStar(__webpack_require__("B0RC"));
-const i34 = tslib_1.__importStar(__webpack_require__("7AFn"));
-const i35 = tslib_1.__importStar(__webpack_require__("7u7U"));
-const i36 = tslib_1.__importStar(__webpack_require__("VDbE"));
-const i37 = tslib_1.__importStar(__webpack_require__("8j9s"));
-const i38 = tslib_1.__importStar(__webpack_require__("v2TY"));
-const i39 = tslib_1.__importStar(__webpack_require__("1LeY"));
-const i40 = tslib_1.__importStar(__webpack_require__("9jft"));
-const i41 = tslib_1.__importStar(__webpack_require__("Rz0x"));
-const i42 = tslib_1.__importStar(__webpack_require__("L9Km"));
-const i43 = tslib_1.__importStar(__webpack_require__("c0vS"));
-const i44 = tslib_1.__importStar(__webpack_require__("QtTf"));
-const i45 = tslib_1.__importStar(__webpack_require__("zyza"));
-const i46 = tslib_1.__importStar(__webpack_require__("I44b"));
-const i47 = tslib_1.__importStar(__webpack_require__("+rUJ"));
-const i48 = tslib_1.__importStar(__webpack_require__("nF/7"));
-const i49 = tslib_1.__importStar(__webpack_require__("SVse"));
-const i50 = tslib_1.__importStar(__webpack_require__("s7LF"));
-const i51 = tslib_1.__importStar(__webpack_require__("tKwJ"));
-const i52 = tslib_1.__importStar(__webpack_require__("iInd"));
-const i53 = tslib_1.__importStar(__webpack_require__("7KAL"));
-const i54 = tslib_1.__importStar(__webpack_require__("1O3W"));
-const i55 = tslib_1.__importStar(__webpack_require__("SCoL"));
-const i56 = tslib_1.__importStar(__webpack_require__("9gLZ"));
-const i57 = tslib_1.__importStar(__webpack_require__("TYxm"));
-const i58 = tslib_1.__importStar(__webpack_require__("IheW"));
-const i59 = tslib_1.__importStar(__webpack_require__("KMir"));
-const i60 = tslib_1.__importStar(__webpack_require__("cUpR"));
-const i61 = tslib_1.__importStar(__webpack_require__("alHs"));
-const i62 = tslib_1.__importStar(__webpack_require__("YEUz"));
-const i63 = tslib_1.__importStar(__webpack_require__("QQUL"));
-const i64 = tslib_1.__importStar(__webpack_require__("yPVt"));
-const i65 = tslib_1.__importStar(__webpack_require__("5wAX"));
-const i66 = tslib_1.__importStar(__webpack_require__("iTUp"));
-const i67 = tslib_1.__importStar(__webpack_require__("j1ZV"));
-const i68 = tslib_1.__importStar(__webpack_require__("hrfs"));
-const i69 = tslib_1.__importStar(__webpack_require__("w52O"));
-const i70 = tslib_1.__importStar(__webpack_require__("/SPs"));
-const i71 = tslib_1.__importStar(__webpack_require__("XoTT"));
-const i72 = tslib_1.__importStar(__webpack_require__("1z/I"));
-const i73 = tslib_1.__importStar(__webpack_require__("DjsD"));
-const i74 = tslib_1.__importStar(__webpack_require__("wTG2"));
-const i75 = tslib_1.__importStar(__webpack_require__("bjCr"));
-const i76 = tslib_1.__importStar(__webpack_require__("7qXh"));
-const i77 = tslib_1.__importStar(__webpack_require__("Nv++"));
-const i78 = tslib_1.__importStar(__webpack_require__("q7NV"));
-const i79 = tslib_1.__importStar(__webpack_require__("gF1S"));
-const i80 = tslib_1.__importStar(__webpack_require__("WJg5"));
-const i81 = tslib_1.__importStar(__webpack_require__("MpPf"));
-const i82 = tslib_1.__importStar(__webpack_require__("GJrD"));
-const i83 = tslib_1.__importStar(__webpack_require__("gANO"));
-const i84 = tslib_1.__importStar(__webpack_require__("AB16"));
-const i85 = tslib_1.__importStar(__webpack_require__("dd+x"));
-const i86 = tslib_1.__importStar(__webpack_require__("0R9l"));
-const i87 = tslib_1.__importStar(__webpack_require__("83ec"));
-const i88 = tslib_1.__importStar(__webpack_require__("QtH7"));
-const i89 = tslib_1.__importStar(__webpack_require__("dtnl"));
-const i90 = tslib_1.__importStar(__webpack_require__("1sl+"));
-const i91 = tslib_1.__importStar(__webpack_require__("A+Eo"));
-const i92 = tslib_1.__importStar(__webpack_require__("RdvU"));
-const i93 = tslib_1.__importStar(__webpack_require__("OrI+"));
-const i94 = tslib_1.__importStar(__webpack_require__("pEjB"));
-const i95 = tslib_1.__importStar(__webpack_require__("fAgg"));
-const i96 = tslib_1.__importStar(__webpack_require__("ptD/"));
-const i97 = tslib_1.__importStar(__webpack_require__("a690"));
-const i98 = tslib_1.__importStar(__webpack_require__("DYuM"));
-const i99 = tslib_1.__importStar(__webpack_require__("tvQj"));
-const i100 = tslib_1.__importStar(__webpack_require__("FJ8B"));
-const i101 = tslib_1.__importStar(__webpack_require__("611a"));
-const i102 = tslib_1.__importStar(__webpack_require__("yyIe"));
-var PdfTemplatesModuleNgFactory = i0.ɵcmf(i1.PdfTemplatesModule, [], function (_l) { return i0.ɵmod([i0.ɵmpd(512, i0.ComponentFactoryResolver, i0.ɵCodegenComponentFactoryResolver, [[8, [i2.ɵangular_packages_router_router_lNgFactory, i3.YearbookPdfTemplateComponentNgFactory, i4.ChartJSLineChartNgFactory, i5.ChartJSBarChartNgFactory, i6.PecaComponentNgFactory, i7.InitialWorkshopPageComponentNgFactory, i8.SchoolDataPageComponentNgFactory, i9.PreviousScholarYearEnrollmentPageComponentNgFactory, i10.InitialDiagnosticPageComponentNgFactory, i11.ProfilePageComponentNgFactory, i12.SchedulingPlanningPageComponentNgFactory, i13.AmblemonedaPageComponentNgFactory, i14.AnnualConventionPageComponentNgFactory, i15.AnnualConventionPreparationPageComponentNgFactory, i16.SpecialActivityPageComponentNgFactory, i17.GenericActivityPageComponentNgFactory, i18.MathOlympicsPageComponentNgFactory, i19.ReadingOlympicsPageComponentNgFactory, i20.TeacherTestimonyPageComponentNgFactory, i21.EnvironmentalProjectPageComponentNgFactory, i22.FormatoRegistroComponentNgFactory, i23.MonitoringStrategyPageComponentNgFactory, i24.SchedulePageComponentNgFactory, i25.SchoolPicturesPageComponentNgFactory, i26.YearbookPageComponentNgFactory, i27.NbContextMenuComponentNgFactory, i28.TabsBlockComponentNgFactory, i29.TableBlockComponentNgFactory, i30.AccordionBlockComponentNgFactory, i31.TextsButtonsSetBlockComponentNgFactory, i32.FormBlockComponentNgFactory, i33.ProfileBlockComponentNgFactory, i34.SliderBlockComponentNgFactory, i35.FormReviewComponentNgFactory, i36.StepperBlockComponentNgFactory, i37.ChecklistBlockComponentNgFactory, i38.ScheduleBlockComponentNgFactory, i39.ModalBlockComponentNgFactory, i40.GraphicsBlockComponentNgFactory, i41.GenericActivityBlockComponentNgFactory, i42.GraphicsMatheBlockComponentNgFactory, i43.GraphicsLogicComponentNgFactory, i44.GraphicsEnvironmentComponentNgFactory, i45.SummaryBlockComponentNgFactory, i46.FormTableComponentNgFactory, i47.FormatDownloadBlockNgFactory, i48.StoreLineOptionsBlockComponentNgFactory]], [3, i0.ComponentFactoryResolver], i0.NgModuleRef]), i0.ɵmpd(4608, i49.NgLocalization, i49.NgLocaleLocalization, [i0.LOCALE_ID]), i0.ɵmpd(4608, i50.ɵangular_packages_forms_forms_n, i50.ɵangular_packages_forms_forms_n, []), i0.ɵmpd(4608, i51.NbRestoreScrollTopHelper, i51.NbRestoreScrollTopHelper, [i52.Router]), i0.ɵmpd(4608, i51.NbLayoutScrollService, i51.NbLayoutScrollService, []), i0.ɵmpd(135680, i51.NbScrollDispatcherAdapter, i51.NbScrollDispatcherAdapter, [i0.NgZone, i51.NbPlatform, i51.NbLayoutScrollService]), i0.ɵmpd(6144, i53.ScrollDispatcher, null, [i51.NbScrollDispatcherAdapter]), i0.ɵmpd(4608, i51.NbLayoutRulerService, i51.NbLayoutRulerService, []), i0.ɵmpd(135680, i51.NbViewportRulerAdapter, i51.NbViewportRulerAdapter, [i51.NbPlatform, i0.NgZone, i51.NbLayoutRulerService, i51.NbLayoutScrollService]), i0.ɵmpd(6144, i51.NB_DOCUMENT, null, [i49.DOCUMENT]), i0.ɵmpd(4608, i51.NbScrollStrategyOptions, i51.NbScrollStrategyOptions, [i51.NbLayoutScrollService, i53.ScrollDispatcher, i51.NbViewportRulerAdapter, i0.NgZone, i51.NB_DOCUMENT]), i0.ɵmpd(6144, i54.ScrollStrategyOptions, null, [i51.NbScrollStrategyOptions]), i0.ɵmpd(135680, i51.NbOverlayContainerAdapter, i51.NbOverlayContainerAdapter, [i49.DOCUMENT, i55.Platform]), i0.ɵmpd(6144, i54.OverlayContainer, null, [i51.NbOverlayContainerAdapter]), i0.ɵmpd(4608, i54.Overlay, i54.Overlay, [i54.ScrollStrategyOptions, i54.OverlayContainer, i0.ComponentFactoryResolver, i54.OverlayPositionBuilder, i54.OverlayKeyboardDispatcher, i0.Injector, i0.NgZone, i49.DOCUMENT, i56.Directionality, i49.Location, i54.OverlayOutsideClickDispatcher]), i0.ɵmpd(5120, i54.ɵangular_material_src_cdk_overlay_overlay_e, i54.ɵangular_material_src_cdk_overlay_overlay_f, [i54.Overlay]), i0.ɵmpd(4608, i50.FormBuilder, i50.FormBuilder, []), i0.ɵmpd(4608, i57.LocalDataFactory, i57.LocalDataFactory, []), i0.ɵmpd(4608, i57.RemoteDataFactory, i57.RemoteDataFactory, [i58.HttpClient]), i0.ɵmpd(4608, i57.CompleterService, i57.CompleterService, [i57.LocalDataFactory, i57.RemoteDataFactory]), i0.ɵmpd(4608, i59.ɵf, i59.ɵg, []), i0.ɵmpd(5120, i59.ɵe, i59.ɵh, [i59.ɵf, i0.PLATFORM_ID]), i0.ɵmpd(4608, i59.ɵw, i59.ɵw, [i60.EventManager]), i0.ɵmpd(4608, i59.ɵm, i59.ɵn, []), i0.ɵmpd(5120, i59.ɵl, i59.ɵo, [i59.ɵm, i0.PLATFORM_ID]), i0.ɵmpd(4608, i59.ɵc, i59.ɵc, [i0.ErrorHandler]), i0.ɵmpd(4608, i61.QuillService, i61.QuillService, [i61.QUILL_CONFIG_TOKEN]), i0.ɵmpd(5120, i51.NB_WINDOW, i51.windowFactory, [i0.PLATFORM_ID]), i0.ɵmpd(4608, i51.NbJSThemesRegistry, i51.NbJSThemesRegistry, [i51.NB_BUILT_IN_JS_THEMES, i51.NB_JS_THEMES]), i0.ɵmpd(4608, i51.NbMediaBreakpointsService, i51.NbMediaBreakpointsService, [i51.NB_MEDIA_BREAKPOINTS]), i0.ɵmpd(4608, i51.NbThemeService, i51.NbThemeService, [i51.NB_THEME_OPTIONS, i51.NbMediaBreakpointsService, i51.NbJSThemesRegistry]), i0.ɵmpd(4608, i51.NbSpinnerService, i51.NbSpinnerService, [i51.NB_DOCUMENT]), i0.ɵmpd(4608, i51.NbLayoutDirectionService, i51.NbLayoutDirectionService, [[2, i51.NB_LAYOUT_DIRECTION]]), i0.ɵmpd(4608, i51.NbOverlayPositionBuilder, i51.NbOverlayPositionBuilder, [i53.ViewportRuler, i49.DOCUMENT, i55.Platform, i54.OverlayContainer]), i0.ɵmpd(4608, i51.NbPositionBuilderService, i51.NbPositionBuilderService, [i51.NB_DOCUMENT, i51.NbViewportRulerAdapter, i51.NbPlatform, i51.NbOverlayPositionBuilder, i51.NbOverlayContainerAdapter]), i0.ɵmpd(4608, i51.NbTriggerStrategyBuilderService, i51.NbTriggerStrategyBuilderService, [i51.NB_DOCUMENT]), i0.ɵmpd(4608, i51.NbOverlay, i51.NbOverlay, [i54.ScrollStrategyOptions, i54.OverlayContainer, i0.ComponentFactoryResolver, i54.OverlayPositionBuilder, i54.OverlayKeyboardDispatcher, i0.Injector, i0.NgZone, i49.DOCUMENT, i56.Directionality, i49.Location, i54.OverlayOutsideClickDispatcher]), i0.ɵmpd(4608, i51.NbOverlayService, i51.NbOverlayService, [i51.NbOverlay, i51.NbLayoutDirectionService]), i0.ɵmpd(4608, i51.NbPositionHelper, i51.NbPositionHelper, [i51.NbLayoutDirectionService]), i0.ɵmpd(4608, i51.NbBlockScrollStrategyAdapter, i51.NbBlockScrollStrategyAdapter, [i51.NB_DOCUMENT, i51.NbViewportRulerAdapter, i51.NbLayoutScrollService]), i0.ɵmpd(6144, i51.NbOverlayContainer, null, [i51.NbOverlayContainerAdapter]), i0.ɵmpd(4608, i51.NbFocusTrapFactoryService, i51.NbFocusTrapFactoryService, [i62.InteractivityChecker, i0.NgZone, i51.NB_DOCUMENT]), i0.ɵmpd(4608, i51.ɵc, i51.ɵc, []), i0.ɵmpd(4608, i51.ɵd, i51.ɵd, []), i0.ɵmpd(4608, i51.NbFocusMonitor, i62.FocusMonitor, [i0.NgZone, i55.Platform, [2, i49.DOCUMENT], [2, i62.FOCUS_MONITOR_DEFAULT_OPTIONS]]), i0.ɵmpd(4608, i51.NbSidebarService, i51.NbSidebarService, []), i0.ɵmpd(4608, i51.NbMenuService, i51.NbMenuService, []), i0.ɵmpd(4608, i51.ɵa, i51.ɵa, [i49.Location]), i0.ɵmpd(4608, i63.NbTokenStorage, i63.NbTokenLocalStorage, [i63.NbAuthTokenParceler]), i0.ɵmpd(4608, i64.NgxImageCompressService, i64.NgxImageCompressService, [i0.RendererFactory2]), i0.ɵmpd(1073742336, i49.CommonModule, i49.CommonModule, []), i0.ɵmpd(1073742336, i52.RouterModule, i52.RouterModule, [[2, i52.ɵangular_packages_router_router_a], [2, i52.Router]]), i0.ɵmpd(1073742336, i65.PdfTemplatesRoutingModule, i65.PdfTemplatesRoutingModule, []), i0.ɵmpd(1073742336, i66.PipesModule, i66.PipesModule, []), i0.ɵmpd(1073742336, i67.ComponentsModule, i67.ComponentsModule, []), i0.ɵmpd(1073742336, i68.ChartsModule, i68.ChartsModule, []), i0.ɵmpd(1073742336, i69.ChartsSwitcherModule, i69.ChartsSwitcherModule, []), i0.ɵmpd(1073742336, i70.PecaRoutingModule, i70.PecaRoutingModule, []), i0.ɵmpd(1073742336, i50.ɵangular_packages_forms_forms_d, i50.ɵangular_packages_forms_forms_d, []), i0.ɵmpd(1073742336, i50.FormsModule, i50.FormsModule, []), i0.ɵmpd(1073742336, i51.ɵb, i51.ɵb, []), i0.ɵmpd(1073742336, i51.NbAlertModule, i51.NbAlertModule, []), i0.ɵmpd(1073742336, i51.NbThemeModule, i51.NbThemeModule, []), i0.ɵmpd(1073742336, i51.NbLayoutModule, i51.NbLayoutModule, []), i0.ɵmpd(1073742336, i71.NbEvaIconsModule, i71.NbEvaIconsModule, [i51.NbIconLibraries]), i0.ɵmpd(1073742336, i51.NbIconModule, i51.NbIconModule, [i51.NbIconLibraries]), i0.ɵmpd(1073742336, i51.NbSidebarModule, i51.NbSidebarModule, []), i0.ɵmpd(1073742336, i56.BidiModule, i56.BidiModule, []), i0.ɵmpd(1073742336, i72.PortalModule, i72.PortalModule, []), i0.ɵmpd(1073742336, i55.PlatformModule, i55.PlatformModule, []), i0.ɵmpd(1073742336, i53.CdkScrollableModule, i53.CdkScrollableModule, []), i0.ɵmpd(1073742336, i53.ScrollingModule, i53.ScrollingModule, []), i0.ɵmpd(1073742336, i54.OverlayModule, i54.OverlayModule, []), i0.ɵmpd(1073742336, i51.NbCdkMappingModule, i51.NbCdkMappingModule, []), i0.ɵmpd(1073742336, i51.NbCdkAdapterModule, i51.NbCdkAdapterModule, []), i0.ɵmpd(1073742336, i51.NbOverlayModule, i51.NbOverlayModule, []), i0.ɵmpd(1073742336, i51.NbBadgeModule, i51.NbBadgeModule, []), i0.ɵmpd(1073742336, i51.NbMenuModule, i51.NbMenuModule, []), i0.ɵmpd(1073742336, i51.NbContextMenuModule, i51.NbContextMenuModule, []), i0.ɵmpd(1073742336, i51.NbTabsetModule, i51.NbTabsetModule, []), i0.ɵmpd(1073742336, i51.NbCardModule, i51.NbCardModule, []), i0.ɵmpd(1073742336, i51.NbAccordionModule, i51.NbAccordionModule, []), i0.ɵmpd(1073742336, i50.ReactiveFormsModule, i50.ReactiveFormsModule, []), i0.ɵmpd(1073742336, i57.Ng2CompleterModule, i57.Ng2CompleterModule, []), i0.ɵmpd(1073742336, i73.ɵa, i73.ɵa, []), i0.ɵmpd(1073742336, i73.ɵn, i73.ɵn, []), i0.ɵmpd(1073742336, i73.ɵw, i73.ɵw, []), i0.ɵmpd(1073742336, i73.ɵy, i73.ɵy, []), i0.ɵmpd(1073742336, i73.ɵbd, i73.ɵbd, []), i0.ɵmpd(1073742336, i73.Ng2SmartTableModule, i73.Ng2SmartTableModule, []), i0.ɵmpd(1073742336, i74.NgSelectModule, i74.NgSelectModule, []), i0.ɵmpd(1073742336, i51.NbActionsModule, i51.NbActionsModule, []), i0.ɵmpd(1073742336, i51.NbUserModule, i51.NbUserModule, []), i0.ɵmpd(1073742336, i51.NbStepperModule, i51.NbStepperModule, []), i0.ɵmpd(1073742336, i51.NbButtonModule, i51.NbButtonModule, []), i0.ɵmpd(1073742336, i59.CarouselModule, i59.CarouselModule, []), i0.ɵmpd(1073742336, i75.OwlModule, i75.OwlModule, []), i0.ɵmpd(1073742336, i51.NbCheckboxModule, i51.NbCheckboxModule, []), i0.ɵmpd(1073742336, i76.ScheduleModule, i76.ScheduleModule, []), i0.ɵmpd(1073742336, i77.FontAwesomeModule, i77.FontAwesomeModule, []), i0.ɵmpd(1073742336, i78.NgSlimScrollModule, i78.NgSlimScrollModule, []), i0.ɵmpd(1073742336, i79.NgDatepickerModule, i79.NgDatepickerModule, []), i0.ɵmpd(1073742336, i61.QuillModule, i61.QuillModule, []), i0.ɵmpd(1073742336, i80.PecaModule, i80.PecaModule, []), i0.ɵmpd(1073742336, i1.PdfTemplatesModule, i1.PdfTemplatesModule, []), i0.ɵmpd(1024, i52.ROUTES, function () { return [[{ path: "", children: [{ path: "yearbook", component: i81.YearbookPdfTemplateComponent }] }], [{ path: "", component: i82.PecaComponent, children: [{ path: "lapso/:lapsoNumber/taller-inicial", component: i83.InitialWorkshopPageComponent }, { path: "datos-escuela", component: i84.SchoolDataPageComponent }, { path: "matricula-escolar-anterior", component: i85.PreviousScholarYearEnrollmentPageComponent }, { path: "lapso/:lapsoNumber/diagnostico-inicial", component: i86.InitialDiagnosticPageComponent }, { path: "perfil-usuario", component: i87.ProfilePageComponent }, { path: "lapso/:lapsoNumber/planificacion-lapso", component: i88.SchedulingPlanningPageComponent }, { path: "lapso/:lapsoNumber/amblemoneda-page", component: i89.AmblemonedaPageComponent }, { path: "lapso/:lapsoNumber/convencion-anual", component: i90.AnnualConventionPageComponent }, { path: "lapso/:lapsoNumber/preparacion-convencion-anual", component: i91.AnnualConventionPreparationPageComponent }, { path: "lapso/:lapsoNumber/actividad-especial", component: i92.SpecialActivityPageComponent }, { path: "lapso/:lapsoNumber/actividad/:activityId", component: i93.GenericActivityPageComponent }, { path: "lapso/:lapsoNumber/olimpiadas-matematicas", component: i94.MathOlympicsPageComponent }, { path: "lapso/:lapsoNumber/olimpiadas-lectura", component: i95.ReadingOlympicsPageComponent }, { path: "testimonio-docentes", component: i96.TeacherTestimonyPageComponent }, { path: "tematica-ambiental", component: i97.EnvironmentalProjectPageComponent }, { path: "formato-registro-estudiantes", component: i98.FormatoRegistroComponent }, { path: "estrategia-seguimiento", component: i99.MonitoringStrategyPageComponent }, { path: "agenda-page", component: i100.SchedulePageComponent }, { path: "imagenes-escuela", component: i101.SchoolPicturesPageComponent }, { path: "anuario-page", component: i102.YearbookPageComponent }] }]]; }, []), i0.ɵmpd(256, i74.SELECTION_MODEL_FACTORY, i74.ɵb, []), i0.ɵmpd(256, i61.QUILL_CONFIG_TOKEN, { modules: { toolbar: [["bold", "italic", "underline", "strike"], [{ list: "ordered" }, { list: "bullet" }], ["link"], ["clean"]] } }, []), i0.ɵmpd(256, i51.NB_THEME_OPTIONS, { name: "default" }, []), i0.ɵmpd(256, i51.NB_BUILT_IN_JS_THEMES, i51.BUILT_IN_THEMES, []), i0.ɵmpd(256, i51.NB_JS_THEMES, [], []), i0.ɵmpd(256, i51.NB_MEDIA_BREAKPOINTS, i51.DEFAULT_MEDIA_BREAKPOINTS, []), i0.ɵmpd(256, i51.NB_LAYOUT_DIRECTION, "ltr", [])]); });
+const i26 = tslib_1.__importStar(__webpack_require__("rE52"));
+const i27 = tslib_1.__importStar(__webpack_require__("nvTg"));
+const i28 = tslib_1.__importStar(__webpack_require__("jXVt"));
+const i29 = tslib_1.__importStar(__webpack_require__("5RL4"));
+const i30 = tslib_1.__importStar(__webpack_require__("Im/N"));
+const i31 = tslib_1.__importStar(__webpack_require__("BEUG"));
+const i32 = tslib_1.__importStar(__webpack_require__("m1ag"));
+const i33 = tslib_1.__importStar(__webpack_require__("7MPS"));
+const i34 = tslib_1.__importStar(__webpack_require__("B0RC"));
+const i35 = tslib_1.__importStar(__webpack_require__("7AFn"));
+const i36 = tslib_1.__importStar(__webpack_require__("7u7U"));
+const i37 = tslib_1.__importStar(__webpack_require__("VDbE"));
+const i38 = tslib_1.__importStar(__webpack_require__("8j9s"));
+const i39 = tslib_1.__importStar(__webpack_require__("v2TY"));
+const i40 = tslib_1.__importStar(__webpack_require__("1LeY"));
+const i41 = tslib_1.__importStar(__webpack_require__("9jft"));
+const i42 = tslib_1.__importStar(__webpack_require__("Rz0x"));
+const i43 = tslib_1.__importStar(__webpack_require__("L9Km"));
+const i44 = tslib_1.__importStar(__webpack_require__("c0vS"));
+const i45 = tslib_1.__importStar(__webpack_require__("QtTf"));
+const i46 = tslib_1.__importStar(__webpack_require__("zyza"));
+const i47 = tslib_1.__importStar(__webpack_require__("I44b"));
+const i48 = tslib_1.__importStar(__webpack_require__("+rUJ"));
+const i49 = tslib_1.__importStar(__webpack_require__("nF/7"));
+const i50 = tslib_1.__importStar(__webpack_require__("hq8g"));
+const i51 = tslib_1.__importStar(__webpack_require__("SVse"));
+const i52 = tslib_1.__importStar(__webpack_require__("s7LF"));
+const i53 = tslib_1.__importStar(__webpack_require__("tKwJ"));
+const i54 = tslib_1.__importStar(__webpack_require__("iInd"));
+const i55 = tslib_1.__importStar(__webpack_require__("7KAL"));
+const i56 = tslib_1.__importStar(__webpack_require__("1O3W"));
+const i57 = tslib_1.__importStar(__webpack_require__("SCoL"));
+const i58 = tslib_1.__importStar(__webpack_require__("9gLZ"));
+const i59 = tslib_1.__importStar(__webpack_require__("TYxm"));
+const i60 = tslib_1.__importStar(__webpack_require__("IheW"));
+const i61 = tslib_1.__importStar(__webpack_require__("KMir"));
+const i62 = tslib_1.__importStar(__webpack_require__("cUpR"));
+const i63 = tslib_1.__importStar(__webpack_require__("alHs"));
+const i64 = tslib_1.__importStar(__webpack_require__("YEUz"));
+const i65 = tslib_1.__importStar(__webpack_require__("QQUL"));
+const i66 = tslib_1.__importStar(__webpack_require__("yPVt"));
+const i67 = tslib_1.__importStar(__webpack_require__("5wAX"));
+const i68 = tslib_1.__importStar(__webpack_require__("iTUp"));
+const i69 = tslib_1.__importStar(__webpack_require__("j1ZV"));
+const i70 = tslib_1.__importStar(__webpack_require__("hrfs"));
+const i71 = tslib_1.__importStar(__webpack_require__("w52O"));
+const i72 = tslib_1.__importStar(__webpack_require__("/SPs"));
+const i73 = tslib_1.__importStar(__webpack_require__("XoTT"));
+const i74 = tslib_1.__importStar(__webpack_require__("1z/I"));
+const i75 = tslib_1.__importStar(__webpack_require__("DjsD"));
+const i76 = tslib_1.__importStar(__webpack_require__("wTG2"));
+const i77 = tslib_1.__importStar(__webpack_require__("bjCr"));
+const i78 = tslib_1.__importStar(__webpack_require__("7qXh"));
+const i79 = tslib_1.__importStar(__webpack_require__("Nv++"));
+const i80 = tslib_1.__importStar(__webpack_require__("q7NV"));
+const i81 = tslib_1.__importStar(__webpack_require__("gF1S"));
+const i82 = tslib_1.__importStar(__webpack_require__("WJg5"));
+const i83 = tslib_1.__importStar(__webpack_require__("MpPf"));
+const i84 = tslib_1.__importStar(__webpack_require__("GJrD"));
+const i85 = tslib_1.__importStar(__webpack_require__("gANO"));
+const i86 = tslib_1.__importStar(__webpack_require__("AB16"));
+const i87 = tslib_1.__importStar(__webpack_require__("dd+x"));
+const i88 = tslib_1.__importStar(__webpack_require__("0R9l"));
+const i89 = tslib_1.__importStar(__webpack_require__("83ec"));
+const i90 = tslib_1.__importStar(__webpack_require__("QtH7"));
+const i91 = tslib_1.__importStar(__webpack_require__("dtnl"));
+const i92 = tslib_1.__importStar(__webpack_require__("1sl+"));
+const i93 = tslib_1.__importStar(__webpack_require__("A+Eo"));
+const i94 = tslib_1.__importStar(__webpack_require__("RdvU"));
+const i95 = tslib_1.__importStar(__webpack_require__("OrI+"));
+const i96 = tslib_1.__importStar(__webpack_require__("pEjB"));
+const i97 = tslib_1.__importStar(__webpack_require__("fAgg"));
+const i98 = tslib_1.__importStar(__webpack_require__("ptD/"));
+const i99 = tslib_1.__importStar(__webpack_require__("a690"));
+const i100 = tslib_1.__importStar(__webpack_require__("DYuM"));
+const i101 = tslib_1.__importStar(__webpack_require__("tvQj"));
+const i102 = tslib_1.__importStar(__webpack_require__("FJ8B"));
+const i103 = tslib_1.__importStar(__webpack_require__("611a"));
+const i104 = tslib_1.__importStar(__webpack_require__("XzHJ"));
+const i105 = tslib_1.__importStar(__webpack_require__("yyIe"));
+var PdfTemplatesModuleNgFactory = i0.ɵcmf(i1.PdfTemplatesModule, [], function (_l) { return i0.ɵmod([i0.ɵmpd(512, i0.ComponentFactoryResolver, i0.ɵCodegenComponentFactoryResolver, [[8, [i2.ɵangular_packages_router_router_lNgFactory, i3.YearbookPdfTemplateComponentNgFactory, i4.ChartJSLineChartNgFactory, i5.ChartJSBarChartNgFactory, i6.PecaComponentNgFactory, i7.InitialWorkshopPageComponentNgFactory, i8.SchoolDataPageComponentNgFactory, i9.PreviousScholarYearEnrollmentPageComponentNgFactory, i10.InitialDiagnosticPageComponentNgFactory, i11.ProfilePageComponentNgFactory, i12.SchedulingPlanningPageComponentNgFactory, i13.AmblemonedaPageComponentNgFactory, i14.AnnualConventionPageComponentNgFactory, i15.AnnualConventionPreparationPageComponentNgFactory, i16.SpecialActivityPageComponentNgFactory, i17.GenericActivityPageComponentNgFactory, i18.MathOlympicsPageComponentNgFactory, i19.ReadingOlympicsPageComponentNgFactory, i20.TeacherTestimonyPageComponentNgFactory, i21.EnvironmentalProjectPageComponentNgFactory, i22.FormatoRegistroComponentNgFactory, i23.MonitoringStrategyPageComponentNgFactory, i24.SchedulePageComponentNgFactory, i25.SchoolPicturesPageComponentNgFactory, i26.CoordinatorEvaluationPageComponentNgFactory, i27.YearbookPageComponentNgFactory, i28.NbContextMenuComponentNgFactory, i29.TabsBlockComponentNgFactory, i30.TableBlockComponentNgFactory, i31.AccordionBlockComponentNgFactory, i32.TextsButtonsSetBlockComponentNgFactory, i33.FormBlockComponentNgFactory, i34.ProfileBlockComponentNgFactory, i35.SliderBlockComponentNgFactory, i36.FormReviewComponentNgFactory, i37.StepperBlockComponentNgFactory, i38.ChecklistBlockComponentNgFactory, i39.ScheduleBlockComponentNgFactory, i40.ModalBlockComponentNgFactory, i41.GraphicsBlockComponentNgFactory, i42.GenericActivityBlockComponentNgFactory, i43.GraphicsMatheBlockComponentNgFactory, i44.GraphicsLogicComponentNgFactory, i45.GraphicsEnvironmentComponentNgFactory, i46.SummaryBlockComponentNgFactory, i47.FormTableComponentNgFactory, i48.FormatDownloadBlockNgFactory, i49.StoreLineOptionsBlockComponentNgFactory, i50.CoevaluationCellComponentNgFactory]], [3, i0.ComponentFactoryResolver], i0.NgModuleRef]), i0.ɵmpd(4608, i51.NgLocalization, i51.NgLocaleLocalization, [i0.LOCALE_ID]), i0.ɵmpd(4608, i52.ɵangular_packages_forms_forms_n, i52.ɵangular_packages_forms_forms_n, []), i0.ɵmpd(4608, i53.NbRestoreScrollTopHelper, i53.NbRestoreScrollTopHelper, [i54.Router]), i0.ɵmpd(4608, i53.NbLayoutScrollService, i53.NbLayoutScrollService, []), i0.ɵmpd(135680, i53.NbScrollDispatcherAdapter, i53.NbScrollDispatcherAdapter, [i0.NgZone, i53.NbPlatform, i53.NbLayoutScrollService]), i0.ɵmpd(6144, i55.ScrollDispatcher, null, [i53.NbScrollDispatcherAdapter]), i0.ɵmpd(4608, i53.NbLayoutRulerService, i53.NbLayoutRulerService, []), i0.ɵmpd(135680, i53.NbViewportRulerAdapter, i53.NbViewportRulerAdapter, [i53.NbPlatform, i0.NgZone, i53.NbLayoutRulerService, i53.NbLayoutScrollService]), i0.ɵmpd(6144, i53.NB_DOCUMENT, null, [i51.DOCUMENT]), i0.ɵmpd(4608, i53.NbScrollStrategyOptions, i53.NbScrollStrategyOptions, [i53.NbLayoutScrollService, i55.ScrollDispatcher, i53.NbViewportRulerAdapter, i0.NgZone, i53.NB_DOCUMENT]), i0.ɵmpd(6144, i56.ScrollStrategyOptions, null, [i53.NbScrollStrategyOptions]), i0.ɵmpd(135680, i53.NbOverlayContainerAdapter, i53.NbOverlayContainerAdapter, [i51.DOCUMENT, i57.Platform]), i0.ɵmpd(6144, i56.OverlayContainer, null, [i53.NbOverlayContainerAdapter]), i0.ɵmpd(4608, i56.Overlay, i56.Overlay, [i56.ScrollStrategyOptions, i56.OverlayContainer, i0.ComponentFactoryResolver, i56.OverlayPositionBuilder, i56.OverlayKeyboardDispatcher, i0.Injector, i0.NgZone, i51.DOCUMENT, i58.Directionality, i51.Location, i56.OverlayOutsideClickDispatcher]), i0.ɵmpd(5120, i56.ɵangular_material_src_cdk_overlay_overlay_e, i56.ɵangular_material_src_cdk_overlay_overlay_f, [i56.Overlay]), i0.ɵmpd(4608, i52.FormBuilder, i52.FormBuilder, []), i0.ɵmpd(4608, i59.LocalDataFactory, i59.LocalDataFactory, []), i0.ɵmpd(4608, i59.RemoteDataFactory, i59.RemoteDataFactory, [i60.HttpClient]), i0.ɵmpd(4608, i59.CompleterService, i59.CompleterService, [i59.LocalDataFactory, i59.RemoteDataFactory]), i0.ɵmpd(4608, i61.ɵf, i61.ɵg, []), i0.ɵmpd(5120, i61.ɵe, i61.ɵh, [i61.ɵf, i0.PLATFORM_ID]), i0.ɵmpd(4608, i61.ɵw, i61.ɵw, [i62.EventManager]), i0.ɵmpd(4608, i61.ɵm, i61.ɵn, []), i0.ɵmpd(5120, i61.ɵl, i61.ɵo, [i61.ɵm, i0.PLATFORM_ID]), i0.ɵmpd(4608, i61.ɵc, i61.ɵc, [i0.ErrorHandler]), i0.ɵmpd(4608, i63.QuillService, i63.QuillService, [i63.QUILL_CONFIG_TOKEN]), i0.ɵmpd(5120, i53.NB_WINDOW, i53.windowFactory, [i0.PLATFORM_ID]), i0.ɵmpd(4608, i53.NbJSThemesRegistry, i53.NbJSThemesRegistry, [i53.NB_BUILT_IN_JS_THEMES, i53.NB_JS_THEMES]), i0.ɵmpd(4608, i53.NbMediaBreakpointsService, i53.NbMediaBreakpointsService, [i53.NB_MEDIA_BREAKPOINTS]), i0.ɵmpd(4608, i53.NbThemeService, i53.NbThemeService, [i53.NB_THEME_OPTIONS, i53.NbMediaBreakpointsService, i53.NbJSThemesRegistry]), i0.ɵmpd(4608, i53.NbSpinnerService, i53.NbSpinnerService, [i53.NB_DOCUMENT]), i0.ɵmpd(4608, i53.NbLayoutDirectionService, i53.NbLayoutDirectionService, [[2, i53.NB_LAYOUT_DIRECTION]]), i0.ɵmpd(4608, i53.NbOverlayPositionBuilder, i53.NbOverlayPositionBuilder, [i55.ViewportRuler, i51.DOCUMENT, i57.Platform, i56.OverlayContainer]), i0.ɵmpd(4608, i53.NbPositionBuilderService, i53.NbPositionBuilderService, [i53.NB_DOCUMENT, i53.NbViewportRulerAdapter, i53.NbPlatform, i53.NbOverlayPositionBuilder, i53.NbOverlayContainerAdapter]), i0.ɵmpd(4608, i53.NbTriggerStrategyBuilderService, i53.NbTriggerStrategyBuilderService, [i53.NB_DOCUMENT]), i0.ɵmpd(4608, i53.NbOverlay, i53.NbOverlay, [i56.ScrollStrategyOptions, i56.OverlayContainer, i0.ComponentFactoryResolver, i56.OverlayPositionBuilder, i56.OverlayKeyboardDispatcher, i0.Injector, i0.NgZone, i51.DOCUMENT, i58.Directionality, i51.Location, i56.OverlayOutsideClickDispatcher]), i0.ɵmpd(4608, i53.NbOverlayService, i53.NbOverlayService, [i53.NbOverlay, i53.NbLayoutDirectionService]), i0.ɵmpd(4608, i53.NbPositionHelper, i53.NbPositionHelper, [i53.NbLayoutDirectionService]), i0.ɵmpd(4608, i53.NbBlockScrollStrategyAdapter, i53.NbBlockScrollStrategyAdapter, [i53.NB_DOCUMENT, i53.NbViewportRulerAdapter, i53.NbLayoutScrollService]), i0.ɵmpd(6144, i53.NbOverlayContainer, null, [i53.NbOverlayContainerAdapter]), i0.ɵmpd(4608, i53.NbFocusTrapFactoryService, i53.NbFocusTrapFactoryService, [i64.InteractivityChecker, i0.NgZone, i53.NB_DOCUMENT]), i0.ɵmpd(4608, i53.ɵc, i53.ɵc, []), i0.ɵmpd(4608, i53.ɵd, i53.ɵd, []), i0.ɵmpd(4608, i53.NbFocusMonitor, i64.FocusMonitor, [i0.NgZone, i57.Platform, [2, i51.DOCUMENT], [2, i64.FOCUS_MONITOR_DEFAULT_OPTIONS]]), i0.ɵmpd(4608, i53.NbSidebarService, i53.NbSidebarService, []), i0.ɵmpd(4608, i53.NbMenuService, i53.NbMenuService, []), i0.ɵmpd(4608, i53.ɵa, i53.ɵa, [i51.Location]), i0.ɵmpd(4608, i65.NbTokenStorage, i65.NbTokenLocalStorage, [i65.NbAuthTokenParceler]), i0.ɵmpd(4608, i66.NgxImageCompressService, i66.NgxImageCompressService, [i0.RendererFactory2]), i0.ɵmpd(1073742336, i51.CommonModule, i51.CommonModule, []), i0.ɵmpd(1073742336, i54.RouterModule, i54.RouterModule, [[2, i54.ɵangular_packages_router_router_a], [2, i54.Router]]), i0.ɵmpd(1073742336, i67.PdfTemplatesRoutingModule, i67.PdfTemplatesRoutingModule, []), i0.ɵmpd(1073742336, i68.PipesModule, i68.PipesModule, []), i0.ɵmpd(1073742336, i69.ComponentsModule, i69.ComponentsModule, []), i0.ɵmpd(1073742336, i70.ChartsModule, i70.ChartsModule, []), i0.ɵmpd(1073742336, i71.ChartsSwitcherModule, i71.ChartsSwitcherModule, []), i0.ɵmpd(1073742336, i72.PecaRoutingModule, i72.PecaRoutingModule, []), i0.ɵmpd(1073742336, i52.ɵangular_packages_forms_forms_d, i52.ɵangular_packages_forms_forms_d, []), i0.ɵmpd(1073742336, i52.FormsModule, i52.FormsModule, []), i0.ɵmpd(1073742336, i53.ɵb, i53.ɵb, []), i0.ɵmpd(1073742336, i53.NbAlertModule, i53.NbAlertModule, []), i0.ɵmpd(1073742336, i53.NbThemeModule, i53.NbThemeModule, []), i0.ɵmpd(1073742336, i53.NbLayoutModule, i53.NbLayoutModule, []), i0.ɵmpd(1073742336, i73.NbEvaIconsModule, i73.NbEvaIconsModule, [i53.NbIconLibraries]), i0.ɵmpd(1073742336, i53.NbIconModule, i53.NbIconModule, [i53.NbIconLibraries]), i0.ɵmpd(1073742336, i53.NbSidebarModule, i53.NbSidebarModule, []), i0.ɵmpd(1073742336, i58.BidiModule, i58.BidiModule, []), i0.ɵmpd(1073742336, i74.PortalModule, i74.PortalModule, []), i0.ɵmpd(1073742336, i57.PlatformModule, i57.PlatformModule, []), i0.ɵmpd(1073742336, i55.CdkScrollableModule, i55.CdkScrollableModule, []), i0.ɵmpd(1073742336, i55.ScrollingModule, i55.ScrollingModule, []), i0.ɵmpd(1073742336, i56.OverlayModule, i56.OverlayModule, []), i0.ɵmpd(1073742336, i53.NbCdkMappingModule, i53.NbCdkMappingModule, []), i0.ɵmpd(1073742336, i53.NbCdkAdapterModule, i53.NbCdkAdapterModule, []), i0.ɵmpd(1073742336, i53.NbOverlayModule, i53.NbOverlayModule, []), i0.ɵmpd(1073742336, i53.NbBadgeModule, i53.NbBadgeModule, []), i0.ɵmpd(1073742336, i53.NbMenuModule, i53.NbMenuModule, []), i0.ɵmpd(1073742336, i53.NbContextMenuModule, i53.NbContextMenuModule, []), i0.ɵmpd(1073742336, i53.NbTabsetModule, i53.NbTabsetModule, []), i0.ɵmpd(1073742336, i53.NbCardModule, i53.NbCardModule, []), i0.ɵmpd(1073742336, i53.NbAccordionModule, i53.NbAccordionModule, []), i0.ɵmpd(1073742336, i52.ReactiveFormsModule, i52.ReactiveFormsModule, []), i0.ɵmpd(1073742336, i59.Ng2CompleterModule, i59.Ng2CompleterModule, []), i0.ɵmpd(1073742336, i75.ɵa, i75.ɵa, []), i0.ɵmpd(1073742336, i75.ɵn, i75.ɵn, []), i0.ɵmpd(1073742336, i75.ɵw, i75.ɵw, []), i0.ɵmpd(1073742336, i75.ɵy, i75.ɵy, []), i0.ɵmpd(1073742336, i75.ɵbd, i75.ɵbd, []), i0.ɵmpd(1073742336, i75.Ng2SmartTableModule, i75.Ng2SmartTableModule, []), i0.ɵmpd(1073742336, i76.NgSelectModule, i76.NgSelectModule, []), i0.ɵmpd(1073742336, i53.NbActionsModule, i53.NbActionsModule, []), i0.ɵmpd(1073742336, i53.NbUserModule, i53.NbUserModule, []), i0.ɵmpd(1073742336, i53.NbStepperModule, i53.NbStepperModule, []), i0.ɵmpd(1073742336, i53.NbButtonModule, i53.NbButtonModule, []), i0.ɵmpd(1073742336, i61.CarouselModule, i61.CarouselModule, []), i0.ɵmpd(1073742336, i77.OwlModule, i77.OwlModule, []), i0.ɵmpd(1073742336, i53.NbCheckboxModule, i53.NbCheckboxModule, []), i0.ɵmpd(1073742336, i78.ScheduleModule, i78.ScheduleModule, []), i0.ɵmpd(1073742336, i79.FontAwesomeModule, i79.FontAwesomeModule, []), i0.ɵmpd(1073742336, i80.NgSlimScrollModule, i80.NgSlimScrollModule, []), i0.ɵmpd(1073742336, i81.NgDatepickerModule, i81.NgDatepickerModule, []), i0.ɵmpd(1073742336, i63.QuillModule, i63.QuillModule, []), i0.ɵmpd(1073742336, i82.PecaModule, i82.PecaModule, []), i0.ɵmpd(1073742336, i1.PdfTemplatesModule, i1.PdfTemplatesModule, []), i0.ɵmpd(1024, i54.ROUTES, function () { return [[{ path: "", children: [{ path: "yearbook", component: i83.YearbookPdfTemplateComponent }] }], [{ path: "", component: i84.PecaComponent, children: [{ path: "lapso/:lapsoNumber/taller-inicial", component: i85.InitialWorkshopPageComponent }, { path: "datos-escuela", component: i86.SchoolDataPageComponent }, { path: "matricula-escolar-anterior", component: i87.PreviousScholarYearEnrollmentPageComponent }, { path: "lapso/:lapsoNumber/diagnostico-inicial", component: i88.InitialDiagnosticPageComponent }, { path: "perfil-usuario", component: i89.ProfilePageComponent }, { path: "lapso/:lapsoNumber/planificacion-lapso", component: i90.SchedulingPlanningPageComponent }, { path: "lapso/:lapsoNumber/amblemoneda-page", component: i91.AmblemonedaPageComponent }, { path: "lapso/:lapsoNumber/convencion-anual", component: i92.AnnualConventionPageComponent }, { path: "lapso/:lapsoNumber/preparacion-convencion-anual", component: i93.AnnualConventionPreparationPageComponent }, { path: "lapso/:lapsoNumber/actividad-especial", component: i94.SpecialActivityPageComponent }, { path: "lapso/:lapsoNumber/actividad/:activityId", component: i95.GenericActivityPageComponent }, { path: "lapso/:lapsoNumber/olimpiadas-matematicas", component: i96.MathOlympicsPageComponent }, { path: "lapso/:lapsoNumber/olimpiadas-lectura", component: i97.ReadingOlympicsPageComponent }, { path: "testimonio-docentes", component: i98.TeacherTestimonyPageComponent }, { path: "tematica-ambiental", component: i99.EnvironmentalProjectPageComponent }, { path: "formato-registro-estudiantes", component: i100.FormatoRegistroComponent }, { path: "estrategia-seguimiento", component: i101.MonitoringStrategyPageComponent }, { path: "agenda-page", component: i102.SchedulePageComponent }, { path: "imagenes-escuela", component: i103.SchoolPicturesPageComponent }, { path: "valoracion-coordinador", component: i104.CoordinatorEvaluationPageComponent }, { path: "anuario-page", component: i105.YearbookPageComponent }] }]]; }, []), i0.ɵmpd(256, i76.SELECTION_MODEL_FACTORY, i76.ɵb, []), i0.ɵmpd(256, i63.QUILL_CONFIG_TOKEN, { modules: { toolbar: [["bold", "italic", "underline", "strike"], [{ list: "ordered" }, { list: "bullet" }], ["link"], ["clean"]] } }, []), i0.ɵmpd(256, i53.NB_THEME_OPTIONS, { name: "default" }, []), i0.ɵmpd(256, i53.NB_BUILT_IN_JS_THEMES, i53.BUILT_IN_THEMES, []), i0.ɵmpd(256, i53.NB_JS_THEMES, [], []), i0.ɵmpd(256, i53.NB_MEDIA_BREAKPOINTS, i53.DEFAULT_MEDIA_BREAKPOINTS, []), i0.ɵmpd(256, i53.NB_LAYOUT_DIRECTION, "ltr", [])]); });
 exports.PdfTemplatesModuleNgFactory = PdfTemplatesModuleNgFactory;
 
 
@@ -61097,6 +61113,257 @@ tslib_1.__decorate([
     store_1.Select(peca_state_1.PecaState.getActivePecaContent)
 ], GraphicsLogicComponent.prototype, "infoData$", void 0);
 exports.GraphicsLogicComponent = GraphicsLogicComponent;
+
+
+/***/ }),
+
+/***/ "5IRr":
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.TeacherCoevaluationModalComponent = void 0;
+const common_1 = __webpack_require__("SVse");
+const rxjs_1 = __webpack_require__("qCKp");
+class TeacherCoevaluationModalComponent {
+    constructor(platformId, coevaluationService, toastr) {
+        this.coevaluationService = coevaluationService;
+        this.toastr = toastr;
+        this.modalId = 'teacher-coevaluation-modal';
+        this.request = null;
+        this.detail = null;
+        this.loading = false;
+        this.loadError = false;
+        this.saving = false;
+        this.sending = false;
+        this.confirmSave = false;
+        this.confirmResend = false;
+        this.showScale = false;
+        this.scoreOptions = [0, 1, 2, 3, 4, 5, 6, 7];
+        // Puntajes que el coordinador va marcando (índice 0 = ítem 1)
+        this.coordinatorDraft = [];
+        this.groups = [];
+        this.subscription = new rxjs_1.Subscription();
+        // Anillo SVG del resultado (r = 34).
+        this.ringCircumference = 2 * Math.PI * 34;
+        this.isBrowser = common_1.isPlatformBrowser(platformId);
+    }
+    ngOnInit() {
+        this.subscription.add(this.coevaluationService.open$.subscribe((request) => this.open(request)));
+    }
+    ngOnDestroy() {
+        this.subscription.unsubscribe();
+        if (this.isBrowser) {
+            $(`#${this.modalId}`).modal('hide');
+        }
+    }
+    open(request) {
+        this.request = request;
+        this.detail = null;
+        this.loadError = false;
+        this.confirmSave = false;
+        this.confirmResend = false;
+        this.showScale = false;
+        if (this.isBrowser) {
+            $(`#${this.modalId}`).modal('show');
+        }
+        this.load();
+    }
+    load() {
+        if (!this.request) {
+            return;
+        }
+        this.loading = true;
+        this.coevaluationService.getDetail(this.request.pecaId, this.request.teacherId).subscribe((detail) => {
+            this.loading = false;
+            this.setDetail(detail);
+        }, (err) => {
+            this.loading = false;
+            this.loadError = true;
+            this.toastr.error(this.errorMessage(err, 'No se pudo cargar la coevaluación'), 'Error');
+        });
+    }
+    setDetail(detail) {
+        this.detail = detail;
+        this.scoreOptions = detail.instrument.scale.map((s) => s.score);
+        this.coordinatorDraft = detail.items.map((item) => item.coordinator);
+        const byNumber = {};
+        detail.items.forEach((item) => (byNumber[item.number] = item));
+        this.groups = detail.instrument.dimensions.map((dimension) => ({
+            code: dimension.code,
+            name: dimension.name,
+            items: detail.instrument.items
+                .filter((item) => item.dimension === dimension.code)
+                .map((item) => ({
+                number: item.number,
+                title: item.title,
+                question: item.question,
+                teacher: byNumber[item.number] ? byNumber[item.number].teacher : null,
+                coordinator: byNumber[item.number] ? byNumber[item.number].coordinator : null,
+                average: byNumber[item.number] ? byNumber[item.number].average : null,
+            })),
+        }));
+    }
+    // ------------------------------------------------------------- estado
+    get isCompleted() {
+        return !!this.detail && this.detail.status === 'completed';
+    }
+    get coordinatorSubmitted() {
+        return !!this.detail && !!this.detail.coordinatorSubmittedAt;
+    }
+    get teacherSubmitted() {
+        return !!this.detail && !!this.detail.teacherSubmittedAt;
+    }
+    get pendingItems() {
+        return this.coordinatorDraft.filter((score) => score === null || score === undefined).length;
+    }
+    get draftTotal() {
+        return this.coordinatorDraft.reduce((sum, score) => sum + (score || 0), 0);
+    }
+    get answeredItems() {
+        return this.coordinatorDraft.length - this.pendingItems;
+    }
+    get progressPercent() {
+        const count = this.coordinatorDraft.length;
+        return count ? Math.round((this.answeredItems / count) * 100) : 0;
+    }
+    /** Paso del coordinador en la línea de estatus. */
+    get coordinatorStep() {
+        if (this.coordinatorSubmitted) {
+            return 'done';
+        }
+        return this.detail && this.detail.canEvaluate ? 'active' : 'pending';
+    }
+    /** Puntajes del coordinador ya registrados o en borrador (para el contador por dimensión). */
+    groupAnswered(group) {
+        return group.items.filter((item) => {
+            const score = this.coordinatorSubmitted ? item.coordinator : this.coordinatorDraft[item.number - 1];
+            return score !== null && score !== undefined;
+        }).length;
+    }
+    /** Subtotal acordado por dimensión: suma de los promedios de sus ítems (solo con la coevaluación completa). */
+    groupSubtotal(group) {
+        return group.items.reduce((sum, item) => sum + (item.average || 0), 0);
+    }
+    groupMax(group) {
+        const fallbackMax = this.scoreOptions.length ? this.scoreOptions[this.scoreOptions.length - 1] : 7;
+        return group.items.length * (this.detail ? this.detail.instrument.maxScore : fallbackMax);
+    }
+    get ringOffset() {
+        const percentage = this.detail && this.detail.percentage ? this.detail.percentage : 0;
+        return this.ringCircumference * (1 - Math.min(percentage, 100) / 100);
+    }
+    teacherFullName() {
+        if (!this.detail) {
+            return '';
+        }
+        return `${this.detail.teacher.firstName || ''} ${this.detail.teacher.lastName || ''}`.trim();
+    }
+    cardLabel() {
+        if (!this.detail || !this.detail.teacher.cardId) {
+            return '';
+        }
+        return `${this.detail.teacher.cardType === '2' ? 'E' : 'V'}-${this.detail.teacher.cardId}`;
+    }
+    formatNumber(value) {
+        if (value === null || value === undefined) {
+            return '—';
+        }
+        return Number.isInteger(value) ? `${value}` : value.toFixed(2).replace(/\.?0+$/, '');
+    }
+    /**
+     * Promedio a mostrar por ítem: el del backend si ya existe; mientras el coordinador
+     * puntúa, se anticipa solo si el docente ya puntuó (misma regla del backend:
+     * parte entera de (docente + coordinador) / 2). En otro caso, null ("—").
+     */
+    itemAverage(item) {
+        if (item.average !== null && item.average !== undefined) {
+            return item.average;
+        }
+        const draft = this.coordinatorDraft[item.number - 1];
+        if (item.teacher === null || item.teacher === undefined || draft === null || draft === undefined) {
+            return null;
+        }
+        return Math.floor((item.teacher + draft) / 2);
+    }
+    // ---------------------------------------------------- coordinador
+    setScore(itemNumber, score) {
+        if (!this.detail || !this.detail.canEvaluate || this.saving) {
+            return;
+        }
+        this.coordinatorDraft[itemNumber - 1] = score;
+        this.confirmSave = false;
+    }
+    askSave() {
+        if (this.pendingItems > 0) {
+            this.toastr.warning(`Faltan ${this.pendingItems} ítem(s) por puntuar.`, 'Atención');
+            return;
+        }
+        this.confirmSave = true;
+    }
+    save() {
+        if (!this.detail || !this.request || this.saving || this.pendingItems > 0) {
+            return;
+        }
+        this.saving = true;
+        const payload = {
+            scores: this.coordinatorDraft.map((score, index) => ({ number: index + 1, score })),
+        };
+        this.coevaluationService
+            .saveCoordinator(this.request.pecaId, this.request.teacherId, payload)
+            .subscribe((detail) => {
+            this.saving = false;
+            this.confirmSave = false;
+            this.setDetail(detail);
+            this.coevaluationService.changed$.next(this.request.teacherId);
+            this.toastr.success('Coevaluación del coordinador registrada', 'Éxito');
+        }, (err) => {
+            this.saving = false;
+            this.confirmSave = false;
+            this.toastr.error(this.errorMessage(err, 'No se pudo guardar la coevaluación'), 'Error');
+            if (err.status === 409) {
+                this.load();
+            }
+        });
+    }
+    // ------------------------------------------------------- enlace
+    askSend() {
+        if (this.detail && this.detail.emailSentAt) {
+            this.confirmResend = true;
+        }
+        else {
+            this.send();
+        }
+    }
+    send() {
+        if (!this.detail || !this.request || this.sending) {
+            return;
+        }
+        this.sending = true;
+        this.coevaluationService.sendLink(this.request.pecaId, this.request.teacherId).subscribe((detail) => {
+            this.sending = false;
+            this.confirmResend = false;
+            this.setDetail(detail);
+            this.coevaluationService.changed$.next(this.request.teacherId);
+            this.toastr.success(`Enlace enviado a ${detail.emailSentTo}`, 'Éxito');
+        }, (err) => {
+            this.sending = false;
+            this.confirmResend = false;
+            this.toastr.error(this.errorMessage(err, 'No se pudo enviar el enlace'), 'Error');
+            if (err.status === 409) {
+                this.load();
+            }
+        });
+    }
+    errorMessage(err, fallback) {
+        if (err && err.status === 403) {
+            return 'No tiene permiso para coevaluar a este docente.';
+        }
+        return err && err.error && err.error.message ? err.error.message : fallback;
+    }
+}
+exports.TeacherCoevaluationModalComponent = TeacherCoevaluationModalComponent;
 
 
 /***/ }),
@@ -137143,6 +137410,35 @@ module.exports = nativeKeysIn;
 
 /***/ }),
 
+/***/ "7JnD":
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.CoordinatorEvaluationService = void 0;
+const tslib_1 = __webpack_require__("zOht");
+const environment_1 = __webpack_require__("AytR");
+const i0 = tslib_1.__importStar(__webpack_require__("8Y7J"));
+const i1 = tslib_1.__importStar(__webpack_require__("IheW"));
+class CoordinatorEvaluationService {
+    constructor(http) {
+        this.http = http;
+        this.baseUrl = environment_1.environment.baseUrl;
+    }
+    getEvaluation(pecaId) {
+        return this.http.get(`${this.baseUrl}pecaprojects/${pecaId}/coordinator-evaluation`);
+    }
+    submitEvaluation(pecaId, payload) {
+        return this.http.post(`${this.baseUrl}pecaprojects/${pecaId}/coordinator-evaluation`, payload);
+    }
+}
+exports.CoordinatorEvaluationService = CoordinatorEvaluationService;
+CoordinatorEvaluationService.ɵprov = i0.ɵɵdefineInjectable({ factory: function CoordinatorEvaluationService_Factory() { return new CoordinatorEvaluationService(i0.ɵɵinject(i1.HttpClient)); }, token: CoordinatorEvaluationService, providedIn: "root" });
+
+
+/***/ }),
+
 /***/ "7KAL":
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -141517,6 +141813,71 @@ function teacherTestimoniesConfigMapper(pecaContent, userId, permissions, store)
     };
 }
 exports.teacherTestimoniesConfigMapper = teacherTestimoniesConfigMapper;
+
+
+/***/ }),
+
+/***/ "8C7I":
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.TeacherCoevaluationComponentNgFactory = exports.View_TeacherCoevaluationComponent_Host_0 = exports.View_TeacherCoevaluationComponent_0 = exports.RenderType_TeacherCoevaluationComponent = void 0;
+const tslib_1 = __webpack_require__("zOht");
+/**
+ * @fileoverview This file was generated by the Angular template compiler. Do not edit.
+ *
+ * @suppress {suspiciousCode,uselessCode,missingProperties,missingOverride,checkTypes,extraRequire}
+ * tslint:disable
+ */
+const i0 = tslib_1.__importStar(__webpack_require__("Ld/e"));
+const i1 = tslib_1.__importStar(__webpack_require__("8Y7J"));
+const i2 = tslib_1.__importStar(__webpack_require__("SVse"));
+const i3 = tslib_1.__importStar(__webpack_require__("VPL5"));
+const i4 = tslib_1.__importStar(__webpack_require__("iInd"));
+const i5 = tslib_1.__importStar(__webpack_require__("e1JD"));
+const i6 = tslib_1.__importStar(__webpack_require__("EApP"));
+const i7 = tslib_1.__importStar(__webpack_require__("gYN0"));
+const i8 = tslib_1.__importStar(__webpack_require__("MFOH"));
+var styles_TeacherCoevaluationComponent = [i0.styles];
+var RenderType_TeacherCoevaluationComponent = i1.ɵcrt({ encapsulation: 0, styles: styles_TeacherCoevaluationComponent, data: {} });
+exports.RenderType_TeacherCoevaluationComponent = RenderType_TeacherCoevaluationComponent;
+function View_TeacherCoevaluationComponent_2(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, null, null, null, null, null, null, null)), (_l()(), i1.ɵted(1, null, [" (", ")"]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.data.school.code; _ck(_v, 1, 0, currVal_0); }); }
+function View_TeacherCoevaluationComponent_3(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "li", [], null, null, null, null, null)), (_l()(), i1.ɵted(1, null, ["Coordinador/a: ", ""]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.data.coordinator.name; _ck(_v, 1, 0, currVal_0); }); }
+function View_TeacherCoevaluationComponent_1(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 13, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "h1", [["class", "teacher-name"]], null, null, null, null, null)), (_l()(), i1.ɵted(2, null, ["", ""])), (_l()(), i1.ɵeld(3, 0, null, null, 10, "ul", [["aria-label", "Datos de identificaci\u00F3n"], ["class", "chips"]], null, null, null, null, null)), (_l()(), i1.ɵeld(4, 0, null, null, 1, "li", [], null, null, null, null, null)), (_l()(), i1.ɵted(5, null, ["", ""])), (_l()(), i1.ɵeld(6, 0, null, null, 3, "li", [], null, null, null, null, null)), (_l()(), i1.ɵted(7, null, ["", ""])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationComponent_2)), i1.ɵdid(9, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(10, 0, null, null, 1, "li", [], null, null, null, null, null)), (_l()(), i1.ɵted(11, null, ["", ""])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationComponent_3)), i1.ɵdid(13, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_3 = _co.data.school.code; _ck(_v, 9, 0, currVal_3); var currVal_5 = _co.data.coordinator.name; _ck(_v, 13, 0, currVal_5); }, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.teacherName; _ck(_v, 2, 0, currVal_0); var currVal_1 = (_co.data.sections || "Sin secci\u00F3n asignada"); _ck(_v, 5, 0, currVal_1); var currVal_2 = _co.data.school.name; _ck(_v, 7, 0, currVal_2); var currVal_4 = _co.data.schoolYear.name; _ck(_v, 11, 0, currVal_4); }); }
+function View_TeacherCoevaluationComponent_4(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "h1", [["class", "teacher-name"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Instrumento de coevaluaci\u00F3n"]))], null, null); }
+function View_TeacherCoevaluationComponent_5(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 5, "div", [["class", "state-card"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 2, "div", [["class", "spinner-border"], ["role", "status"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 1, "span", [["class", "sr-only"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Cargando..."])), (_l()(), i1.ɵeld(4, 0, null, null, 1, "p", [["class", "mt-3 mb-0"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Cargando la coevaluaci\u00F3n..."]))], null, null); }
+function View_TeacherCoevaluationComponent_6(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 7, "div", [["class", "state-card is-warning"], ["role", "alert"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 2, "span", [["aria-hidden", "true"], ["class", "state-icon"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 1, ":svg:svg", [["height", "32"], ["viewBox", "0 0 24 24"], ["width", "32"]], null, null, null, null, null)), (_l()(), i1.ɵeld(3, 0, null, null, 0, ":svg:path", [["d", "M12 2 1 21h22L12 2zm1 15h-2v-2h2v2zm0-4h-2V9h2v4z"], ["fill", "currentColor"]], null, null, null, null, null)), (_l()(), i1.ɵeld(4, 0, null, null, 1, "h2", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Enlace no disponible"])), (_l()(), i1.ɵeld(6, 0, null, null, 1, "p", [["class", "mb-0"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [" El enlace no es v\u00E1lido o la coevaluaci\u00F3n ya fue enviada. Si recibi\u00F3 un correo m\u00E1s reciente, use ese enlace. Ante cualquier duda, comun\u00EDquese con su coordinador/a AmbLeMa. "]))], null, null); }
+function View_TeacherCoevaluationComponent_7(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 7, "div", [["class", "state-card is-success"], ["role", "status"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 2, "span", [["aria-hidden", "true"], ["class", "state-icon"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 1, ":svg:svg", [["height", "32"], ["viewBox", "0 0 24 24"], ["width", "32"]], null, null, null, null, null)), (_l()(), i1.ɵeld(3, 0, null, null, 0, ":svg:path", [["d", "M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"], ["fill", "currentColor"]], null, null, null, null, null)), (_l()(), i1.ɵeld(4, 0, null, null, 1, "h2", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["\u00A1Coevaluaci\u00F3n enviada!"])), (_l()(), i1.ɵeld(6, 0, null, null, 1, "p", [["class", "mb-0"]], null, null, null, null, null)), (_l()(), i1.ɵted(7, null, [" Gracias, ", ". Su puntuaci\u00F3n qued\u00F3 registrada. Su coordinador/a AmbLeMa conversar\u00E1 con usted sobre los resultados. "]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.teacherName; _ck(_v, 7, 0, currVal_0); }); }
+function View_TeacherCoevaluationComponent_9(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 7, "li", [], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "span", [["class", "scale-score"]], null, null, null, null, null)), (_l()(), i1.ɵted(2, null, ["", ""])), (_l()(), i1.ɵeld(3, 0, null, null, 4, "span", [["class", "scale-text"]], null, null, null, null, null)), (_l()(), i1.ɵeld(4, 0, null, null, 1, "strong", [], null, null, null, null, null)), (_l()(), i1.ɵted(5, null, ["", ""])), (_l()(), i1.ɵeld(6, 0, null, null, 1, "small", [], null, null, null, null, null)), (_l()(), i1.ɵted(7, null, ["", ""]))], null, function (_ck, _v) { var currVal_0 = _v.context.$implicit.score; _ck(_v, 2, 0, currVal_0); var currVal_1 = _v.context.$implicit.label; _ck(_v, 5, 0, currVal_1); var currVal_2 = _v.context.$implicit.description; _ck(_v, 7, 0, currVal_2); }); }
+function View_TeacherCoevaluationComponent_12(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "button", [["role", "radio"], ["type", "button"]], [[1, "aria-checked", 0], [1, "aria-label", 0], [2, "active", null], [8, "disabled", 0]], [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
+        var pd_0 = (_co.setScore(_v.parent.context.$implicit.number, _v.context.$implicit) !== false);
+        ad = (pd_0 && ad);
+    } return ad; }, null, null)), (_l()(), i1.ɵted(1, null, [" ", " "]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = (_co.scores[(_v.parent.context.$implicit.number - 1)] === _v.context.$implicit); var tmp_1_0 = null; var currVal_1 = ((_v.context.$implicit + " \u2013 ") + ((((tmp_1_0 = _co.scaleFor(_v.context.$implicit)) == null) ? null : tmp_1_0.label) || "")); var currVal_2 = (_co.scores[(_v.parent.context.$implicit.number - 1)] === _v.context.$implicit); var currVal_3 = _co.submitting; _ck(_v, 0, 0, currVal_0, currVal_1, currVal_2, currVal_3); var currVal_4 = _v.context.$implicit; _ck(_v, 1, 0, currVal_4); }); }
+function View_TeacherCoevaluationComponent_13(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 5, "p", [["class", "item-feedback"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "span", [["aria-hidden", "true"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["\u2713"])), (_l()(), i1.ɵeld(3, 0, null, null, 1, "strong", [], null, null, null, null, null)), (_l()(), i1.ɵted(4, null, ["", ":"])), (_l()(), i1.ɵted(5, null, [" ", " "]))], null, function (_ck, _v) { var currVal_0 = _v.context.ngIf.label; _ck(_v, 4, 0, currVal_0); var currVal_1 = _v.context.ngIf.description; _ck(_v, 5, 0, currVal_1); }); }
+function View_TeacherCoevaluationComponent_11(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 13, "article", [["class", "item"]], [[2, "is-scored", null]], null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 7, "div", [["class", "item-text"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 1, "span", [["class", "item-number"]], null, null, null, null, null)), (_l()(), i1.ɵted(3, null, ["", ""])), (_l()(), i1.ɵeld(4, 0, null, null, 4, "div", [], null, null, null, null, null)), (_l()(), i1.ɵeld(5, 0, null, null, 1, "h3", [["class", "item-title"]], null, null, null, null, null)), (_l()(), i1.ɵted(6, null, ["", ""])), (_l()(), i1.ɵeld(7, 0, null, null, 1, "p", [["class", "item-question"]], null, null, null, null, null)), (_l()(), i1.ɵted(8, null, ["", ""])), (_l()(), i1.ɵeld(9, 0, null, null, 2, "div", [["class", "score-picker"], ["role", "radiogroup"]], [[1, "aria-label", 0]], null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationComponent_12)), i1.ɵdid(11, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationComponent_13)), i1.ɵdid(13, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_5 = _co.scoreOptions; _ck(_v, 11, 0, currVal_5); var currVal_6 = _co.scaleFor(_co.scores[(_v.context.$implicit.number - 1)]); _ck(_v, 13, 0, currVal_6); }, function (_ck, _v) { var _co = _v.component; var currVal_0 = (_co.scores[(_v.context.$implicit.number - 1)] !== null); _ck(_v, 0, 0, currVal_0); var currVal_1 = _v.context.$implicit.number; _ck(_v, 3, 0, currVal_1); var currVal_2 = _v.context.$implicit.title; _ck(_v, 6, 0, currVal_2); var currVal_3 = _v.context.$implicit.question; _ck(_v, 8, 0, currVal_3); var currVal_4 = ("Puntaje de la pregunta " + _v.context.$implicit.number); _ck(_v, 9, 0, currVal_4); }); }
+function View_TeacherCoevaluationComponent_10(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 9, "section", [["class", "dimension"]], [[1, "aria-labelledby", 0]], null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 6, "div", [["class", "dimension-head"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 1, "span", [["aria-hidden", "true"], ["class", "dimension-badge"]], null, null, null, null, null)), (_l()(), i1.ɵted(3, null, ["", ""])), (_l()(), i1.ɵeld(4, 0, null, null, 1, "h2", [["class", "dimension-name"]], [[8, "id", 0]], null, null, null, null)), (_l()(), i1.ɵted(5, null, ["", ""])), (_l()(), i1.ɵeld(6, 0, null, null, 1, "span", [["class", "dimension-count"]], [[2, "is-done", null]], null, null, null, null)), (_l()(), i1.ɵted(7, null, [" ", " de ", " "])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationComponent_11)), i1.ɵdid(9, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null)], function (_ck, _v) { var currVal_7 = _v.context.$implicit.items; _ck(_v, 9, 0, currVal_7); }, function (_ck, _v) { var _co = _v.component; var currVal_0 = ("dimension-" + _v.context.$implicit.code); _ck(_v, 0, 0, currVal_0); var currVal_1 = _v.context.$implicit.code; _ck(_v, 3, 0, currVal_1); var currVal_2 = ("dimension-" + _v.context.$implicit.code); _ck(_v, 4, 0, currVal_2); var currVal_3 = _v.context.$implicit.name; _ck(_v, 5, 0, currVal_3); var currVal_4 = (_co.groupAnswered(_v.context.$implicit) === _v.context.$implicit.items.length); _ck(_v, 6, 0, currVal_4); var currVal_5 = _co.groupAnswered(_v.context.$implicit); var currVal_6 = _v.context.$implicit.items.length; _ck(_v, 7, 0, currVal_5, currVal_6); }); }
+function View_TeacherCoevaluationComponent_14(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 4, null, null, null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [" Faltan "])), (_l()(), i1.ɵeld(2, 0, null, null, 1, "strong", [], null, null, null, null, null)), (_l()(), i1.ɵted(3, null, ["", ""])), (_l()(), i1.ɵted(-1, null, [" pregunta(s) por puntuar. "]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.pendingItems; _ck(_v, 3, 0, currVal_0); }); }
+function View_TeacherCoevaluationComponent_15(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 3, null, null, null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [" Su puntaje total: "])), (_l()(), i1.ɵeld(2, 0, null, null, 1, "strong", [], null, null, null, null, null)), (_l()(), i1.ɵted(3, null, ["", " / ", ""]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.total; var currVal_1 = _co.data.instrument.maxTotal; _ck(_v, 3, 0, currVal_0, currVal_1); }); }
+function View_TeacherCoevaluationComponent_16(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, "div", [["class", "submit-actions"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "button", [["class", "btn btn-submit"], ["type", "button"]], [[8, "disabled", 0], [1, "title", 0]], [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
+        var pd_0 = (_co.askSubmit() !== false);
+        ad = (pd_0 && ad);
+    } return ad; }, null, null)), (_l()(), i1.ɵted(-1, null, [" Enviar coevaluaci\u00F3n "]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = (_co.submitting || (_co.pendingItems > 0)); var currVal_1 = ((_co.pendingItems > 0) ? "Punt\u00FAe todas las preguntas para poder enviar" : null); _ck(_v, 1, 0, currVal_0, currVal_1); }); }
+function View_TeacherCoevaluationComponent_17(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 7, "div", [["class", "submit-actions is-confirming"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "span", [["class", "confirm-text"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Solo puede enviarse una vez y no se podr\u00E1 modificar. \u00BFConfirma?"])), (_l()(), i1.ɵeld(3, 0, null, null, 4, "div", [["class", "confirm-buttons"]], null, null, null, null, null)), (_l()(), i1.ɵeld(4, 0, null, null, 1, "button", [["class", "btn btn-ghost"], ["type", "button"]], [[8, "disabled", 0]], [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
+        var pd_0 = ((_co.confirming = false) !== false);
+        ad = (pd_0 && ad);
+    } return ad; }, null, null)), (_l()(), i1.ɵted(-1, null, [" Revisar "])), (_l()(), i1.ɵeld(6, 0, null, null, 1, "button", [["class", "btn btn-submit"], ["type", "button"]], [[8, "disabled", 0]], [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
+        var pd_0 = (_co.submit() !== false);
+        ad = (pd_0 && ad);
+    } return ad; }, null, null)), (_l()(), i1.ɵted(7, null, [" ", " "]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.submitting; _ck(_v, 4, 0, currVal_0); var currVal_1 = _co.submitting; _ck(_v, 6, 0, currVal_1); var currVal_2 = (_co.submitting ? "Enviando..." : "S\u00ED, enviar"); _ck(_v, 7, 0, currVal_2); }); }
+function View_TeacherCoevaluationComponent_8(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 28, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 7, "div", [["aria-live", "polite"], ["class", "progress-card"], ["role", "status"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 4, "div", [["class", "progress-text"]], null, null, null, null, null)), (_l()(), i1.ɵeld(3, 0, null, null, 1, "strong", [], null, null, null, null, null)), (_l()(), i1.ɵted(4, null, ["", " de ", ""])), (_l()(), i1.ɵeld(5, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(6, null, ["", ""])), (_l()(), i1.ɵeld(7, 0, null, null, 1, "div", [["aria-hidden", "true"], ["class", "bar"]], null, null, null, null, null)), (_l()(), i1.ɵeld(8, 0, null, null, 0, "div", [["class", "bar-fill"]], [[4, "width", "%"]], null, null, null, null)), (_l()(), i1.ɵeld(9, 0, null, null, 7, "section", [["aria-labelledby", "coevaluation-scale-title"], ["class", "scale-card"]], null, null, null, null, null)), (_l()(), i1.ɵeld(10, 0, null, null, 1, "h2", [["class", "block-title"], ["id", "coevaluation-scale-title"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["\u00BFC\u00F3mo puntuar?"])), (_l()(), i1.ɵeld(12, 0, null, null, 1, "p", [["class", "scale-intro"]], null, null, null, null, null)), (_l()(), i1.ɵted(13, null, [" Hola, ", ". Valore de ", " a ", " cu\u00E1nto cumple cada pr\u00E1ctica. Responda con sinceridad: su coordinador/a AmbLeMa har\u00E1 lo mismo y luego conversar\u00E1n sobre los resultados. "])), (_l()(), i1.ɵeld(14, 0, null, null, 2, "ol", [["class", "scale-grid"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationComponent_9)), i1.ɵdid(16, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationComponent_10)), i1.ɵdid(18, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null), (_l()(), i1.ɵeld(19, 0, null, null, 9, "div", [["class", "submit-bar"]], null, null, null, null, null)), (_l()(), i1.ɵeld(20, 0, null, null, 4, "div", [["class", "submit-info"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationComponent_14)), i1.ɵdid(22, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationComponent_15)), i1.ɵdid(24, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationComponent_16)), i1.ɵdid(26, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationComponent_17)), i1.ɵdid(28, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_7 = _co.data.instrument.scale; _ck(_v, 16, 0, currVal_7); var currVal_8 = _co.groups; _ck(_v, 18, 0, currVal_8); var currVal_9 = (_co.pendingItems > 0); _ck(_v, 22, 0, currVal_9); var currVal_10 = (_co.pendingItems === 0); _ck(_v, 24, 0, currVal_10); var currVal_11 = !_co.confirming; _ck(_v, 26, 0, currVal_11); var currVal_12 = _co.confirming; _ck(_v, 28, 0, currVal_12); }, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.answeredItems; var currVal_1 = _co.scores.length; _ck(_v, 4, 0, currVal_0, currVal_1); var currVal_2 = ((_co.pendingItems > 0) ? "preguntas puntuadas" : "\u00A1Todo listo para enviar!"); _ck(_v, 6, 0, currVal_2); var currVal_3 = _co.progressPercent; _ck(_v, 8, 0, currVal_3); var currVal_4 = (_co.firstName || _co.teacherName); var currVal_5 = _co.data.instrument.minScore; var currVal_6 = _co.data.instrument.maxScore; _ck(_v, 13, 0, currVal_4, currVal_5, currVal_6); }); }
+function View_TeacherCoevaluationComponent_0(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 19, "div", [["class", "coevaluation-page"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 9, "div", [["class", "page-header"], ["role", "banner"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 8, "div", [["class", "container page-container header-inner"]], null, null, null, null, null)), (_l()(), i1.ɵeld(3, 0, null, null, 5, "div", [["class", "header-text"]], null, null, null, null, null)), (_l()(), i1.ɵeld(4, 0, null, null, 1, "p", [["class", "eyebrow"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Coevaluaci\u00F3n Docente AmbLeMa HQS"])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationComponent_1)), i1.ɵdid(7, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"], ngIfElse: [1, "ngIfElse"] }, null), (_l()(), i1.ɵand(0, [["plainTitle", 2]], null, 0, null, View_TeacherCoevaluationComponent_4)), (_l()(), i1.ɵeld(9, 0, null, null, 1, "div", [["class", "brand"]], null, null, null, null, null)), (_l()(), i1.ɵeld(10, 0, null, null, 0, "img", [["alt", "Logo de AmbLeMa"], ["class", "logo-img"], ["src", "assets/images/amblema-logo.png"]], null, null, null, null, null)), (_l()(), i1.ɵeld(11, 0, null, null, 8, "div", [["class", "container page-container page-body"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationComponent_5)), i1.ɵdid(13, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationComponent_6)), i1.ɵdid(15, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationComponent_7)), i1.ɵdid(17, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationComponent_8)), i1.ɵdid(19, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_0 = (((!_co.loading && !_co.notFound) && !_co.submitted) && _co.data); var currVal_1 = i1.ɵnov(_v, 8); _ck(_v, 7, 0, currVal_0, currVal_1); var currVal_2 = _co.loading; _ck(_v, 13, 0, currVal_2); var currVal_3 = ((!_co.loading && _co.notFound) && !_co.submitted); _ck(_v, 15, 0, currVal_3); var currVal_4 = _co.submitted; _ck(_v, 17, 0, currVal_4); var currVal_5 = (((!_co.loading && !_co.notFound) && !_co.submitted) && _co.data); _ck(_v, 19, 0, currVal_5); }, null); }
+exports.View_TeacherCoevaluationComponent_0 = View_TeacherCoevaluationComponent_0;
+function View_TeacherCoevaluationComponent_Host_0(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "app-teacher-coevaluation", [], null, null, null, View_TeacherCoevaluationComponent_0, RenderType_TeacherCoevaluationComponent)), i1.ɵdid(1, 114688, null, 0, i3.TeacherCoevaluationComponent, [i1.PLATFORM_ID, i4.ActivatedRoute, i5.Store, i6.ToastrService, i7.SeoService, i8.TeacherCoevaluationService], null, null)], function (_ck, _v) { _ck(_v, 1, 0); }, null); }
+exports.View_TeacherCoevaluationComponent_Host_0 = View_TeacherCoevaluationComponent_Host_0;
+var TeacherCoevaluationComponentNgFactory = i1.ɵccf("app-teacher-coevaluation", i3.TeacherCoevaluationComponent, View_TeacherCoevaluationComponent_Host_0, {}, {}, []);
+exports.TeacherCoevaluationComponentNgFactory = TeacherCoevaluationComponentNgFactory;
 
 
 /***/ }),
@@ -176762,6 +177123,7 @@ const peca_page_component_1 = __webpack_require__("FjlO");
 const school_data_config_1 = __webpack_require__("WNbg");
 const store_1 = __webpack_require__("e1JD");
 const peca_state_1 = __webpack_require__("J12s");
+const rxjs_1 = __webpack_require__("qCKp");
 const school_mappers_1 = __webpack_require__("vk/C");
 const teacher_mappers_1 = __webpack_require__("ipe9");
 const school_prictures_slider_mappers_1 = __webpack_require__("S6QY");
@@ -176770,12 +177132,20 @@ const user_state_1 = __webpack_require__("HQy9");
 const teachers_in_sections_form_mappers_1 = __webpack_require__("wvsx");
 const sections_and_students_form_mappers_1 = __webpack_require__("O+bh");
 class SchoolDataPageComponent extends peca_page_component_1.PecaPageComponent {
-    constructor(factoryResolver, globals, route, location) {
+    constructor(factoryResolver, globals, route, location, coevaluationService, toastrService) {
         super(factoryResolver, location, route);
         this.globals = globals;
+        this.coevaluationService = coevaluationService;
+        this.toastrService = toastrService;
+        // Coevaluación docente HQS: estatus por docente del PECA activo
+        this.coevaluationStatuses = {};
+        this.lastTeachersData = [];
+        this.coevaluationSubscription = new rxjs_1.Subscription();
         this.permissions = {};
         // Main Config
         this.customConfig = school_data_config_1.SCHOOL_DATA_CONFIG;
+        // El modal guardó o envió: refrescar el estatus en la tabla
+        this.coevaluationSubscription.add(this.coevaluationService.changed$.subscribe(() => this.loadCoevaluationStatuses()));
         globals.blockIntancesEmitter.subscribe((data) => {
             data.blocks.forEach((block, name) => this.blockInstances.set(name, block));
             // if an action from a modal gets click then this view components' data don't get updated
@@ -176822,7 +177192,13 @@ class SchoolDataPageComponent extends peca_page_component_1.PecaPageComponent {
                     this.unsetCancelRequest();
                 this.setSchoolFormStatusData(data.school);
                 this.setSchoolFormData(data.school, school_mappers_1.schoolDataToSchoolFormMapper, this.permissions);
+                const pecaChanged = this.coevaluationPecaId !== data.school.pecaId;
+                if (pecaChanged)
+                    this.coevaluationStatuses = {};
+                this.coevaluationPecaId = data.school.pecaId;
                 this.setTeachersTableData(data.school.teachers, teacher_mappers_1.teachersDataToTeachersTableMapper, this.permissions);
+                if (pecaChanged)
+                    this.loadCoevaluationStatuses();
                 this.setSchoolPicturesTableData(data.school.isInApproval
                     ? data.school.approvalHistory.length > 0
                         ? data.school.approvalHistory[data.school.approvalHistory.length - 1].detail.slider
@@ -176958,12 +177334,22 @@ class SchoolDataPageComponent extends peca_page_component_1.PecaPageComponent {
     }
     setTeachersTableData(teachersData, _mapper, permissions) {
         if (_mapper) {
+            this.lastTeachersData = teachersData || [];
+            const canCoevaluate = !!permissions.teacher_coevaluation;
             this.teachersFormData = {
                 hiddenButton: !permissions.teacher_create,
             };
             this.teachersTableData = {
-                data: _mapper(teachersData),
+                data: _mapper(teachersData).map((row) => {
+                    if (!canCoevaluate)
+                        return row;
+                    const coevaluationLink = this.coevaluationLink(row);
+                    return Object.assign(Object.assign({}, row), { coevaluation: this.coevaluationCell(row), coevaluationLink, onCopyCoevaluationLink: coevaluationLink
+                            ? () => this.copyCoevaluationLink(coevaluationLink)
+                            : null });
+                }),
                 isEditable: true,
+                hiddenColumns: canCoevaluate ? [] : ["coevaluation"],
                 classes: {
                     hideView: !permissions.teacher_view,
                     hideEdit: !permissions.teacher_edit,
@@ -176975,6 +177361,84 @@ class SchoolDataPageComponent extends peca_page_component_1.PecaPageComponent {
         else {
             this.teachersTableData = teachersData;
         }
+    }
+    /** Enlace enviado al docente para su coevaluación, o null si aún no se ha enviado. */
+    coevaluationLink(row) {
+        const record = this.coevaluationStatuses[row.id];
+        if (!record || !record.emailSentAt || !record.token)
+            return null;
+        const origin = this.globals.isBrowser &&
+            typeof window !== "undefined" &&
+            window.location &&
+            window.location.origin
+            ? window.location.origin
+            : "";
+        return `${origin}/coevaluacion/${record.token}`;
+    }
+    copyCoevaluationLink(link) {
+        if (!link || !this.globals.isBrowser)
+            return;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(link).then(() => this.toastrService.success("Enlace copiado al portapapeles", "Éxito"), () => this.fallbackCopyText(link));
+        }
+        else {
+            this.fallbackCopyText(link);
+        }
+    }
+    fallbackCopyText(text) {
+        const textArea = document.createElement("textarea");
+        textArea.value = text;
+        textArea.style.position = "fixed";
+        textArea.style.top = "0";
+        textArea.style.left = "0";
+        textArea.style.opacity = "0";
+        textArea.style.pointerEvents = "none";
+        document.body.appendChild(textArea);
+        textArea.focus();
+        textArea.select();
+        try {
+            const successful = document.execCommand("copy");
+            if (successful) {
+                this.toastrService.success("Enlace copiado al portapapeles", "Éxito");
+            }
+            else {
+                this.toastrService.error("No se pudo copiar el enlace", "Error");
+            }
+        }
+        catch (err) {
+            this.toastrService.error("No se pudo copiar el enlace", "Error");
+        }
+        document.body.removeChild(textArea);
+    }
+    /** Valor de la celda "Coevaluación" de un docente. */
+    coevaluationCell(row) {
+        const record = this.coevaluationStatuses[row.id];
+        return {
+            pecaId: this.coevaluationPecaId,
+            teacherId: row.id,
+            // Inactivos: sin botón, salvo para consultar una coevaluación ya iniciada
+            canOpen: row.status === "1" || !!record,
+            status: record ? record.status : "not_started",
+            statusLabel: record ? record.statusLabel : "Sin iniciar",
+            levelLabel: record ? record.levelLabel : null,
+        };
+    }
+    loadCoevaluationStatuses() {
+        if (!this.coevaluationPecaId || !this.permissions.teacher_coevaluation)
+            return;
+        const pecaId = this.coevaluationPecaId;
+        this.coevaluationSubscription.add(this.coevaluationService.getStatuses(pecaId).subscribe((response) => {
+            if (pecaId !== this.coevaluationPecaId)
+                return;
+            this.coevaluationStatuses = (response.records || []).reduce((acc, record) => {
+                acc[record.teacherId] = record;
+                return acc;
+            }, {});
+            this.setTeachersTableData(this.lastTeachersData, teacher_mappers_1.teachersDataToTeachersTableMapper, this.permissions);
+            this.setBlockData("teachersTable", this.teachersTableData);
+        }, 
+        // Sin acceso o error: la columna queda en "Sin iniciar"
+        () => { }));
     }
     setSchoolPicturesTableData(sliderData, _mapper) {
         if (_mapper) {
@@ -177179,6 +177643,7 @@ class SchoolDataPageComponent extends peca_page_component_1.PecaPageComponent {
         this.isInstanciated = false;
         this.loadedData = false;
         this.schoolDataSubscription.unsubscribe();
+        this.coevaluationSubscription.unsubscribe();
     }
 }
 tslib_1.__decorate([
@@ -181966,6 +182431,34 @@ DOMImplementation.prototype = {
     return esDo;
 
 })));
+
+
+/***/ }),
+
+/***/ "Cma3":
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.TeacherCoevaluationModuleNgFactory = void 0;
+const tslib_1 = __webpack_require__("zOht");
+/**
+ * @fileoverview This file was generated by the Angular template compiler. Do not edit.
+ *
+ * @suppress {suspiciousCode,uselessCode,missingProperties,missingOverride,checkTypes,extraRequire}
+ * tslint:disable
+ */
+const i0 = tslib_1.__importStar(__webpack_require__("8Y7J"));
+const i1 = tslib_1.__importStar(__webpack_require__("vvu+"));
+const i2 = tslib_1.__importStar(__webpack_require__("pMnS"));
+const i3 = tslib_1.__importStar(__webpack_require__("8C7I"));
+const i4 = tslib_1.__importStar(__webpack_require__("SVse"));
+const i5 = tslib_1.__importStar(__webpack_require__("iInd"));
+const i6 = tslib_1.__importStar(__webpack_require__("Yvkj"));
+const i7 = tslib_1.__importStar(__webpack_require__("VPL5"));
+var TeacherCoevaluationModuleNgFactory = i0.ɵcmf(i1.TeacherCoevaluationModule, [], function (_l) { return i0.ɵmod([i0.ɵmpd(512, i0.ComponentFactoryResolver, i0.ɵCodegenComponentFactoryResolver, [[8, [i2.ɵangular_packages_router_router_lNgFactory, i3.TeacherCoevaluationComponentNgFactory]], [3, i0.ComponentFactoryResolver], i0.NgModuleRef]), i0.ɵmpd(4608, i4.NgLocalization, i4.NgLocaleLocalization, [i0.LOCALE_ID]), i0.ɵmpd(1073742336, i4.CommonModule, i4.CommonModule, []), i0.ɵmpd(1073742336, i5.RouterModule, i5.RouterModule, [[2, i5.ɵangular_packages_router_router_a], [2, i5.Router]]), i0.ɵmpd(1073742336, i6.TeacherCoevaluationRoutingModule, i6.TeacherCoevaluationRoutingModule, []), i0.ɵmpd(1073742336, i1.TeacherCoevaluationModule, i1.TeacherCoevaluationModule, []), i0.ɵmpd(1024, i5.ROUTES, function () { return [[{ path: "", component: i7.TeacherCoevaluationComponent }]]; }, [])]); });
+exports.TeacherCoevaluationModuleNgFactory = TeacherCoevaluationModuleNgFactory;
 
 
 /***/ }),
@@ -224354,94 +224847,97 @@ const i9 = tslib_1.__importStar(__webpack_require__("PzzL"));
 const i10 = tslib_1.__importStar(__webpack_require__("AmKS"));
 const i11 = tslib_1.__importStar(__webpack_require__("MpPf"));
 const i12 = tslib_1.__importStar(__webpack_require__("EApP"));
+const i13 = tslib_1.__importStar(__webpack_require__("e1JD"));
 var styles_YearbookPdfTemplateComponent = [i0.styles];
 var RenderType_YearbookPdfTemplateComponent = i1.ɵcrt({ encapsulation: 0, styles: styles_YearbookPdfTemplateComponent, data: {} });
 exports.RenderType_YearbookPdfTemplateComponent = RenderType_YearbookPdfTemplateComponent;
-function View_YearbookPdfTemplateComponent_4(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 0, null, null, null, null, null, null, null))], null, null); }
-function View_YearbookPdfTemplateComponent_3(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 11, "div", [], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 2, null, View_YearbookPdfTemplateComponent_4)), i1.ɵdid(2, 540672, null, 0, i2.NgTemplateOutlet, [i1.ViewContainerRef], { ngTemplateOutletContext: [0, "ngTemplateOutletContext"], ngTemplateOutlet: [1, "ngTemplateOutlet"] }, null), i1.ɵpod(3, { page: 0 }), (_l()(), i1.ɵeld(4, 0, null, null, 0, "section", [["class", "page print-only-page page--blank"]], null, null, null, null, null)), (_l()(), i1.ɵeld(5, 0, null, null, 6, "section", [["class", "page background--generic print-only-page"]], null, null, null, null, null)), (_l()(), i1.ɵeld(6, 0, null, null, 5, "div", [["class", "page__content layout--front-print-only"]], null, null, null, null, null)), (_l()(), i1.ɵeld(7, 0, null, null, 4, "div", [["class", "body"]], null, null, null, null, null)), (_l()(), i1.ɵeld(8, 0, null, null, 1, "h1", [["class", "blue-title"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["AmbLeMario"])), (_l()(), i1.ɵeld(10, 0, null, null, 1, "p", [["class", "blue-subtitle"]], null, null, null, null, null)), (_l()(), i1.ɵted(11, null, ["", ""]))], function (_ck, _v) { var currVal_0 = _ck(_v, 3, 0, _v.parent.context.$implicit); var currVal_1 = i1.ɵnov(_v.parent.parent.parent, 27); _ck(_v, 2, 0, currVal_0, currVal_1); }, function (_ck, _v) { var _co = _v.component; var currVal_2 = ((_co.pdfData == null) ? null : _co.pdfData.schoolYear); _ck(_v, 11, 0, currVal_2); }); }
+function View_YearbookPdfTemplateComponent_1(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "button", [["class", "btn btn-primary btn-print-version"]], null, [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
+        var pd_0 = (_co.print() !== false);
+        ad = (pd_0 && ad);
+    } return ad; }, null, null)), (_l()(), i1.ɵted(-1, null, [" Versi\u00F3n Impresa "]))], null, null); }
+function View_YearbookPdfTemplateComponent_2(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "button", [["class", "btn btn-primary btn-download-pdf"]], [[8, "disabled", 0]], [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
+        var pd_0 = (_co.generatePDF() !== false);
+        ad = (pd_0 && ad);
+    } return ad; }, null, null)), (_l()(), i1.ɵted(1, null, [" ", " "]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.creatingPdf; _ck(_v, 0, 0, currVal_0); var currVal_1 = (_co.creatingPdf ? "Descargando..." : "Descargar PDF"); _ck(_v, 1, 0, currVal_1); }); }
 function View_YearbookPdfTemplateComponent_6(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 0, null, null, null, null, null, null, null))], null, null); }
-function View_YearbookPdfTemplateComponent_5(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 3, "div", [], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 2, null, View_YearbookPdfTemplateComponent_6)), i1.ɵdid(2, 540672, null, 0, i2.NgTemplateOutlet, [i1.ViewContainerRef], { ngTemplateOutletContext: [0, "ngTemplateOutletContext"], ngTemplateOutlet: [1, "ngTemplateOutlet"] }, null), i1.ɵpod(3, { page: 0 })], function (_ck, _v) { var currVal_0 = _ck(_v, 3, 0, _v.parent.context.$implicit); var currVal_1 = i1.ɵnov(_v.parent.parent.parent, 22); _ck(_v, 2, 0, currVal_0, currVal_1); }, null); }
+function View_YearbookPdfTemplateComponent_5(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 11, "div", [], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 2, null, View_YearbookPdfTemplateComponent_6)), i1.ɵdid(2, 540672, null, 0, i2.NgTemplateOutlet, [i1.ViewContainerRef], { ngTemplateOutletContext: [0, "ngTemplateOutletContext"], ngTemplateOutlet: [1, "ngTemplateOutlet"] }, null), i1.ɵpod(3, { page: 0 }), (_l()(), i1.ɵeld(4, 0, null, null, 0, "section", [["class", "page print-only-page page--blank"]], null, null, null, null, null)), (_l()(), i1.ɵeld(5, 0, null, null, 6, "section", [["class", "page background--generic print-only-page"]], null, null, null, null, null)), (_l()(), i1.ɵeld(6, 0, null, null, 5, "div", [["class", "page__content layout--front-print-only"]], null, null, null, null, null)), (_l()(), i1.ɵeld(7, 0, null, null, 4, "div", [["class", "body"]], null, null, null, null, null)), (_l()(), i1.ɵeld(8, 0, null, null, 1, "h1", [["class", "blue-title"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["AmbLeMario"])), (_l()(), i1.ɵeld(10, 0, null, null, 1, "p", [["class", "blue-subtitle"]], null, null, null, null, null)), (_l()(), i1.ɵted(11, null, ["", ""]))], function (_ck, _v) { var currVal_0 = _ck(_v, 3, 0, _v.parent.context.$implicit); var currVal_1 = i1.ɵnov(_v.parent.parent.parent, 27); _ck(_v, 2, 0, currVal_0, currVal_1); }, function (_ck, _v) { var _co = _v.component; var currVal_2 = ((_co.pdfData == null) ? null : _co.pdfData.schoolYear); _ck(_v, 11, 0, currVal_2); }); }
 function View_YearbookPdfTemplateComponent_8(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 0, null, null, null, null, null, null, null))], null, null); }
-function View_YearbookPdfTemplateComponent_7(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 3, "div", [], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 2, null, View_YearbookPdfTemplateComponent_8)), i1.ɵdid(2, 540672, null, 0, i2.NgTemplateOutlet, [i1.ViewContainerRef], { ngTemplateOutletContext: [0, "ngTemplateOutletContext"], ngTemplateOutlet: [1, "ngTemplateOutlet"] }, null), i1.ɵpod(3, { page: 0 })], function (_ck, _v) { var currVal_0 = _ck(_v, 3, 0, _v.parent.context.$implicit); var currVal_1 = i1.ɵnov(_v.parent.parent.parent, 24); _ck(_v, 2, 0, currVal_0, currVal_1); }, null); }
+function View_YearbookPdfTemplateComponent_7(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 3, "div", [], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 2, null, View_YearbookPdfTemplateComponent_8)), i1.ɵdid(2, 540672, null, 0, i2.NgTemplateOutlet, [i1.ViewContainerRef], { ngTemplateOutletContext: [0, "ngTemplateOutletContext"], ngTemplateOutlet: [1, "ngTemplateOutlet"] }, null), i1.ɵpod(3, { page: 0 })], function (_ck, _v) { var currVal_0 = _ck(_v, 3, 0, _v.parent.context.$implicit); var currVal_1 = i1.ɵnov(_v.parent.parent.parent, 22); _ck(_v, 2, 0, currVal_0, currVal_1); }, null); }
 function View_YearbookPdfTemplateComponent_10(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 0, null, null, null, null, null, null, null))], null, null); }
-function View_YearbookPdfTemplateComponent_9(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 3, "div", [], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 2, null, View_YearbookPdfTemplateComponent_10)), i1.ɵdid(2, 540672, null, 0, i2.NgTemplateOutlet, [i1.ViewContainerRef], { ngTemplateOutletContext: [0, "ngTemplateOutletContext"], ngTemplateOutlet: [1, "ngTemplateOutlet"] }, null), i1.ɵpod(3, { page: 0 })], function (_ck, _v) { var currVal_0 = _ck(_v, 3, 0, _v.parent.context.$implicit); var currVal_1 = i1.ɵnov(_v.parent.parent.parent, 28); _ck(_v, 2, 0, currVal_0, currVal_1); }, null); }
+function View_YearbookPdfTemplateComponent_9(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 3, "div", [], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 2, null, View_YearbookPdfTemplateComponent_10)), i1.ɵdid(2, 540672, null, 0, i2.NgTemplateOutlet, [i1.ViewContainerRef], { ngTemplateOutletContext: [0, "ngTemplateOutletContext"], ngTemplateOutlet: [1, "ngTemplateOutlet"] }, null), i1.ɵpod(3, { page: 0 })], function (_ck, _v) { var currVal_0 = _ck(_v, 3, 0, _v.parent.context.$implicit); var currVal_1 = i1.ɵnov(_v.parent.parent.parent, 24); _ck(_v, 2, 0, currVal_0, currVal_1); }, null); }
 function View_YearbookPdfTemplateComponent_12(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 0, null, null, null, null, null, null, null))], null, null); }
-function View_YearbookPdfTemplateComponent_11(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 3, "div", [], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 2, null, View_YearbookPdfTemplateComponent_12)), i1.ɵdid(2, 540672, null, 0, i2.NgTemplateOutlet, [i1.ViewContainerRef], { ngTemplateOutletContext: [0, "ngTemplateOutletContext"], ngTemplateOutlet: [1, "ngTemplateOutlet"] }, null), i1.ɵpod(3, { page: 0 })], function (_ck, _v) { var currVal_0 = _ck(_v, 3, 0, _v.parent.context.$implicit); var currVal_1 = i1.ɵnov(_v.parent.parent.parent, 29); _ck(_v, 2, 0, currVal_0, currVal_1); }, null); }
+function View_YearbookPdfTemplateComponent_11(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 3, "div", [], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 2, null, View_YearbookPdfTemplateComponent_12)), i1.ɵdid(2, 540672, null, 0, i2.NgTemplateOutlet, [i1.ViewContainerRef], { ngTemplateOutletContext: [0, "ngTemplateOutletContext"], ngTemplateOutlet: [1, "ngTemplateOutlet"] }, null), i1.ɵpod(3, { page: 0 })], function (_ck, _v) { var currVal_0 = _ck(_v, 3, 0, _v.parent.context.$implicit); var currVal_1 = i1.ɵnov(_v.parent.parent.parent, 28); _ck(_v, 2, 0, currVal_0, currVal_1); }, null); }
 function View_YearbookPdfTemplateComponent_14(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 0, null, null, null, null, null, null, null))], null, null); }
-function View_YearbookPdfTemplateComponent_13(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 3, "div", [], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 2, null, View_YearbookPdfTemplateComponent_14)), i1.ɵdid(2, 540672, null, 0, i2.NgTemplateOutlet, [i1.ViewContainerRef], { ngTemplateOutletContext: [0, "ngTemplateOutletContext"], ngTemplateOutlet: [1, "ngTemplateOutlet"] }, null), i1.ɵpod(3, { page: 0 })], function (_ck, _v) { var currVal_0 = _ck(_v, 3, 0, _v.parent.context.$implicit); var currVal_1 = i1.ɵnov(_v.parent.parent.parent, 23); _ck(_v, 2, 0, currVal_0, currVal_1); }, null); }
+function View_YearbookPdfTemplateComponent_13(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 3, "div", [], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 2, null, View_YearbookPdfTemplateComponent_14)), i1.ɵdid(2, 540672, null, 0, i2.NgTemplateOutlet, [i1.ViewContainerRef], { ngTemplateOutletContext: [0, "ngTemplateOutletContext"], ngTemplateOutlet: [1, "ngTemplateOutlet"] }, null), i1.ɵpod(3, { page: 0 })], function (_ck, _v) { var currVal_0 = _ck(_v, 3, 0, _v.parent.context.$implicit); var currVal_1 = i1.ɵnov(_v.parent.parent.parent, 29); _ck(_v, 2, 0, currVal_0, currVal_1); }, null); }
 function View_YearbookPdfTemplateComponent_16(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 0, null, null, null, null, null, null, null))], null, null); }
-function View_YearbookPdfTemplateComponent_15(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 3, "div", [], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 2, null, View_YearbookPdfTemplateComponent_16)), i1.ɵdid(2, 540672, null, 0, i2.NgTemplateOutlet, [i1.ViewContainerRef], { ngTemplateOutletContext: [0, "ngTemplateOutletContext"], ngTemplateOutlet: [1, "ngTemplateOutlet"] }, null), i1.ɵpod(3, { page: 0 })], function (_ck, _v) { var currVal_0 = _ck(_v, 3, 0, _v.parent.context.$implicit); var currVal_1 = i1.ɵnov(_v.parent.parent.parent, 25); _ck(_v, 2, 0, currVal_0, currVal_1); }, null); }
+function View_YearbookPdfTemplateComponent_15(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 3, "div", [], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 2, null, View_YearbookPdfTemplateComponent_16)), i1.ɵdid(2, 540672, null, 0, i2.NgTemplateOutlet, [i1.ViewContainerRef], { ngTemplateOutletContext: [0, "ngTemplateOutletContext"], ngTemplateOutlet: [1, "ngTemplateOutlet"] }, null), i1.ɵpod(3, { page: 0 })], function (_ck, _v) { var currVal_0 = _ck(_v, 3, 0, _v.parent.context.$implicit); var currVal_1 = i1.ɵnov(_v.parent.parent.parent, 23); _ck(_v, 2, 0, currVal_0, currVal_1); }, null); }
 function View_YearbookPdfTemplateComponent_18(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 0, null, null, null, null, null, null, null))], null, null); }
-function View_YearbookPdfTemplateComponent_17(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 3, "div", [], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 2, null, View_YearbookPdfTemplateComponent_18)), i1.ɵdid(2, 540672, null, 0, i2.NgTemplateOutlet, [i1.ViewContainerRef], { ngTemplateOutletContext: [0, "ngTemplateOutletContext"], ngTemplateOutlet: [1, "ngTemplateOutlet"] }, null), i1.ɵpod(3, { page: 0 })], function (_ck, _v) { var currVal_0 = _ck(_v, 3, 0, _v.parent.context.$implicit); var currVal_1 = i1.ɵnov(_v.parent.parent.parent, 26); _ck(_v, 2, 0, currVal_0, currVal_1); }, null); }
+function View_YearbookPdfTemplateComponent_17(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 3, "div", [], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 2, null, View_YearbookPdfTemplateComponent_18)), i1.ɵdid(2, 540672, null, 0, i2.NgTemplateOutlet, [i1.ViewContainerRef], { ngTemplateOutletContext: [0, "ngTemplateOutletContext"], ngTemplateOutlet: [1, "ngTemplateOutlet"] }, null), i1.ɵpod(3, { page: 0 })], function (_ck, _v) { var currVal_0 = _ck(_v, 3, 0, _v.parent.context.$implicit); var currVal_1 = i1.ɵnov(_v.parent.parent.parent, 25); _ck(_v, 2, 0, currVal_0, currVal_1); }, null); }
 function View_YearbookPdfTemplateComponent_20(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 0, null, null, null, null, null, null, null))], null, null); }
-function View_YearbookPdfTemplateComponent_19(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 3, "div", [], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 2, null, View_YearbookPdfTemplateComponent_20)), i1.ɵdid(2, 540672, null, 0, i2.NgTemplateOutlet, [i1.ViewContainerRef], { ngTemplateOutletContext: [0, "ngTemplateOutletContext"], ngTemplateOutlet: [1, "ngTemplateOutlet"] }, null), i1.ɵpod(3, { page: 0 })], function (_ck, _v) { var currVal_0 = _ck(_v, 3, 0, _v.parent.context.$implicit); var currVal_1 = i1.ɵnov(_v.parent.parent.parent, 30); _ck(_v, 2, 0, currVal_0, currVal_1); }, null); }
-function View_YearbookPdfTemplateComponent_2(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 20, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 19, "div", [], null, null, null, null, null)), i1.ɵdid(2, 16384, null, 0, i2.NgSwitch, [], { ngSwitch: [0, "ngSwitch"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_3)), i1.ɵdid(4, 278528, null, 0, i2.NgSwitchCase, [i1.ViewContainerRef, i1.TemplateRef, i2.NgSwitch], { ngSwitchCase: [0, "ngSwitchCase"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_5)), i1.ɵdid(6, 278528, null, 0, i2.NgSwitchCase, [i1.ViewContainerRef, i1.TemplateRef, i2.NgSwitch], { ngSwitchCase: [0, "ngSwitchCase"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_7)), i1.ɵdid(8, 278528, null, 0, i2.NgSwitchCase, [i1.ViewContainerRef, i1.TemplateRef, i2.NgSwitch], { ngSwitchCase: [0, "ngSwitchCase"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_9)), i1.ɵdid(10, 278528, null, 0, i2.NgSwitchCase, [i1.ViewContainerRef, i1.TemplateRef, i2.NgSwitch], { ngSwitchCase: [0, "ngSwitchCase"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_11)), i1.ɵdid(12, 278528, null, 0, i2.NgSwitchCase, [i1.ViewContainerRef, i1.TemplateRef, i2.NgSwitch], { ngSwitchCase: [0, "ngSwitchCase"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_13)), i1.ɵdid(14, 278528, null, 0, i2.NgSwitchCase, [i1.ViewContainerRef, i1.TemplateRef, i2.NgSwitch], { ngSwitchCase: [0, "ngSwitchCase"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_15)), i1.ɵdid(16, 278528, null, 0, i2.NgSwitchCase, [i1.ViewContainerRef, i1.TemplateRef, i2.NgSwitch], { ngSwitchCase: [0, "ngSwitchCase"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_17)), i1.ɵdid(18, 278528, null, 0, i2.NgSwitchCase, [i1.ViewContainerRef, i1.TemplateRef, i2.NgSwitch], { ngSwitchCase: [0, "ngSwitchCase"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_19)), i1.ɵdid(20, 278528, null, 0, i2.NgSwitchCase, [i1.ViewContainerRef, i1.TemplateRef, i2.NgSwitch], { ngSwitchCase: [0, "ngSwitchCase"] }, null)], function (_ck, _v) { var currVal_0 = _v.context.$implicit.templateName; _ck(_v, 2, 0, currVal_0); var currVal_1 = "frontpageTemplate"; _ck(_v, 4, 0, currVal_1); var currVal_2 = "indexTemplate"; _ck(_v, 6, 0, currVal_2); var currVal_3 = "layout2Template"; _ck(_v, 8, 0, currVal_3); var currVal_4 = "schoolGradeTemplate"; _ck(_v, 10, 0, currVal_4); var currVal_5 = "smallSchoolSections"; _ck(_v, 12, 0, currVal_5); var currVal_6 = "diagnosticTemplate"; _ck(_v, 14, 0, currVal_6); var currVal_7 = "activityTemplate"; _ck(_v, 16, 0, currVal_7); var currVal_8 = "galleryTemplate"; _ck(_v, 18, 0, currVal_8); var currVal_9 = "sponsorLogoTemplate"; _ck(_v, 20, 0, currVal_9); }, null); }
-function View_YearbookPdfTemplateComponent_1(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 5, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 4, "main", [["class", "yearbook-pdf"]], null, null, null, null, null)), i1.ɵdid(2, 278528, null, 0, i2.NgClass, [i1.IterableDiffers, i1.KeyValueDiffers, i1.ElementRef, i1.Renderer2], { klass: [0, "klass"], ngClass: [1, "ngClass"] }, null), i1.ɵpod(3, { "gray-scale": 0 }), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_2)), i1.ɵdid(5, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_0 = "yearbook-pdf"; var currVal_1 = _ck(_v, 3, 0, _co.addGrayScale); _ck(_v, 2, 0, currVal_0, currVal_1); var currVal_2 = _co.pages; _ck(_v, 5, 0, currVal_2); }, null); }
-function View_YearbookPdfTemplateComponent_21(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 3, "div", [["class", "loading not-print"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 0, "img", [["src", "../../../../../assets/images/amblema-loader.gif"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 1, "p", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Cargando..."]))], null, null); }
-function View_YearbookPdfTemplateComponent_25(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, "span", [], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "a", [], [[8, "href", 4]], null, null, null, null)), (_l()(), i1.ɵted(2, null, ["", ""]))], null, function (_ck, _v) { var currVal_0 = ("#" + _v.parent.parent.parent.context.listItem.href); _ck(_v, 1, 0, currVal_0); var currVal_1 = _v.parent.parent.parent.context.listItem.pageNumber; _ck(_v, 2, 0, currVal_1); }); }
-function View_YearbookPdfTemplateComponent_24(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 4, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "a", [], [[8, "href", 4]], null, null, null, null)), (_l()(), i1.ɵted(2, null, ["", ""])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_25)), i1.ɵdid(4, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(0, null, null, 0))], function (_ck, _v) { var currVal_2 = _v.parent.parent.context.listItem.pageNumber; _ck(_v, 4, 0, currVal_2); }, function (_ck, _v) { var currVal_0 = ("#" + _v.parent.parent.context.listItem.href); _ck(_v, 1, 0, currVal_0); var currVal_1 = _v.parent.parent.context.listItem.label; _ck(_v, 2, 0, currVal_1); }); }
-function View_YearbookPdfTemplateComponent_27(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(1, null, ["", ""]))], null, function (_ck, _v) { var currVal_0 = _v.parent.parent.parent.context.listItem.pageNumber; _ck(_v, 1, 0, currVal_0); }); }
-function View_YearbookPdfTemplateComponent_26(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 4, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "a", [["style", "font-weight: normal;"]], null, null, null, null, null)), (_l()(), i1.ɵted(2, null, ["", ""])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_27)), i1.ɵdid(4, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(0, null, null, 0))], function (_ck, _v) { var currVal_1 = _v.parent.parent.context.listItem.pageNumber; _ck(_v, 4, 0, currVal_1); }, function (_ck, _v) { var currVal_0 = _v.parent.parent.context.listItem.label; _ck(_v, 2, 0, currVal_0); }); }
-function View_YearbookPdfTemplateComponent_23(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 5, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 4, "li", [], [[4, "paddingLeft", null]], null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_24)), i1.ɵdid(3, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_26)), i1.ɵdid(5, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var currVal_1 = _v.parent.context.listItem.href; _ck(_v, 3, 0, currVal_1); var currVal_2 = !_v.parent.context.listItem.href; _ck(_v, 5, 0, currVal_2); }, function (_ck, _v) { var currVal_0 = _v.parent.context.listItem.getPaddingLeftByLevel(); _ck(_v, 1, 0, currVal_0); }); }
-function View_YearbookPdfTemplateComponent_22(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_23)), i1.ɵdid(1, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(0, null, null, 0))], function (_ck, _v) { var currVal_0 = _v.context.listItem.show; _ck(_v, 1, 0, currVal_0); }, null); }
-function View_YearbookPdfTemplateComponent_31(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 0, null, null, null, null, null, null, null))], null, null); }
-function View_YearbookPdfTemplateComponent_30(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 3, null, null, null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 2, null, View_YearbookPdfTemplateComponent_31)), i1.ɵdid(2, 540672, null, 0, i2.NgTemplateOutlet, [i1.ViewContainerRef], { ngTemplateOutletContext: [0, "ngTemplateOutletContext"], ngTemplateOutlet: [1, "ngTemplateOutlet"] }, null), i1.ɵpod(3, { listItem: 0 }), (_l()(), i1.ɵand(0, null, null, 0))], function (_ck, _v) { var currVal_0 = _ck(_v, 3, 0, _v.parent.context.$implicit); var currVal_1 = i1.ɵnov(_v.parent.parent.parent, 21); _ck(_v, 2, 0, currVal_0, currVal_1); }, null); }
-function View_YearbookPdfTemplateComponent_29(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, null, null, null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_30)), i1.ɵdid(2, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(0, null, null, 0))], function (_ck, _v) { var currVal_0 = (((((_v.context.$implicit.label !== "Primer lapso") && (_v.context.$implicit.label !== "Segundo lapso")) && (_v.context.$implicit.label !== "Tercer lapso")) && (_v.context.$implicit.label !== "Actividades")) && (_v.context.$implicit.label !== "Diagn\u00F3sticos")); _ck(_v, 2, 0, currVal_0); }, null); }
-function View_YearbookPdfTemplateComponent_28(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 10, "section", [["class", "page background--generic"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 9, "div", [["class", "page__content layout--index"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 2, "div", [["class", "head"]], null, null, null, null, null)), (_l()(), i1.ɵeld(3, 0, null, null, 1, "h2", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Indice"])), (_l()(), i1.ɵeld(5, 0, null, null, 5, "div", [["class", "body"]], null, null, null, null, null)), (_l()(), i1.ɵeld(6, 0, null, null, 4, "ul", [["class", "list"]], null, null, null, null, null)), i1.ɵdid(7, 278528, null, 0, i2.NgClass, [i1.IterableDiffers, i1.KeyValueDiffers, i1.ElementRef, i1.Renderer2], { klass: [0, "klass"], ngClass: [1, "ngClass"] }, null), i1.ɵpod(8, { wrap: 0 }), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_29)), i1.ɵdid(10, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null)], function (_ck, _v) { var currVal_0 = "list"; var currVal_1 = _ck(_v, 8, 0, _v.context.page.haveToWrapList()); _ck(_v, 7, 0, currVal_0, currVal_1); var currVal_2 = _v.context.page.listItems; _ck(_v, 10, 0, currVal_2); }, null); }
-function View_YearbookPdfTemplateComponent_36(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "td", [], [[8, "className", 0], [1, "colspan", 0]], null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 0, "span", [], [[8, "innerHTML", 1]], null, null, null, null))], null, function (_ck, _v) { var currVal_0 = i1.ɵinlineInterpolate(1, "diag-col-", _v.context.index, ""); var currVal_1 = ((_v.parent.parent.context.index === 0) ? ((_v.parent.parent.context.$implicit.length === 1) ? (_v.parent.parent.parent.parent.context.page.table[1] ? _v.parent.parent.parent.parent.context.page.table[1].length : 5) : "auto") : "auto"); _ck(_v, 1, 0, currVal_0, currVal_1); var currVal_2 = _v.context.$implicit; _ck(_v, 2, 0, currVal_2); }); }
-function View_YearbookPdfTemplateComponent_35(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, "tr", [], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_36)), i1.ɵdid(2, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null)], function (_ck, _v) { var currVal_0 = _v.parent.context.$implicit; _ck(_v, 2, 0, currVal_0); }, null); }
-function View_YearbookPdfTemplateComponent_38(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 4, "td", [["style", "text-align: center;"]], null, null, null, null, null)), i1.ɵdid(1, 278528, null, 0, i2.NgClass, [i1.IterableDiffers, i1.KeyValueDiffers, i1.ElementRef, i1.Renderer2], { ngClass: [0, "ngClass"] }, null), i1.ɵpod(2, { "lapse2-bg": 0, "lapse3-bg": 1 }), (_l()(), i1.ɵeld(3, 0, null, null, 1, "strong", [["style", "color: white;"]], null, null, null, null, null)), (_l()(), i1.ɵted(4, null, ["", ""]))], function (_ck, _v) { var currVal_0 = _ck(_v, 2, 0, (_v.parent.parent.parent.parent.context.page.lapseId === "lapse2"), (_v.parent.parent.parent.parent.context.page.lapseId === "lapse3")); _ck(_v, 1, 0, currVal_0); }, function (_ck, _v) { var currVal_1 = _v.parent.parent.context.$implicit[3]; _ck(_v, 4, 0, currVal_1); }); }
-function View_YearbookPdfTemplateComponent_37(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 11, "tr", [], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 0, "td", [], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 2, "td", [["colspan", "2"], ["style", "text-align: center; font-weight: bold;"]], null, null, null, null, null)), (_l()(), i1.ɵeld(3, 0, null, null, 1, "strong", [], null, null, null, null, null)), (_l()(), i1.ɵted(4, null, ["", ""])), (_l()(), i1.ɵeld(5, 0, null, null, 4, "td", [["style", "text-align: center;"]], null, null, null, null, null)), i1.ɵdid(6, 278528, null, 0, i2.NgClass, [i1.IterableDiffers, i1.KeyValueDiffers, i1.ElementRef, i1.Renderer2], { ngClass: [0, "ngClass"] }, null), i1.ɵpod(7, { "green-bg": 0 }), (_l()(), i1.ɵeld(8, 0, null, null, 1, "strong", [], null, null, null, null, null)), (_l()(), i1.ɵted(9, null, ["", ""])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_38)), i1.ɵdid(11, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var currVal_1 = _ck(_v, 7, 0, ((_v.parent.parent.parent.context.page.lapseId === "lapse2") || (_v.parent.parent.parent.context.page.lapseId === "lapse3"))); _ck(_v, 6, 0, currVal_1); var currVal_3 = (_v.parent.context.$implicit[3] !== undefined); _ck(_v, 11, 0, currVal_3); }, function (_ck, _v) { var currVal_0 = _v.parent.context.$implicit[1]; _ck(_v, 4, 0, currVal_0); var currVal_2 = _v.parent.context.$implicit[2]; _ck(_v, 9, 0, currVal_2); }); }
-function View_YearbookPdfTemplateComponent_34(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 4, null, null, null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_35)), i1.ɵdid(2, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_37)), i1.ɵdid(4, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(0, null, null, 0))], function (_ck, _v) { var currVal_0 = (_v.context.$implicit[0] !== "AVERAGE_ROW_MARKER"); _ck(_v, 2, 0, currVal_0); var currVal_1 = (_v.context.$implicit[0] === "AVERAGE_ROW_MARKER"); _ck(_v, 4, 0, currVal_1); }, null); }
-function View_YearbookPdfTemplateComponent_39(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, "div", [["class", "lapse-info"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "label", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["(*) Promedio por grado (**) \u00CDndice: % respecto a la meta"]))], null, null); }
-function View_YearbookPdfTemplateComponent_33(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 8, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 7, "div", [["class", "table-container"]], null, null, null, null, null)), i1.ɵdid(2, 278528, null, 0, i2.NgClass, [i1.IterableDiffers, i1.KeyValueDiffers, i1.ElementRef, i1.Renderer2], { klass: [0, "klass"], ngClass: [1, "ngClass"] }, null), i1.ɵpad(3, 2), (_l()(), i1.ɵeld(4, 0, null, null, 2, "table", [["class", "table"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_34)), i1.ɵdid(6, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_39)), i1.ɵdid(8, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var currVal_0 = "table-container"; var currVal_1 = _ck(_v, 3, 0, _v.parent.context.page.lapseId, ((_v.parent.context.page.storeId && _v.parent.context.page.storeId.includes("diagnosticEnvironmental")) ? "diagnosticEnvironmental" : "")); _ck(_v, 2, 0, currVal_0, currVal_1); var currVal_2 = _v.parent.context.page.table; _ck(_v, 6, 0, currVal_2); var currVal_3 = (_v.parent.context.page.lapseId && (((_v.parent.context.page.lapseId == "lapse2") || (_v.parent.context.page.lapseId == "lapse3")) || ((_v.parent.context.page.lapseId == "lapse1") && !(_v.parent.context.page.storeId && _v.parent.context.page.storeId.includes("diagnosticEnvironmental"))))); _ck(_v, 8, 0, currVal_3); }, null); }
-function View_YearbookPdfTemplateComponent_40(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 4, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 3, "div", [["class", "description"]], null, null, null, null, null)), i1.ɵdid(2, 278528, null, 0, i2.NgClass, [i1.IterableDiffers, i1.KeyValueDiffers, i1.ElementRef, i1.Renderer2], { klass: [0, "klass"], ngClass: [1, "ngClass"] }, null), i1.ɵpod(3, { "mas-margen": 0 }), (_l()(), i1.ɵeld(4, 0, null, null, 0, "div", [], [[8, "innerHTML", 1]], null, null, null, null))], function (_ck, _v) { var currVal_0 = "description"; var currVal_1 = _ck(_v, 3, 0, ((_v.parent.context.page.lapseId === "lapse2") || (_v.parent.context.page.lapseId === "lapse3"))); _ck(_v, 2, 0, currVal_0, currVal_1); }, function (_ck, _v) { var currVal_2 = _v.context.$implicit; _ck(_v, 4, 0, currVal_2); }); }
-function View_YearbookPdfTemplateComponent_32(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 18, "section", [["class", "page background--generic"]], [[8, "id", 0]], null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 14, "div", [["class", "page__content layout--diagnostic"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 2, "div", [["class", "head"]], null, null, null, null, null)), (_l()(), i1.ɵeld(3, 0, null, null, 1, "h2", [["class", "text-center"]], null, null, null, null, null)), (_l()(), i1.ɵted(4, null, ["", ""])), (_l()(), i1.ɵeld(5, 0, null, null, 10, "div", [["class", "body"]], null, null, null, null, null)), (_l()(), i1.ɵeld(6, 0, null, null, 5, "div", [["class", "visual-references"]], null, null, null, null, null)), (_l()(), i1.ɵeld(7, 0, null, null, 2, "div", [["class", "graphic"]], null, null, null, null, null)), (_l()(), i1.ɵeld(8, 0, null, null, 1, "app-graphics-block", [], null, null, null, i3.View_GraphicsBlockComponent_0, i3.RenderType_GraphicsBlockComponent)), i1.ɵdid(9, 4440064, null, 0, i4.GraphicsBlockComponent, [i5.Router, i6.PdfYearbookService], { settings: [0, "settings"], fitContainer: [1, "fitContainer"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_33)), i1.ɵdid(11, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 3, null, View_YearbookPdfTemplateComponent_40)), i1.ɵdid(13, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null), i1.ɵppd(14, 2), i1.ɵppd(15, 1), (_l()(), i1.ɵeld(16, 0, null, null, 2, "div", [["class", "pager"]], null, null, null, null, null)), (_l()(), i1.ɵeld(17, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(18, null, ["", ""]))], function (_ck, _v) { var currVal_2 = _v.context.page.chart; var currVal_3 = true; _ck(_v, 9, 0, currVal_2, currVal_3); var currVal_4 = (_v.context.page.table.length > 0); _ck(_v, 11, 0, currVal_4); var currVal_5 = i1.ɵunv(_v, 13, 0, _ck(_v, 15, 0, i1.ɵnov(_v.parent, 0), i1.ɵunv(_v, 13, 0, _ck(_v, 14, 0, i1.ɵnov(_v.parent, 1), _v.context.page.description, _v.context.page.characterLimit)))); _ck(_v, 13, 0, currVal_5); }, function (_ck, _v) { var currVal_0 = _v.context.page.pgHref; _ck(_v, 0, 0, currVal_0); var currVal_1 = _v.context.page.title; _ck(_v, 4, 0, currVal_1); var currVal_6 = _v.context.page.page; _ck(_v, 18, 0, currVal_6); }); }
-function View_YearbookPdfTemplateComponent_42(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "h3", [], null, null, null, null, null)), (_l()(), i1.ɵted(2, null, ["", ""]))], null, function (_ck, _v) { var currVal_0 = _v.parent.context.page.subtitle; _ck(_v, 2, 0, currVal_0); }); }
-function View_YearbookPdfTemplateComponent_43(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "div", [["class", "description"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 0, "div", [], [[8, "innerHTML", 1]], null, null, null, null))], null, function (_ck, _v) { var currVal_0 = _v.context.$implicit; _ck(_v, 2, 0, currVal_0); }); }
-function View_YearbookPdfTemplateComponent_41(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 20, "section", [["class", "page background--generic"]], [[8, "id", 0]], null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 16, "div", [["class", "page__content layout--2"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 10, "div", [["class", "head"]], null, null, null, null, null)), i1.ɵdid(3, 278528, null, 0, i2.NgClass, [i1.IterableDiffers, i1.KeyValueDiffers, i1.ElementRef, i1.Renderer2], { klass: [0, "klass"], ngClass: [1, "ngClass"] }, null), i1.ɵpod(4, { "direction--reverse": 0 }), (_l()(), i1.ɵeld(5, 0, null, null, 5, "div", [["class", "heading"]], null, null, null, null, null)), (_l()(), i1.ɵeld(6, 0, null, null, 4, "div", [["class", "content"]], null, null, null, null, null)), (_l()(), i1.ɵeld(7, 0, null, null, 1, "h2", [], null, null, null, null, null)), (_l()(), i1.ɵted(8, null, ["", ""])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_42)), i1.ɵdid(10, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(11, 0, null, null, 1, "div", [["class", "container-img"]], null, null, null, null, null)), (_l()(), i1.ɵeld(12, 0, null, null, 0, "img", [], [[8, "src", 4]], null, null, null, null)), (_l()(), i1.ɵeld(13, 0, null, null, 4, "div", [["class", "description-columns"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 3, null, View_YearbookPdfTemplateComponent_43)), i1.ɵdid(15, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null), i1.ɵppd(16, 2), i1.ɵppd(17, 1), (_l()(), i1.ɵeld(18, 0, null, null, 2, "div", [["class", "pager"]], null, null, null, null, null)), (_l()(), i1.ɵeld(19, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(20, null, ["", ""]))], function (_ck, _v) { var currVal_1 = "head"; var currVal_2 = _ck(_v, 4, 0, _v.context.page.isDirectionReverse); _ck(_v, 3, 0, currVal_1, currVal_2); var currVal_4 = _v.context.page.subtitle; _ck(_v, 10, 0, currVal_4); var currVal_6 = i1.ɵunv(_v, 15, 0, _ck(_v, 17, 0, i1.ɵnov(_v.parent, 0), i1.ɵunv(_v, 15, 0, _ck(_v, 16, 0, i1.ɵnov(_v.parent, 1), _v.context.page.description, _v.context.page.characterLimit)))); _ck(_v, 15, 0, currVal_6); }, function (_ck, _v) { var currVal_0 = _v.context.page.pgHref; _ck(_v, 0, 0, currVal_0); var currVal_3 = _v.context.page.title; _ck(_v, 8, 0, currVal_3); var currVal_5 = _v.context.page.img; _ck(_v, 12, 0, currVal_5); var currVal_7 = _v.context.page.page; _ck(_v, 20, 0, currVal_7); }); }
+function View_YearbookPdfTemplateComponent_19(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 3, "div", [], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 2, null, View_YearbookPdfTemplateComponent_20)), i1.ɵdid(2, 540672, null, 0, i2.NgTemplateOutlet, [i1.ViewContainerRef], { ngTemplateOutletContext: [0, "ngTemplateOutletContext"], ngTemplateOutlet: [1, "ngTemplateOutlet"] }, null), i1.ɵpod(3, { page: 0 })], function (_ck, _v) { var currVal_0 = _ck(_v, 3, 0, _v.parent.context.$implicit); var currVal_1 = i1.ɵnov(_v.parent.parent.parent, 26); _ck(_v, 2, 0, currVal_0, currVal_1); }, null); }
+function View_YearbookPdfTemplateComponent_22(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 0, null, null, null, null, null, null, null))], null, null); }
+function View_YearbookPdfTemplateComponent_21(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 3, "div", [], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 2, null, View_YearbookPdfTemplateComponent_22)), i1.ɵdid(2, 540672, null, 0, i2.NgTemplateOutlet, [i1.ViewContainerRef], { ngTemplateOutletContext: [0, "ngTemplateOutletContext"], ngTemplateOutlet: [1, "ngTemplateOutlet"] }, null), i1.ɵpod(3, { page: 0 })], function (_ck, _v) { var currVal_0 = _ck(_v, 3, 0, _v.parent.context.$implicit); var currVal_1 = i1.ɵnov(_v.parent.parent.parent, 30); _ck(_v, 2, 0, currVal_0, currVal_1); }, null); }
+function View_YearbookPdfTemplateComponent_4(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 20, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 19, "div", [], null, null, null, null, null)), i1.ɵdid(2, 16384, null, 0, i2.NgSwitch, [], { ngSwitch: [0, "ngSwitch"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_5)), i1.ɵdid(4, 278528, null, 0, i2.NgSwitchCase, [i1.ViewContainerRef, i1.TemplateRef, i2.NgSwitch], { ngSwitchCase: [0, "ngSwitchCase"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_7)), i1.ɵdid(6, 278528, null, 0, i2.NgSwitchCase, [i1.ViewContainerRef, i1.TemplateRef, i2.NgSwitch], { ngSwitchCase: [0, "ngSwitchCase"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_9)), i1.ɵdid(8, 278528, null, 0, i2.NgSwitchCase, [i1.ViewContainerRef, i1.TemplateRef, i2.NgSwitch], { ngSwitchCase: [0, "ngSwitchCase"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_11)), i1.ɵdid(10, 278528, null, 0, i2.NgSwitchCase, [i1.ViewContainerRef, i1.TemplateRef, i2.NgSwitch], { ngSwitchCase: [0, "ngSwitchCase"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_13)), i1.ɵdid(12, 278528, null, 0, i2.NgSwitchCase, [i1.ViewContainerRef, i1.TemplateRef, i2.NgSwitch], { ngSwitchCase: [0, "ngSwitchCase"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_15)), i1.ɵdid(14, 278528, null, 0, i2.NgSwitchCase, [i1.ViewContainerRef, i1.TemplateRef, i2.NgSwitch], { ngSwitchCase: [0, "ngSwitchCase"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_17)), i1.ɵdid(16, 278528, null, 0, i2.NgSwitchCase, [i1.ViewContainerRef, i1.TemplateRef, i2.NgSwitch], { ngSwitchCase: [0, "ngSwitchCase"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_19)), i1.ɵdid(18, 278528, null, 0, i2.NgSwitchCase, [i1.ViewContainerRef, i1.TemplateRef, i2.NgSwitch], { ngSwitchCase: [0, "ngSwitchCase"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_21)), i1.ɵdid(20, 278528, null, 0, i2.NgSwitchCase, [i1.ViewContainerRef, i1.TemplateRef, i2.NgSwitch], { ngSwitchCase: [0, "ngSwitchCase"] }, null)], function (_ck, _v) { var currVal_0 = _v.context.$implicit.templateName; _ck(_v, 2, 0, currVal_0); var currVal_1 = "frontpageTemplate"; _ck(_v, 4, 0, currVal_1); var currVal_2 = "indexTemplate"; _ck(_v, 6, 0, currVal_2); var currVal_3 = "layout2Template"; _ck(_v, 8, 0, currVal_3); var currVal_4 = "schoolGradeTemplate"; _ck(_v, 10, 0, currVal_4); var currVal_5 = "smallSchoolSections"; _ck(_v, 12, 0, currVal_5); var currVal_6 = "diagnosticTemplate"; _ck(_v, 14, 0, currVal_6); var currVal_7 = "activityTemplate"; _ck(_v, 16, 0, currVal_7); var currVal_8 = "galleryTemplate"; _ck(_v, 18, 0, currVal_8); var currVal_9 = "sponsorLogoTemplate"; _ck(_v, 20, 0, currVal_9); }, null); }
+function View_YearbookPdfTemplateComponent_3(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 5, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 4, "main", [["class", "yearbook-pdf"]], null, null, null, null, null)), i1.ɵdid(2, 278528, null, 0, i2.NgClass, [i1.IterableDiffers, i1.KeyValueDiffers, i1.ElementRef, i1.Renderer2], { klass: [0, "klass"], ngClass: [1, "ngClass"] }, null), i1.ɵpod(3, { "gray-scale": 0 }), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_4)), i1.ɵdid(5, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_0 = "yearbook-pdf"; var currVal_1 = _ck(_v, 3, 0, _co.addGrayScale); _ck(_v, 2, 0, currVal_0, currVal_1); var currVal_2 = _co.pages; _ck(_v, 5, 0, currVal_2); }, null); }
+function View_YearbookPdfTemplateComponent_23(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 3, "div", [["class", "loading not-print"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 0, "img", [["src", "../../../../../assets/images/amblema-loader.gif"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 1, "p", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Cargando..."]))], null, null); }
+function View_YearbookPdfTemplateComponent_27(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, "span", [], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "a", [], [[8, "href", 4]], null, null, null, null)), (_l()(), i1.ɵted(2, null, ["", ""]))], null, function (_ck, _v) { var currVal_0 = ("#" + _v.parent.parent.parent.context.listItem.href); _ck(_v, 1, 0, currVal_0); var currVal_1 = _v.parent.parent.parent.context.listItem.pageNumber; _ck(_v, 2, 0, currVal_1); }); }
+function View_YearbookPdfTemplateComponent_26(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 4, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "a", [], [[8, "href", 4]], null, null, null, null)), (_l()(), i1.ɵted(2, null, ["", ""])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_27)), i1.ɵdid(4, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(0, null, null, 0))], function (_ck, _v) { var currVal_2 = _v.parent.parent.context.listItem.pageNumber; _ck(_v, 4, 0, currVal_2); }, function (_ck, _v) { var currVal_0 = ("#" + _v.parent.parent.context.listItem.href); _ck(_v, 1, 0, currVal_0); var currVal_1 = _v.parent.parent.context.listItem.label; _ck(_v, 2, 0, currVal_1); }); }
+function View_YearbookPdfTemplateComponent_29(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(1, null, ["", ""]))], null, function (_ck, _v) { var currVal_0 = _v.parent.parent.parent.context.listItem.pageNumber; _ck(_v, 1, 0, currVal_0); }); }
+function View_YearbookPdfTemplateComponent_28(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 4, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "a", [["style", "font-weight: normal;"]], null, null, null, null, null)), (_l()(), i1.ɵted(2, null, ["", ""])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_29)), i1.ɵdid(4, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(0, null, null, 0))], function (_ck, _v) { var currVal_1 = _v.parent.parent.context.listItem.pageNumber; _ck(_v, 4, 0, currVal_1); }, function (_ck, _v) { var currVal_0 = _v.parent.parent.context.listItem.label; _ck(_v, 2, 0, currVal_0); }); }
+function View_YearbookPdfTemplateComponent_25(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 5, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 4, "li", [], [[4, "paddingLeft", null]], null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_26)), i1.ɵdid(3, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_28)), i1.ɵdid(5, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var currVal_1 = _v.parent.context.listItem.href; _ck(_v, 3, 0, currVal_1); var currVal_2 = !_v.parent.context.listItem.href; _ck(_v, 5, 0, currVal_2); }, function (_ck, _v) { var currVal_0 = _v.parent.context.listItem.getPaddingLeftByLevel(); _ck(_v, 1, 0, currVal_0); }); }
+function View_YearbookPdfTemplateComponent_24(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_25)), i1.ɵdid(1, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(0, null, null, 0))], function (_ck, _v) { var currVal_0 = _v.context.listItem.show; _ck(_v, 1, 0, currVal_0); }, null); }
+function View_YearbookPdfTemplateComponent_33(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 0, null, null, null, null, null, null, null))], null, null); }
+function View_YearbookPdfTemplateComponent_32(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 3, null, null, null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 2, null, View_YearbookPdfTemplateComponent_33)), i1.ɵdid(2, 540672, null, 0, i2.NgTemplateOutlet, [i1.ViewContainerRef], { ngTemplateOutletContext: [0, "ngTemplateOutletContext"], ngTemplateOutlet: [1, "ngTemplateOutlet"] }, null), i1.ɵpod(3, { listItem: 0 }), (_l()(), i1.ɵand(0, null, null, 0))], function (_ck, _v) { var currVal_0 = _ck(_v, 3, 0, _v.parent.context.$implicit); var currVal_1 = i1.ɵnov(_v.parent.parent.parent, 21); _ck(_v, 2, 0, currVal_0, currVal_1); }, null); }
+function View_YearbookPdfTemplateComponent_31(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, null, null, null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_32)), i1.ɵdid(2, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(0, null, null, 0))], function (_ck, _v) { var currVal_0 = (((((_v.context.$implicit.label !== "Primer lapso") && (_v.context.$implicit.label !== "Segundo lapso")) && (_v.context.$implicit.label !== "Tercer lapso")) && (_v.context.$implicit.label !== "Actividades")) && (_v.context.$implicit.label !== "Diagn\u00F3sticos")); _ck(_v, 2, 0, currVal_0); }, null); }
+function View_YearbookPdfTemplateComponent_30(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 10, "section", [["class", "page background--generic"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 9, "div", [["class", "page__content layout--index"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 2, "div", [["class", "head"]], null, null, null, null, null)), (_l()(), i1.ɵeld(3, 0, null, null, 1, "h2", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Indice"])), (_l()(), i1.ɵeld(5, 0, null, null, 5, "div", [["class", "body"]], null, null, null, null, null)), (_l()(), i1.ɵeld(6, 0, null, null, 4, "ul", [["class", "list"]], null, null, null, null, null)), i1.ɵdid(7, 278528, null, 0, i2.NgClass, [i1.IterableDiffers, i1.KeyValueDiffers, i1.ElementRef, i1.Renderer2], { klass: [0, "klass"], ngClass: [1, "ngClass"] }, null), i1.ɵpod(8, { wrap: 0 }), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_31)), i1.ɵdid(10, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null)], function (_ck, _v) { var currVal_0 = "list"; var currVal_1 = _ck(_v, 8, 0, _v.context.page.haveToWrapList()); _ck(_v, 7, 0, currVal_0, currVal_1); var currVal_2 = _v.context.page.listItems; _ck(_v, 10, 0, currVal_2); }, null); }
+function View_YearbookPdfTemplateComponent_38(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "td", [], [[8, "className", 0], [1, "colspan", 0]], null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 0, "span", [], [[8, "innerHTML", 1]], null, null, null, null))], null, function (_ck, _v) { var currVal_0 = i1.ɵinlineInterpolate(1, "diag-col-", _v.context.index, ""); var currVal_1 = ((_v.parent.parent.context.index === 0) ? ((_v.parent.parent.context.$implicit.length === 1) ? (_v.parent.parent.parent.parent.context.page.table[1] ? _v.parent.parent.parent.parent.context.page.table[1].length : 5) : "auto") : "auto"); _ck(_v, 1, 0, currVal_0, currVal_1); var currVal_2 = _v.context.$implicit; _ck(_v, 2, 0, currVal_2); }); }
+function View_YearbookPdfTemplateComponent_37(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, "tr", [], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_38)), i1.ɵdid(2, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null)], function (_ck, _v) { var currVal_0 = _v.parent.context.$implicit; _ck(_v, 2, 0, currVal_0); }, null); }
+function View_YearbookPdfTemplateComponent_40(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 4, "td", [["style", "text-align: center;"]], null, null, null, null, null)), i1.ɵdid(1, 278528, null, 0, i2.NgClass, [i1.IterableDiffers, i1.KeyValueDiffers, i1.ElementRef, i1.Renderer2], { ngClass: [0, "ngClass"] }, null), i1.ɵpod(2, { "lapse2-bg": 0, "lapse3-bg": 1 }), (_l()(), i1.ɵeld(3, 0, null, null, 1, "strong", [["style", "color: white;"]], null, null, null, null, null)), (_l()(), i1.ɵted(4, null, ["", ""]))], function (_ck, _v) { var currVal_0 = _ck(_v, 2, 0, (_v.parent.parent.parent.parent.context.page.lapseId === "lapse2"), (_v.parent.parent.parent.parent.context.page.lapseId === "lapse3")); _ck(_v, 1, 0, currVal_0); }, function (_ck, _v) { var currVal_1 = _v.parent.parent.context.$implicit[3]; _ck(_v, 4, 0, currVal_1); }); }
+function View_YearbookPdfTemplateComponent_39(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 11, "tr", [], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 0, "td", [], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 2, "td", [["colspan", "2"], ["style", "text-align: center; font-weight: bold;"]], null, null, null, null, null)), (_l()(), i1.ɵeld(3, 0, null, null, 1, "strong", [], null, null, null, null, null)), (_l()(), i1.ɵted(4, null, ["", ""])), (_l()(), i1.ɵeld(5, 0, null, null, 4, "td", [["style", "text-align: center;"]], null, null, null, null, null)), i1.ɵdid(6, 278528, null, 0, i2.NgClass, [i1.IterableDiffers, i1.KeyValueDiffers, i1.ElementRef, i1.Renderer2], { ngClass: [0, "ngClass"] }, null), i1.ɵpod(7, { "green-bg": 0 }), (_l()(), i1.ɵeld(8, 0, null, null, 1, "strong", [], null, null, null, null, null)), (_l()(), i1.ɵted(9, null, ["", ""])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_40)), i1.ɵdid(11, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var currVal_1 = _ck(_v, 7, 0, ((_v.parent.parent.parent.context.page.lapseId === "lapse2") || (_v.parent.parent.parent.context.page.lapseId === "lapse3"))); _ck(_v, 6, 0, currVal_1); var currVal_3 = (_v.parent.context.$implicit[3] !== undefined); _ck(_v, 11, 0, currVal_3); }, function (_ck, _v) { var currVal_0 = _v.parent.context.$implicit[1]; _ck(_v, 4, 0, currVal_0); var currVal_2 = _v.parent.context.$implicit[2]; _ck(_v, 9, 0, currVal_2); }); }
+function View_YearbookPdfTemplateComponent_36(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 4, null, null, null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_37)), i1.ɵdid(2, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_39)), i1.ɵdid(4, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(0, null, null, 0))], function (_ck, _v) { var currVal_0 = (_v.context.$implicit[0] !== "AVERAGE_ROW_MARKER"); _ck(_v, 2, 0, currVal_0); var currVal_1 = (_v.context.$implicit[0] === "AVERAGE_ROW_MARKER"); _ck(_v, 4, 0, currVal_1); }, null); }
+function View_YearbookPdfTemplateComponent_41(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, "div", [["class", "lapse-info"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "label", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["(*) Promedio por grado (**) \u00CDndice: % respecto a la meta"]))], null, null); }
+function View_YearbookPdfTemplateComponent_35(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 8, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 7, "div", [["class", "table-container"]], null, null, null, null, null)), i1.ɵdid(2, 278528, null, 0, i2.NgClass, [i1.IterableDiffers, i1.KeyValueDiffers, i1.ElementRef, i1.Renderer2], { klass: [0, "klass"], ngClass: [1, "ngClass"] }, null), i1.ɵpad(3, 2), (_l()(), i1.ɵeld(4, 0, null, null, 2, "table", [["class", "table"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_36)), i1.ɵdid(6, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_41)), i1.ɵdid(8, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var currVal_0 = "table-container"; var currVal_1 = _ck(_v, 3, 0, _v.parent.context.page.lapseId, ((_v.parent.context.page.storeId && _v.parent.context.page.storeId.includes("diagnosticEnvironmental")) ? "diagnosticEnvironmental" : "")); _ck(_v, 2, 0, currVal_0, currVal_1); var currVal_2 = _v.parent.context.page.table; _ck(_v, 6, 0, currVal_2); var currVal_3 = (_v.parent.context.page.lapseId && (((_v.parent.context.page.lapseId == "lapse2") || (_v.parent.context.page.lapseId == "lapse3")) || ((_v.parent.context.page.lapseId == "lapse1") && !(_v.parent.context.page.storeId && _v.parent.context.page.storeId.includes("diagnosticEnvironmental"))))); _ck(_v, 8, 0, currVal_3); }, null); }
+function View_YearbookPdfTemplateComponent_42(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 4, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 3, "div", [["class", "description"]], null, null, null, null, null)), i1.ɵdid(2, 278528, null, 0, i2.NgClass, [i1.IterableDiffers, i1.KeyValueDiffers, i1.ElementRef, i1.Renderer2], { klass: [0, "klass"], ngClass: [1, "ngClass"] }, null), i1.ɵpod(3, { "mas-margen": 0 }), (_l()(), i1.ɵeld(4, 0, null, null, 0, "div", [], [[8, "innerHTML", 1]], null, null, null, null))], function (_ck, _v) { var currVal_0 = "description"; var currVal_1 = _ck(_v, 3, 0, ((_v.parent.context.page.lapseId === "lapse2") || (_v.parent.context.page.lapseId === "lapse3"))); _ck(_v, 2, 0, currVal_0, currVal_1); }, function (_ck, _v) { var currVal_2 = _v.context.$implicit; _ck(_v, 4, 0, currVal_2); }); }
+function View_YearbookPdfTemplateComponent_34(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 18, "section", [["class", "page background--generic"]], [[8, "id", 0]], null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 14, "div", [["class", "page__content layout--diagnostic"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 2, "div", [["class", "head"]], null, null, null, null, null)), (_l()(), i1.ɵeld(3, 0, null, null, 1, "h2", [["class", "text-center"]], null, null, null, null, null)), (_l()(), i1.ɵted(4, null, ["", ""])), (_l()(), i1.ɵeld(5, 0, null, null, 10, "div", [["class", "body"]], null, null, null, null, null)), (_l()(), i1.ɵeld(6, 0, null, null, 5, "div", [["class", "visual-references"]], null, null, null, null, null)), (_l()(), i1.ɵeld(7, 0, null, null, 2, "div", [["class", "graphic"]], null, null, null, null, null)), (_l()(), i1.ɵeld(8, 0, null, null, 1, "app-graphics-block", [], null, null, null, i3.View_GraphicsBlockComponent_0, i3.RenderType_GraphicsBlockComponent)), i1.ɵdid(9, 4440064, null, 0, i4.GraphicsBlockComponent, [i5.Router, i6.PdfYearbookService], { settings: [0, "settings"], fitContainer: [1, "fitContainer"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_35)), i1.ɵdid(11, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 3, null, View_YearbookPdfTemplateComponent_42)), i1.ɵdid(13, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null), i1.ɵppd(14, 2), i1.ɵppd(15, 1), (_l()(), i1.ɵeld(16, 0, null, null, 2, "div", [["class", "pager"]], null, null, null, null, null)), (_l()(), i1.ɵeld(17, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(18, null, ["", ""]))], function (_ck, _v) { var currVal_2 = _v.context.page.chart; var currVal_3 = true; _ck(_v, 9, 0, currVal_2, currVal_3); var currVal_4 = (_v.context.page.table.length > 0); _ck(_v, 11, 0, currVal_4); var currVal_5 = i1.ɵunv(_v, 13, 0, _ck(_v, 15, 0, i1.ɵnov(_v.parent, 0), i1.ɵunv(_v, 13, 0, _ck(_v, 14, 0, i1.ɵnov(_v.parent, 1), _v.context.page.description, _v.context.page.characterLimit)))); _ck(_v, 13, 0, currVal_5); }, function (_ck, _v) { var currVal_0 = _v.context.page.pgHref; _ck(_v, 0, 0, currVal_0); var currVal_1 = _v.context.page.title; _ck(_v, 4, 0, currVal_1); var currVal_6 = _v.context.page.page; _ck(_v, 18, 0, currVal_6); }); }
+function View_YearbookPdfTemplateComponent_44(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "h3", [], null, null, null, null, null)), (_l()(), i1.ɵted(2, null, ["", ""]))], null, function (_ck, _v) { var currVal_0 = _v.parent.context.page.subtitle; _ck(_v, 2, 0, currVal_0); }); }
 function View_YearbookPdfTemplateComponent_45(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "div", [["class", "description"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 0, "div", [], [[8, "innerHTML", 1]], null, null, null, null))], null, function (_ck, _v) { var currVal_0 = _v.context.$implicit; _ck(_v, 2, 0, currVal_0); }); }
-function View_YearbookPdfTemplateComponent_44(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 17, "section", [["class", "page background--generic"]], [[8, "id", 0]], null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 13, "div", [["class", "page__content layout--4"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 9, "div", [["class", "body"]], null, null, null, null, null)), (_l()(), i1.ɵeld(3, 0, null, null, 4, "div", [["class", "heading"]], null, null, null, null, null)), i1.ɵdid(4, 278528, null, 0, i2.NgClass, [i1.IterableDiffers, i1.KeyValueDiffers, i1.ElementRef, i1.Renderer2], { klass: [0, "klass"], ngClass: [1, "ngClass"] }, null), i1.ɵpod(5, { "heading--reverse": 0 }), (_l()(), i1.ɵeld(6, 0, null, null, 1, "h2", [], null, null, null, null, null)), (_l()(), i1.ɵted(7, null, ["", ""])), (_l()(), i1.ɵand(16777216, null, null, 3, null, View_YearbookPdfTemplateComponent_45)), i1.ɵdid(9, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null), i1.ɵppd(10, 2), i1.ɵppd(11, 1), (_l()(), i1.ɵeld(12, 0, null, null, 2, "div", [["class", "gallery-container"]], null, null, null, null, null)), (_l()(), i1.ɵeld(13, 0, null, null, 1, "app-gallery", [["containerClasses", "justify-content-between"]], null, null, null, i7.View_GalleryComponent_0, i7.RenderType_GalleryComponent)), i1.ɵdid(14, 114688, null, 0, i8.GalleryComponent, [], { limit: [0, "limit"], images: [1, "images"], containerClasses: [2, "containerClasses"] }, null), (_l()(), i1.ɵeld(15, 0, null, null, 2, "div", [["class", "pager"]], null, null, null, null, null)), (_l()(), i1.ɵeld(16, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(17, null, ["", ""]))], function (_ck, _v) { var currVal_1 = "heading"; var currVal_2 = _ck(_v, 5, 0, _v.context.page.subtitle); _ck(_v, 4, 0, currVal_1, currVal_2); var currVal_4 = i1.ɵunv(_v, 9, 0, _ck(_v, 11, 0, i1.ɵnov(_v.parent, 0), i1.ɵunv(_v, 9, 0, _ck(_v, 10, 0, i1.ɵnov(_v.parent, 1), _v.context.page.description, _v.context.page.characterLimit)))); _ck(_v, 9, 0, currVal_4); var currVal_5 = 3; var currVal_6 = _v.context.page.images; var currVal_7 = "justify-content-between"; _ck(_v, 14, 0, currVal_5, currVal_6, currVal_7); }, function (_ck, _v) { var currVal_0 = _v.context.page.pgHref; _ck(_v, 0, 0, currVal_0); var currVal_3 = _v.context.page.title; _ck(_v, 7, 0, currVal_3); var currVal_8 = _v.context.page.page; _ck(_v, 17, 0, currVal_8); }); }
-function View_YearbookPdfTemplateComponent_46(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 6, "section", [], [[8, "className", 0]], null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 2, "div", [["class", "page__content layout--gallery"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 1, "app-gallery", [["containerClasses", "align-items-center"], ["itemStyle", "max-height: 330px;"]], null, null, null, i7.View_GalleryComponent_0, i7.RenderType_GalleryComponent)), i1.ɵdid(3, 114688, null, 0, i8.GalleryComponent, [], { offset: [0, "offset"], limit: [1, "limit"], withSubtitle: [2, "withSubtitle"], images: [3, "images"], containerClasses: [4, "containerClasses"], itemStyle: [5, "itemStyle"] }, null), (_l()(), i1.ɵeld(4, 0, null, null, 2, "div", [["class", "pager"]], null, null, null, null, null)), (_l()(), i1.ɵeld(5, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(6, null, ["", ""]))], function (_ck, _v) { var currVal_1 = _v.context.page.options.offset; var currVal_2 = _v.context.page.options.limit; var currVal_3 = _v.context.page.options.withSubtitle; var currVal_4 = _v.context.page.images; var currVal_5 = "align-items-center"; var currVal_6 = "max-height: 330px;"; _ck(_v, 3, 0, currVal_1, currVal_2, currVal_3, currVal_4, currVal_5, currVal_6); }, function (_ck, _v) { var currVal_0 = i1.ɵinlineInterpolate(1, "page ", _v.context.page.options.backgroundClass, ""); _ck(_v, 0, 0, currVal_0); var currVal_7 = _v.context.page.page; _ck(_v, 6, 0, currVal_7); }); }
-function View_YearbookPdfTemplateComponent_47(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 14, "section", [["class", "page background--front-page"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 13, "div", [["class", "page__content layout--front"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 5, "div", [["class", "head"]], null, null, null, null, null)), (_l()(), i1.ɵeld(3, 0, null, null, 2, "div", [["class", "headings"]], null, null, null, null, null)), (_l()(), i1.ɵeld(4, 0, null, null, 1, "p", [["class", "primary-title"]], null, null, null, null, null)), (_l()(), i1.ɵted(5, null, ["", ""])), (_l()(), i1.ɵeld(6, 0, null, null, 1, "div", [["class", "partner-img"]], null, null, null, null, null)), (_l()(), i1.ɵeld(7, 0, null, null, 0, "img", [], [[8, "src", 4]], null, null, null, null)), (_l()(), i1.ɵeld(8, 0, null, null, 6, "div", [["class", "body"]], null, null, null, null, null)), (_l()(), i1.ɵeld(9, 0, null, null, 1, "h1", [], null, null, null, null, null)), (_l()(), i1.ɵted(10, null, ["", ""])), (_l()(), i1.ɵeld(11, 0, null, null, 1, "h2", [["class", "school-name"]], null, null, null, null, null)), (_l()(), i1.ɵted(12, null, ["", ""])), (_l()(), i1.ɵeld(13, 0, null, null, 1, "p", [["class", "primary-title"]], null, null, null, null, null)), (_l()(), i1.ɵted(14, null, ["", ""]))], null, function (_ck, _v) { var currVal_0 = _v.context.page.head.title; _ck(_v, 5, 0, currVal_0); var currVal_1 = _v.context.page.head.brand; _ck(_v, 7, 0, currVal_1); var currVal_2 = _v.context.page.body.title; _ck(_v, 10, 0, currVal_2); var currVal_3 = _v.context.page.body.subTitle; _ck(_v, 12, 0, currVal_3); var currVal_4 = _v.context.page.body.subTitleN2; _ck(_v, 14, 0, currVal_4); }); }
-function View_YearbookPdfTemplateComponent_50(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, null, null, null, null, null, null, null)), (_l()(), i1.ɵted(1, null, [" ", " "]))], null, function (_ck, _v) { var currVal_0 = _v.parent.parent.context.page.gradeText; _ck(_v, 1, 0, currVal_0); }); }
-function View_YearbookPdfTemplateComponent_51(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 0, "br", [], null, null, null, null, null))], null, null); }
-function View_YearbookPdfTemplateComponent_49(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 5, "h4", [["class", "titulo-grado"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_50)), i1.ɵdid(2, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_51)), i1.ɵdid(4, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(5, 0, null, null, 0, "span", [["style", "display: contents"]], [[8, "innerHTML", 1]], null, null, null, null))], function (_ck, _v) { var currVal_0 = _v.parent.context.page.gradeText; _ck(_v, 2, 0, currVal_0); var currVal_1 = _v.parent.context.page.gradeText; _ck(_v, 4, 0, currVal_1); }, function (_ck, _v) { var currVal_2 = _v.parent.context.page.name; _ck(_v, 5, 0, currVal_2); }); }
-function View_YearbookPdfTemplateComponent_52(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 0, "h2", [["class", "titulo-seccion"]], [[8, "innerHTML", 1]], null, null, null, null))], null, function (_ck, _v) { var currVal_0 = _v.parent.context.page.name; _ck(_v, 0, 0, currVal_0); }); }
-function View_YearbookPdfTemplateComponent_53(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "div", [["class", "container-img img-center"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 0, "img", [], [[8, "src", 4]], null, null, null, null))], null, function (_ck, _v) { var currVal_0 = _v.parent.context.page.img; _ck(_v, 2, 0, currVal_0); }); }
-function View_YearbookPdfTemplateComponent_54(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 4, "h4", [["class", "name"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [" Docentes:"])), (_l()(), i1.ɵeld(2, 0, null, null, 0, "br", [], null, null, null, null, null)), (_l()(), i1.ɵeld(3, 0, null, null, 1, "span", [["style", "font-weight: 100;"]], [[8, "innerHTML", 1]], null, null, null, null)), i1.ɵppd(4, 1)], null, function (_ck, _v) { var currVal_0 = i1.ɵunv(_v, 3, 0, _ck(_v, 4, 0, i1.ɵnov(_v.parent.parent, 2), _v.parent.context.page.teacher.fullName)); _ck(_v, 3, 0, currVal_0); }); }
-function View_YearbookPdfTemplateComponent_55(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 4, "h2", [["class", "name"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [" Docente:"])), (_l()(), i1.ɵeld(2, 0, null, null, 0, "br", [], null, null, null, null, null)), (_l()(), i1.ɵeld(3, 0, null, null, 1, "span", [["style", "font-weight: 100;"]], [[8, "innerHTML", 1]], null, null, null, null)), i1.ɵppd(4, 1)], null, function (_ck, _v) { var currVal_0 = i1.ɵunv(_v, 3, 0, _ck(_v, 4, 0, i1.ɵnov(_v.parent.parent, 2), _v.parent.context.page.teacher.fullName)); _ck(_v, 3, 0, currVal_0); }); }
-function View_YearbookPdfTemplateComponent_56(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "span", [["style", "margin-right: 5px; text-transform: capitalize;"]], null, null, null, null, null)), (_l()(), i1.ɵted(2, null, ["", ","]))], null, function (_ck, _v) { var currVal_0 = _v.context.$implicit; _ck(_v, 2, 0, currVal_0); }); }
-function View_YearbookPdfTemplateComponent_58(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [["style", "margin-right: 5px;"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [", "]))], null, null); }
-function View_YearbookPdfTemplateComponent_59(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["."]))], null, null); }
-function View_YearbookPdfTemplateComponent_57(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 6, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "span", [["style", "text-transform: capitalize;"]], null, null, null, null, null)), (_l()(), i1.ɵted(2, null, ["", ""])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_58)), i1.ɵdid(4, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_59)), i1.ɵdid(6, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(0, null, null, 0))], function (_ck, _v) { var currVal_1 = !_v.context.last; _ck(_v, 4, 0, currVal_1); var currVal_2 = _v.context.last; _ck(_v, 6, 0, currVal_2); }, function (_ck, _v) { var currVal_0 = _v.context.$implicit; _ck(_v, 2, 0, currVal_0); }); }
-function View_YearbookPdfTemplateComponent_48(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 23, "section", [["class", "page background--generic"]], [[8, "id", 0]], null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 19, "div", [["class", "page__content layout--schoolSections"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 18, "div", [["class", "row body"]], null, null, null, null, null)), (_l()(), i1.ɵeld(3, 0, null, null, 17, "div", [["class", "col-md-12 row"], ["style", "text-align:center;"]], null, null, null, null, null)), (_l()(), i1.ɵeld(4, 0, null, null, 4, null, null, null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_49)), i1.ɵdid(6, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_52)), i1.ɵdid(8, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_53)), i1.ɵdid(10, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(11, 0, null, null, 4, "div", [], [[8, "className", 0]], null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_54)), i1.ɵdid(13, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_55)), i1.ɵdid(15, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(16, 0, null, null, 4, "div", [["class", "col-md-12 students-list"], ["style", "margin-top: 25px; text-align: justify;"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_56)), i1.ɵdid(18, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_57)), i1.ɵdid(20, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null), (_l()(), i1.ɵeld(21, 0, null, null, 2, "div", [["class", "pager"]], null, null, null, null, null)), (_l()(), i1.ɵeld(22, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(23, null, ["", ""]))], function (_ck, _v) { var currVal_1 = _v.context.page.isGroupPhoto; _ck(_v, 6, 0, currVal_1); var currVal_2 = !_v.context.page.isGroupPhoto; _ck(_v, 8, 0, currVal_2); var currVal_3 = _v.context.page.img; _ck(_v, 10, 0, currVal_3); var currVal_5 = _v.context.page.isGroupPhoto; _ck(_v, 13, 0, currVal_5); var currVal_6 = !_v.context.page.isGroupPhoto; _ck(_v, 15, 0, currVal_6); var currVal_7 = _v.context.page.students.firstColumn; _ck(_v, 18, 0, currVal_7); var currVal_8 = _v.context.page.students.secondColumn; _ck(_v, 20, 0, currVal_8); }, function (_ck, _v) { var currVal_0 = _v.context.page.pgHref; _ck(_v, 0, 0, currVal_0); var currVal_4 = i1.ɵinlineInterpolate(1, "teacher ", (_v.context.page.isGroupPhoto ? "teacher-seccion-group" : "teacher-seccion"), ""); _ck(_v, 11, 0, currVal_4); var currVal_9 = _v.context.page.page; _ck(_v, 23, 0, currVal_9); }); }
-function View_YearbookPdfTemplateComponent_61(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "div", [["class", "container-img"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 0, "img", [], [[8, "src", 4]], null, null, null, null))], null, function (_ck, _v) { var currVal_0 = _v.parent.context.page.data[0].img; _ck(_v, 2, 0, currVal_0); }); }
-function View_YearbookPdfTemplateComponent_63(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [["style", "margin-right: 5px;"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [", "]))], null, null); }
-function View_YearbookPdfTemplateComponent_64(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["."]))], null, null); }
-function View_YearbookPdfTemplateComponent_62(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 6, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "span", [["style", "text-transform: capitalize;"]], null, null, null, null, null)), (_l()(), i1.ɵted(2, null, ["", ""])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_63)), i1.ɵdid(4, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_64)), i1.ɵdid(6, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(0, null, null, 0))], function (_ck, _v) { var currVal_1 = !_v.context.last; _ck(_v, 4, 0, currVal_1); var currVal_2 = _v.context.last; _ck(_v, 6, 0, currVal_2); }, function (_ck, _v) { var currVal_0 = _v.context.$implicit; _ck(_v, 2, 0, currVal_0); }); }
-function View_YearbookPdfTemplateComponent_66(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "div", [["class", "container-img"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 0, "img", [], [[8, "src", 4]], null, null, null, null))], null, function (_ck, _v) { var currVal_0 = _v.parent.parent.context.page.data[1].img; _ck(_v, 2, 0, currVal_0); }); }
-function View_YearbookPdfTemplateComponent_68(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [["style", "margin-right: 5px;"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [", "]))], null, null); }
-function View_YearbookPdfTemplateComponent_69(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["."]))], null, null); }
-function View_YearbookPdfTemplateComponent_67(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 6, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "span", [["style", "text-transform: capitalize;"]], null, null, null, null, null)), (_l()(), i1.ɵted(2, null, ["", ""])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_68)), i1.ɵdid(4, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_69)), i1.ɵdid(6, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(0, null, null, 0))], function (_ck, _v) { var currVal_1 = !_v.context.last; _ck(_v, 4, 0, currVal_1); var currVal_2 = _v.context.last; _ck(_v, 6, 0, currVal_2); }, function (_ck, _v) { var currVal_0 = _v.context.$implicit; _ck(_v, 2, 0, currVal_0); }); }
-function View_YearbookPdfTemplateComponent_65(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 13, "div", [["class", "section-column"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_66)), i1.ɵdid(2, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(3, 0, null, null, 7, "div", [["class", "section-header"], ["style", "align-items: center;"]], null, null, null, null, null)), (_l()(), i1.ɵeld(4, 0, null, null, 0, "span", [["class", "text-capitalize titulo-seccion"], ["style", "font-size: 16px;"]], [[8, "innerHTML", 1]], null, null, null, null)), (_l()(), i1.ɵeld(5, 0, null, null, 5, "div", [["class", "teacher-seccion-group"]], null, null, null, null, null)), (_l()(), i1.ɵeld(6, 0, null, null, 4, "h2", [], null, null, null, null, null)), (_l()(), i1.ɵeld(7, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Docente: "])), (_l()(), i1.ɵeld(9, 0, null, null, 1, "span", [["style", "font-weight: 100;"]], [[8, "innerHTML", 1]], null, null, null, null)), i1.ɵppd(10, 1), (_l()(), i1.ɵeld(11, 0, null, null, 2, "div", [["class", "students-list"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_67)), i1.ɵdid(13, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null)], function (_ck, _v) { var currVal_0 = _v.parent.context.page.data[1].img; _ck(_v, 2, 0, currVal_0); var currVal_3 = _v.parent.context.page.data[1].students; _ck(_v, 13, 0, currVal_3); }, function (_ck, _v) { var currVal_1 = _v.parent.context.page.data[1].name; _ck(_v, 4, 0, currVal_1); var currVal_2 = i1.ɵunv(_v, 9, 0, _ck(_v, 10, 0, i1.ɵnov(_v.parent.parent, 2), _v.parent.context.page.data[1].teacher.fullName)); _ck(_v, 9, 0, currVal_2); }); }
-function View_YearbookPdfTemplateComponent_60(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 21, "section", [["class", "page background--generic"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 17, "div", [["class", "page__content layout--smallSchoolSections"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 16, "div", [["class", "body"]], null, null, null, null, null)), (_l()(), i1.ɵeld(3, 0, null, null, 13, "div", [["class", "section-column"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_61)), i1.ɵdid(5, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(6, 0, null, null, 7, "div", [["class", "section-header"], ["style", "align-items: center;"]], null, null, null, null, null)), (_l()(), i1.ɵeld(7, 0, null, null, 0, "span", [["class", "text-capitalize titulo-seccion"], ["style", "font-size: 16px;"]], [[8, "innerHTML", 1]], null, null, null, null)), (_l()(), i1.ɵeld(8, 0, null, null, 5, "div", [["class", "teacher-seccion-group"]], null, null, null, null, null)), (_l()(), i1.ɵeld(9, 0, null, null, 4, "h2", [], null, null, null, null, null)), (_l()(), i1.ɵeld(10, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Docente: "])), (_l()(), i1.ɵeld(12, 0, null, null, 1, "span", [["style", "font-weight: 100;"]], [[8, "innerHTML", 1]], null, null, null, null)), i1.ɵppd(13, 1), (_l()(), i1.ɵeld(14, 0, null, null, 2, "div", [["class", "students-list"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_62)), i1.ɵdid(16, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_65)), i1.ɵdid(18, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(19, 0, null, null, 2, "div", [["class", "pager"]], null, null, null, null, null)), (_l()(), i1.ɵeld(20, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(21, null, ["", ""]))], function (_ck, _v) { var currVal_0 = _v.context.page.data[0].img; _ck(_v, 5, 0, currVal_0); var currVal_3 = _v.context.page.data[0].students; _ck(_v, 16, 0, currVal_3); var currVal_4 = (_v.context.page.data.length > 1); _ck(_v, 18, 0, currVal_4); }, function (_ck, _v) { var currVal_1 = _v.context.page.data[0].name; _ck(_v, 7, 0, currVal_1); var currVal_2 = i1.ɵunv(_v, 12, 0, _ck(_v, 13, 0, i1.ɵnov(_v.parent, 2), _v.context.page.data[0].teacher.fullName)); _ck(_v, 12, 0, currVal_2); var currVal_5 = _v.context.page.page; _ck(_v, 21, 0, currVal_5); }); }
-function View_YearbookPdfTemplateComponent_70(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 3, "section", [["class", "page background--generic"]], [[8, "id", 0]], null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 2, "div", [["class", "page__content layout--sponsorLogo"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 1, "div", [["class", "logo-container"]], null, null, null, null, null)), (_l()(), i1.ɵeld(3, 0, null, null, 0, "img", [["alt", "Sponsor Logo"]], [[8, "src", 4]], null, null, null, null))], null, function (_ck, _v) { var currVal_0 = _v.context.page.pgHref; _ck(_v, 0, 0, currVal_0); var currVal_1 = _v.context.page.img; _ck(_v, 3, 0, currVal_1); }); }
+function View_YearbookPdfTemplateComponent_43(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 20, "section", [["class", "page background--generic"]], [[8, "id", 0]], null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 16, "div", [["class", "page__content layout--2"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 10, "div", [["class", "head"]], null, null, null, null, null)), i1.ɵdid(3, 278528, null, 0, i2.NgClass, [i1.IterableDiffers, i1.KeyValueDiffers, i1.ElementRef, i1.Renderer2], { klass: [0, "klass"], ngClass: [1, "ngClass"] }, null), i1.ɵpod(4, { "direction--reverse": 0 }), (_l()(), i1.ɵeld(5, 0, null, null, 5, "div", [["class", "heading"]], null, null, null, null, null)), (_l()(), i1.ɵeld(6, 0, null, null, 4, "div", [["class", "content"]], null, null, null, null, null)), (_l()(), i1.ɵeld(7, 0, null, null, 1, "h2", [], null, null, null, null, null)), (_l()(), i1.ɵted(8, null, ["", ""])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_44)), i1.ɵdid(10, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(11, 0, null, null, 1, "div", [["class", "container-img"]], null, null, null, null, null)), (_l()(), i1.ɵeld(12, 0, null, null, 0, "img", [], [[8, "src", 4]], null, null, null, null)), (_l()(), i1.ɵeld(13, 0, null, null, 4, "div", [["class", "description-columns"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 3, null, View_YearbookPdfTemplateComponent_45)), i1.ɵdid(15, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null), i1.ɵppd(16, 2), i1.ɵppd(17, 1), (_l()(), i1.ɵeld(18, 0, null, null, 2, "div", [["class", "pager"]], null, null, null, null, null)), (_l()(), i1.ɵeld(19, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(20, null, ["", ""]))], function (_ck, _v) { var currVal_1 = "head"; var currVal_2 = _ck(_v, 4, 0, _v.context.page.isDirectionReverse); _ck(_v, 3, 0, currVal_1, currVal_2); var currVal_4 = _v.context.page.subtitle; _ck(_v, 10, 0, currVal_4); var currVal_6 = i1.ɵunv(_v, 15, 0, _ck(_v, 17, 0, i1.ɵnov(_v.parent, 0), i1.ɵunv(_v, 15, 0, _ck(_v, 16, 0, i1.ɵnov(_v.parent, 1), _v.context.page.description, _v.context.page.characterLimit)))); _ck(_v, 15, 0, currVal_6); }, function (_ck, _v) { var currVal_0 = _v.context.page.pgHref; _ck(_v, 0, 0, currVal_0); var currVal_3 = _v.context.page.title; _ck(_v, 8, 0, currVal_3); var currVal_5 = _v.context.page.img; _ck(_v, 12, 0, currVal_5); var currVal_7 = _v.context.page.page; _ck(_v, 20, 0, currVal_7); }); }
+function View_YearbookPdfTemplateComponent_47(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "div", [["class", "description"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 0, "div", [], [[8, "innerHTML", 1]], null, null, null, null))], null, function (_ck, _v) { var currVal_0 = _v.context.$implicit; _ck(_v, 2, 0, currVal_0); }); }
+function View_YearbookPdfTemplateComponent_46(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 17, "section", [["class", "page background--generic"]], [[8, "id", 0]], null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 13, "div", [["class", "page__content layout--4"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 9, "div", [["class", "body"]], null, null, null, null, null)), (_l()(), i1.ɵeld(3, 0, null, null, 4, "div", [["class", "heading"]], null, null, null, null, null)), i1.ɵdid(4, 278528, null, 0, i2.NgClass, [i1.IterableDiffers, i1.KeyValueDiffers, i1.ElementRef, i1.Renderer2], { klass: [0, "klass"], ngClass: [1, "ngClass"] }, null), i1.ɵpod(5, { "heading--reverse": 0 }), (_l()(), i1.ɵeld(6, 0, null, null, 1, "h2", [], null, null, null, null, null)), (_l()(), i1.ɵted(7, null, ["", ""])), (_l()(), i1.ɵand(16777216, null, null, 3, null, View_YearbookPdfTemplateComponent_47)), i1.ɵdid(9, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null), i1.ɵppd(10, 2), i1.ɵppd(11, 1), (_l()(), i1.ɵeld(12, 0, null, null, 2, "div", [["class", "gallery-container"]], null, null, null, null, null)), (_l()(), i1.ɵeld(13, 0, null, null, 1, "app-gallery", [["containerClasses", "justify-content-between"]], null, null, null, i7.View_GalleryComponent_0, i7.RenderType_GalleryComponent)), i1.ɵdid(14, 114688, null, 0, i8.GalleryComponent, [], { limit: [0, "limit"], images: [1, "images"], containerClasses: [2, "containerClasses"] }, null), (_l()(), i1.ɵeld(15, 0, null, null, 2, "div", [["class", "pager"]], null, null, null, null, null)), (_l()(), i1.ɵeld(16, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(17, null, ["", ""]))], function (_ck, _v) { var currVal_1 = "heading"; var currVal_2 = _ck(_v, 5, 0, _v.context.page.subtitle); _ck(_v, 4, 0, currVal_1, currVal_2); var currVal_4 = i1.ɵunv(_v, 9, 0, _ck(_v, 11, 0, i1.ɵnov(_v.parent, 0), i1.ɵunv(_v, 9, 0, _ck(_v, 10, 0, i1.ɵnov(_v.parent, 1), _v.context.page.description, _v.context.page.characterLimit)))); _ck(_v, 9, 0, currVal_4); var currVal_5 = 3; var currVal_6 = _v.context.page.images; var currVal_7 = "justify-content-between"; _ck(_v, 14, 0, currVal_5, currVal_6, currVal_7); }, function (_ck, _v) { var currVal_0 = _v.context.page.pgHref; _ck(_v, 0, 0, currVal_0); var currVal_3 = _v.context.page.title; _ck(_v, 7, 0, currVal_3); var currVal_8 = _v.context.page.page; _ck(_v, 17, 0, currVal_8); }); }
+function View_YearbookPdfTemplateComponent_48(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 6, "section", [], [[8, "className", 0]], null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 2, "div", [["class", "page__content layout--gallery"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 1, "app-gallery", [["containerClasses", "align-items-center"], ["itemStyle", "max-height: 330px;"]], null, null, null, i7.View_GalleryComponent_0, i7.RenderType_GalleryComponent)), i1.ɵdid(3, 114688, null, 0, i8.GalleryComponent, [], { offset: [0, "offset"], limit: [1, "limit"], withSubtitle: [2, "withSubtitle"], images: [3, "images"], containerClasses: [4, "containerClasses"], itemStyle: [5, "itemStyle"] }, null), (_l()(), i1.ɵeld(4, 0, null, null, 2, "div", [["class", "pager"]], null, null, null, null, null)), (_l()(), i1.ɵeld(5, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(6, null, ["", ""]))], function (_ck, _v) { var currVal_1 = _v.context.page.options.offset; var currVal_2 = _v.context.page.options.limit; var currVal_3 = _v.context.page.options.withSubtitle; var currVal_4 = _v.context.page.images; var currVal_5 = "align-items-center"; var currVal_6 = "max-height: 330px;"; _ck(_v, 3, 0, currVal_1, currVal_2, currVal_3, currVal_4, currVal_5, currVal_6); }, function (_ck, _v) { var currVal_0 = i1.ɵinlineInterpolate(1, "page ", _v.context.page.options.backgroundClass, ""); _ck(_v, 0, 0, currVal_0); var currVal_7 = _v.context.page.page; _ck(_v, 6, 0, currVal_7); }); }
+function View_YearbookPdfTemplateComponent_49(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 14, "section", [["class", "page background--front-page"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 13, "div", [["class", "page__content layout--front"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 5, "div", [["class", "head"]], null, null, null, null, null)), (_l()(), i1.ɵeld(3, 0, null, null, 2, "div", [["class", "headings"]], null, null, null, null, null)), (_l()(), i1.ɵeld(4, 0, null, null, 1, "p", [["class", "primary-title"]], null, null, null, null, null)), (_l()(), i1.ɵted(5, null, ["", ""])), (_l()(), i1.ɵeld(6, 0, null, null, 1, "div", [["class", "partner-img"]], null, null, null, null, null)), (_l()(), i1.ɵeld(7, 0, null, null, 0, "img", [], [[8, "src", 4]], null, null, null, null)), (_l()(), i1.ɵeld(8, 0, null, null, 6, "div", [["class", "body"]], null, null, null, null, null)), (_l()(), i1.ɵeld(9, 0, null, null, 1, "h1", [], null, null, null, null, null)), (_l()(), i1.ɵted(10, null, ["", ""])), (_l()(), i1.ɵeld(11, 0, null, null, 1, "h2", [["class", "school-name"]], null, null, null, null, null)), (_l()(), i1.ɵted(12, null, ["", ""])), (_l()(), i1.ɵeld(13, 0, null, null, 1, "p", [["class", "primary-title"]], null, null, null, null, null)), (_l()(), i1.ɵted(14, null, ["", ""]))], null, function (_ck, _v) { var currVal_0 = _v.context.page.head.title; _ck(_v, 5, 0, currVal_0); var currVal_1 = _v.context.page.head.brand; _ck(_v, 7, 0, currVal_1); var currVal_2 = _v.context.page.body.title; _ck(_v, 10, 0, currVal_2); var currVal_3 = _v.context.page.body.subTitle; _ck(_v, 12, 0, currVal_3); var currVal_4 = _v.context.page.body.subTitleN2; _ck(_v, 14, 0, currVal_4); }); }
+function View_YearbookPdfTemplateComponent_52(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, null, null, null, null, null, null, null)), (_l()(), i1.ɵted(1, null, [" ", " "]))], null, function (_ck, _v) { var currVal_0 = _v.parent.parent.context.page.gradeText; _ck(_v, 1, 0, currVal_0); }); }
+function View_YearbookPdfTemplateComponent_53(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 0, "br", [], null, null, null, null, null))], null, null); }
+function View_YearbookPdfTemplateComponent_51(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 5, "h4", [["class", "titulo-grado"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_52)), i1.ɵdid(2, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_53)), i1.ɵdid(4, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(5, 0, null, null, 0, "span", [["style", "display: contents"]], [[8, "innerHTML", 1]], null, null, null, null))], function (_ck, _v) { var currVal_0 = _v.parent.context.page.gradeText; _ck(_v, 2, 0, currVal_0); var currVal_1 = _v.parent.context.page.gradeText; _ck(_v, 4, 0, currVal_1); }, function (_ck, _v) { var currVal_2 = _v.parent.context.page.name; _ck(_v, 5, 0, currVal_2); }); }
+function View_YearbookPdfTemplateComponent_54(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 0, "h2", [["class", "titulo-seccion"]], [[8, "innerHTML", 1]], null, null, null, null))], null, function (_ck, _v) { var currVal_0 = _v.parent.context.page.name; _ck(_v, 0, 0, currVal_0); }); }
+function View_YearbookPdfTemplateComponent_55(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "div", [["class", "container-img img-center"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 0, "img", [], [[8, "src", 4]], null, null, null, null))], null, function (_ck, _v) { var currVal_0 = _v.parent.context.page.img; _ck(_v, 2, 0, currVal_0); }); }
+function View_YearbookPdfTemplateComponent_56(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 4, "h4", [["class", "name"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [" Docentes:"])), (_l()(), i1.ɵeld(2, 0, null, null, 0, "br", [], null, null, null, null, null)), (_l()(), i1.ɵeld(3, 0, null, null, 1, "span", [["style", "font-weight: 100;"]], [[8, "innerHTML", 1]], null, null, null, null)), i1.ɵppd(4, 1)], null, function (_ck, _v) { var currVal_0 = i1.ɵunv(_v, 3, 0, _ck(_v, 4, 0, i1.ɵnov(_v.parent.parent, 2), _v.parent.context.page.teacher.fullName)); _ck(_v, 3, 0, currVal_0); }); }
+function View_YearbookPdfTemplateComponent_57(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 4, "h2", [["class", "name"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [" Docente:"])), (_l()(), i1.ɵeld(2, 0, null, null, 0, "br", [], null, null, null, null, null)), (_l()(), i1.ɵeld(3, 0, null, null, 1, "span", [["style", "font-weight: 100;"]], [[8, "innerHTML", 1]], null, null, null, null)), i1.ɵppd(4, 1)], null, function (_ck, _v) { var currVal_0 = i1.ɵunv(_v, 3, 0, _ck(_v, 4, 0, i1.ɵnov(_v.parent.parent, 2), _v.parent.context.page.teacher.fullName)); _ck(_v, 3, 0, currVal_0); }); }
+function View_YearbookPdfTemplateComponent_58(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "span", [["style", "margin-right: 5px; text-transform: capitalize;"]], null, null, null, null, null)), (_l()(), i1.ɵted(2, null, ["", ","]))], null, function (_ck, _v) { var currVal_0 = _v.context.$implicit; _ck(_v, 2, 0, currVal_0); }); }
+function View_YearbookPdfTemplateComponent_60(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [["style", "margin-right: 5px;"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [", "]))], null, null); }
+function View_YearbookPdfTemplateComponent_61(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["."]))], null, null); }
+function View_YearbookPdfTemplateComponent_59(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 6, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "span", [["style", "text-transform: capitalize;"]], null, null, null, null, null)), (_l()(), i1.ɵted(2, null, ["", ""])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_60)), i1.ɵdid(4, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_61)), i1.ɵdid(6, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(0, null, null, 0))], function (_ck, _v) { var currVal_1 = !_v.context.last; _ck(_v, 4, 0, currVal_1); var currVal_2 = _v.context.last; _ck(_v, 6, 0, currVal_2); }, function (_ck, _v) { var currVal_0 = _v.context.$implicit; _ck(_v, 2, 0, currVal_0); }); }
+function View_YearbookPdfTemplateComponent_50(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 23, "section", [["class", "page background--generic"]], [[8, "id", 0]], null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 19, "div", [["class", "page__content layout--schoolSections"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 18, "div", [["class", "row body"]], null, null, null, null, null)), (_l()(), i1.ɵeld(3, 0, null, null, 17, "div", [["class", "col-md-12 row"], ["style", "text-align:center;"]], null, null, null, null, null)), (_l()(), i1.ɵeld(4, 0, null, null, 4, null, null, null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_51)), i1.ɵdid(6, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_54)), i1.ɵdid(8, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_55)), i1.ɵdid(10, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(11, 0, null, null, 4, "div", [], [[8, "className", 0]], null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_56)), i1.ɵdid(13, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_57)), i1.ɵdid(15, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(16, 0, null, null, 4, "div", [["class", "col-md-12 students-list"], ["style", "margin-top: 25px; text-align: justify;"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_58)), i1.ɵdid(18, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_59)), i1.ɵdid(20, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null), (_l()(), i1.ɵeld(21, 0, null, null, 2, "div", [["class", "pager"]], null, null, null, null, null)), (_l()(), i1.ɵeld(22, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(23, null, ["", ""]))], function (_ck, _v) { var currVal_1 = _v.context.page.isGroupPhoto; _ck(_v, 6, 0, currVal_1); var currVal_2 = !_v.context.page.isGroupPhoto; _ck(_v, 8, 0, currVal_2); var currVal_3 = _v.context.page.img; _ck(_v, 10, 0, currVal_3); var currVal_5 = _v.context.page.isGroupPhoto; _ck(_v, 13, 0, currVal_5); var currVal_6 = !_v.context.page.isGroupPhoto; _ck(_v, 15, 0, currVal_6); var currVal_7 = _v.context.page.students.firstColumn; _ck(_v, 18, 0, currVal_7); var currVal_8 = _v.context.page.students.secondColumn; _ck(_v, 20, 0, currVal_8); }, function (_ck, _v) { var currVal_0 = _v.context.page.pgHref; _ck(_v, 0, 0, currVal_0); var currVal_4 = i1.ɵinlineInterpolate(1, "teacher ", (_v.context.page.isGroupPhoto ? "teacher-seccion-group" : "teacher-seccion"), ""); _ck(_v, 11, 0, currVal_4); var currVal_9 = _v.context.page.page; _ck(_v, 23, 0, currVal_9); }); }
+function View_YearbookPdfTemplateComponent_63(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "div", [["class", "container-img"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 0, "img", [], [[8, "src", 4]], null, null, null, null))], null, function (_ck, _v) { var currVal_0 = _v.parent.context.page.data[0].img; _ck(_v, 2, 0, currVal_0); }); }
+function View_YearbookPdfTemplateComponent_65(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [["style", "margin-right: 5px;"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [", "]))], null, null); }
+function View_YearbookPdfTemplateComponent_66(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["."]))], null, null); }
+function View_YearbookPdfTemplateComponent_64(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 6, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "span", [["style", "text-transform: capitalize;"]], null, null, null, null, null)), (_l()(), i1.ɵted(2, null, ["", ""])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_65)), i1.ɵdid(4, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_66)), i1.ɵdid(6, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(0, null, null, 0))], function (_ck, _v) { var currVal_1 = !_v.context.last; _ck(_v, 4, 0, currVal_1); var currVal_2 = _v.context.last; _ck(_v, 6, 0, currVal_2); }, function (_ck, _v) { var currVal_0 = _v.context.$implicit; _ck(_v, 2, 0, currVal_0); }); }
+function View_YearbookPdfTemplateComponent_68(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "div", [["class", "container-img"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 0, "img", [], [[8, "src", 4]], null, null, null, null))], null, function (_ck, _v) { var currVal_0 = _v.parent.parent.context.page.data[1].img; _ck(_v, 2, 0, currVal_0); }); }
+function View_YearbookPdfTemplateComponent_70(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [["style", "margin-right: 5px;"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [", "]))], null, null); }
+function View_YearbookPdfTemplateComponent_71(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["."]))], null, null); }
+function View_YearbookPdfTemplateComponent_69(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 6, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "span", [["style", "text-transform: capitalize;"]], null, null, null, null, null)), (_l()(), i1.ɵted(2, null, ["", ""])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_70)), i1.ɵdid(4, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_71)), i1.ɵdid(6, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(0, null, null, 0))], function (_ck, _v) { var currVal_1 = !_v.context.last; _ck(_v, 4, 0, currVal_1); var currVal_2 = _v.context.last; _ck(_v, 6, 0, currVal_2); }, function (_ck, _v) { var currVal_0 = _v.context.$implicit; _ck(_v, 2, 0, currVal_0); }); }
+function View_YearbookPdfTemplateComponent_67(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 13, "div", [["class", "section-column"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_68)), i1.ɵdid(2, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(3, 0, null, null, 7, "div", [["class", "section-header"], ["style", "align-items: center;"]], null, null, null, null, null)), (_l()(), i1.ɵeld(4, 0, null, null, 0, "span", [["class", "text-capitalize titulo-seccion"], ["style", "font-size: 16px;"]], [[8, "innerHTML", 1]], null, null, null, null)), (_l()(), i1.ɵeld(5, 0, null, null, 5, "div", [["class", "teacher-seccion-group"]], null, null, null, null, null)), (_l()(), i1.ɵeld(6, 0, null, null, 4, "h2", [], null, null, null, null, null)), (_l()(), i1.ɵeld(7, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Docente: "])), (_l()(), i1.ɵeld(9, 0, null, null, 1, "span", [["style", "font-weight: 100;"]], [[8, "innerHTML", 1]], null, null, null, null)), i1.ɵppd(10, 1), (_l()(), i1.ɵeld(11, 0, null, null, 2, "div", [["class", "students-list"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_69)), i1.ɵdid(13, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null)], function (_ck, _v) { var currVal_0 = _v.parent.context.page.data[1].img; _ck(_v, 2, 0, currVal_0); var currVal_3 = _v.parent.context.page.data[1].students; _ck(_v, 13, 0, currVal_3); }, function (_ck, _v) { var currVal_1 = _v.parent.context.page.data[1].name; _ck(_v, 4, 0, currVal_1); var currVal_2 = i1.ɵunv(_v, 9, 0, _ck(_v, 10, 0, i1.ɵnov(_v.parent.parent, 2), _v.parent.context.page.data[1].teacher.fullName)); _ck(_v, 9, 0, currVal_2); }); }
+function View_YearbookPdfTemplateComponent_62(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 21, "section", [["class", "page background--generic"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 17, "div", [["class", "page__content layout--smallSchoolSections"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 16, "div", [["class", "body"]], null, null, null, null, null)), (_l()(), i1.ɵeld(3, 0, null, null, 13, "div", [["class", "section-column"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_63)), i1.ɵdid(5, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(6, 0, null, null, 7, "div", [["class", "section-header"], ["style", "align-items: center;"]], null, null, null, null, null)), (_l()(), i1.ɵeld(7, 0, null, null, 0, "span", [["class", "text-capitalize titulo-seccion"], ["style", "font-size: 16px;"]], [[8, "innerHTML", 1]], null, null, null, null)), (_l()(), i1.ɵeld(8, 0, null, null, 5, "div", [["class", "teacher-seccion-group"]], null, null, null, null, null)), (_l()(), i1.ɵeld(9, 0, null, null, 4, "h2", [], null, null, null, null, null)), (_l()(), i1.ɵeld(10, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Docente: "])), (_l()(), i1.ɵeld(12, 0, null, null, 1, "span", [["style", "font-weight: 100;"]], [[8, "innerHTML", 1]], null, null, null, null)), i1.ɵppd(13, 1), (_l()(), i1.ɵeld(14, 0, null, null, 2, "div", [["class", "students-list"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_64)), i1.ɵdid(16, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_67)), i1.ɵdid(18, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(19, 0, null, null, 2, "div", [["class", "pager"]], null, null, null, null, null)), (_l()(), i1.ɵeld(20, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(21, null, ["", ""]))], function (_ck, _v) { var currVal_0 = _v.context.page.data[0].img; _ck(_v, 5, 0, currVal_0); var currVal_3 = _v.context.page.data[0].students; _ck(_v, 16, 0, currVal_3); var currVal_4 = (_v.context.page.data.length > 1); _ck(_v, 18, 0, currVal_4); }, function (_ck, _v) { var currVal_1 = _v.context.page.data[0].name; _ck(_v, 7, 0, currVal_1); var currVal_2 = i1.ɵunv(_v, 12, 0, _ck(_v, 13, 0, i1.ɵnov(_v.parent, 2), _v.context.page.data[0].teacher.fullName)); _ck(_v, 12, 0, currVal_2); var currVal_5 = _v.context.page.page; _ck(_v, 21, 0, currVal_5); }); }
+function View_YearbookPdfTemplateComponent_72(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 3, "section", [["class", "page background--generic"]], [[8, "id", 0]], null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 2, "div", [["class", "page__content layout--sponsorLogo"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 1, "div", [["class", "logo-container"]], null, null, null, null, null)), (_l()(), i1.ɵeld(3, 0, null, null, 0, "img", [["alt", "Sponsor Logo"]], [[8, "src", 4]], null, null, null, null))], null, function (_ck, _v) { var currVal_0 = _v.context.page.pgHref; _ck(_v, 0, 0, currVal_0); var currVal_1 = _v.context.page.img; _ck(_v, 3, 0, currVal_1); }); }
 function View_YearbookPdfTemplateComponent_0(_l) { return i1.ɵvid(0, [i1.ɵpid(0, i9.StrBreakSplit, []), i1.ɵpid(0, i10.Excerpt, []), i1.ɵpid(0, i2.TitleCasePipe, []), (_l()(), i1.ɵeld(3, 0, null, null, 13, "div", [["class", "not-print header-previewer"]], null, null, null, null, null)), (_l()(), i1.ɵeld(4, 0, null, null, 1, "h1", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [" Vista previa "])), (_l()(), i1.ɵeld(6, 0, null, null, 10, "div", [["class", "buttons-actions"]], null, null, null, null, null)), (_l()(), i1.ɵeld(7, 0, null, null, 1, "button", [["class", "btn btn-primary"]], null, [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
         var pd_0 = (_co.backPage() !== false);
         ad = (pd_0 && ad);
-    } return ad; }, null, null)), (_l()(), i1.ɵted(-1, null, [" Regresar "])), (_l()(), i1.ɵeld(9, 0, null, null, 1, "button", [["class", "btn btn-primary btn-print-version"]], null, [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
-        var pd_0 = (_co.print() !== false);
-        ad = (pd_0 && ad);
-    } return ad; }, null, null)), (_l()(), i1.ɵted(-1, null, [" Versi\u00F3n Impresa "])), (_l()(), i1.ɵeld(11, 0, null, null, 1, "button", [["class", "btn btn-primary btn-download-pdf"]], [[8, "disabled", 0]], [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
-        var pd_0 = (_co.generatePDF() !== false);
-        ad = (pd_0 && ad);
-    } return ad; }, null, null)), (_l()(), i1.ɵted(12, null, [" ", " "])), (_l()(), i1.ɵeld(13, 0, null, null, 3, "button", [["class", "btn btn-primary"]], null, [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
+    } return ad; }, null, null)), (_l()(), i1.ɵted(-1, null, [" Regresar "])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_1)), i1.ɵdid(10, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_2)), i1.ɵdid(12, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(13, 0, null, null, 3, "button", [["class", "btn btn-primary"]], null, [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
         var pd_0 = ((_co.addGrayScale = !_co.addGrayScale) !== false);
         ad = (pd_0 && ad);
-    } return ad; }, null, null)), i1.ɵdid(14, 278528, null, 0, i2.NgClass, [i1.IterableDiffers, i1.KeyValueDiffers, i1.ElementRef, i1.Renderer2], { klass: [0, "klass"], ngClass: [1, "ngClass"] }, null), i1.ɵpod(15, { "gray-scale": 0 }), (_l()(), i1.ɵted(-1, null, [" Activar escala de grises "])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_1)), i1.ɵdid(18, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_21)), i1.ɵdid(20, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(0, [["indexListItem", 2]], null, 0, null, View_YearbookPdfTemplateComponent_22)), (_l()(), i1.ɵand(0, [["indexTemplate", 2]], null, 0, null, View_YearbookPdfTemplateComponent_28)), (_l()(), i1.ɵand(0, [["diagnosticTemplate", 2]], null, 0, null, View_YearbookPdfTemplateComponent_32)), (_l()(), i1.ɵand(0, [["layout2Template", 2]], null, 0, null, View_YearbookPdfTemplateComponent_41)), (_l()(), i1.ɵand(0, [["activityTemplate", 2]], null, 0, null, View_YearbookPdfTemplateComponent_44)), (_l()(), i1.ɵand(0, [["galleryTemplate", 2]], null, 0, null, View_YearbookPdfTemplateComponent_46)), (_l()(), i1.ɵand(0, [["frontpageTemplate", 2]], null, 0, null, View_YearbookPdfTemplateComponent_47)), (_l()(), i1.ɵand(0, [["schoolGradeTemplate", 2]], null, 0, null, View_YearbookPdfTemplateComponent_48)), (_l()(), i1.ɵand(0, [["smallSchoolSections", 2]], null, 0, null, View_YearbookPdfTemplateComponent_60)), (_l()(), i1.ɵand(0, [["sponsorLogoTemplate", 2]], null, 0, null, View_YearbookPdfTemplateComponent_70))], function (_ck, _v) { var _co = _v.component; var currVal_2 = "btn btn-primary"; var currVal_3 = _ck(_v, 15, 0, _co.addGrayScale); _ck(_v, 14, 0, currVal_2, currVal_3); var currVal_4 = !!_co.pdfData; _ck(_v, 18, 0, currVal_4); var currVal_5 = _co.showLoading; _ck(_v, 20, 0, currVal_5); }, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.creatingPdf; _ck(_v, 11, 0, currVal_0); var currVal_1 = (_co.creatingPdf ? "Descargando..." : "Descargar PDF"); _ck(_v, 12, 0, currVal_1); }); }
+    } return ad; }, null, null)), i1.ɵdid(14, 278528, null, 0, i2.NgClass, [i1.IterableDiffers, i1.KeyValueDiffers, i1.ElementRef, i1.Renderer2], { klass: [0, "klass"], ngClass: [1, "ngClass"] }, null), i1.ɵpod(15, { "gray-scale": 0 }), (_l()(), i1.ɵted(-1, null, [" Activar escala de grises "])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_3)), i1.ɵdid(18, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_YearbookPdfTemplateComponent_23)), i1.ɵdid(20, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(0, [["indexListItem", 2]], null, 0, null, View_YearbookPdfTemplateComponent_24)), (_l()(), i1.ɵand(0, [["indexTemplate", 2]], null, 0, null, View_YearbookPdfTemplateComponent_30)), (_l()(), i1.ɵand(0, [["diagnosticTemplate", 2]], null, 0, null, View_YearbookPdfTemplateComponent_34)), (_l()(), i1.ɵand(0, [["layout2Template", 2]], null, 0, null, View_YearbookPdfTemplateComponent_43)), (_l()(), i1.ɵand(0, [["activityTemplate", 2]], null, 0, null, View_YearbookPdfTemplateComponent_46)), (_l()(), i1.ɵand(0, [["galleryTemplate", 2]], null, 0, null, View_YearbookPdfTemplateComponent_48)), (_l()(), i1.ɵand(0, [["frontpageTemplate", 2]], null, 0, null, View_YearbookPdfTemplateComponent_49)), (_l()(), i1.ɵand(0, [["schoolGradeTemplate", 2]], null, 0, null, View_YearbookPdfTemplateComponent_50)), (_l()(), i1.ɵand(0, [["smallSchoolSections", 2]], null, 0, null, View_YearbookPdfTemplateComponent_62)), (_l()(), i1.ɵand(0, [["sponsorLogoTemplate", 2]], null, 0, null, View_YearbookPdfTemplateComponent_72))], function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.canDownload; _ck(_v, 10, 0, currVal_0); var currVal_1 = _co.canDownload; _ck(_v, 12, 0, currVal_1); var currVal_2 = "btn btn-primary"; var currVal_3 = _ck(_v, 15, 0, _co.addGrayScale); _ck(_v, 14, 0, currVal_2, currVal_3); var currVal_4 = !!_co.pdfData; _ck(_v, 18, 0, currVal_4); var currVal_5 = _co.showLoading; _ck(_v, 20, 0, currVal_5); }, null); }
 exports.View_YearbookPdfTemplateComponent_0 = View_YearbookPdfTemplateComponent_0;
-function View_YearbookPdfTemplateComponent_Host_0(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "app-yearbook-pdf-template", [], null, null, null, View_YearbookPdfTemplateComponent_0, RenderType_YearbookPdfTemplateComponent)), i1.ɵdid(1, 4308992, null, 0, i11.YearbookPdfTemplateComponent, [i5.Router, i6.PdfYearbookService, i12.ToastrService], null, null)], function (_ck, _v) { _ck(_v, 1, 0); }, null); }
+function View_YearbookPdfTemplateComponent_Host_0(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "app-yearbook-pdf-template", [], null, null, null, View_YearbookPdfTemplateComponent_0, RenderType_YearbookPdfTemplateComponent)), i1.ɵdid(1, 4308992, null, 0, i11.YearbookPdfTemplateComponent, [i5.Router, i6.PdfYearbookService, i12.ToastrService, i13.Store], null, null)], function (_ck, _v) { _ck(_v, 1, 0); }, null); }
 exports.View_YearbookPdfTemplateComponent_Host_0 = View_YearbookPdfTemplateComponent_Host_0;
 var YearbookPdfTemplateComponentNgFactory = i1.ɵccf("app-yearbook-pdf-template", i11.YearbookPdfTemplateComponent, View_YearbookPdfTemplateComponent_Host_0, {}, {}, []);
 exports.YearbookPdfTemplateComponentNgFactory = YearbookPdfTemplateComponentNgFactory;
@@ -234437,6 +234933,97 @@ module.exports = ZStream;
 },{}]},{},[9])
 (9)
 }));
+
+
+/***/ }),
+
+/***/ "FjLm":
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.TeacherCoevaluationModalComponentNgFactory = exports.View_TeacherCoevaluationModalComponent_Host_0 = exports.View_TeacherCoevaluationModalComponent_0 = exports.RenderType_TeacherCoevaluationModalComponent = void 0;
+const tslib_1 = __webpack_require__("zOht");
+/**
+ * @fileoverview This file was generated by the Angular template compiler. Do not edit.
+ *
+ * @suppress {suspiciousCode,uselessCode,missingProperties,missingOverride,checkTypes,extraRequire}
+ * tslint:disable
+ */
+const i0 = tslib_1.__importStar(__webpack_require__("m6BD"));
+const i1 = tslib_1.__importStar(__webpack_require__("8Y7J"));
+const i2 = tslib_1.__importStar(__webpack_require__("SVse"));
+const i3 = tslib_1.__importStar(__webpack_require__("5IRr"));
+const i4 = tslib_1.__importStar(__webpack_require__("MFOH"));
+const i5 = tslib_1.__importStar(__webpack_require__("EApP"));
+var styles_TeacherCoevaluationModalComponent = [i0.styles];
+var RenderType_TeacherCoevaluationModalComponent = i1.ɵcrt({ encapsulation: 0, styles: styles_TeacherCoevaluationModalComponent, data: {} });
+exports.RenderType_TeacherCoevaluationModalComponent = RenderType_TeacherCoevaluationModalComponent;
+function View_TeacherCoevaluationModalComponent_2(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "li", [], null, null, null, null, null)), (_l()(), i1.ɵted(1, null, ["", ""]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.cardLabel(); _ck(_v, 1, 0, currVal_0); }); }
+function View_TeacherCoevaluationModalComponent_1(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 10, "ul", [["class", "chips"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_2)), i1.ɵdid(2, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(3, 0, null, null, 1, "li", [], null, null, null, null, null)), (_l()(), i1.ɵted(4, null, ["", ""])), (_l()(), i1.ɵeld(5, 0, null, null, 1, "li", [], null, null, null, null, null)), (_l()(), i1.ɵted(6, null, ["", ""])), (_l()(), i1.ɵeld(7, 0, null, null, 1, "li", [], null, null, null, null, null)), (_l()(), i1.ɵted(8, null, ["", ""])), (_l()(), i1.ɵeld(9, 0, null, null, 1, "li", [], null, null, null, null, null)), (_l()(), i1.ɵted(10, null, ["", ""]))], function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.cardLabel(); _ck(_v, 2, 0, currVal_0); }, function (_ck, _v) { var _co = _v.component; var currVal_1 = (_co.detail.teacher.email || "Sin correo"); _ck(_v, 4, 0, currVal_1); var currVal_2 = (_co.detail.sections || "Sin secci\u00F3n asignada"); _ck(_v, 6, 0, currVal_2); var currVal_3 = _co.detail.school.name; _ck(_v, 8, 0, currVal_3); var currVal_4 = _co.detail.schoolYear.name; _ck(_v, 10, 0, currVal_4); }); }
+function View_TeacherCoevaluationModalComponent_3(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 3, "div", [["class", "text-center my-5"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 2, "div", [["class", "spinner-border coev-spinner"], ["role", "status"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 1, "span", [["class", "sr-only"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Cargando..."]))], null, null); }
+function View_TeacherCoevaluationModalComponent_4(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 4, "div", [["class", "text-center my-4"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "p", [["class", "text-muted"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["No se pudo cargar la coevaluaci\u00F3n."])), (_l()(), i1.ɵeld(3, 0, null, null, 1, "button", [["class", "btn btn-ghost btn-sm"], ["type", "button"]], null, [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
+        var pd_0 = (_co.load() !== false);
+        ad = (pd_0 && ad);
+    } return ad; }, null, null)), (_l()(), i1.ɵted(-1, null, ["Reintentar"]))], null, null); }
+function View_TeacherCoevaluationModalComponent_6(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, "small", [], null, null, null, null, null)), (_l()(), i1.ɵted(1, null, [" ", " \u00B7 ", " env\u00EDo(s) "])), i1.ɵppd(2, 2)], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = i1.ɵunv(_v, 1, 0, _ck(_v, 2, 0, i1.ɵnov(_v.parent.parent, 0), _co.detail.emailSentAt, "dd/MM/yyyy")); var currVal_1 = _co.detail.emailSentCount; _ck(_v, 1, 0, currVal_0, currVal_1); }); }
+function View_TeacherCoevaluationModalComponent_7(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "small", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Sin enviar"]))], null, null); }
+function View_TeacherCoevaluationModalComponent_9(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "button", [["class", "btn btn-outline-blue"], ["type", "button"]], [[8, "disabled", 0]], [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
+        var pd_0 = (_co.askSend() !== false);
+        ad = (pd_0 && ad);
+    } return ad; }, null, null)), (_l()(), i1.ɵted(2, null, [" ", " "]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.sending; _ck(_v, 1, 0, currVal_0); var currVal_1 = (_co.sending ? "Enviando..." : (_co.detail.emailSentAt ? "Reenviar enlace" : "Enviar enlace")); _ck(_v, 2, 0, currVal_1); }); }
+function View_TeacherCoevaluationModalComponent_10(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 6, "div", [["class", "confirm-inline"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["El enlace anterior dejar\u00E1 de funcionar. \u00BFReenviar?"])), (_l()(), i1.ɵeld(3, 0, null, null, 1, "button", [["class", "btn btn-sm btn-ghost"], ["type", "button"]], [[8, "disabled", 0]], [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
+        var pd_0 = ((_co.confirmResend = false) !== false);
+        ad = (pd_0 && ad);
+    } return ad; }, null, null)), (_l()(), i1.ɵted(-1, null, [" Cancelar "])), (_l()(), i1.ɵeld(5, 0, null, null, 1, "button", [["class", "btn btn-sm btn-green"], ["type", "button"]], [[8, "disabled", 0]], [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
+        var pd_0 = (_co.send() !== false);
+        ad = (pd_0 && ad);
+    } return ad; }, null, null)), (_l()(), i1.ɵted(6, null, [" ", " "]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.sending; _ck(_v, 3, 0, currVal_0); var currVal_1 = _co.sending; _ck(_v, 5, 0, currVal_1); var currVal_2 = (_co.sending ? "Enviando..." : "S\u00ED, reenviar"); _ck(_v, 6, 0, currVal_2); }); }
+function View_TeacherCoevaluationModalComponent_8(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 4, "div", [["class", "link-actions"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_9)), i1.ɵdid(2, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_10)), i1.ɵdid(4, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_0 = !_co.confirmResend; _ck(_v, 2, 0, currVal_0); var currVal_1 = _co.confirmResend; _ck(_v, 4, 0, currVal_1); }, null); }
+function View_TeacherCoevaluationModalComponent_11(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 5, "p", [["class", "link-note"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [" \u00DAltimo env\u00EDo a "])), (_l()(), i1.ɵeld(2, 0, null, null, 1, "strong", [], null, null, null, null, null)), (_l()(), i1.ɵted(3, null, ["", ""])), (_l()(), i1.ɵted(4, null, [" el ", ". "])), i1.ɵppd(5, 2)], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.detail.emailSentTo; _ck(_v, 3, 0, currVal_0); var currVal_1 = i1.ɵunv(_v, 4, 0, _ck(_v, 5, 0, i1.ɵnov(_v.parent.parent, 0), _co.detail.emailSentAt, "dd/MM/yyyy h:mm a")); _ck(_v, 4, 0, currVal_1); }); }
+function View_TeacherCoevaluationModalComponent_12(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "p", [["class", "link-note"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [" El docente recibir\u00E1 por correo un enlace personal de un solo uso para registrar su puntuaci\u00F3n. "]))], null, null); }
+function View_TeacherCoevaluationModalComponent_13(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "p", [["class", "link-alert"], ["role", "alert"]], null, null, null, null, null)), (_l()(), i1.ɵted(1, null, [" ", " "]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = (((_co.detail.teacher.status !== "1") || _co.detail.teacher.isDeleted) ? "El docente no est\u00E1 activo." : "El docente no tiene correo registrado."); _ck(_v, 1, 0, currVal_0); }); }
+function View_TeacherCoevaluationModalComponent_15(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 6, "li", [], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "span", [["aria-hidden", "true"], ["class", "dimension-badge small"]], null, null, null, null, null)), (_l()(), i1.ɵted(2, null, ["", ""])), (_l()(), i1.ɵeld(3, 0, null, null, 1, "span", [["class", "subtotal-name"]], null, null, null, null, null)), (_l()(), i1.ɵted(4, null, ["", ""])), (_l()(), i1.ɵeld(5, 0, null, null, 1, "strong", [], null, null, null, null, null)), (_l()(), i1.ɵted(6, null, ["", " / ", ""]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = _v.context.$implicit.code; _ck(_v, 2, 0, currVal_0); var currVal_1 = _v.context.$implicit.name; _ck(_v, 4, 0, currVal_1); var currVal_2 = _co.formatNumber(_co.groupSubtotal(_v.context.$implicit)); var currVal_3 = _co.groupMax(_v.context.$implicit); _ck(_v, 6, 0, currVal_2, currVal_3); }); }
+function View_TeacherCoevaluationModalComponent_14(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 23, "section", [["aria-label", "Resultado de la coevaluaci\u00F3n"], ["class", "result-card"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 9, "div", [["class", "ring"]], null, null, null, null, null)), i1.ɵdid(2, 278528, null, 0, i2.NgClass, [i1.IterableDiffers, i1.KeyValueDiffers, i1.ElementRef, i1.Renderer2], { klass: [0, "klass"], ngClass: [1, "ngClass"] }, null), (_l()(), i1.ɵeld(3, 0, null, null, 2, ":svg:svg", [["aria-hidden", "true"], ["height", "96"], ["viewBox", "0 0 80 80"], ["width", "96"]], null, null, null, null, null)), (_l()(), i1.ɵeld(4, 0, null, null, 0, ":svg:circle", [["class", "ring-track"], ["cx", "40"], ["cy", "40"], ["r", "34"]], null, null, null, null, null)), (_l()(), i1.ɵeld(5, 0, null, null, 0, ":svg:circle", [["class", "ring-value"], ["cx", "40"], ["cy", "40"], ["r", "34"]], [[1, "stroke-dasharray", 0], [1, "stroke-dashoffset", 0]], null, null, null, null)), (_l()(), i1.ɵeld(6, 0, null, null, 4, "span", [["class", "ring-label"]], null, null, null, null, null)), (_l()(), i1.ɵeld(7, 0, null, null, 1, "strong", [], null, null, null, null, null)), (_l()(), i1.ɵted(8, null, ["", ""])), (_l()(), i1.ɵeld(9, 0, null, null, 1, "small", [], null, null, null, null, null)), (_l()(), i1.ɵted(10, null, ["de ", ""])), (_l()(), i1.ɵeld(11, 0, null, null, 9, "div", [["class", "result-main"]], null, null, null, null, null)), (_l()(), i1.ɵeld(12, 0, null, null, 1, "span", [["class", "result-percent"]], null, null, null, null, null)), (_l()(), i1.ɵted(13, null, ["", " %"])), (_l()(), i1.ɵeld(14, 0, null, null, 2, "span", [["class", "level-badge"]], null, null, null, null, null)), i1.ɵdid(15, 278528, null, 0, i2.NgClass, [i1.IterableDiffers, i1.KeyValueDiffers, i1.ElementRef, i1.Renderer2], { klass: [0, "klass"], ngClass: [1, "ngClass"] }, null), (_l()(), i1.ɵted(16, null, ["", ""])), (_l()(), i1.ɵeld(17, 0, null, null, 3, "small", [["class", "result-dates"]], null, null, null, null, null)), (_l()(), i1.ɵted(18, null, [" Docente: ", " \u00B7 Coordinador: ", " "])), i1.ɵppd(19, 2), i1.ɵppd(20, 2), (_l()(), i1.ɵeld(21, 0, null, null, 2, "ul", [["class", "subtotals"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_15)), i1.ɵdid(23, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_0 = "ring"; var currVal_1 = ("level-" + _co.detail.level); _ck(_v, 2, 0, currVal_0, currVal_1); var currVal_7 = "level-badge"; var currVal_8 = ("level-" + _co.detail.level); _ck(_v, 15, 0, currVal_7, currVal_8); var currVal_12 = _co.groups; _ck(_v, 23, 0, currVal_12); }, function (_ck, _v) { var _co = _v.component; var currVal_2 = _co.ringCircumference; var currVal_3 = _co.ringOffset; _ck(_v, 5, 0, currVal_2, currVal_3); var currVal_4 = _co.formatNumber(_co.detail.totalScore); _ck(_v, 8, 0, currVal_4); var currVal_5 = _co.detail.instrument.maxTotal; _ck(_v, 10, 0, currVal_5); var currVal_6 = _co.formatNumber(_co.detail.percentage); _ck(_v, 13, 0, currVal_6); var currVal_9 = _co.detail.levelLabel; _ck(_v, 16, 0, currVal_9); var currVal_10 = i1.ɵunv(_v, 18, 0, _ck(_v, 19, 0, i1.ɵnov(_v.parent.parent, 0), _co.detail.teacherSubmittedAt, "dd/MM/yyyy")); var currVal_11 = i1.ɵunv(_v, 18, 1, _ck(_v, 20, 0, i1.ɵnov(_v.parent.parent, 0), _co.detail.coordinatorSubmittedAt, "dd/MM/yyyy")); _ck(_v, 18, 0, currVal_10, currVal_11); }); }
+function View_TeacherCoevaluationModalComponent_17(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 7, "li", [], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "span", [["class", "scale-score"]], null, null, null, null, null)), (_l()(), i1.ɵted(2, null, ["", ""])), (_l()(), i1.ɵeld(3, 0, null, null, 4, "span", [["class", "scale-text"]], null, null, null, null, null)), (_l()(), i1.ɵeld(4, 0, null, null, 1, "strong", [], null, null, null, null, null)), (_l()(), i1.ɵted(5, null, ["", ""])), (_l()(), i1.ɵeld(6, 0, null, null, 1, "small", [], null, null, null, null, null)), (_l()(), i1.ɵted(7, null, ["", ""]))], null, function (_ck, _v) { var currVal_0 = _v.context.$implicit.score; _ck(_v, 2, 0, currVal_0); var currVal_1 = _v.context.$implicit.label; _ck(_v, 5, 0, currVal_1); var currVal_2 = _v.context.$implicit.description; _ck(_v, 7, 0, currVal_2); }); }
+function View_TeacherCoevaluationModalComponent_16(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, "ol", [["class", "scale-grid"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_17)), i1.ɵdid(2, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.detail.instrument.scale; _ck(_v, 2, 0, currVal_0); }, null); }
+function View_TeacherCoevaluationModalComponent_20(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [["class", "pill"]], null, null, null, null, null)), (_l()(), i1.ɵted(1, null, ["", ""]))], null, function (_ck, _v) { var currVal_0 = _v.parent.context.$implicit.teacher; _ck(_v, 1, 0, currVal_0); }); }
+function View_TeacherCoevaluationModalComponent_21(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [["class", "pill is-pending"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Pendiente"]))], null, null); }
+function View_TeacherCoevaluationModalComponent_23(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "button", [["role", "radio"], ["type", "button"]], [[2, "active", null], [1, "aria-checked", 0], [8, "disabled", 0]], [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
+        var pd_0 = (_co.setScore(_v.parent.parent.context.$implicit.number, _v.context.$implicit) !== false);
+        ad = (pd_0 && ad);
+    } return ad; }, null, null)), (_l()(), i1.ɵted(1, null, [" ", " "]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = (_co.coordinatorDraft[(_v.parent.parent.context.$implicit.number - 1)] === _v.context.$implicit); var currVal_1 = (_co.coordinatorDraft[(_v.parent.parent.context.$implicit.number - 1)] === _v.context.$implicit); var currVal_2 = _co.saving; _ck(_v, 0, 0, currVal_0, currVal_1, currVal_2); var currVal_3 = _v.context.$implicit; _ck(_v, 1, 0, currVal_3); }); }
+function View_TeacherCoevaluationModalComponent_22(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, "div", [["class", "score-picker"], ["role", "radiogroup"]], [[1, "aria-label", 0]], null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_23)), i1.ɵdid(2, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_1 = _co.scoreOptions; _ck(_v, 2, 0, currVal_1); }, function (_ck, _v) { var currVal_0 = ("Puntaje del coordinador, \u00EDtem " + _v.parent.context.$implicit.number); _ck(_v, 0, 0, currVal_0); }); }
+function View_TeacherCoevaluationModalComponent_25(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [["class", "pill"]], null, null, null, null, null)), (_l()(), i1.ɵted(1, null, ["", ""]))], null, function (_ck, _v) { var currVal_0 = _v.parent.parent.context.$implicit.coordinator; _ck(_v, 1, 0, currVal_0); }); }
+function View_TeacherCoevaluationModalComponent_26(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [["class", "pill is-pending"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Pendiente"]))], null, null); }
+function View_TeacherCoevaluationModalComponent_24(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_25)), i1.ɵdid(1, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_26)), i1.ɵdid(3, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(0, null, null, 0))], function (_ck, _v) { var currVal_0 = (_v.parent.context.$implicit.coordinator !== null); _ck(_v, 1, 0, currVal_0); var currVal_1 = (_v.parent.context.$implicit.coordinator === null); _ck(_v, 3, 0, currVal_1); }, null); }
+function View_TeacherCoevaluationModalComponent_19(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 26, "div", [["class", "item"]], [[2, "is-scored", null]], null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 7, "div", [["class", "item-text"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 1, "span", [["class", "item-number"]], null, null, null, null, null)), (_l()(), i1.ɵted(3, null, ["", ""])), (_l()(), i1.ɵeld(4, 0, null, null, 4, "div", [], null, null, null, null, null)), (_l()(), i1.ɵeld(5, 0, null, null, 1, "strong", [["class", "item-title"]], null, null, null, null, null)), (_l()(), i1.ɵted(6, null, ["", ""])), (_l()(), i1.ɵeld(7, 0, null, null, 1, "p", [["class", "item-question"]], null, null, null, null, null)), (_l()(), i1.ɵted(8, null, ["", ""])), (_l()(), i1.ɵeld(9, 0, null, null, 6, "div", [["class", "cell"]], null, null, null, null, null)), (_l()(), i1.ɵeld(10, 0, null, null, 1, "span", [["class", "cell-label"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Docente"])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_20)), i1.ɵdid(13, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_21)), i1.ɵdid(15, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(16, 0, null, null, 5, "div", [["class", "cell cell-coord"]], null, null, null, null, null)), (_l()(), i1.ɵeld(17, 0, null, null, 1, "span", [["class", "cell-label"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Coordinador"])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_22)), i1.ɵdid(20, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"], ngIfElse: [1, "ngIfElse"] }, null), (_l()(), i1.ɵand(0, [["coordinatorValue", 2]], null, 0, null, View_TeacherCoevaluationModalComponent_24)), (_l()(), i1.ɵeld(22, 0, null, null, 4, "div", [["class", "cell"]], null, null, null, null, null)), (_l()(), i1.ɵeld(23, 0, null, null, 1, "span", [["class", "cell-label"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Promedio"])), (_l()(), i1.ɵeld(25, 0, null, null, 1, "span", [["class", "average"]], [[2, "is-empty", null]], null, null, null, null)), (_l()(), i1.ɵted(26, null, ["", ""]))], function (_ck, _v) { var _co = _v.component; var currVal_4 = (_v.context.$implicit.teacher !== null); _ck(_v, 13, 0, currVal_4); var currVal_5 = (_v.context.$implicit.teacher === null); _ck(_v, 15, 0, currVal_5); var currVal_6 = _co.detail.canEvaluate; var currVal_7 = i1.ɵnov(_v, 21); _ck(_v, 20, 0, currVal_6, currVal_7); }, function (_ck, _v) { var _co = _v.component; var currVal_0 = (_co.detail.canEvaluate ? ((_co.coordinatorDraft[(_v.context.$implicit.number - 1)] !== null) && (_co.coordinatorDraft[(_v.context.$implicit.number - 1)] !== undefined)) : (_v.context.$implicit.coordinator !== null)); _ck(_v, 0, 0, currVal_0); var currVal_1 = _v.context.$implicit.number; _ck(_v, 3, 0, currVal_1); var currVal_2 = _v.context.$implicit.title; _ck(_v, 6, 0, currVal_2); var currVal_3 = _v.context.$implicit.question; _ck(_v, 8, 0, currVal_3); var currVal_8 = (_co.itemAverage(_v.context.$implicit) === null); _ck(_v, 25, 0, currVal_8); var currVal_9 = _co.formatNumber(_co.itemAverage(_v.context.$implicit)); _ck(_v, 26, 0, currVal_9); }); }
+function View_TeacherCoevaluationModalComponent_18(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 9, "section", [["class", "dimension"]], [[1, "aria-labelledby", 0]], null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 6, "div", [["class", "dimension-head"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 1, "span", [["aria-hidden", "true"], ["class", "dimension-badge"]], null, null, null, null, null)), (_l()(), i1.ɵted(3, null, ["", ""])), (_l()(), i1.ɵeld(4, 0, null, null, 1, "h6", [["class", "dimension-name"]], [[8, "id", 0]], null, null, null, null)), (_l()(), i1.ɵted(5, null, ["", ""])), (_l()(), i1.ɵeld(6, 0, null, null, 1, "span", [["class", "dimension-count"]], [[2, "is-done", null]], null, null, null, null)), (_l()(), i1.ɵted(7, null, [" ", " de ", " puntuadas "])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_19)), i1.ɵdid(9, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null)], function (_ck, _v) { var currVal_7 = _v.context.$implicit.items; _ck(_v, 9, 0, currVal_7); }, function (_ck, _v) { var _co = _v.component; var currVal_0 = ("coev-dim-" + _v.context.$implicit.code); _ck(_v, 0, 0, currVal_0); var currVal_1 = _v.context.$implicit.code; _ck(_v, 3, 0, currVal_1); var currVal_2 = ("coev-dim-" + _v.context.$implicit.code); _ck(_v, 4, 0, currVal_2); var currVal_3 = _v.context.$implicit.name; _ck(_v, 5, 0, currVal_3); var currVal_4 = (_co.groupAnswered(_v.context.$implicit) === _v.context.$implicit.items.length); _ck(_v, 6, 0, currVal_4); var currVal_5 = _co.groupAnswered(_v.context.$implicit); var currVal_6 = _v.context.$implicit.items.length; _ck(_v, 7, 0, currVal_5, currVal_6); }); }
+function View_TeacherCoevaluationModalComponent_27(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "p", [["class", "calc-note"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [" El promedio, el puntaje acordado y el nivel se calculan cuando el docente y el coordinador registran su puntuaci\u00F3n. "]))], null, null); }
+function View_TeacherCoevaluationModalComponent_5(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 61, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 34, "section", [["aria-label", "Estatus de la coevaluaci\u00F3n"], ["class", "status-line"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 31, "ol", [["class", "steps"]], null, null, null, null, null)), (_l()(), i1.ɵeld(3, 0, null, null, 10, "li", [["class", "step"]], null, null, null, null, null)), i1.ɵdid(4, 278528, null, 0, i2.NgClass, [i1.IterableDiffers, i1.KeyValueDiffers, i1.ElementRef, i1.Renderer2], { klass: [0, "klass"], ngClass: [1, "ngClass"] }, null), (_l()(), i1.ɵeld(5, 0, null, null, 1, "span", [["aria-hidden", "true"], ["class", "step-dot"]], null, null, null, null, null)), (_l()(), i1.ɵted(6, null, ["", ""])), (_l()(), i1.ɵeld(7, 0, null, null, 6, "span", [["class", "step-text"]], null, null, null, null, null)), (_l()(), i1.ɵeld(8, 0, null, null, 1, "strong", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Enlace enviado"])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_6)), i1.ɵdid(11, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_7)), i1.ɵdid(13, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(14, 0, null, null, 9, "li", [["class", "step"]], null, null, null, null, null)), i1.ɵdid(15, 278528, null, 0, i2.NgClass, [i1.IterableDiffers, i1.KeyValueDiffers, i1.ElementRef, i1.Renderer2], { klass: [0, "klass"], ngClass: [1, "ngClass"] }, null), (_l()(), i1.ɵeld(16, 0, null, null, 1, "span", [["aria-hidden", "true"], ["class", "step-dot"]], null, null, null, null, null)), (_l()(), i1.ɵted(17, null, ["", ""])), (_l()(), i1.ɵeld(18, 0, null, null, 5, "span", [["class", "step-text"]], null, null, null, null, null)), (_l()(), i1.ɵeld(19, 0, null, null, 1, "strong", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Docente"])), (_l()(), i1.ɵeld(21, 0, null, null, 2, "small", [], null, null, null, null, null)), (_l()(), i1.ɵted(22, null, ["", ""])), i1.ɵppd(23, 2), (_l()(), i1.ɵeld(24, 0, null, null, 9, "li", [["class", "step"]], null, null, null, null, null)), i1.ɵdid(25, 278528, null, 0, i2.NgClass, [i1.IterableDiffers, i1.KeyValueDiffers, i1.ElementRef, i1.Renderer2], { klass: [0, "klass"], ngClass: [1, "ngClass"] }, null), (_l()(), i1.ɵeld(26, 0, null, null, 1, "span", [["aria-hidden", "true"], ["class", "step-dot"]], null, null, null, null, null)), (_l()(), i1.ɵted(27, null, ["", ""])), (_l()(), i1.ɵeld(28, 0, null, null, 5, "span", [["class", "step-text"]], null, null, null, null, null)), (_l()(), i1.ɵeld(29, 0, null, null, 1, "strong", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Coordinador"])), (_l()(), i1.ɵeld(31, 0, null, null, 2, "small", [], null, null, null, null, null)), (_l()(), i1.ɵted(32, null, [" ", " "])), i1.ɵppd(33, 2), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_8)), i1.ɵdid(35, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_11)), i1.ɵdid(37, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_12)), i1.ɵdid(39, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_13)), i1.ɵdid(41, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_14)), i1.ɵdid(43, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(44, 0, null, null, 2, "div", [["class", "scale-toggle"]], null, null, null, null, null)), (_l()(), i1.ɵeld(45, 0, null, null, 1, "button", [["class", "btn-link-blue"], ["type", "button"]], [[1, "aria-expanded", 0]], [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
+        var pd_0 = ((_co.showScale = !_co.showScale) !== false);
+        ad = (pd_0 && ad);
+    } return ad; }, null, null)), (_l()(), i1.ɵted(46, null, [" ", " de puntuaci\u00F3n (", " a ", ") "])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_16)), i1.ɵdid(48, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(49, 0, null, null, 8, "div", [["aria-hidden", "true"], ["class", "items-head"]], null, null, null, null, null)), (_l()(), i1.ɵeld(50, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Pregunta / Indicador"])), (_l()(), i1.ɵeld(52, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Docente"])), (_l()(), i1.ɵeld(54, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Coordinador"])), (_l()(), i1.ɵeld(56, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Promedio"])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_18)), i1.ɵdid(59, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_27)), i1.ɵdid(61, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(0, null, null, 0))], function (_ck, _v) { var _co = _v.component; var currVal_0 = "step"; var currVal_1 = (_co.detail.emailSentAt ? "is-done" : "is-pending"); _ck(_v, 4, 0, currVal_0, currVal_1); var currVal_3 = _co.detail.emailSentAt; _ck(_v, 11, 0, currVal_3); var currVal_4 = !_co.detail.emailSentAt; _ck(_v, 13, 0, currVal_4); var currVal_5 = "step"; var currVal_6 = (_co.teacherSubmitted ? "is-done" : "is-pending"); _ck(_v, 15, 0, currVal_5, currVal_6); var currVal_9 = "step"; var currVal_10 = ("is-" + _co.coordinatorStep); _ck(_v, 25, 0, currVal_9, currVal_10); var currVal_13 = (!_co.teacherSubmitted && _co.detail.canSendLink); _ck(_v, 35, 0, currVal_13); var currVal_14 = (!_co.teacherSubmitted && _co.detail.emailSentAt); _ck(_v, 37, 0, currVal_14); var currVal_15 = ((!_co.teacherSubmitted && !_co.detail.emailSentAt) && _co.detail.canSendLink); _ck(_v, 39, 0, currVal_15); var currVal_16 = (!_co.teacherSubmitted && !_co.detail.canSendLink); _ck(_v, 41, 0, currVal_16); var currVal_17 = _co.isCompleted; _ck(_v, 43, 0, currVal_17); var currVal_22 = _co.showScale; _ck(_v, 48, 0, currVal_22); var currVal_23 = _co.groups; _ck(_v, 59, 0, currVal_23); var currVal_24 = !_co.isCompleted; _ck(_v, 61, 0, currVal_24); }, function (_ck, _v) { var _co = _v.component; var currVal_2 = (_co.detail.emailSentAt ? "\u2713" : "1"); _ck(_v, 6, 0, currVal_2); var currVal_7 = (_co.teacherSubmitted ? "\u2713" : "2"); _ck(_v, 17, 0, currVal_7); var currVal_8 = (_co.teacherSubmitted ? i1.ɵunv(_v, 22, 0, _ck(_v, 23, 0, i1.ɵnov(_v.parent, 0), _co.detail.teacherSubmittedAt, "dd/MM/yyyy")) : "Pendiente"); _ck(_v, 22, 0, currVal_8); var currVal_11 = ((_co.coordinatorStep === "done") ? "\u2713" : "3"); _ck(_v, 27, 0, currVal_11); var currVal_12 = ((_co.coordinatorStep === "done") ? i1.ɵunv(_v, 32, 0, _ck(_v, 33, 0, i1.ɵnov(_v.parent, 0), _co.detail.coordinatorSubmittedAt, "dd/MM/yyyy")) : ((_co.coordinatorStep === "active") ? "Puntuando" : "Pendiente")); _ck(_v, 32, 0, currVal_12); var currVal_18 = _co.showScale; _ck(_v, 45, 0, currVal_18); var currVal_19 = (_co.showScale ? "Ocultar escala" : "Ver escala"); var currVal_20 = _co.detail.instrument.minScore; var currVal_21 = _co.detail.instrument.maxScore; _ck(_v, 46, 0, currVal_19, currVal_20, currVal_21); }); }
+function View_TeacherCoevaluationModalComponent_29(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, null, null, null, null, null, null, null)), (_l()(), i1.ɵted(1, null, [" \u00B7 Total ", " / ", ""]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.draftTotal; var currVal_1 = _co.detail.instrument.maxTotal; _ck(_v, 1, 0, currVal_0, currVal_1); }); }
+function View_TeacherCoevaluationModalComponent_30(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "button", [["class", "btn btn-green"], ["type", "button"]], [[8, "disabled", 0], [1, "title", 0]], [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
+        var pd_0 = (_co.askSave() !== false);
+        ad = (pd_0 && ad);
+    } return ad; }, null, null)), (_l()(), i1.ɵted(-1, null, [" Guardar coevaluaci\u00F3n "]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = (_co.saving || (_co.pendingItems > 0)); var currVal_1 = ((_co.pendingItems > 0) ? "Punt\u00FAe todos los \u00EDtems para poder guardar" : null); _ck(_v, 1, 0, currVal_0, currVal_1); }); }
+function View_TeacherCoevaluationModalComponent_31(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 6, "div", [["class", "confirm-inline"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Solo se puede guardar una vez. \u00BFConfirma?"])), (_l()(), i1.ɵeld(3, 0, null, null, 1, "button", [["class", "btn btn-ghost"], ["type", "button"]], [[8, "disabled", 0]], [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
+        var pd_0 = ((_co.confirmSave = false) !== false);
+        ad = (pd_0 && ad);
+    } return ad; }, null, null)), (_l()(), i1.ɵted(-1, null, [" Cancelar "])), (_l()(), i1.ɵeld(5, 0, null, null, 1, "button", [["class", "btn btn-green"], ["type", "button"]], [[8, "disabled", 0]], [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
+        var pd_0 = (_co.save() !== false);
+        ad = (pd_0 && ad);
+    } return ad; }, null, null)), (_l()(), i1.ɵted(6, null, [" ", " "]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.saving; _ck(_v, 3, 0, currVal_0); var currVal_1 = _co.saving; _ck(_v, 5, 0, currVal_1); var currVal_2 = (_co.saving ? "Guardando..." : "S\u00ED, guardar"); _ck(_v, 6, 0, currVal_2); }); }
+function View_TeacherCoevaluationModalComponent_28(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 13, "div", [["class", "coev-footer"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 8, "div", [["class", "footer-progress"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 5, "span", [["class", "footer-count"]], null, null, null, null, null)), (_l()(), i1.ɵeld(3, 0, null, null, 1, "strong", [], null, null, null, null, null)), (_l()(), i1.ɵted(4, null, ["", " de ", ""])), (_l()(), i1.ɵted(-1, null, [" puntuadas "])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_29)), i1.ɵdid(7, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(8, 0, null, null, 1, "div", [["aria-hidden", "true"], ["class", "bar"]], null, null, null, null, null)), (_l()(), i1.ɵeld(9, 0, null, null, 0, "div", [["class", "bar-fill"]], [[4, "width", "%"]], null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_30)), i1.ɵdid(11, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_31)), i1.ɵdid(13, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_2 = (_co.pendingItems === 0); _ck(_v, 7, 0, currVal_2); var currVal_4 = !_co.confirmSave; _ck(_v, 11, 0, currVal_4); var currVal_5 = _co.confirmSave; _ck(_v, 13, 0, currVal_5); }, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.answeredItems; var currVal_1 = _co.coordinatorDraft.length; _ck(_v, 4, 0, currVal_0, currVal_1); var currVal_3 = _co.progressPercent; _ck(_v, 9, 0, currVal_3); }); }
+function View_TeacherCoevaluationModalComponent_0(_l) { return i1.ɵvid(0, [i1.ɵpid(0, i2.DatePipe, [i1.LOCALE_ID]), (_l()(), i1.ɵeld(1, 0, null, null, 21, "div", [["aria-labelledby", "teacher-coevaluation-title"], ["class", "modal fade"], ["role", "dialog"], ["tabindex", "-1"]], [[8, "id", 0]], null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 20, "div", [["class", "modal-dialog modal-xl modal-dialog-scrollable modal-dialog-centered"], ["role", "document"]], null, null, null, null, null)), (_l()(), i1.ɵeld(3, 0, null, null, 19, "div", [["class", "modal-content coevaluation-modal"]], null, null, null, null, null)), (_l()(), i1.ɵeld(4, 0, null, null, 9, "div", [["class", "coev-header"]], null, null, null, null, null)), (_l()(), i1.ɵeld(5, 0, null, null, 6, "div", [["class", "coev-header-text"]], null, null, null, null, null)), (_l()(), i1.ɵeld(6, 0, null, null, 1, "p", [["class", "eyebrow"], ["id", "teacher-coevaluation-title"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Coevaluaci\u00F3n Docente AmbLeMa HQS"])), (_l()(), i1.ɵeld(8, 0, null, null, 1, "h5", [["class", "teacher-name"]], null, null, null, null, null)), (_l()(), i1.ɵted(9, null, ["", ""])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_1)), i1.ɵdid(11, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(12, 0, null, null, 1, "button", [["aria-label", "Cerrar"], ["class", "close-btn"], ["data-dismiss", "modal"], ["type", "button"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["\u00D7"])), (_l()(), i1.ɵeld(14, 0, null, null, 6, "div", [["class", "modal-body"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_3)), i1.ɵdid(16, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_4)), i1.ɵdid(18, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_5)), i1.ɵdid(20, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_TeacherCoevaluationModalComponent_28)), i1.ɵdid(22, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_2 = _co.detail; _ck(_v, 11, 0, currVal_2); var currVal_3 = _co.loading; _ck(_v, 16, 0, currVal_3); var currVal_4 = (!_co.loading && _co.loadError); _ck(_v, 18, 0, currVal_4); var currVal_5 = (!_co.loading && _co.detail); _ck(_v, 20, 0, currVal_5); var currVal_6 = ((!_co.loading && _co.detail) && _co.detail.canEvaluate); _ck(_v, 22, 0, currVal_6); }, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.modalId; _ck(_v, 1, 0, currVal_0); var currVal_1 = (_co.detail ? _co.teacherFullName() : "Cargando..."); _ck(_v, 9, 0, currVal_1); }); }
+exports.View_TeacherCoevaluationModalComponent_0 = View_TeacherCoevaluationModalComponent_0;
+function View_TeacherCoevaluationModalComponent_Host_0(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "peca-teacher-coevaluation-modal", [], null, null, null, View_TeacherCoevaluationModalComponent_0, RenderType_TeacherCoevaluationModalComponent)), i1.ɵdid(1, 245760, null, 0, i3.TeacherCoevaluationModalComponent, [i1.PLATFORM_ID, i4.TeacherCoevaluationService, i5.ToastrService], null, null)], function (_ck, _v) { _ck(_v, 1, 0); }, null); }
+exports.View_TeacherCoevaluationModalComponent_Host_0 = View_TeacherCoevaluationModalComponent_Host_0;
+var TeacherCoevaluationModalComponentNgFactory = i1.ɵccf("peca-teacher-coevaluation-modal", i3.TeacherCoevaluationModalComponent, View_TeacherCoevaluationModalComponent_Host_0, {}, {}, []);
+exports.TeacherCoevaluationModalComponentNgFactory = TeacherCoevaluationModalComponentNgFactory;
 
 
 /***/ }),
@@ -244566,10 +245153,21 @@ class PecaComponent {
                 lapseOptions.push(Object.assign(Object.assign({}, lapseActivity), { title: activity.name, link: `lapso/${i}/${lapseActivity.link}/${activity.devName}`, parent: this.menu[i - 1], order: activity.order ? activity.order : lapseActivity.order }));
             });
             lapseOptions.sort((a, b) => a.order - b.order);
+            if (i === 3) {
+                lapseOptions.push({
+                    title: 'Valoración general de la escuela',
+                    icon: 'icn-docentes',
+                    link: 'valoracion-coordinador',
+                    data: 'teacher_coevaluation',
+                    parent: this.menu[i - 1],
+                });
+            }
             this.menu[i - 1].children = lapseOptions;
         }
         const menu_items_to_hide = Object.keys(this.menu_permissions).reduce((removable_items, permission) => {
-            if (permission.includes('_view') && !this.menu_permissions[permission])
+            if ((permission.includes('_view') ||
+                permission === 'teacher_coevaluation') &&
+                !this.menu_permissions[permission])
                 removable_items.push(permission);
             return removable_items;
         }, []);
@@ -249878,7 +250476,7 @@ exports.styles = void 0;
  * @suppress {suspiciousCode,uselessCode,missingProperties,missingOverride,checkTypes,extraRequire}
  * tslint:disable
  */
-var styles = [".btn-blue[_ngcontent-%COMP%]{background-color:#00809a;color:#fff;border:1px solid #00809a}.btn-blue[_ngcontent-%COMP%]:hover{background-color:#fff;color:#00809a}.primary-color[_ngcontent-%COMP%]{color:#00809a}  .table-container #students-current-count-top{height:1px;background:#fff;top:-4.75rem;position:relative;z-index:-1;visibility:hidden}  .table-container #students-current-count{top:4.75rem!important;z-index:1!important;background:#fff}  .table-container #students-current-count.shadow-on{box-shadow:0 9px 8px -3px rgba(0,0,0,.05)}  .table-container #students-current-count p{color:#00809a}  .table-container .table-element{overflow-x:auto}  .table-container .table-title{width:100%;color:#00809a;position:relative;bottom:-.85rem}  .table-container .promote-wrapper{margin-top:2rem;border:1px solid #00809a;border-radius:10px;padding:1rem}  .table-container .promote-wrapper.disabled{opacity:.65}  .table-container .promote-wrapper .modal.show{background:rgba(0,0,0,.5)}  .table-container .promote-wrapper .modal .modal-content .modal-header{padding:1rem 1rem 0;border-bottom:none}  .table-container .promote-wrapper .modal .modal-content .modal-header .close:focus{outline:none}  .table-container .promote-wrapper .modal .modal-content .modal-body{padding:1rem 1.75rem}@media screen and (orientation:portrait){  .table-container .promote-wrapper .modal .modal-content .modal-body .sub-titles-students p{font-size:1rem}}  .table-container .promote-wrapper .modal .modal-content .modal-body .sub-titles-students.text-incremented p{font-size:large!important}  .table-container .promote-wrapper h6{color:#00809a;font-size:small}  .table-container .promote-wrapper hr{border-top:1px solid #00809a}  .table-container .promote-wrapper h6.actions{color:#00809a;font-size:medium;position:relative;top:-1.75rem;background:#fff;width:-moz-fit-content;width:fit-content;padding-inline:.5rem;margin-bottom:-1rem}  .table-container .promote-wrapper button.btn{margin-left:auto;min-width:8rem;font-size:1rem;line-height:1.5}@media screen and (orientation:portrait) and (max-width:767px){  .table-container .promote-wrapper button.btn{width:100%}}  .table-container .promote-wrapper button.btn,   .table-container .promote-wrapper button.btn[disabled]{background-color:#00809a;color:#fff;border-color:#00809a}  .table-container .promote-wrapper button.btn:active{background-color:#00809a!important;color:#fff!important;border-color:#00809a!important}  .table-container .promote-wrapper button.btn.cancel-btn{border-color:#9fa9bd;background-color:#9fa9bd;color:#fff}  .table-container .promote-wrapper button.btn:focus,   .table-container .promote-wrapper button.btn:not(:disabled):not(.disabled):active:focus{box-shadow:none}  .table-container .promote-wrapper button.btn:focus,   .table-container .promote-wrapper button.btn:hover{background-color:#fff;color:#00809a;border-color:#00809a}  .table-container .promote-wrapper button.btn:hover.inactive,   .table-container .promote-wrapper button.btn:hover[disabled]{background-color:#00809a;color:#fff;cursor:default}  .table-container .promote-wrapper button.btn:hover.cancel-btn{background-color:#fff;color:#9fa9bd}  .table-container .promote-wrapper button.btn:hover.cancel-btn.inactive,   .table-container .promote-wrapper button.btn:hover.cancel-btn[disabled]{background-color:#9fa9bd;color:#fff}@media (max-width:768px){  .table-container .promote-wrapper button.btn{margin:10px 0;margin-left:0!important;font-size:.7rem}}  .estilo-total{text-align:right;margin:0 2.5rem 2rem 0}@media (max-width:768px){  .estilo-total{text-align:left}}  .estilo-total h5{font-size:1rem}  .nb-theme-default nb-tabset nb-tab{padding:1rem 2rem!important}  .nb-theme-default ng2-smart-table.is-multi.table-block-component table thead tr:first-child th:first-child input{opacity:0}  .nb-theme-default ng2-smart-table.is-multi.table-block-component table thead tr:first-child th:first-child:before{content:\"\";width:1.4rem;height:1.4rem;background:transparent;position:absolute;border:1px solid #00809a;border-radius:3px;top:.9rem;transform:translateX(-.25rem)}  .nb-theme-default ng2-smart-table.is-multi.table-block-component.is-checked table thead tr:first-child th:first-child:before,   .nb-theme-default ng2-smart-table.is-multi.table-block-component table tbody tr.selected td:first-child:before{background:#00809a!important}  .nb-theme-default ng2-smart-table.is-multi.table-block-component.is-checked table thead tr:first-child th:first-child:after{content:\"\";width:.8rem;height:.5rem;background:transparent;display:block;position:absolute;top:1.25rem;border-color:#fff;border-style:solid;border-width:0 0 4px 4px;transform:translateX(1px) rotate(-50deg)}  .nb-theme-default ng2-smart-table.is-multi.table-block-component table tbody tr td:first-child input{opacity:0}  .nb-theme-default ng2-smart-table.is-multi.table-block-component table tbody tr td:first-child input:focus{box-shadow:none}  .nb-theme-default ng2-smart-table.is-multi.table-block-component table tbody tr td:first-child:not([colspan=\"10\"]):before{content:\"\";width:1.4rem;height:1.4rem;background:transparent;position:absolute;border:1px solid #00809a;border-radius:3px;top:.9rem;transform:translateX(-.75rem);margin-inline:auto}  .nb-theme-default ng2-smart-table.is-multi.table-block-component table tbody tr.selected td:first-child:after{content:\"\";width:.8rem;height:.5rem;background:transparent;display:block;position:absolute;top:1.25rem;border-color:#fff;border-style:solid;border-width:0 0 4px 4px;transform:translateX(1rem) rotate(-50deg)}  .nb-theme-default ng2-smart-table.is-empty table tbody tr td:before,   .nb-theme-default ng2-smart-table.is-empty table thead tr th:nth-child(2){display:none}  .nb-theme-default ng2-smart-table.is-multi:not(.is-empty) table tbody tr td:first-child,   .nb-theme-default ng2-smart-table.is-multi:not(.is-empty) table thead tr th:first-child{min-width:4.9rem;width:4.9rem}  .nb-theme-default ng2-smart-table table tr td,   .nb-theme-default ng2-smart-table table tr th,   .nb-theme-default ng2-smart-table table tr th a{font-family:Montserrat;font-weight:300;font-style:normal;font-size:.8rem}  .nb-theme-default ng2-smart-table table tr.ng2-smart-titles th a.sort.asc,   .nb-theme-default ng2-smart-table table tr.ng2-smart-titles th a.sort.desc{font-weight:300}  .nb-theme-default ng2-smart-table thead tr.ng2-smart-filters th{padding:.375rem 1rem}  .nb-theme-default ng2-smart-table table tr.ng2-smart-titles th{padding:.875rem 2rem 0;text-align:left}  .nb-theme-default ng2-smart-table.no-data table tr.ng2-smart-titles th{padding:.875rem 2rem;text-align:left}  .nb-theme-default ng2-smart-table .ng2-smart-actions{text-align:center!important}  .nb-theme-default ng2-smart-table table tr.evaluated-env-row .ng2-smart-actions ng2-st-tbody-custom{grid-template-columns:auto auto!important}  .nb-theme-default ng2-smart-table table tr.evaluated-env-row .ng2-smart-actions ng2-st-tbody-custom a.ng2-smart-action-custom-custom:has(i.icon-trash),   .nb-theme-default ng2-smart-table table tr.evaluated-env-row .ng2-smart-actions ng2-st-tbody-custom a.ng2-smart-action-custom-custom:last-child{display:none!important}  .nb-theme-default ng2-smart-table.has-img-in-first-col tbody tr td:nth-child(2){text-align:center}  .nb-theme-default ng2-smart-table thead{border:1px solid #00809a}  .nb-theme-default ng2-smart-table thead tr.ng2-smart-filters th.ng2-smart-th ng2-smart-table-filter div.ng2-smart-filter default-table-filter input-filter input,   .nb-theme-default ng2-smart-table thead tr.ng2-smart-filters th.ng2-smart-th ng2-smart-table-filter div.ng2-smart-filter default-table-filter input-filter input.ng-valid{border:1px solid #00809a!important}  .nb-theme-default ng2-smart-table thead tr.ng2-smart-filters th.ng2-smart-th ng2-smart-table-filter div.ng2-smart-filter default-table-filter input-filter input.ng-valid::-moz-placeholder,   .nb-theme-default ng2-smart-table thead tr.ng2-smart-filters th.ng2-smart-th ng2-smart-table-filter div.ng2-smart-filter default-table-filter input-filter input::-moz-placeholder{color:transparent!important}  .nb-theme-default ng2-smart-table thead tr.ng2-smart-filters th.ng2-smart-th ng2-smart-table-filter div.ng2-smart-filter default-table-filter input-filter input.ng-valid::placeholder,   .nb-theme-default ng2-smart-table thead tr.ng2-smart-filters th.ng2-smart-th ng2-smart-table-filter div.ng2-smart-filter default-table-filter input-filter input::placeholder{color:transparent!important}  .nb-theme-default ng2-smart-table thead tr th{text-align:center;border:none!important;border-right:1px solid #00809a!important}  .nb-theme-default ng2-smart-table thead tr th,   .nb-theme-default ng2-smart-table thead tr th a{color:#00809a!important}  .nb-theme-default ng2-smart-table tbody{border:1px solid #00809a}  .nb-theme-default ng2-smart-table tbody tr:nth-child(2n){background-color:#ebeff5}  .nb-theme-default ng2-smart-table tbody tr:hover{background-color:#e6e7e8!important}  .nb-theme-default ng2-smart-table tbody tr td{color:#00809a!important;border:none!important;border-right:1px solid #00809a!important;max-width:20rem;word-break:break-word}  .nb-theme-default ng2-smart-table tbody tr td img{width:3.5rem;height:3.5rem;-o-object-fit:contain;object-fit:contain}  .nb-theme-default ng2-smart-table tbody tr td:first-child{padding-left:1rem;padding-right:1rem}  .nb-theme-default ng2-smart-table tbody tr td.ng2-smart-actions ng2-st-tbody-edit-delete{display:none!important}  .nb-theme-default ng2-smart-table tbody tr td.ng2-smart-actions ng2-st-tbody-custom{display:grid;grid-template-columns:auto auto auto;grid-column-gap:.5rem}  .nb-theme-default ng2-smart-table tbody tr td.ng2-smart-actions a.ng2-smart-action{color:#00809a!important;font-size:1.4rem!important}  .nb-theme-default ng2-smart-table tbody tr td.evaluated-env-row .ng2-smart-actions ng2-st-tbody-custom{grid-template-columns:auto auto!important}  .nb-theme-default ng2-smart-table tbody tr td.evaluated-env-row .ng2-smart-actions ng2-st-tbody-custom a.ng2-smart-action-custom-custom:has(i.icon-trash),   .nb-theme-default ng2-smart-table tbody tr td.evaluated-env-row .ng2-smart-actions ng2-st-tbody-custom a.ng2-smart-action-custom-custom:last-child{display:none!important}  .nb-theme-default ng2-smart-table tbody tr.evaluated-env-row .ng2-smart-actions ng2-st-tbody-custom{grid-template-columns:auto auto!important}  .nb-theme-default ng2-smart-table tbody tr.evaluated-env-row .ng2-smart-actions ng2-st-tbody-custom a.ng2-smart-action-custom-custom:has(i.icon-trash),   .nb-theme-default ng2-smart-table tbody tr.evaluated-env-row .ng2-smart-actions ng2-st-tbody-custom a.ng2-smart-action-custom-custom:last-child{display:none!important}  .nb-theme-default ng2-smart-table.hide-delete tbody .ng2-smart-actions ng2-st-tbody-custom,   .nb-theme-default ng2-smart-table.hide-edit tbody .ng2-smart-actions ng2-st-tbody-custom,   .nb-theme-default ng2-smart-table.hide-view tbody .ng2-smart-actions ng2-st-tbody-custom{grid-template-columns:auto auto}  .nb-theme-default ng2-smart-table.hide-delete.hide-edit tbody .ng2-smart-actions ng2-st-tbody-custom,   .nb-theme-default ng2-smart-table.hide-edit.hide-view tbody .ng2-smart-actions ng2-st-tbody-custom,   .nb-theme-default ng2-smart-table.hide-view.hide-delete tbody .ng2-smart-actions ng2-st-tbody-custom{grid-template-columns:auto}  .nb-theme-default ng2-smart-table.hide-delete.hide-edit:not(.hide-view) tbody .ng2-smart-actions ng2-st-tbody-custom a.ng2-smart-action:first-child,   .nb-theme-default ng2-smart-table.hide-delete.hide-view:not(.hide-edit) tbody .ng2-smart-actions ng2-st-tbody-custom a.ng2-smart-action:nth-child(2),   .nb-theme-default ng2-smart-table.hide-delete tbody .ng2-smart-actions ng2-st-tbody-custom a.ng2-smart-action:nth-child(2){border-right:none}  .nb-theme-default ng2-smart-table.hide-delete tbody .ng2-smart-actions ng2-st-tbody-custom .ng2-smart-action:last-child,   .nb-theme-default ng2-smart-table.hide-edit tbody .ng2-smart-actions ng2-st-tbody-custom .ng2-smart-action:nth-child(2),   .nb-theme-default ng2-smart-table.hide-view tbody .ng2-smart-actions ng2-st-tbody-custom .ng2-smart-action:first-child{display:none}  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination{border:none!important}  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item{cursor:pointer;border:1px solid #00809a!important}  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item:not(:nth-last-child(2)){border-right:none!important}  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item:first-child,   .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item:last-child{display:none}  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item:nth-child(2) span,   .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item:nth-last-child(2) span{transform:scaleY(1.5);display:inline-block}  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item.disabled .page-link,   .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item .page-link{background:none}  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item .page-link{color:#00809a;font-size:small;padding:.9rem 1.2rem}@media screen and (min-width:576px) and (orientation:portrait){  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item .page-link{font-size:medium}}@media screen and (min-width:992px) and (orientation:landscape){  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item .page-link{padding:.8rem 1.1rem;font-size:.75rem}}@media screen and (min-width:1200px) and (min-width:1900px) and (orientation:landscape){  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item .page-link{padding:.95rem 1.4rem;font-size:1rem}}  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item.disabled{border-color:#909090!important}  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item.disabled:nth-child(2){border-right:none!important}  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item.disabled:nth-last-child(2){border-left:none!important}  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item.disabled .page-link{color:#909090}  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item.active .page-link{color:#fff;background:#00809a}  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item:nth-child(2){border-bottom-left-radius:.35rem;border-top-left-radius:.35rem}  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item:nth-last-child(2){border-bottom-right-radius:.35rem;border-top-right-radius:.35rem}  peca-yearbook ng2-st-tbody-custom{display:initial!important}@media screen and (orientation:landscape) and (min-width:640px){  form .fields-container{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:baseline}}@media screen and (orientation:landscape) and (min-width:640px) and (min-width:992px) and (orientation:landscape){  form .fields-container{justify-content:space-between}}@media screen and (orientation:portrait) and (min-width:768px){  form .fields-container{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:baseline}}@media screen and (orientation:portrait) and (min-width:768px) and (min-width:992px) and (orientation:landscape){  form .fields-container{justify-content:space-between}}  form .fields-container label{width:100%;color:#00809a;margin-bottom:.2rem;font-size:.8rem;color:grey}  form .fields-container .floating-loading{font-size:.8rem;position:absolute;font-size:smaller;right:0}  form .fields-container .form-group .error-message{color:#f35f5f;font-size:13px}@media only screen and (min-width:768px){  form .fields-container .form-group .error-message{font-size:13px}}@media only screen and (min-width:1024px){  form .fields-container .form-group .error-message{font-size:13px}}  form .fields-container button{margin-left:auto;min-width:8rem;font-size:1rem;line-height:1.5}@media screen and (orientation:portrait) and (max-width:767px){  form .fields-container button{width:100%}}  form .fields-container button,   form .fields-container button[disabled]{background-color:#00809a;color:#fff;border-color:#00809a}  form .fields-container button:active{background-color:#00809a!important;color:#fff!important;border-color:#00809a!important}  form .fields-container button.cancel-btn{border-color:#9fa9bd;background-color:#9fa9bd;color:#fff}  form .fields-container button:focus,   form .fields-container button:not(:disabled):not(.disabled):active:focus{box-shadow:none}  form .fields-container button:focus,   form .fields-container button:hover{background-color:#fff;color:#00809a;border-color:#00809a}  form .fields-container button:hover.inactive,   form .fields-container button:hover[disabled]{background-color:#00809a;color:#fff;cursor:default}  form .fields-container button:hover.cancel-btn{background-color:#fff;color:#9fa9bd}  form .fields-container button:hover.cancel-btn.inactive,   form .fields-container button:hover.cancel-btn[disabled]{background-color:#9fa9bd;color:#fff}@media (max-width:768px){  form .fields-container button{margin:10px 0;margin-left:0!important;font-size:.7rem}}  form .fields-container .form-group{position:relative}@media screen and (orientation:landscape) and (min-width:640px){  form .fields-container .form-group{max-width:100%;flex:0 0 100%}}@media screen and (orientation:portrait) and (min-width:768px){  form .fields-container .form-group{max-width:100%;flex:0 0 100%}}@media screen and (min-width:992px) and (orientation:landscape){  form .fields-container .form-group{max-width:46.5%;flex:0 0 46.5%}}@media screen and (min-width:1200px) and (orientation:landscape){  form .fields-container .form-group{max-width:47.25%;flex:0 0 47.25%}}@media screen and (min-width:1200px) and (min-width:1680px) and (orientation:landscape){  form .fields-container .form-group{max-width:47.75%;flex:0 0 47.75%}}  form .fields-container .form-control{color:#615a5a;font-size:.8rem}  form .fields-container .form-control[readonly]{background-color:#fff}  form .fields-container .form-control:focus{box-shadow:none}  form .fields-container .form-control.ng-touched.ng-invalid{border:2px solid #f35f5f}  form .fields-container .form-control.ng-touched.ng-valid.ng-select-focused.ng-dirty,   form .fields-container .form-control.ng-touched.ng-valid:focus.ng-dirty{border:2px solid #81b03e}  form .fields-container .form-control.ng-touched[readonly]{border:1px solid #ced4da!important}  form .fields-container .form-control.ng-touched~.error-message{display:block}  form .fields-container .form-control.ng-touched[readonly]~.error-message{display:none!important}  form .fields-container .form-control[readonly]{cursor:default}  form .fields-container .form-control[readonly]:focus{border:1px solid #ced4da!important}  form .fields-container .form-control.ng-untouched~.error-message{display:none}  form .fields-container .ng-select .ng-dropdown-panel{z-index:3}  form .fields-container .ng-select .ng-dropdown-panel .ng-dropdown-panel-items .ng-option.ng-option-marked a,   form .fields-container .ng-select .ng-dropdown-panel .ng-dropdown-panel-items .ng-option.ng-option-marked small{font-weight:700}  form .fields-container .ng-select .ng-dropdown-panel .scroll-host{left:-.75rem;top:.35rem;background:#fff;border:1px solid #ced4da;border-top:0 solid #ced4da}  form .fields-container .ng-select .ng-dropdown-panel .scroll-host .scrollable-content{padding:0 1rem}  form .fields-container .ng-select.ng-select-opened .ng-select-container{z-index:3}  form .fields-container .ng-select .ng-select-container .ng-placeholder{color:#6c757d}  form .fields-container .ng-select .ng-select-container.ng-has-value .ng-placeholder{display:none}  form .fields-container .ng-select.ng-untouched.image-status .ng-select-container .ng-placeholder,   form .fields-container .ng-select.ng-untouched.ng-invalid .ng-select-container .ng-placeholder{display:block}  form .fields-container .ng-select.ng-untouched.ng-valid .ng-select-container .ng-placeholder{display:none}  form .fields-container .ng-select.ng-touched.ng-invalid .ng-select-container .ng-placeholder,   form .fields-container .ng-select.ng-touched.ng-pristine .ng-select-container .ng-placeholder{display:block}  form .fields-container .ng-select.ng-touched.ng-invalid .ng-select-container .ng-placeholder{display:block!important}  form .fields-container .ng-select.ng-dirty.is-in-modal .ng-select-container.ng-has-value .ng-placeholder,   form .fields-container .ng-select.ng-touched.ng-pristine .ng-select-container.ng-has-value .ng-placeholder{display:none}  form .fields-container .ng-select.ng-select-filtered .ng-select-container .ng-placeholder,   form .fields-container .ng-select.ng-select-filtered.ng-select-opened .ng-select-container .ng-placeholder{display:none!important}  form .fields-container .ng-select .ng-clear-wrapper .ng-clear{color:#ced4da}  form .fields-container .ng-select .ng-arrow-wrapper{width:1rem}  form .fields-container .ng-select .ng-arrow-wrapper .ng-arrow{height:.5rem;width:.5rem;border-color:#ced4da;border-style:solid;border-width:0 2px 2px 0;transform:rotate(45deg);top:-.15rem}  .custom-table-olympic-container ng2-smart-table.is-multi.table-block-component table tbody tr.selected td:first-child:after{left:16px!important}  .custom-table-olympic-container ng2-smart-table.is-multi.table-block-component.is-checked table thead tr:first-child th:first-child:after{content:\"\";width:.8rem;height:.5rem;background:transparent;display:block;position:absolute;top:1.25rem;border-color:#fff;border-style:solid;border-width:0 0 4px 4px;transform:translateX(1px) rotate(-50deg)}  .custom-table-olympic-container ng2-smart-table.is-multi.table-block-component.is-checked table thead tr:first-child th:first-child:before{background:#00809a!important;content:\"\";width:1.4rem;height:1.4rem;background:transparent;position:absolute;border:1px solid #00809a;border-radius:3px;top:.9rem;transform:translateX(-.25rem)}"];
+var styles = [".btn-blue[_ngcontent-%COMP%]{background-color:#00809a;color:#fff;border:1px solid #00809a}.btn-blue[_ngcontent-%COMP%]:hover{background-color:#fff;color:#00809a}.primary-color[_ngcontent-%COMP%]{color:#00809a}  .table-container #students-current-count-top{height:1px;background:#fff;top:-4.75rem;position:relative;z-index:-1;visibility:hidden}  .table-container #students-current-count{top:4.75rem!important;z-index:1!important;background:#fff}  .table-container #students-current-count.shadow-on{box-shadow:0 9px 8px -3px rgba(0,0,0,.05)}  .table-container #students-current-count p{color:#00809a}  .table-container .table-element{overflow-x:auto}  .table-container .table-title{width:100%;color:#00809a;position:relative;bottom:-.85rem}  .table-container .promote-wrapper{margin-top:2rem;border:1px solid #00809a;border-radius:10px;padding:1rem}  .table-container .promote-wrapper.disabled{opacity:.65}  .table-container .promote-wrapper .modal.show{background:rgba(0,0,0,.5)}  .table-container .promote-wrapper .modal .modal-content .modal-header{padding:1rem 1rem 0;border-bottom:none}  .table-container .promote-wrapper .modal .modal-content .modal-header .close:focus{outline:none}  .table-container .promote-wrapper .modal .modal-content .modal-body{padding:1rem 1.75rem}@media screen and (orientation:portrait){  .table-container .promote-wrapper .modal .modal-content .modal-body .sub-titles-students p{font-size:1rem}}  .table-container .promote-wrapper .modal .modal-content .modal-body .sub-titles-students.text-incremented p{font-size:large!important}  .table-container .promote-wrapper h6{color:#00809a;font-size:small}  .table-container .promote-wrapper hr{border-top:1px solid #00809a}  .table-container .promote-wrapper h6.actions{color:#00809a;font-size:medium;position:relative;top:-1.75rem;background:#fff;width:-moz-fit-content;width:fit-content;padding-inline:.5rem;margin-bottom:-1rem}  .table-container .promote-wrapper button.btn{margin-left:auto;min-width:8rem;font-size:1rem;line-height:1.5}@media screen and (orientation:portrait) and (max-width:767px){  .table-container .promote-wrapper button.btn{width:100%}}  .table-container .promote-wrapper button.btn,   .table-container .promote-wrapper button.btn[disabled]{background-color:#00809a;color:#fff;border-color:#00809a}  .table-container .promote-wrapper button.btn:active{background-color:#00809a!important;color:#fff!important;border-color:#00809a!important}  .table-container .promote-wrapper button.btn.cancel-btn{border-color:#9fa9bd;background-color:#9fa9bd;color:#fff}  .table-container .promote-wrapper button.btn:focus,   .table-container .promote-wrapper button.btn:not(:disabled):not(.disabled):active:focus{box-shadow:none}  .table-container .promote-wrapper button.btn:focus,   .table-container .promote-wrapper button.btn:hover{background-color:#fff;color:#00809a;border-color:#00809a}  .table-container .promote-wrapper button.btn:hover.inactive,   .table-container .promote-wrapper button.btn:hover[disabled]{background-color:#00809a;color:#fff;cursor:default}  .table-container .promote-wrapper button.btn:hover.cancel-btn{background-color:#fff;color:#9fa9bd}  .table-container .promote-wrapper button.btn:hover.cancel-btn.inactive,   .table-container .promote-wrapper button.btn:hover.cancel-btn[disabled]{background-color:#9fa9bd;color:#fff}@media (max-width:768px){  .table-container .promote-wrapper button.btn{margin:10px 0;margin-left:0!important;font-size:.7rem}}  .estilo-total{text-align:right;margin:0 2.5rem 2rem 0}@media (max-width:768px){  .estilo-total{text-align:left}}  .estilo-total h5{font-size:1rem}  .nb-theme-default nb-tabset nb-tab{padding:1rem 2rem!important}  .nb-theme-default ng2-smart-table.is-multi.table-block-component table thead tr:first-child th:first-child input{opacity:0}  .nb-theme-default ng2-smart-table.is-multi.table-block-component table thead tr:first-child th:first-child:before{content:\"\";width:1.4rem;height:1.4rem;background:transparent;position:absolute;border:1px solid #00809a;border-radius:3px;top:.9rem;transform:translateX(-.25rem)}  .nb-theme-default ng2-smart-table.is-multi.table-block-component.is-checked table thead tr:first-child th:first-child:before,   .nb-theme-default ng2-smart-table.is-multi.table-block-component table tbody tr.selected td:first-child:before{background:#00809a!important}  .nb-theme-default ng2-smart-table.is-multi.table-block-component.is-checked table thead tr:first-child th:first-child:after{content:\"\";width:.8rem;height:.5rem;background:transparent;display:block;position:absolute;top:1.25rem;border-color:#fff;border-style:solid;border-width:0 0 4px 4px;transform:translateX(1px) rotate(-50deg)}  .nb-theme-default ng2-smart-table.is-multi.table-block-component table tbody tr td:first-child input{opacity:0}  .nb-theme-default ng2-smart-table.is-multi.table-block-component table tbody tr td:first-child input:focus{box-shadow:none}  .nb-theme-default ng2-smart-table.is-multi.table-block-component table tbody tr td:first-child:not([colspan=\"10\"]):before{content:\"\";width:1.4rem;height:1.4rem;background:transparent;position:absolute;border:1px solid #00809a;border-radius:3px;top:.9rem;transform:translateX(-.75rem);margin-inline:auto}  .nb-theme-default ng2-smart-table.is-multi.table-block-component table tbody tr.selected td:first-child:after{content:\"\";width:.8rem;height:.5rem;background:transparent;display:block;position:absolute;top:1.25rem;border-color:#fff;border-style:solid;border-width:0 0 4px 4px;transform:translateX(1rem) rotate(-50deg)}  .nb-theme-default ng2-smart-table.is-empty table tbody tr td:before,   .nb-theme-default ng2-smart-table.is-empty table thead tr th:nth-child(2){display:none}  .nb-theme-default ng2-smart-table.is-multi:not(.is-empty) table tbody tr td:first-child,   .nb-theme-default ng2-smart-table.is-multi:not(.is-empty) table thead tr th:first-child{min-width:4.9rem;width:4.9rem}  .nb-theme-default ng2-smart-table table tr td,   .nb-theme-default ng2-smart-table table tr th,   .nb-theme-default ng2-smart-table table tr th a{font-family:Montserrat;font-weight:300;font-style:normal;font-size:.8rem}  .nb-theme-default ng2-smart-table table tr.ng2-smart-titles th a.sort.asc,   .nb-theme-default ng2-smart-table table tr.ng2-smart-titles th a.sort.desc{font-weight:300}  .nb-theme-default ng2-smart-table thead tr.ng2-smart-filters th{padding:.375rem 1rem}  .nb-theme-default ng2-smart-table table tr.ng2-smart-titles th{padding:.875rem 2rem 0;text-align:left}  .nb-theme-default ng2-smart-table.no-data table tr.ng2-smart-titles th{padding:.875rem 2rem;text-align:left}  .nb-theme-default ng2-smart-table .ng2-smart-actions{text-align:center!important}  .nb-theme-default ng2-smart-table table tr.evaluated-env-row .ng2-smart-actions ng2-st-tbody-custom{grid-template-columns:auto auto!important}  .nb-theme-default ng2-smart-table table tr.evaluated-env-row .ng2-smart-actions ng2-st-tbody-custom a.ng2-smart-action-custom-custom:has(i.icon-trash),   .nb-theme-default ng2-smart-table table tr.evaluated-env-row .ng2-smart-actions ng2-st-tbody-custom a.ng2-smart-action-custom-custom:last-child{display:none!important}  .nb-theme-default ng2-smart-table.has-img-in-first-col tbody tr td:nth-child(2){text-align:center}  .nb-theme-default ng2-smart-table thead{border:1px solid #00809a}  .nb-theme-default ng2-smart-table thead tr.ng2-smart-filters th.ng2-smart-th ng2-smart-table-filter div.ng2-smart-filter default-table-filter input-filter input,   .nb-theme-default ng2-smart-table thead tr.ng2-smart-filters th.ng2-smart-th ng2-smart-table-filter div.ng2-smart-filter default-table-filter input-filter input.ng-valid{border:1px solid #00809a!important}  .nb-theme-default ng2-smart-table thead tr.ng2-smart-filters th.ng2-smart-th ng2-smart-table-filter div.ng2-smart-filter default-table-filter input-filter input.ng-valid::-moz-placeholder,   .nb-theme-default ng2-smart-table thead tr.ng2-smart-filters th.ng2-smart-th ng2-smart-table-filter div.ng2-smart-filter default-table-filter input-filter input::-moz-placeholder{color:transparent!important}  .nb-theme-default ng2-smart-table thead tr.ng2-smart-filters th.ng2-smart-th ng2-smart-table-filter div.ng2-smart-filter default-table-filter input-filter input.ng-valid::placeholder,   .nb-theme-default ng2-smart-table thead tr.ng2-smart-filters th.ng2-smart-th ng2-smart-table-filter div.ng2-smart-filter default-table-filter input-filter input::placeholder{color:transparent!important}  .nb-theme-default ng2-smart-table thead tr th{text-align:center;border:none!important;border-right:1px solid #00809a!important}  .nb-theme-default ng2-smart-table thead tr th,   .nb-theme-default ng2-smart-table thead tr th a{color:#00809a!important}  .nb-theme-default ng2-smart-table tbody{border:1px solid #00809a}  .nb-theme-default ng2-smart-table tbody tr:nth-child(2n){background-color:#ebeff5}  .nb-theme-default ng2-smart-table tbody tr:hover{background-color:#e6e7e8!important}  .nb-theme-default ng2-smart-table tbody tr td{color:#00809a!important;border:none!important;border-right:1px solid #00809a!important;max-width:20rem;word-break:break-word}  .nb-theme-default ng2-smart-table tbody tr td img{width:3.5rem;height:3.5rem;-o-object-fit:contain;object-fit:contain}  .nb-theme-default ng2-smart-table tbody tr td:first-child{padding-left:1rem;padding-right:1rem}  .nb-theme-default ng2-smart-table tbody tr td.ng2-smart-actions ng2-st-tbody-edit-delete{display:none!important}  .nb-theme-default ng2-smart-table tbody tr td.ng2-smart-actions ng2-st-tbody-custom{display:grid;grid-template-columns:auto auto auto;grid-column-gap:.5rem}  .nb-theme-default ng2-smart-table tbody tr td.ng2-smart-actions a.ng2-smart-action{color:#00809a!important;font-size:1.4rem!important}  .nb-theme-default ng2-smart-table tbody tr td.evaluated-env-row .ng2-smart-actions ng2-st-tbody-custom{grid-template-columns:auto auto!important}  .nb-theme-default ng2-smart-table tbody tr td.evaluated-env-row .ng2-smart-actions ng2-st-tbody-custom a.ng2-smart-action-custom-custom:has(i.icon-trash),   .nb-theme-default ng2-smart-table tbody tr td.evaluated-env-row .ng2-smart-actions ng2-st-tbody-custom a.ng2-smart-action-custom-custom:last-child{display:none!important}  .nb-theme-default ng2-smart-table tbody tr.evaluated-env-row .ng2-smart-actions ng2-st-tbody-custom{grid-template-columns:auto auto!important}  .nb-theme-default ng2-smart-table tbody tr.evaluated-env-row .ng2-smart-actions ng2-st-tbody-custom a.ng2-smart-action-custom-custom:has(i.icon-trash),   .nb-theme-default ng2-smart-table tbody tr.evaluated-env-row .ng2-smart-actions ng2-st-tbody-custom a.ng2-smart-action-custom-custom:last-child{display:none!important}  .nb-theme-default ng2-smart-table tbody tr.teacher-row .ng2-smart-actions ng2-st-tbody-custom{display:inline-flex!important;justify-content:center;align-items:center;gap:.5rem}  .nb-theme-default ng2-smart-table tbody tr.teacher-row.no-coevaluation-link .ng2-smart-actions ng2-st-tbody-custom a.ng2-smart-action:nth-child(3){display:none!important}  .nb-theme-default ng2-smart-table.hide-delete tbody tr.teacher-row.has-coevaluation-link .ng2-smart-actions ng2-st-tbody-custom a.ng2-smart-action:nth-child(3){border-right:none}  .nb-theme-default ng2-smart-table.hide-delete tbody .ng2-smart-actions ng2-st-tbody-custom,   .nb-theme-default ng2-smart-table.hide-edit tbody .ng2-smart-actions ng2-st-tbody-custom,   .nb-theme-default ng2-smart-table.hide-view tbody .ng2-smart-actions ng2-st-tbody-custom{grid-template-columns:auto auto}  .nb-theme-default ng2-smart-table.hide-delete.hide-edit tbody .ng2-smart-actions ng2-st-tbody-custom,   .nb-theme-default ng2-smart-table.hide-edit.hide-view tbody .ng2-smart-actions ng2-st-tbody-custom,   .nb-theme-default ng2-smart-table.hide-view.hide-delete tbody .ng2-smart-actions ng2-st-tbody-custom{grid-template-columns:auto}  .nb-theme-default ng2-smart-table.hide-delete.hide-edit:not(.hide-view) tbody .ng2-smart-actions ng2-st-tbody-custom a.ng2-smart-action:first-child,   .nb-theme-default ng2-smart-table.hide-delete.hide-view:not(.hide-edit) tbody .ng2-smart-actions ng2-st-tbody-custom a.ng2-smart-action:nth-child(2),   .nb-theme-default ng2-smart-table.hide-delete tbody .ng2-smart-actions ng2-st-tbody-custom a.ng2-smart-action:nth-child(2){border-right:none}  .nb-theme-default ng2-smart-table.hide-delete tbody .ng2-smart-actions ng2-st-tbody-custom .ng2-smart-action:last-child,   .nb-theme-default ng2-smart-table.hide-edit tbody .ng2-smart-actions ng2-st-tbody-custom .ng2-smart-action:nth-child(2),   .nb-theme-default ng2-smart-table.hide-view tbody .ng2-smart-actions ng2-st-tbody-custom .ng2-smart-action:first-child{display:none}  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination{border:none!important}  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item{cursor:pointer;border:1px solid #00809a!important}  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item:not(:nth-last-child(2)){border-right:none!important}  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item:first-child,   .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item:last-child{display:none}  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item:nth-child(2) span,   .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item:nth-last-child(2) span{transform:scaleY(1.5);display:inline-block}  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item.disabled .page-link,   .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item .page-link{background:none}  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item .page-link{color:#00809a;font-size:small;padding:.9rem 1.2rem}@media screen and (min-width:576px) and (orientation:portrait){  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item .page-link{font-size:medium}}@media screen and (min-width:992px) and (orientation:landscape){  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item .page-link{padding:.8rem 1.1rem;font-size:.75rem}}@media screen and (min-width:1200px) and (min-width:1900px) and (orientation:landscape){  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item .page-link{padding:.95rem 1.4rem;font-size:1rem}}  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item.disabled{border-color:#909090!important}  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item.disabled:nth-child(2){border-right:none!important}  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item.disabled:nth-last-child(2){border-left:none!important}  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item.disabled .page-link{color:#909090}  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item.active .page-link{color:#fff;background:#00809a}  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item:nth-child(2){border-bottom-left-radius:.35rem;border-top-left-radius:.35rem}  .nb-theme-default ng2-smart-table nav.ng2-smart-pagination-nav ul.pagination li.page-item:nth-last-child(2){border-bottom-right-radius:.35rem;border-top-right-radius:.35rem}  peca-yearbook ng2-st-tbody-custom{display:initial!important}@media screen and (orientation:landscape) and (min-width:640px){  form .fields-container{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:baseline}}@media screen and (orientation:landscape) and (min-width:640px) and (min-width:992px) and (orientation:landscape){  form .fields-container{justify-content:space-between}}@media screen and (orientation:portrait) and (min-width:768px){  form .fields-container{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:baseline}}@media screen and (orientation:portrait) and (min-width:768px) and (min-width:992px) and (orientation:landscape){  form .fields-container{justify-content:space-between}}  form .fields-container label{width:100%;color:#00809a;margin-bottom:.2rem;font-size:.8rem;color:grey}  form .fields-container .floating-loading{font-size:.8rem;position:absolute;font-size:smaller;right:0}  form .fields-container .form-group .error-message{color:#f35f5f;font-size:13px}@media only screen and (min-width:768px){  form .fields-container .form-group .error-message{font-size:13px}}@media only screen and (min-width:1024px){  form .fields-container .form-group .error-message{font-size:13px}}  form .fields-container button{margin-left:auto;min-width:8rem;font-size:1rem;line-height:1.5}@media screen and (orientation:portrait) and (max-width:767px){  form .fields-container button{width:100%}}  form .fields-container button,   form .fields-container button[disabled]{background-color:#00809a;color:#fff;border-color:#00809a}  form .fields-container button:active{background-color:#00809a!important;color:#fff!important;border-color:#00809a!important}  form .fields-container button.cancel-btn{border-color:#9fa9bd;background-color:#9fa9bd;color:#fff}  form .fields-container button:focus,   form .fields-container button:not(:disabled):not(.disabled):active:focus{box-shadow:none}  form .fields-container button:focus,   form .fields-container button:hover{background-color:#fff;color:#00809a;border-color:#00809a}  form .fields-container button:hover.inactive,   form .fields-container button:hover[disabled]{background-color:#00809a;color:#fff;cursor:default}  form .fields-container button:hover.cancel-btn{background-color:#fff;color:#9fa9bd}  form .fields-container button:hover.cancel-btn.inactive,   form .fields-container button:hover.cancel-btn[disabled]{background-color:#9fa9bd;color:#fff}@media (max-width:768px){  form .fields-container button{margin:10px 0;margin-left:0!important;font-size:.7rem}}  form .fields-container .form-group{position:relative}@media screen and (orientation:landscape) and (min-width:640px){  form .fields-container .form-group{max-width:100%;flex:0 0 100%}}@media screen and (orientation:portrait) and (min-width:768px){  form .fields-container .form-group{max-width:100%;flex:0 0 100%}}@media screen and (min-width:992px) and (orientation:landscape){  form .fields-container .form-group{max-width:46.5%;flex:0 0 46.5%}}@media screen and (min-width:1200px) and (orientation:landscape){  form .fields-container .form-group{max-width:47.25%;flex:0 0 47.25%}}@media screen and (min-width:1200px) and (min-width:1680px) and (orientation:landscape){  form .fields-container .form-group{max-width:47.75%;flex:0 0 47.75%}}  form .fields-container .form-control{color:#615a5a;font-size:.8rem}  form .fields-container .form-control[readonly]{background-color:#fff}  form .fields-container .form-control:focus{box-shadow:none}  form .fields-container .form-control.ng-touched.ng-invalid{border:2px solid #f35f5f}  form .fields-container .form-control.ng-touched.ng-valid.ng-select-focused.ng-dirty,   form .fields-container .form-control.ng-touched.ng-valid:focus.ng-dirty{border:2px solid #81b03e}  form .fields-container .form-control.ng-touched[readonly]{border:1px solid #ced4da!important}  form .fields-container .form-control.ng-touched~.error-message{display:block}  form .fields-container .form-control.ng-touched[readonly]~.error-message{display:none!important}  form .fields-container .form-control[readonly]{cursor:default}  form .fields-container .form-control[readonly]:focus{border:1px solid #ced4da!important}  form .fields-container .form-control.ng-untouched~.error-message{display:none}  form .fields-container .ng-select .ng-dropdown-panel{z-index:3}  form .fields-container .ng-select .ng-dropdown-panel .ng-dropdown-panel-items .ng-option.ng-option-marked a,   form .fields-container .ng-select .ng-dropdown-panel .ng-dropdown-panel-items .ng-option.ng-option-marked small{font-weight:700}  form .fields-container .ng-select .ng-dropdown-panel .scroll-host{left:-.75rem;top:.35rem;background:#fff;border:1px solid #ced4da;border-top:0 solid #ced4da}  form .fields-container .ng-select .ng-dropdown-panel .scroll-host .scrollable-content{padding:0 1rem}  form .fields-container .ng-select.ng-select-opened .ng-select-container{z-index:3}  form .fields-container .ng-select .ng-select-container .ng-placeholder{color:#6c757d}  form .fields-container .ng-select .ng-select-container.ng-has-value .ng-placeholder{display:none}  form .fields-container .ng-select.ng-untouched.image-status .ng-select-container .ng-placeholder,   form .fields-container .ng-select.ng-untouched.ng-invalid .ng-select-container .ng-placeholder{display:block}  form .fields-container .ng-select.ng-untouched.ng-valid .ng-select-container .ng-placeholder{display:none}  form .fields-container .ng-select.ng-touched.ng-invalid .ng-select-container .ng-placeholder,   form .fields-container .ng-select.ng-touched.ng-pristine .ng-select-container .ng-placeholder{display:block}  form .fields-container .ng-select.ng-touched.ng-invalid .ng-select-container .ng-placeholder{display:block!important}  form .fields-container .ng-select.ng-dirty.is-in-modal .ng-select-container.ng-has-value .ng-placeholder,   form .fields-container .ng-select.ng-touched.ng-pristine .ng-select-container.ng-has-value .ng-placeholder{display:none}  form .fields-container .ng-select.ng-select-filtered .ng-select-container .ng-placeholder,   form .fields-container .ng-select.ng-select-filtered.ng-select-opened .ng-select-container .ng-placeholder{display:none!important}  form .fields-container .ng-select .ng-clear-wrapper .ng-clear{color:#ced4da}  form .fields-container .ng-select .ng-arrow-wrapper{width:1rem}  form .fields-container .ng-select .ng-arrow-wrapper .ng-arrow{height:.5rem;width:.5rem;border-color:#ced4da;border-style:solid;border-width:0 2px 2px 0;transform:rotate(45deg);top:-.15rem}  .custom-table-olympic-container ng2-smart-table.is-multi.table-block-component table tbody tr.selected td:first-child:after{left:16px!important}  .custom-table-olympic-container ng2-smart-table.is-multi.table-block-component.is-checked table thead tr:first-child th:first-child:after{content:\"\";width:.8rem;height:.5rem;background:transparent;display:block;position:absolute;top:1.25rem;border-color:#fff;border-style:solid;border-width:0 0 4px 4px;transform:translateX(1px) rotate(-50deg)}  .custom-table-olympic-container ng2-smart-table.is-multi.table-block-component.is-checked table thead tr:first-child th:first-child:before{background:#00809a!important;content:\"\";width:1.4rem;height:1.4rem;background:transparent;position:absolute;border:1px solid #00809a;border-radius:3px;top:.9rem;transform:translateX(-.25rem)}"];
 exports.styles = styles;
 
 
@@ -257565,10 +258163,11 @@ const __lazy_10__ = tslib_1.__importStar(__webpack_require__("cXc1"));
 const __lazy_11__ = tslib_1.__importStar(__webpack_require__("+EjT"));
 const __lazy_12__ = tslib_1.__importStar(__webpack_require__("pP5w"));
 const __lazy_13__ = tslib_1.__importStar(__webpack_require__("pUXK"));
-const __lazy_14__ = tslib_1.__importStar(__webpack_require__("BpgW"));
-const __lazy_15__ = tslib_1.__importStar(__webpack_require__("mxpo"));
-const __lazy_16__ = tslib_1.__importStar(__webpack_require__("qEfG"));
-const __lazy_17__ = tslib_1.__importStar(__webpack_require__("cJWv"));
+const __lazy_14__ = tslib_1.__importStar(__webpack_require__("Cma3"));
+const __lazy_15__ = tslib_1.__importStar(__webpack_require__("BpgW"));
+const __lazy_16__ = tslib_1.__importStar(__webpack_require__("mxpo"));
+const __lazy_17__ = tslib_1.__importStar(__webpack_require__("qEfG"));
+const __lazy_18__ = tslib_1.__importStar(__webpack_require__("cJWv"));
 __webpack_require__("crGB");
 __webpack_require__("rFUz");
 const core_1 = __webpack_require__("8Y7J");
@@ -257595,7 +258194,7 @@ function renderModuleFactory(moduleFactory, options) {
     return platform_server_1.renderModuleFactory(moduleFactory, options);
 }
 exports.renderModuleFactory = renderModuleFactory;
-exports.LAZY_MODULE_MAP = { "./web/web.module#WebModule": __lazy_0__.WebModuleNgFactory, "./web/pages/previous-steps/previous-steps.module#PreviousStepsModule": __lazy_1__.PreviousStepsModuleNgFactory, "./peca/peca.module#PecaModule": __lazy_2__.PecaModuleNgFactory, "./auth/auth.module#AuthModule": __lazy_3__.AuthModuleNgFactory, "./peca/school-selection/school-selection.module#SchoolSelectionModule": __lazy_4__.SchoolSelectionModuleNgFactory, "./peca/peca-page/pdf-templates/pdf-templates.module#PdfTemplatesModule": __lazy_5__.PdfTemplatesModuleNgFactory, "./web/pages/error404/error404.module#Error404Module": __lazy_6__.Error404ModuleNgFactory, "./pages/home/home.module#HomeModule": __lazy_7__.HomeModuleNgFactory, "./pages/about/about.module#AboutModule": __lazy_8__.AboutModuleNgFactory, "./pages/sponsors/sponsors.module#SponsorsModule": __lazy_9__.SponsorsModuleNgFactory, "./pages/coordinators/coordinators.module#CoordinatorsModule": __lazy_10__.CoordinatorsModuleNgFactory, "./pages/school/school.module#SchoolModule": __lazy_11__.SchoolModuleNgFactory, "./pages/blog/blog.module#BlogModule": __lazy_12__.BlogModuleNgFactory, "./pages/environmental-evaluation/environmental-evaluation.module#EnvironmentalEvaluationModule": __lazy_13__.EnvironmentalEvaluationModuleNgFactory, "./steps/steps.module#StepsModule": __lazy_14__.StepsModuleNgFactory, "./e-learning/modules-list/modules-list.module#ModulesListModule": __lazy_15__.ModulesListModuleNgFactory, "./e-learning/module-detail/module-detail.module#ModuleDetailModule": __lazy_16__.ModuleDetailModuleNgFactory, "./school-detail/school-detail.module#SchoolDetailModule": __lazy_17__.SchoolDetailModuleNgFactory };
+exports.LAZY_MODULE_MAP = { "./web/web.module#WebModule": __lazy_0__.WebModuleNgFactory, "./web/pages/previous-steps/previous-steps.module#PreviousStepsModule": __lazy_1__.PreviousStepsModuleNgFactory, "./peca/peca.module#PecaModule": __lazy_2__.PecaModuleNgFactory, "./auth/auth.module#AuthModule": __lazy_3__.AuthModuleNgFactory, "./peca/school-selection/school-selection.module#SchoolSelectionModule": __lazy_4__.SchoolSelectionModuleNgFactory, "./peca/peca-page/pdf-templates/pdf-templates.module#PdfTemplatesModule": __lazy_5__.PdfTemplatesModuleNgFactory, "./web/pages/error404/error404.module#Error404Module": __lazy_6__.Error404ModuleNgFactory, "./pages/home/home.module#HomeModule": __lazy_7__.HomeModuleNgFactory, "./pages/about/about.module#AboutModule": __lazy_8__.AboutModuleNgFactory, "./pages/sponsors/sponsors.module#SponsorsModule": __lazy_9__.SponsorsModuleNgFactory, "./pages/coordinators/coordinators.module#CoordinatorsModule": __lazy_10__.CoordinatorsModuleNgFactory, "./pages/school/school.module#SchoolModule": __lazy_11__.SchoolModuleNgFactory, "./pages/blog/blog.module#BlogModule": __lazy_12__.BlogModuleNgFactory, "./pages/environmental-evaluation/environmental-evaluation.module#EnvironmentalEvaluationModule": __lazy_13__.EnvironmentalEvaluationModuleNgFactory, "./pages/teacher-coevaluation/teacher-coevaluation.module#TeacherCoevaluationModule": __lazy_14__.TeacherCoevaluationModuleNgFactory, "./steps/steps.module#StepsModule": __lazy_15__.StepsModuleNgFactory, "./e-learning/modules-list/modules-list.module#ModulesListModule": __lazy_16__.ModulesListModuleNgFactory, "./e-learning/module-detail/module-detail.module#ModuleDetailModule": __lazy_17__.ModuleDetailModuleNgFactory, "./school-detail/school-detail.module#SchoolDetailModule": __lazy_18__.SchoolDetailModuleNgFactory };
 
 
 /***/ }),
@@ -263144,6 +263743,9 @@ class TableBlockComponent {
         this.isEditable = true; // to disable editing on table actions
         this.isContentRefreshing = false;
         this.selectedRows = [];
+        // Columnas originales de la configuración, para poder ocultar algunas según
+        // permisos (data.hiddenColumns) sin mutar el objeto de configuración compartido.
+        this.baseColumns = null;
         this.promoteFields = [];
         this.showSelectGrades0 = true;
         this.showSelectSections0 = true;
@@ -263383,6 +263985,26 @@ class TableBlockComponent {
         }
         this.source = new ng2_smart_table_1.LocalDataSource(this.settings[this.settings.tableCode]);
     }
+    /**
+     * Oculta columnas por nombre. Reasigna settings (nuevo objeto) para que
+     * ng2-smart-table reconstruya la grilla; si no cambia nada, no hace nada.
+     */
+    applyHiddenColumns(hiddenColumns) {
+        if (!this.settings || !this.settings.columns)
+            return;
+        if (!this.baseColumns)
+            this.baseColumns = this.settings.columns;
+        const visible = Object.keys(this.baseColumns).filter((column) => !hiddenColumns.includes(column));
+        const current = Object.keys(this.settings.columns);
+        if (visible.length === current.length &&
+            visible.every((column, i) => column === current[i]))
+            return;
+        const columns = visible.reduce((acc, column) => {
+            acc[column] = this.baseColumns[column];
+            return acc;
+        }, {});
+        this.settings = Object.assign(Object.assign({}, this.settings), { columns });
+    }
     setFormG(data) {
         if (data) {
             this.promoteFields = Object.keys(data.promoteData);
@@ -263397,6 +264019,9 @@ class TableBlockComponent {
         var _a;
         if (data["classes"]) {
             this.settings.classes = data["classes"];
+        }
+        if (Array.isArray(data["hiddenColumns"])) {
+            this.applyHiddenColumns(data["hiddenColumns"]);
         }
         if (!this.isEdited) {
             if (this.settings.isFromImgContainer) {
@@ -263818,6 +264443,25 @@ var overArg = __webpack_require__("kekF");
 var getPrototype = overArg(Object.getPrototypeOf, Object);
 
 module.exports = getPrototype;
+
+
+/***/ }),
+
+/***/ "Ld/e":
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.styles = void 0;
+/**
+ * @fileoverview This file was generated by the Angular template compiler. Do not edit.
+ *
+ * @suppress {suspiciousCode,uselessCode,missingProperties,missingOverride,checkTypes,extraRequire}
+ * tslint:disable
+ */
+var styles = [".coevaluation-page[_ngcontent-%COMP%]{min-height:100vh;background:#f4f7f6;color:#01474e;font-family:Montserrat,Open Sans,Roboto,sans-serif;padding-bottom:48px}.coevaluation-page[_ngcontent-%COMP%]   .page-container[_ngcontent-%COMP%]{max-width:880px}.coevaluation-page[_ngcontent-%COMP%]   li[_ngcontent-%COMP%]{color:inherit!important;font-size:inherit;line-height:inherit}.coevaluation-page[_ngcontent-%COMP%]   .page-header[_ngcontent-%COMP%]{background:#00809a;border-bottom:4px solid #81b03e;color:#fff;padding:20px 0 22px}.coevaluation-page[_ngcontent-%COMP%]   .header-inner[_ngcontent-%COMP%]{display:flex;align-items:flex-start;gap:20px}.coevaluation-page[_ngcontent-%COMP%]   .header-text[_ngcontent-%COMP%]{flex:1;min-width:0}.coevaluation-page[_ngcontent-%COMP%]   .brand[_ngcontent-%COMP%]{flex:0 0 auto;display:inline-flex;background:#fff;border-radius:12px;padding:6px 12px}.coevaluation-page[_ngcontent-%COMP%]   .brand[_ngcontent-%COMP%]   .logo-img[_ngcontent-%COMP%]{height:40px;-o-object-fit:contain;object-fit:contain}.coevaluation-page[_ngcontent-%COMP%]   .eyebrow[_ngcontent-%COMP%]{font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff;opacity:.85;margin-bottom:4px}.coevaluation-page[_ngcontent-%COMP%]   .teacher-name[_ngcontent-%COMP%]{font-size:1.7rem;font-weight:800;color:#fff;margin-bottom:10px;word-break:break-word}.coevaluation-page[_ngcontent-%COMP%]   .chips[_ngcontent-%COMP%]{list-style:none;display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0}.coevaluation-page[_ngcontent-%COMP%]   .chips[_ngcontent-%COMP%]   li[_ngcontent-%COMP%]{color:#fff!important;background:hsla(0,0%,100%,.16);border:1px solid hsla(0,0%,100%,.28);border-radius:999px;padding:3px 12px;font-size:.82rem;font-weight:600;line-height:1.4;word-break:break-word}.coevaluation-page[_ngcontent-%COMP%]   .page-body[_ngcontent-%COMP%]{margin-top:20px}.coevaluation-page[_ngcontent-%COMP%]   .progress-card[_ngcontent-%COMP%]{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:16px;background:#fff;border-radius:14px;box-shadow:0 6px 18px rgba(0,53,58,.14);padding:14px 20px;margin-bottom:20px}.coevaluation-page[_ngcontent-%COMP%]   .progress-card[_ngcontent-%COMP%]   .progress-text[_ngcontent-%COMP%]{display:flex;flex-direction:column;min-width:150px;line-height:1.2}.coevaluation-page[_ngcontent-%COMP%]   .progress-card[_ngcontent-%COMP%]   .progress-text[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%]{font-size:1.25rem;color:#00353a}.coevaluation-page[_ngcontent-%COMP%]   .progress-card[_ngcontent-%COMP%]   .progress-text[_ngcontent-%COMP%]   span[_ngcontent-%COMP%]{font-size:.8rem;color:#5f7076}.coevaluation-page[_ngcontent-%COMP%]   .progress-card[_ngcontent-%COMP%]   .bar[_ngcontent-%COMP%]{flex:1;height:10px;background:#e6eeee;border-radius:999px;overflow:hidden}.coevaluation-page[_ngcontent-%COMP%]   .progress-card[_ngcontent-%COMP%]   .bar-fill[_ngcontent-%COMP%]{height:100%;background:#81b03e;border-radius:999px;transition:width .25s ease}.coevaluation-page[_ngcontent-%COMP%]   .block-title[_ngcontent-%COMP%]{font-size:1rem;font-weight:700;color:#00353a;margin-bottom:12px}.coevaluation-page[_ngcontent-%COMP%]   .scale-card[_ngcontent-%COMP%]{background:#fff;border-radius:14px;box-shadow:0 2px 10px rgba(0,53,58,.07);padding:18px 20px;margin-bottom:24px}.coevaluation-page[_ngcontent-%COMP%]   .scale-intro[_ngcontent-%COMP%]{font-size:.9rem;color:#01474e;margin-bottom:14px}.coevaluation-page[_ngcontent-%COMP%]   .scale-grid[_ngcontent-%COMP%]{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;list-style:none;padding:0;margin:0}.coevaluation-page[_ngcontent-%COMP%]   .scale-grid[_ngcontent-%COMP%]   li[_ngcontent-%COMP%]{display:flex;gap:10px;align-items:flex-start;border:1px solid #d7e2e4;border-radius:10px;padding:10px}.coevaluation-page[_ngcontent-%COMP%]   .scale-grid[_ngcontent-%COMP%]   .scale-score[_ngcontent-%COMP%]{flex:0 0 30px;height:30px;border-radius:8px;border:2px solid #81b03e;color:#00722e;font-weight:800;display:flex;align-items:center;justify-content:center}.coevaluation-page[_ngcontent-%COMP%]   .scale-grid[_ngcontent-%COMP%]   .scale-text[_ngcontent-%COMP%]{display:flex;flex-direction:column;font-size:.82rem;line-height:1.3}.coevaluation-page[_ngcontent-%COMP%]   .scale-grid[_ngcontent-%COMP%]   .scale-text[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%]{color:#00353a}.coevaluation-page[_ngcontent-%COMP%]   .scale-grid[_ngcontent-%COMP%]   .scale-text[_ngcontent-%COMP%]   small[_ngcontent-%COMP%]{color:#5f7076;font-size:.76rem}.coevaluation-page[_ngcontent-%COMP%]   .dimension[_ngcontent-%COMP%]{margin-bottom:24px}.coevaluation-page[_ngcontent-%COMP%]   .dimension-head[_ngcontent-%COMP%]{display:flex;align-items:center;gap:12px;margin-bottom:12px}.coevaluation-page[_ngcontent-%COMP%]   .dimension-badge[_ngcontent-%COMP%]{flex:0 0 36px;height:36px;border-radius:9px;background:#00809a;color:#fff;font-weight:800;font-size:1.05rem;display:flex;align-items:center;justify-content:center}.coevaluation-page[_ngcontent-%COMP%]   .dimension-name[_ngcontent-%COMP%]{flex:1;font-size:1.05rem;font-weight:700;color:#00353a;margin:0}.coevaluation-page[_ngcontent-%COMP%]   .dimension-count[_ngcontent-%COMP%]{font-size:.8rem;font-weight:700;color:#5f7076;background:#fff;border:1px solid #d7e2e4;border-radius:999px;padding:2px 10px;white-space:nowrap}.coevaluation-page[_ngcontent-%COMP%]   .dimension-count.is-done[_ngcontent-%COMP%]{color:#00722e;border-color:#81b03e}.coevaluation-page[_ngcontent-%COMP%]   .item[_ngcontent-%COMP%]{background:#fff;border-radius:12px;border-left:4px solid #d7e2e4;box-shadow:0 2px 10px rgba(0,53,58,.07);padding:16px 18px;margin-bottom:12px;transition:border-color .2s ease}.coevaluation-page[_ngcontent-%COMP%]   .item.is-scored[_ngcontent-%COMP%]{border-left-color:#81b03e}.coevaluation-page[_ngcontent-%COMP%]   .item-text[_ngcontent-%COMP%]{display:flex;gap:12px;margin-bottom:12px}.coevaluation-page[_ngcontent-%COMP%]   .item-number[_ngcontent-%COMP%]{flex:0 0 28px;height:28px;border-radius:50%;background:#e6f2f4;color:#00809a;font-weight:800;font-size:.85rem;display:flex;align-items:center;justify-content:center}.coevaluation-page[_ngcontent-%COMP%]   .item-title[_ngcontent-%COMP%]{font-size:.95rem;font-weight:700;color:#00353a;margin-bottom:2px}.coevaluation-page[_ngcontent-%COMP%]   .item-question[_ngcontent-%COMP%]{font-size:.92rem;color:#01474e;margin:0}.coevaluation-page[_ngcontent-%COMP%]   .score-picker[_ngcontent-%COMP%]{display:flex;flex-wrap:wrap;gap:8px;padding-left:40px}.coevaluation-page[_ngcontent-%COMP%]   .score-picker[_ngcontent-%COMP%]   button[_ngcontent-%COMP%]{flex:0 0 44px;height:44px;padding:0;border-radius:10px;border:2px solid #81b03e;background:#fff;color:#00722e;font-weight:800;font-size:1rem;transition:background .15s ease,color .15s ease}.coevaluation-page[_ngcontent-%COMP%]   .score-picker[_ngcontent-%COMP%]   button[_ngcontent-%COMP%]:hover:not(:disabled):not(.active){background:#f1f7e8}.coevaluation-page[_ngcontent-%COMP%]   .score-picker[_ngcontent-%COMP%]   button.active[_ngcontent-%COMP%]{background:#81b03e;color:#fff}.coevaluation-page[_ngcontent-%COMP%]   .score-picker[_ngcontent-%COMP%]   button[_ngcontent-%COMP%]:focus{outline:none}.coevaluation-page[_ngcontent-%COMP%]   .score-picker[_ngcontent-%COMP%]   button[_ngcontent-%COMP%]:focus-visible{outline:3px solid #00809a;outline-offset:2px}.coevaluation-page[_ngcontent-%COMP%]   .score-picker[_ngcontent-%COMP%]   button[_ngcontent-%COMP%]:disabled{opacity:.6}.coevaluation-page[_ngcontent-%COMP%]   .item-feedback[_ngcontent-%COMP%]{margin:10px 0 0 40px;font-size:.84rem;color:#00722e}.coevaluation-page[_ngcontent-%COMP%]   .item-feedback[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%]{font-weight:700}.coevaluation-page[_ngcontent-%COMP%]   .submit-bar[_ngcontent-%COMP%]{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;background:#fff;border-top:4px solid #81b03e;border-radius:14px;box-shadow:0 2px 10px rgba(0,53,58,.07);padding:18px 20px}.coevaluation-page[_ngcontent-%COMP%]   .submit-bar[_ngcontent-%COMP%]   .submit-info[_ngcontent-%COMP%]{color:#01474e;font-size:.95rem}.coevaluation-page[_ngcontent-%COMP%]   .submit-bar[_ngcontent-%COMP%]   .submit-info[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%]{color:#00353a}.coevaluation-page[_ngcontent-%COMP%]   .submit-bar[_ngcontent-%COMP%]   .submit-actions.is-confirming[_ngcontent-%COMP%]{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.coevaluation-page[_ngcontent-%COMP%]   .submit-bar[_ngcontent-%COMP%]   .confirm-text[_ngcontent-%COMP%]{font-size:.88rem;color:#a87600;font-weight:600}.coevaluation-page[_ngcontent-%COMP%]   .submit-bar[_ngcontent-%COMP%]   .confirm-buttons[_ngcontent-%COMP%]{display:flex;gap:8px}.coevaluation-page[_ngcontent-%COMP%]   .btn-submit[_ngcontent-%COMP%]{background:#81b03e;border:2px solid #81b03e;color:#fff;font-weight:700;border-radius:999px;padding:8px 26px}.coevaluation-page[_ngcontent-%COMP%]   .btn-submit[_ngcontent-%COMP%]:disabled{background:#c9d6cf;border-color:#c9d6cf;color:#fff;opacity:1;cursor:not-allowed}.coevaluation-page[_ngcontent-%COMP%]   .btn-submit[_ngcontent-%COMP%]:hover:not(:disabled){background:#6b9233;border-color:#6b9233;color:#fff}.coevaluation-page[_ngcontent-%COMP%]   .btn-ghost[_ngcontent-%COMP%]{background:#fff;border:2px solid #d7e2e4;color:#01474e;font-weight:600;border-radius:999px;padding:8px 20px}.coevaluation-page[_ngcontent-%COMP%]   .btn-ghost[_ngcontent-%COMP%]:hover:not(:disabled){border-color:#00809a;color:#00809a}.coevaluation-page[_ngcontent-%COMP%]   .state-card[_ngcontent-%COMP%]{max-width:600px;margin:0 auto;text-align:center;background:#fff;border-radius:16px;border-top:4px solid #00809a;box-shadow:0 6px 18px rgba(0,53,58,.12);padding:32px 24px;color:#01474e}.coevaluation-page[_ngcontent-%COMP%]   .state-card[_ngcontent-%COMP%]   .spinner-border[_ngcontent-%COMP%]{color:#00809a}.coevaluation-page[_ngcontent-%COMP%]   .state-card[_ngcontent-%COMP%]   h2[_ngcontent-%COMP%]{font-size:1.35rem;font-weight:800;color:#00353a;margin-bottom:8px}.coevaluation-page[_ngcontent-%COMP%]   .state-card[_ngcontent-%COMP%]   .state-icon[_ngcontent-%COMP%]{display:inline-flex;align-items:center;justify-content:center;width:60px;height:60px;border-radius:50%;margin-bottom:14px}.coevaluation-page[_ngcontent-%COMP%]   .state-card.is-warning[_ngcontent-%COMP%]{border-top-color:#a87600}.coevaluation-page[_ngcontent-%COMP%]   .state-card.is-warning[_ngcontent-%COMP%]   .state-icon[_ngcontent-%COMP%]{background:#fbf3e0;color:#a87600}.coevaluation-page[_ngcontent-%COMP%]   .state-card.is-success[_ngcontent-%COMP%]{border-top-color:#81b03e}.coevaluation-page[_ngcontent-%COMP%]   .state-card.is-success[_ngcontent-%COMP%]   .state-icon[_ngcontent-%COMP%]{background:#eef6e3;color:#00722e}@media (max-width:991px){.coevaluation-page[_ngcontent-%COMP%]   .scale-grid[_ngcontent-%COMP%]{grid-template-columns:repeat(2,1fr)}}@media (max-width:575px){.coevaluation-page[_ngcontent-%COMP%]   .page-header[_ngcontent-%COMP%]{padding:16px 0 18px}.coevaluation-page[_ngcontent-%COMP%]   .page-body[_ngcontent-%COMP%]{margin-top:14px}.coevaluation-page[_ngcontent-%COMP%]   .header-inner[_ngcontent-%COMP%]{flex-direction:column-reverse;gap:14px}.coevaluation-page[_ngcontent-%COMP%]   .brand[_ngcontent-%COMP%]   .logo-img[_ngcontent-%COMP%]{height:32px}.coevaluation-page[_ngcontent-%COMP%]   .teacher-name[_ngcontent-%COMP%]{font-size:1.4rem}.coevaluation-page[_ngcontent-%COMP%]   .progress-card[_ngcontent-%COMP%]{padding:12px 14px;gap:12px}.coevaluation-page[_ngcontent-%COMP%]   .progress-card[_ngcontent-%COMP%]   .progress-text[_ngcontent-%COMP%]{min-width:110px}.coevaluation-page[_ngcontent-%COMP%]   .scale-grid[_ngcontent-%COMP%]{grid-template-columns:1fr}.coevaluation-page[_ngcontent-%COMP%]   .item[_ngcontent-%COMP%]{padding:14px}.coevaluation-page[_ngcontent-%COMP%]   .score-picker[_ngcontent-%COMP%]{flex-wrap:nowrap;padding-left:0;justify-content:space-between;gap:4px}.coevaluation-page[_ngcontent-%COMP%]   .score-picker[_ngcontent-%COMP%]   button[_ngcontent-%COMP%]{flex:1 1 0;min-width:0;max-width:52px}.coevaluation-page[_ngcontent-%COMP%]   .item-feedback[_ngcontent-%COMP%]{margin-left:0}.coevaluation-page[_ngcontent-%COMP%]   .submit-bar[_ngcontent-%COMP%]{flex-direction:column;align-items:stretch;text-align:center}.coevaluation-page[_ngcontent-%COMP%]   .submit-bar[_ngcontent-%COMP%]   .confirm-buttons[_ngcontent-%COMP%], .coevaluation-page[_ngcontent-%COMP%]   .submit-bar[_ngcontent-%COMP%]   .submit-actions[_ngcontent-%COMP%]{width:100%}.coevaluation-page[_ngcontent-%COMP%]   .submit-bar[_ngcontent-%COMP%]   .btn-ghost[_ngcontent-%COMP%], .coevaluation-page[_ngcontent-%COMP%]   .submit-bar[_ngcontent-%COMP%]   .btn-submit[_ngcontent-%COMP%]{flex:1;width:100%}}"];
+exports.styles = styles;
 
 
 /***/ }),
@@ -281862,6 +282506,55 @@ exports.NgDatepickerComponentNgFactory = NgDatepickerComponentNgFactory;
 
 /***/ }),
 
+/***/ "MFOH":
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.TeacherCoevaluationService = void 0;
+const tslib_1 = __webpack_require__("zOht");
+const rxjs_1 = __webpack_require__("qCKp");
+const environment_1 = __webpack_require__("AytR");
+const i0 = tslib_1.__importStar(__webpack_require__("8Y7J"));
+const i1 = tslib_1.__importStar(__webpack_require__("IheW"));
+class TeacherCoevaluationService {
+    constructor(http) {
+        this.http = http;
+        this.baseUrl = environment_1.environment.baseUrl;
+        /** La tabla de docentes pide abrir el modal. */
+        this.open$ = new rxjs_1.Subject();
+        /** El modal avisa que cambió una coevaluación (para refrescar estatus). */
+        this.changed$ = new rxjs_1.Subject();
+    }
+    open(request) {
+        this.open$.next(request);
+    }
+    getStatuses(pecaId) {
+        return this.http.get(`${this.baseUrl}pecaprojects/coevaluations/${pecaId}`);
+    }
+    getDetail(pecaId, teacherId) {
+        return this.http.get(`${this.baseUrl}pecaprojects/coevaluations/${pecaId}/${teacherId}`);
+    }
+    saveCoordinator(pecaId, teacherId, payload) {
+        return this.http.post(`${this.baseUrl}pecaprojects/coevaluations/${pecaId}/${teacherId}/coordinator`, payload);
+    }
+    sendLink(pecaId, teacherId) {
+        return this.http.post(`${this.baseUrl}pecaprojects/coevaluations/${pecaId}/${teacherId}/send`, {});
+    }
+    getPublic(token) {
+        return this.http.get(`${this.baseUrl}coevaluations/public/${encodeURIComponent(token)}`);
+    }
+    submitPublic(token, payload) {
+        return this.http.post(`${this.baseUrl}coevaluations/public/${encodeURIComponent(token)}`, payload);
+    }
+}
+exports.TeacherCoevaluationService = TeacherCoevaluationService;
+TeacherCoevaluationService.ɵprov = i0.ɵɵdefineInjectable({ factory: function TeacherCoevaluationService_Factory() { return new TeacherCoevaluationService(i0.ɵɵinject(i1.HttpClient)); }, token: TeacherCoevaluationService, providedIn: "root" });
+
+
+/***/ }),
+
 /***/ "MJJn":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -298594,16 +299287,19 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.YearbookPdfTemplateComponent = void 0;
 const tslib_1 = __webpack_require__("zOht");
 const yearbook_config_1 = __webpack_require__("cOcI");
+const peca_state_1 = __webpack_require__("J12s");
 const yearbook_content_order_1 = __webpack_require__("9yDT");
 // import { TemplateUtils } from './templatesModels/templateUtils';
 const templatesModels_1 = __webpack_require__("60zM");
 class YearbookPdfTemplateComponent {
-    constructor(router, pdfService, toastr) {
+    constructor(router, pdfService, toastr, store) {
         this.router = router;
         this.pdfService = pdfService;
         this.toastr = toastr;
+        this.store = store;
         this.creatingPdf = false;
         this.pdfToasterCalledTimes = 0;
+        this.canDownload = false;
         this.showLoading = true;
         this.addGrayScale = false;
         this.pager = new templatesModels_1.Pager();
@@ -298645,6 +299341,7 @@ class YearbookPdfTemplateComponent {
                 return obj;
             };
             this.pdfData = rewriteUrls(this.pdfData);
+            this.resolveCanDownload();
         }
     }
     ngAfterViewInit() {
@@ -298655,6 +299352,29 @@ class YearbookPdfTemplateComponent {
                 this.backPage();
             }
             this.setInitialData();
+        });
+    }
+    resolveCanDownload() {
+        return tslib_1.__awaiter(this, void 0, void 0, function* () {
+            // NGXS (suppressErrors) no lanza si falta state.user: devuelve undefined.
+            // Sin usuario/tipo se cierra el acceso (fail closed).
+            const resume = this.store.selectSnapshot(peca_state_1.PecaState.getUserResume);
+            if (!resume || resume.type == null) {
+                this.canDownload = false;
+                return;
+            }
+            const type = String(resume.type);
+            if (type !== '2') {
+                this.canDownload = true;
+                return;
+            }
+            try {
+                const status = yield this.pdfService.getYearbookDownloadStatus(String(this.pdfData.pecaId));
+                this.canDownload = !status.schoolYearActive || status.yearbookDownloadEnabled;
+            }
+            catch (_a) {
+                this.canDownload = false;
+            }
         });
     }
     setInitialData() {
@@ -305012,6 +305732,25 @@ exports.INITIAL_DIAGNOSTIC_CONFIG = {
     return mr;
 
 })));
+
+
+/***/ }),
+
+/***/ "OeYZ":
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.styles = void 0;
+/**
+ * @fileoverview This file was generated by the Angular template compiler. Do not edit.
+ *
+ * @suppress {suspiciousCode,uselessCode,missingProperties,missingOverride,checkTypes,extraRequire}
+ * tslint:disable
+ */
+var styles = [".coord-eval-page[_ngcontent-%COMP%]{padding:.25rem 2.5rem .75rem;font-family:Montserrat,Open Sans,Roboto,sans-serif;color:#01474e}@media (max-width:768px){.coord-eval-page[_ngcontent-%COMP%]{padding:.25rem 1rem .75rem}}.coord-eval-denied[_ngcontent-%COMP%]{background:#fff9ec;border:1px solid #f0d899;border-left:4px solid #a87600;border-radius:10px;padding:20px 22px}.coord-eval-denied[_ngcontent-%COMP%]   .coord-eval-denied-title[_ngcontent-%COMP%]{margin:6px 0 8px;font-size:1.02rem;font-weight:800;color:#00353a}.coord-eval-denied[_ngcontent-%COMP%]   .coord-eval-denied-text[_ngcontent-%COMP%]{margin:0;font-size:.88rem;color:#01474e;line-height:1.45}.readonly-notice[_ngcontent-%COMP%]{margin-bottom:16px;padding:12px 16px;background:#eef6f8;border:1px solid #c5dfe6;border-left:4px solid #00809a;border-radius:8px;font-size:.85rem;color:#00353a;line-height:1.45}.coord-eval-card[_ngcontent-%COMP%]{background:#fff;border:1px solid #d7e2e4;border-left:4px solid #00809a;border-radius:12px;box-shadow:0 2px 8px rgba(0,53,58,.08);overflow:hidden}.coord-eval-header[_ngcontent-%COMP%]{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 16px;padding:16px 20px;background:#fff}.coord-eval-title-wrap[_ngcontent-%COMP%]{flex:1 1 280px;min-width:0}.coord-eval-title-row[_ngcontent-%COMP%]{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:4px}.coord-eval-eyebrow[_ngcontent-%COMP%]{font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#00809a}.coord-eval-badge[_ngcontent-%COMP%]{display:inline-flex;align-items:center;padding:2px 10px;border-radius:999px;font-size:.75rem;font-weight:700;background:#fff6e0;color:#a87600;border:1px solid #f0d899}.coord-eval-badge.is-completed[_ngcontent-%COMP%]{background:#eef6e3;color:#00722e;border-color:#c8e0a8}.coord-eval-badge.is-loading[_ngcontent-%COMP%]{background:#eef2f3;color:#5f7076;border-color:#d7e2e4}.coord-eval-title[_ngcontent-%COMP%]{margin:0;font-size:1.02rem;font-weight:800;color:#00353a;line-height:1.25}.coord-eval-subtitle[_ngcontent-%COMP%]{margin:4px 0 0;font-size:.8rem;color:#5f7076}.coord-eval-subtitle[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%]{color:#01474e}.coord-eval-body[_ngcontent-%COMP%]{background:#f4f7f6;border-top:1px solid #d7e2e4;padding:18px 20px}.coord-eval-state[_ngcontent-%COMP%]{text-align:center;padding:28px 12px;color:#5f7076;font-size:.88rem}.coord-eval-state[_ngcontent-%COMP%]   p[_ngcontent-%COMP%]{margin:10px 0 12px}.coord-eval-spinner[_ngcontent-%COMP%]{color:#00809a}.completed-summary[_ngcontent-%COMP%]{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;background:#fff;border:1px solid #c8e0a8;border-left:4px solid #00722e;border-radius:10px;padding:14px 18px;margin-bottom:16px}.completed-score[_ngcontent-%COMP%]{display:flex;flex-direction:column;padding-right:18px;border-right:1px solid #d7e2e4}.completed-score[_ngcontent-%COMP%]   .completed-score-label[_ngcontent-%COMP%]{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:#5f7076}.completed-score[_ngcontent-%COMP%]   .completed-score-value[_ngcontent-%COMP%]{display:flex;align-items:baseline;gap:4px;line-height:1.1;margin-top:2px}.completed-score[_ngcontent-%COMP%]   .completed-score-value[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%]{font-size:1.6rem;font-weight:800;color:#00722e}.completed-score[_ngcontent-%COMP%]   .completed-score-value[_ngcontent-%COMP%]   span[_ngcontent-%COMP%]{font-size:.9rem;font-weight:700;color:#5f7076}.completed-meta[_ngcontent-%COMP%]{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;flex:1 1 240px}.completed-meta-item[_ngcontent-%COMP%]{display:flex;flex-direction:column;font-size:.82rem}.completed-meta-item[_ngcontent-%COMP%]   .meta-label[_ngcontent-%COMP%]{font-size:.72rem;color:#5f7076}.completed-meta-item[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%]{color:#00353a}.completed-meta-note[_ngcontent-%COMP%]{margin-left:auto;font-size:.78rem;font-weight:600;color:#00722e;background:#eef6e3;padding:4px 10px;border-radius:999px}.scale-box[_ngcontent-%COMP%]{background:#fff;border:1px solid #d7e2e4;border-radius:10px;padding:12px 14px;margin-bottom:16px}.scale-box-title[_ngcontent-%COMP%]{font-size:.74rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:#00809a;margin-bottom:10px}.scale-grid[_ngcontent-%COMP%]{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.scale-item[_ngcontent-%COMP%]{background:#f9fbfb;border:1px solid #d7e2e4;border-radius:8px;padding:8px 10px}.scale-item-head[_ngcontent-%COMP%]{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:4px}.scale-label[_ngcontent-%COMP%]{font-size:.82rem;font-weight:800;color:#00353a}.scale-pts[_ngcontent-%COMP%]{font-size:.74rem;font-weight:800;color:#00722e;background:#eef6e3;padding:1px 7px;border-radius:999px;white-space:nowrap}.scale-desc[_ngcontent-%COMP%]{margin:0;font-size:.74rem;line-height:1.35;color:#5f7076}.questions-list[_ngcontent-%COMP%]{display:flex;flex-direction:column;gap:12px}.question-card[_ngcontent-%COMP%]{background:#fff;border:1px solid #d7e2e4;border-left-width:4px;border-radius:10px;padding:14px 16px;transition:border-color .15s ease}.question-card.is-answered[_ngcontent-%COMP%]{border-left-color:#81b03e}.question-head[_ngcontent-%COMP%]{display:flex;align-items:flex-start;gap:12px;margin-bottom:12px}.question-number[_ngcontent-%COMP%]{flex:0 0 28px;height:28px;border-radius:50%;background:#e6f2f4;color:#00809a;font-weight:800;font-size:.82rem;display:flex;align-items:center;justify-content:center}.question-text-wrap[_ngcontent-%COMP%]{flex:1;min-width:0}.question-dimension[_ngcontent-%COMP%]{display:inline-block;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:#00809a;margin-bottom:3px}.question-text[_ngcontent-%COMP%]{margin:0;font-size:.88rem;font-weight:600;color:#00353a;line-height:1.4}.options-grid[_ngcontent-%COMP%]{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.option-btn[_ngcontent-%COMP%]{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:10px 8px;border-radius:8px;border:2px solid #d7e2e4;background:#fff;color:#01474e;cursor:pointer;transition:border-color .15s ease,background .15s ease,color .15s ease}.option-btn[_ngcontent-%COMP%]   .option-label[_ngcontent-%COMP%]{font-size:.84rem;font-weight:700;line-height:1.2;text-align:center}.option-btn[_ngcontent-%COMP%]   .option-score[_ngcontent-%COMP%]{font-size:.73rem;font-weight:700;color:#5f7076}.option-btn[_ngcontent-%COMP%]:hover:not(:disabled):not(.active){border-color:#00809a;background:#f2f9fa}.option-btn.active[_ngcontent-%COMP%]{border-color:#81b03e;background:#81b03e;color:#fff}.option-btn.active[_ngcontent-%COMP%]   .option-score[_ngcontent-%COMP%]{color:hsla(0,0%,100%,.92)}.option-btn[_ngcontent-%COMP%]:focus{outline:none}.option-btn[_ngcontent-%COMP%]:focus-visible{outline:3px solid #00809a;outline-offset:2px}.option-btn[_ngcontent-%COMP%]:disabled{opacity:.6;cursor:not-allowed}.readonly-answer[_ngcontent-%COMP%]{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding-left:40px}.readonly-pill[_ngcontent-%COMP%]{display:inline-flex;align-items:center;padding:4px 12px;border-radius:999px;background:#eef6e3;color:#00722e;font-size:.82rem;font-weight:800}.readonly-pill.is-empty[_ngcontent-%COMP%]{background:#eef2f3;color:#5f7076;font-weight:600}.readonly-score[_ngcontent-%COMP%]{font-size:.84rem;font-weight:700;color:#00353a}.coord-eval-footer[_ngcontent-%COMP%]{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 16px;margin-top:16px;padding-top:14px;border-top:1px solid #d7e2e4}.footer-progress[_ngcontent-%COMP%]{font-size:.84rem;color:#5f7076}.footer-progress[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%]{color:#00353a}.footer-progress[_ngcontent-%COMP%]   .footer-preview[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%]{color:#00722e}.confirm-inline[_ngcontent-%COMP%]{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.confirm-warning[_ngcontent-%COMP%]{font-size:.82rem;font-weight:700;color:#a87600}.confirm-actions[_ngcontent-%COMP%]{display:flex;align-items:center;gap:8px}.btn-green[_ngcontent-%COMP%]{background:#81b03e;border:2px solid #81b03e;color:#fff;font-weight:700;font-size:.86rem;border-radius:999px;padding:7px 20px;cursor:pointer;transition:background .15s ease,border-color .15s ease}.btn-green[_ngcontent-%COMP%]:hover:not(:disabled){background:#6b9233;border-color:#6b9233}.btn-green[_ngcontent-%COMP%]:disabled{background:#c9d6cf;border-color:#c9d6cf;color:#fff;cursor:not-allowed}.btn-ghost[_ngcontent-%COMP%]{background:#fff;border:2px solid #d7e2e4;color:#01474e;font-weight:600;font-size:.84rem;border-radius:999px;padding:6px 16px;cursor:pointer}.btn-ghost[_ngcontent-%COMP%]:hover:not(:disabled){border-color:#00809a;color:#00809a}.btn-ghost[_ngcontent-%COMP%]:disabled{opacity:.6;cursor:not-allowed}@media (max-width:991px){.options-grid[_ngcontent-%COMP%], .scale-grid[_ngcontent-%COMP%]{grid-template-columns:repeat(2,minmax(0,1fr))}.completed-score[_ngcontent-%COMP%]{border-right:none;padding-right:0}.completed-meta-note[_ngcontent-%COMP%]{margin-left:0}}@media (max-width:575px){.options-grid[_ngcontent-%COMP%], .scale-grid[_ngcontent-%COMP%]{grid-template-columns:1fr}.readonly-answer[_ngcontent-%COMP%]{padding-left:0}}"];
+exports.styles = styles;
 
 
 /***/ }),
@@ -322507,7 +323246,8 @@ class AppComponent {
         router.events.subscribe((event) => {
             if (event instanceof router_1.NavigationEnd) {
                 gtag('config', 'UA-159331906-1', {
-                    page_path: event.urlAfterRedirects,
+                    // El token del enlace de coevaluación es una credencial: no enviarlo a Analytics
+                    page_path: event.urlAfterRedirects.replace(/^\/coevaluacion\/[^/?#]+/, '/coevaluacion/:token'),
                 });
             }
         });
@@ -344904,8 +345644,12 @@ const i3 = tslib_1.__importStar(__webpack_require__("SVse"));
 const i4 = tslib_1.__importStar(__webpack_require__("jXVt"));
 const i5 = tslib_1.__importStar(__webpack_require__("tKwJ"));
 const i6 = tslib_1.__importStar(__webpack_require__("cUpR"));
-const i7 = tslib_1.__importStar(__webpack_require__("GJrD"));
-const i8 = tslib_1.__importStar(__webpack_require__("e1JD"));
+const i7 = tslib_1.__importStar(__webpack_require__("FjLm"));
+const i8 = tslib_1.__importStar(__webpack_require__("5IRr"));
+const i9 = tslib_1.__importStar(__webpack_require__("MFOH"));
+const i10 = tslib_1.__importStar(__webpack_require__("EApP"));
+const i11 = tslib_1.__importStar(__webpack_require__("GJrD"));
+const i12 = tslib_1.__importStar(__webpack_require__("e1JD"));
 var styles_PecaComponent = [i0.styles];
 var RenderType_PecaComponent = i1.ɵcrt({ encapsulation: 0, styles: styles_PecaComponent, data: {} });
 exports.RenderType_PecaComponent = RenderType_PecaComponent;
@@ -344914,7 +345658,7 @@ function View_PecaComponent_1(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, 
         ad = (pd_0 && ad);
     } return ad; }, null, null)), i1.ɵdid(1, 671744, null, 0, i2.RouterLinkWithHref, [i2.Router, i2.ActivatedRoute, i3.LocationStrategy], { routerLink: [0, "routerLink"] }, null), i1.ɵpad(2, 1), (_l()(), i1.ɵted(-1, null, [" Perfil "]))], function (_ck, _v) { var currVal_2 = _ck(_v, 2, 0, "perfil-usuario"); _ck(_v, 1, 0, currVal_2); }, function (_ck, _v) { var currVal_0 = i1.ɵnov(_v, 1).target; var currVal_1 = i1.ɵnov(_v, 1).href; _ck(_v, 0, 0, currVal_0, currVal_1); }); }
 function View_PecaComponent_2(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 7, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 6, "nb-card", [], [[2, "size-tiny", null], [2, "size-small", null], [2, "size-medium", null], [2, "size-large", null], [2, "size-giant", null], [2, "status-primary", null], [2, "status-info", null], [2, "status-success", null], [2, "status-warning", null], [2, "status-danger", null], [2, "status-basic", null], [2, "status-control", null], [2, "accent", null], [2, "accent-primary", null], [2, "accent-info", null], [2, "accent-success", null], [2, "accent-warning", null], [2, "accent-danger", null], [2, "accent-basic", null], [2, "accent-control", null]], null, null, i4.View_NbCardComponent_0, i4.RenderType_NbCardComponent)), i1.ɵdid(2, 49152, null, 0, i5.NbCardComponent, [], null, null), (_l()(), i1.ɵeld(3, 0, null, 1, 4, "nb-card-body", [["class", "d-flex flex-column align-items-center pt-5"]], null, null, null, i4.View_NbCardBodyComponent_0, i4.RenderType_NbCardBodyComponent)), i1.ɵdid(4, 49152, null, 0, i5.NbCardBodyComponent, [], null, null), (_l()(), i1.ɵeld(5, 0, null, 0, 1, "h4", [["class", "welcome-text text-center"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [" \u00A1Bienvenido al PECA de AmbLeMa! "])), (_l()(), i1.ɵeld(7, 0, null, 0, 0, "img", [["alt", "AmbLeMa"], ["class", "img-fluid welcome-image"], ["src", "../../assets/images/logo_amblema.webp"]], null, null, null, null, null))], null, function (_ck, _v) { var currVal_0 = i1.ɵnov(_v, 2).tiny; var currVal_1 = i1.ɵnov(_v, 2).small; var currVal_2 = i1.ɵnov(_v, 2).medium; var currVal_3 = i1.ɵnov(_v, 2).large; var currVal_4 = i1.ɵnov(_v, 2).giant; var currVal_5 = i1.ɵnov(_v, 2).primary; var currVal_6 = i1.ɵnov(_v, 2).info; var currVal_7 = i1.ɵnov(_v, 2).success; var currVal_8 = i1.ɵnov(_v, 2).warning; var currVal_9 = i1.ɵnov(_v, 2).danger; var currVal_10 = i1.ɵnov(_v, 2).basic; var currVal_11 = i1.ɵnov(_v, 2).control; var currVal_12 = i1.ɵnov(_v, 2).hasAccent; var currVal_13 = i1.ɵnov(_v, 2).primaryAccent; var currVal_14 = i1.ɵnov(_v, 2).infoAccent; var currVal_15 = i1.ɵnov(_v, 2).successAccent; var currVal_16 = i1.ɵnov(_v, 2).warningAccent; var currVal_17 = i1.ɵnov(_v, 2).dangerAccent; var currVal_18 = i1.ɵnov(_v, 2).basicAccent; var currVal_19 = i1.ɵnov(_v, 2).controlAccent; _ck(_v, 1, 1, [currVal_0, currVal_1, currVal_2, currVal_3, currVal_4, currVal_5, currVal_6, currVal_7, currVal_8, currVal_9, currVal_10, currVal_11, currVal_12, currVal_13, currVal_14, currVal_15, currVal_16, currVal_17, currVal_18, currVal_19]); }); }
-function View_PecaComponent_0(_l) { return i1.ɵvid(0, [i1.ɵqud(402653184, 1, { noPecaModalLauncherBtn: 0 }), (_l()(), i1.ɵeld(1, 0, null, null, 36, "nb-layout", [], [[2, "window-mode", null], [2, "with-scroll", null], [2, "with-subheader", null]], [["window", "scroll"], ["window", "resize"]], function (_v, en, $event) { var ad = true; if (("window:scroll" === en)) {
+function View_PecaComponent_0(_l) { return i1.ɵvid(0, [i1.ɵqud(402653184, 1, { noPecaModalLauncherBtn: 0 }), (_l()(), i1.ɵeld(1, 0, null, null, 38, "nb-layout", [], [[2, "window-mode", null], [2, "with-scroll", null], [2, "with-subheader", null]], [["window", "scroll"], ["window", "resize"]], function (_v, en, $event) { var ad = true; if (("window:scroll" === en)) {
         var pd_0 = (i1.ɵnov(_v, 2).onScroll($event) !== false);
         ad = (pd_0 && ad);
     } if (("window:resize" === en)) {
@@ -344926,14 +345670,14 @@ function View_PecaComponent_0(_l) { return i1.ɵvid(0, [i1.ɵqud(402653184, 1, {
     } return ad; }, i4.View_NbIconComponent_0, i4.RenderType_NbIconComponent)), i1.ɵdid(7, 638976, null, 0, i5.NbIconComponent, [i6.DomSanitizer, i5.NbIconLibraries, i1.ElementRef, i1.Renderer2], { icon: [0, "icon"] }, null), (_l()(), i1.ɵeld(8, 0, null, 0, 3, "div", [["class", "header-main-name mr-auto"]], null, null, null, null, null)), (_l()(), i1.ɵeld(9, 0, null, null, 2, "h1", [["class", "h1-amblema"]], null, null, null, null, null)), (_l()(), i1.ɵeld(10, 0, null, null, 1, "b", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["AmbLeMa"])), (_l()(), i1.ɵeld(12, 0, null, 0, 12, "div", [["class", "dropdown header-avatar-user"]], null, null, null, null, null)), (_l()(), i1.ɵeld(13, 0, null, null, 3, "div", [["class", "avartar-container"], ["data-toggle", "dropdown"]], null, null, null, null, null)), (_l()(), i1.ɵeld(14, 0, null, null, 1, "nb-user", [["size", "giant"]], [[2, "size-tiny", null], [2, "size-small", null], [2, "size-medium", null], [2, "size-large", null], [2, "size-giant", null], [2, "shape-rectangle", null], [2, "shape-semi-round", null], [2, "shape-round", null]], null, null, i4.View_NbUserComponent_0, i4.RenderType_NbUserComponent)), i1.ɵdid(15, 49152, null, 0, i5.NbUserComponent, [i6.DomSanitizer], { name: [0, "name"], picture: [1, "picture"], size: [2, "size"], showName: [3, "showName"] }, null), (_l()(), i1.ɵeld(16, 0, null, null, 0, "h4", [["class", "mb-0 user-name font-weight-bold"]], [[8, "innerHTML", 1]], null, null, null, null)), (_l()(), i1.ɵeld(17, 0, null, null, 7, "div", [["class", "dropdown-menu dropdown-content"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_PecaComponent_1)), i1.ɵdid(19, 16384, null, 0, i3.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(20, 0, null, null, 4, "a", [["class", "dropdown-item"]], [[1, "target", 0], [8, "href", 4]], [[null, "click"]], function (_v, en, $event) { var ad = true; if (("click" === en)) {
         var pd_0 = (i1.ɵnov(_v, 21).onClick($event.button, $event.ctrlKey, $event.shiftKey, $event.altKey, $event.metaKey) !== false);
         ad = (pd_0 && ad);
-    } return ad; }, null, null)), i1.ɵdid(21, 671744, null, 0, i2.RouterLinkWithHref, [i2.Router, i2.ActivatedRoute, i3.LocationStrategy], { queryParams: [0, "queryParams"], routerLink: [1, "routerLink"] }, null), i1.ɵpod(22, { reload: 0 }), i1.ɵpad(23, 1), (_l()(), i1.ɵted(-1, null, [" Salir "])), (_l()(), i1.ɵeld(25, 0, null, 1, 3, "nb-sidebar", [["class", "menu-sidebar"], ["responsive", ""], ["start", ""], ["tag", "menu-sidebar"]], [[2, "fixed", null], [2, "right", null], [2, "left", null], [2, "start", null], [2, "end", null], [2, "expanded", null], [2, "collapsed", null], [2, "compacted", null]], null, null, i4.View_NbSidebarComponent_0, i4.RenderType_NbSidebarComponent)), i1.ɵdid(26, 770048, null, 0, i5.NbSidebarComponent, [i5.NbSidebarService, i5.NbThemeService, i1.ElementRef], { start: [0, "start"], responsive: [1, "responsive"], tag: [2, "tag"] }, null), (_l()(), i1.ɵeld(27, 0, null, 1, 1, "nb-menu", [], null, null, null, i4.View_NbMenuComponent_0, i4.RenderType_NbMenuComponent)), i1.ɵdid(28, 4440064, null, 0, i5.NbMenuComponent, [i5.NB_WINDOW, i1.PLATFORM_ID, i5.ɵa, i2.Router], { items: [0, "items"] }, null), (_l()(), i1.ɵeld(29, 0, null, 3, 5, "nb-layout-column", [], [[2, "left", null], [2, "start", null]], null, null, i4.View_NbLayoutColumnComponent_0, i4.RenderType_NbLayoutColumnComponent)), i1.ɵdid(30, 49152, null, 0, i5.NbLayoutColumnComponent, [], null, null), (_l()(), i1.ɵand(16777216, null, 0, 1, null, View_PecaComponent_2)), i1.ɵdid(32, 16384, null, 0, i3.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(33, 16777216, null, 0, 1, "router-outlet", [], null, null, null, null, null)), i1.ɵdid(34, 212992, null, 0, i2.RouterOutlet, [i2.ChildrenOutletContexts, i1.ViewContainerRef, i1.ComponentFactoryResolver, [8, null], i1.ChangeDetectorRef], null, null), (_l()(), i1.ɵeld(35, 0, null, 4, 2, "nb-layout-footer", [], [[2, "fixed", null]], null, null, i4.View_NbLayoutFooterComponent_0, i4.RenderType_NbLayoutFooterComponent)), i1.ɵdid(36, 49152, null, 0, i5.NbLayoutFooterComponent, [], null, null), (_l()(), i1.ɵted(-1, 0, ["Dise\u00F1ado y desarrollado por Fundaci\u00F3n AmbLeMa"])), (_l()(), i1.ɵeld(38, 0, [[1, 0], ["noPecaModalLauncher", 1]], null, 0, "button", [["class", "d-none"], ["data-backdrop", "false"], ["data-keyboard", "false"], ["data-target", "#no-peca-modal"], ["data-toggle", "modal"], ["type", "button"]], null, null, null, null, null)), (_l()(), i1.ɵeld(39, 0, null, null, 13, "div", [["class", "modal fade"], ["id", "no-peca-modal"]], null, null, null, null, null)), (_l()(), i1.ɵeld(40, 0, null, null, 12, "div", [["class", "modal-dialog modal-dialog-scrollable modal-dialog-centered"]], null, null, null, null, null)), (_l()(), i1.ɵeld(41, 0, null, null, 11, "div", [["class", "modal-content"]], null, null, null, null, null)), (_l()(), i1.ɵeld(42, 0, null, null, 2, "div", [["class", "modal-header"]], null, null, null, null, null)), (_l()(), i1.ɵeld(43, 0, null, null, 1, "button", [["class", "close d-none"], ["data-dismiss", "modal"], ["type", "button"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [" \u00D7 "])), (_l()(), i1.ɵeld(45, 0, null, null, 7, "div", [["class", "modal-body"]], null, null, null, null, null)), (_l()(), i1.ɵeld(46, 0, null, null, 1, "p", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [" Esta escuela no est\u00E1 registrada en el per\u00EDodo acad\u00E9mico actual. Por favor contacta al administrador "])), (_l()(), i1.ɵeld(48, 0, null, null, 4, "a", [["class", "btn"]], [[1, "target", 0], [8, "href", 4]], [[null, "click"]], function (_v, en, $event) { var ad = true; if (("click" === en)) {
-        var pd_0 = (i1.ɵnov(_v, 49).onClick($event.button, $event.ctrlKey, $event.shiftKey, $event.altKey, $event.metaKey) !== false);
+    } return ad; }, null, null)), i1.ɵdid(21, 671744, null, 0, i2.RouterLinkWithHref, [i2.Router, i2.ActivatedRoute, i3.LocationStrategy], { queryParams: [0, "queryParams"], routerLink: [1, "routerLink"] }, null), i1.ɵpod(22, { reload: 0 }), i1.ɵpad(23, 1), (_l()(), i1.ɵted(-1, null, [" Salir "])), (_l()(), i1.ɵeld(25, 0, null, 1, 3, "nb-sidebar", [["class", "menu-sidebar"], ["responsive", ""], ["start", ""], ["tag", "menu-sidebar"]], [[2, "fixed", null], [2, "right", null], [2, "left", null], [2, "start", null], [2, "end", null], [2, "expanded", null], [2, "collapsed", null], [2, "compacted", null]], null, null, i4.View_NbSidebarComponent_0, i4.RenderType_NbSidebarComponent)), i1.ɵdid(26, 770048, null, 0, i5.NbSidebarComponent, [i5.NbSidebarService, i5.NbThemeService, i1.ElementRef], { start: [0, "start"], responsive: [1, "responsive"], tag: [2, "tag"] }, null), (_l()(), i1.ɵeld(27, 0, null, 1, 1, "nb-menu", [], null, null, null, i4.View_NbMenuComponent_0, i4.RenderType_NbMenuComponent)), i1.ɵdid(28, 4440064, null, 0, i5.NbMenuComponent, [i5.NB_WINDOW, i1.PLATFORM_ID, i5.ɵa, i2.Router], { items: [0, "items"] }, null), (_l()(), i1.ɵeld(29, 0, null, 3, 7, "nb-layout-column", [], [[2, "left", null], [2, "start", null]], null, null, i4.View_NbLayoutColumnComponent_0, i4.RenderType_NbLayoutColumnComponent)), i1.ɵdid(30, 49152, null, 0, i5.NbLayoutColumnComponent, [], null, null), (_l()(), i1.ɵand(16777216, null, 0, 1, null, View_PecaComponent_2)), i1.ɵdid(32, 16384, null, 0, i3.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(33, 16777216, null, 0, 1, "router-outlet", [], null, null, null, null, null)), i1.ɵdid(34, 212992, null, 0, i2.RouterOutlet, [i2.ChildrenOutletContexts, i1.ViewContainerRef, i1.ComponentFactoryResolver, [8, null], i1.ChangeDetectorRef], null, null), (_l()(), i1.ɵeld(35, 0, null, 0, 1, "peca-teacher-coevaluation-modal", [], null, null, null, i7.View_TeacherCoevaluationModalComponent_0, i7.RenderType_TeacherCoevaluationModalComponent)), i1.ɵdid(36, 245760, null, 0, i8.TeacherCoevaluationModalComponent, [i1.PLATFORM_ID, i9.TeacherCoevaluationService, i10.ToastrService], null, null), (_l()(), i1.ɵeld(37, 0, null, 4, 2, "nb-layout-footer", [], [[2, "fixed", null]], null, null, i4.View_NbLayoutFooterComponent_0, i4.RenderType_NbLayoutFooterComponent)), i1.ɵdid(38, 49152, null, 0, i5.NbLayoutFooterComponent, [], null, null), (_l()(), i1.ɵted(-1, 0, ["Dise\u00F1ado y desarrollado por Fundaci\u00F3n AmbLeMa"])), (_l()(), i1.ɵeld(40, 0, [[1, 0], ["noPecaModalLauncher", 1]], null, 0, "button", [["class", "d-none"], ["data-backdrop", "false"], ["data-keyboard", "false"], ["data-target", "#no-peca-modal"], ["data-toggle", "modal"], ["type", "button"]], null, null, null, null, null)), (_l()(), i1.ɵeld(41, 0, null, null, 13, "div", [["class", "modal fade"], ["id", "no-peca-modal"]], null, null, null, null, null)), (_l()(), i1.ɵeld(42, 0, null, null, 12, "div", [["class", "modal-dialog modal-dialog-scrollable modal-dialog-centered"]], null, null, null, null, null)), (_l()(), i1.ɵeld(43, 0, null, null, 11, "div", [["class", "modal-content"]], null, null, null, null, null)), (_l()(), i1.ɵeld(44, 0, null, null, 2, "div", [["class", "modal-header"]], null, null, null, null, null)), (_l()(), i1.ɵeld(45, 0, null, null, 1, "button", [["class", "close d-none"], ["data-dismiss", "modal"], ["type", "button"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [" \u00D7 "])), (_l()(), i1.ɵeld(47, 0, null, null, 7, "div", [["class", "modal-body"]], null, null, null, null, null)), (_l()(), i1.ɵeld(48, 0, null, null, 1, "p", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [" Esta escuela no est\u00E1 registrada en el per\u00EDodo acad\u00E9mico actual. Por favor contacta al administrador "])), (_l()(), i1.ɵeld(50, 0, null, null, 4, "a", [["class", "btn"]], [[1, "target", 0], [8, "href", 4]], [[null, "click"]], function (_v, en, $event) { var ad = true; if (("click" === en)) {
+        var pd_0 = (i1.ɵnov(_v, 51).onClick($event.button, $event.ctrlKey, $event.shiftKey, $event.altKey, $event.metaKey) !== false);
         ad = (pd_0 && ad);
-    } return ad; }, null, null)), i1.ɵdid(49, 671744, null, 0, i2.RouterLinkWithHref, [i2.Router, i2.ActivatedRoute, i3.LocationStrategy], { queryParams: [0, "queryParams"], routerLink: [1, "routerLink"] }, null), i1.ɵpod(50, { reload: 0 }), i1.ɵpad(51, 1), (_l()(), i1.ɵted(-1, null, [" Salir "]))], function (_ck, _v) { var _co = _v.component; var currVal_5 = ""; _ck(_v, 4, 0, currVal_5); var currVal_14 = "bars"; _ck(_v, 7, 0, currVal_14); var currVal_23 = _co.nameUser; var currVal_24 = (_co.imageUser ? _co.imageUser : "../../../../assets/images/profile2.png"); var currVal_25 = "giant"; var currVal_26 = false; _ck(_v, 15, 0, currVal_23, currVal_24, currVal_25, currVal_26); var currVal_28 = ((_co.userType !== "0") && (_co.userType !== "1")); _ck(_v, 19, 0, currVal_28); var currVal_31 = _ck(_v, 22, 0, 1); var currVal_32 = _ck(_v, 23, 0, "/auth/logout"); _ck(_v, 21, 0, currVal_31, currVal_32); var currVal_41 = ""; var currVal_42 = ""; var currVal_43 = "menu-sidebar"; _ck(_v, 26, 0, currVal_41, currVal_42, currVal_43); var currVal_44 = _co.menu; _ck(_v, 28, 0, currVal_44); var currVal_47 = _co.showWelcome; _ck(_v, 32, 0, currVal_47); _ck(_v, 34, 0); var currVal_51 = _ck(_v, 50, 0, 1); var currVal_52 = _ck(_v, 51, 0, "/auth/logout"); _ck(_v, 49, 0, currVal_51, currVal_52); }, function (_ck, _v) { var _co = _v.component; var currVal_0 = i1.ɵnov(_v, 2).windowModeValue; var currVal_1 = i1.ɵnov(_v, 2).withScrollValue; var currVal_2 = i1.ɵnov(_v, 2).withSubheader; _ck(_v, 1, 0, currVal_0, currVal_1, currVal_2); var currVal_3 = i1.ɵnov(_v, 4).fixedValue; var currVal_4 = i1.ɵnov(_v, 4).subheaderValue; _ck(_v, 3, 0, currVal_3, currVal_4); var currVal_6 = i1.ɵnov(_v, 7).html; var currVal_7 = i1.ɵnov(_v, 7).primary; var currVal_8 = i1.ɵnov(_v, 7).info; var currVal_9 = i1.ɵnov(_v, 7).success; var currVal_10 = i1.ɵnov(_v, 7).warning; var currVal_11 = i1.ɵnov(_v, 7).danger; var currVal_12 = i1.ɵnov(_v, 7).basic; var currVal_13 = i1.ɵnov(_v, 7).control; _ck(_v, 6, 0, currVal_6, currVal_7, currVal_8, currVal_9, currVal_10, currVal_11, currVal_12, currVal_13); var currVal_15 = i1.ɵnov(_v, 15).tiny; var currVal_16 = i1.ɵnov(_v, 15).small; var currVal_17 = i1.ɵnov(_v, 15).medium; var currVal_18 = i1.ɵnov(_v, 15).large; var currVal_19 = i1.ɵnov(_v, 15).giant; var currVal_20 = i1.ɵnov(_v, 15).rectangle; var currVal_21 = i1.ɵnov(_v, 15).semiRound; var currVal_22 = i1.ɵnov(_v, 15).round; _ck(_v, 14, 0, currVal_15, currVal_16, currVal_17, currVal_18, currVal_19, currVal_20, currVal_21, currVal_22); var currVal_27 = _co.getUserOneOrTwoLines(_co.nameUser); _ck(_v, 16, 0, currVal_27); var currVal_29 = i1.ɵnov(_v, 21).target; var currVal_30 = i1.ɵnov(_v, 21).href; _ck(_v, 20, 0, currVal_29, currVal_30); var currVal_33 = i1.ɵnov(_v, 26).fixedValue; var currVal_34 = i1.ɵnov(_v, 26).rightValue; var currVal_35 = i1.ɵnov(_v, 26).leftValue; var currVal_36 = i1.ɵnov(_v, 26).startValue; var currVal_37 = i1.ɵnov(_v, 26).endValue; var currVal_38 = i1.ɵnov(_v, 26).expanded; var currVal_39 = i1.ɵnov(_v, 26).collapsed; var currVal_40 = i1.ɵnov(_v, 26).compacted; _ck(_v, 25, 0, currVal_33, currVal_34, currVal_35, currVal_36, currVal_37, currVal_38, currVal_39, currVal_40); var currVal_45 = i1.ɵnov(_v, 30).leftValue; var currVal_46 = i1.ɵnov(_v, 30).startValue; _ck(_v, 29, 0, currVal_45, currVal_46); var currVal_48 = i1.ɵnov(_v, 36).fixedValue; _ck(_v, 35, 0, currVal_48); var currVal_49 = i1.ɵnov(_v, 49).target; var currVal_50 = i1.ɵnov(_v, 49).href; _ck(_v, 48, 0, currVal_49, currVal_50); }); }
+    } return ad; }, null, null)), i1.ɵdid(51, 671744, null, 0, i2.RouterLinkWithHref, [i2.Router, i2.ActivatedRoute, i3.LocationStrategy], { queryParams: [0, "queryParams"], routerLink: [1, "routerLink"] }, null), i1.ɵpod(52, { reload: 0 }), i1.ɵpad(53, 1), (_l()(), i1.ɵted(-1, null, [" Salir "]))], function (_ck, _v) { var _co = _v.component; var currVal_5 = ""; _ck(_v, 4, 0, currVal_5); var currVal_14 = "bars"; _ck(_v, 7, 0, currVal_14); var currVal_23 = _co.nameUser; var currVal_24 = (_co.imageUser ? _co.imageUser : "../../../../assets/images/profile2.png"); var currVal_25 = "giant"; var currVal_26 = false; _ck(_v, 15, 0, currVal_23, currVal_24, currVal_25, currVal_26); var currVal_28 = ((_co.userType !== "0") && (_co.userType !== "1")); _ck(_v, 19, 0, currVal_28); var currVal_31 = _ck(_v, 22, 0, 1); var currVal_32 = _ck(_v, 23, 0, "/auth/logout"); _ck(_v, 21, 0, currVal_31, currVal_32); var currVal_41 = ""; var currVal_42 = ""; var currVal_43 = "menu-sidebar"; _ck(_v, 26, 0, currVal_41, currVal_42, currVal_43); var currVal_44 = _co.menu; _ck(_v, 28, 0, currVal_44); var currVal_47 = _co.showWelcome; _ck(_v, 32, 0, currVal_47); _ck(_v, 34, 0); _ck(_v, 36, 0); var currVal_51 = _ck(_v, 52, 0, 1); var currVal_52 = _ck(_v, 53, 0, "/auth/logout"); _ck(_v, 51, 0, currVal_51, currVal_52); }, function (_ck, _v) { var _co = _v.component; var currVal_0 = i1.ɵnov(_v, 2).windowModeValue; var currVal_1 = i1.ɵnov(_v, 2).withScrollValue; var currVal_2 = i1.ɵnov(_v, 2).withSubheader; _ck(_v, 1, 0, currVal_0, currVal_1, currVal_2); var currVal_3 = i1.ɵnov(_v, 4).fixedValue; var currVal_4 = i1.ɵnov(_v, 4).subheaderValue; _ck(_v, 3, 0, currVal_3, currVal_4); var currVal_6 = i1.ɵnov(_v, 7).html; var currVal_7 = i1.ɵnov(_v, 7).primary; var currVal_8 = i1.ɵnov(_v, 7).info; var currVal_9 = i1.ɵnov(_v, 7).success; var currVal_10 = i1.ɵnov(_v, 7).warning; var currVal_11 = i1.ɵnov(_v, 7).danger; var currVal_12 = i1.ɵnov(_v, 7).basic; var currVal_13 = i1.ɵnov(_v, 7).control; _ck(_v, 6, 0, currVal_6, currVal_7, currVal_8, currVal_9, currVal_10, currVal_11, currVal_12, currVal_13); var currVal_15 = i1.ɵnov(_v, 15).tiny; var currVal_16 = i1.ɵnov(_v, 15).small; var currVal_17 = i1.ɵnov(_v, 15).medium; var currVal_18 = i1.ɵnov(_v, 15).large; var currVal_19 = i1.ɵnov(_v, 15).giant; var currVal_20 = i1.ɵnov(_v, 15).rectangle; var currVal_21 = i1.ɵnov(_v, 15).semiRound; var currVal_22 = i1.ɵnov(_v, 15).round; _ck(_v, 14, 0, currVal_15, currVal_16, currVal_17, currVal_18, currVal_19, currVal_20, currVal_21, currVal_22); var currVal_27 = _co.getUserOneOrTwoLines(_co.nameUser); _ck(_v, 16, 0, currVal_27); var currVal_29 = i1.ɵnov(_v, 21).target; var currVal_30 = i1.ɵnov(_v, 21).href; _ck(_v, 20, 0, currVal_29, currVal_30); var currVal_33 = i1.ɵnov(_v, 26).fixedValue; var currVal_34 = i1.ɵnov(_v, 26).rightValue; var currVal_35 = i1.ɵnov(_v, 26).leftValue; var currVal_36 = i1.ɵnov(_v, 26).startValue; var currVal_37 = i1.ɵnov(_v, 26).endValue; var currVal_38 = i1.ɵnov(_v, 26).expanded; var currVal_39 = i1.ɵnov(_v, 26).collapsed; var currVal_40 = i1.ɵnov(_v, 26).compacted; _ck(_v, 25, 0, currVal_33, currVal_34, currVal_35, currVal_36, currVal_37, currVal_38, currVal_39, currVal_40); var currVal_45 = i1.ɵnov(_v, 30).leftValue; var currVal_46 = i1.ɵnov(_v, 30).startValue; _ck(_v, 29, 0, currVal_45, currVal_46); var currVal_48 = i1.ɵnov(_v, 38).fixedValue; _ck(_v, 37, 0, currVal_48); var currVal_49 = i1.ɵnov(_v, 51).target; var currVal_50 = i1.ɵnov(_v, 51).href; _ck(_v, 50, 0, currVal_49, currVal_50); }); }
 exports.View_PecaComponent_0 = View_PecaComponent_0;
-function View_PecaComponent_Host_0(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "app-peca", [], null, null, null, View_PecaComponent_0, RenderType_PecaComponent)), i1.ɵdid(1, 245760, null, 0, i7.PecaComponent, [i8.Store, i5.NbIconLibraries, i5.NbSidebarService, i2.ActivatedRoute, i5.NbMenuService, i2.Router, i3.DOCUMENT], null, null)], function (_ck, _v) { _ck(_v, 1, 0); }, null); }
+function View_PecaComponent_Host_0(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "app-peca", [], null, null, null, View_PecaComponent_0, RenderType_PecaComponent)), i1.ɵdid(1, 245760, null, 0, i11.PecaComponent, [i12.Store, i5.NbIconLibraries, i5.NbSidebarService, i2.ActivatedRoute, i5.NbMenuService, i2.Router, i3.DOCUMENT], null, null)], function (_ck, _v) { _ck(_v, 1, 0); }, null); }
 exports.View_PecaComponent_Host_0 = View_PecaComponent_Host_0;
-var PecaComponentNgFactory = i1.ɵccf("app-peca", i7.PecaComponent, View_PecaComponent_Host_0, {}, {}, []);
+var PecaComponentNgFactory = i1.ɵccf("app-peca", i11.PecaComponent, View_PecaComponent_Host_0, {}, {}, []);
 exports.PecaComponentNgFactory = PecaComponentNgFactory;
 
 
@@ -345430,7 +346174,9 @@ class WebComponent {
             (urlPathArray[1] !== 'escuelas' || (urlPathArray[1] == 'escuelas' && !urlPathArray[2])));
     }
     displayFooter() {
-        this.hideHeaderFooter = this.router.url.includes('/evaluacion-ambiente');
+        this.hideHeaderFooter =
+            this.router.url.includes('/evaluacion-ambiente') ||
+                this.router.url.startsWith('/coevaluacion/');
         if (this.router.url == '/escuelas' || this.hideHeaderFooter) {
             this.addElementClass(this.footer.nativeElement, 'hide');
         }
@@ -347001,6 +347747,148 @@ function copySymbols(source, object) {
 }
 
 module.exports = copySymbols;
+
+
+/***/ }),
+
+/***/ "VPL5":
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.TeacherCoevaluationComponent = void 0;
+const common_1 = __webpack_require__("SVse");
+const web_actions_1 = __webpack_require__("LMpb");
+/**
+ * Enlace público del docente (/coevaluacion/:token): registra su lado de la
+ * coevaluación una sola vez. Nunca recibe los puntajes del coordinador.
+ */
+class TeacherCoevaluationComponent {
+    constructor(platformId, route, store, toastr, seo, coevaluationService) {
+        this.route = route;
+        this.store = store;
+        this.toastr = toastr;
+        this.seo = seo;
+        this.coevaluationService = coevaluationService;
+        this.token = '';
+        this.loading = true;
+        this.notFound = false;
+        this.submitting = false;
+        this.submitted = false;
+        this.confirming = false;
+        this.data = null;
+        this.groups = [];
+        this.scores = [];
+        this.scoreOptions = [0, 1, 2, 3, 4, 5, 6, 7];
+        this.isBrowser = common_1.isPlatformBrowser(platformId);
+        this.seo.setPage({
+            title: 'Coevaluación docente | AmbLeMa',
+            description: 'Instrumento de coevaluación Docente AmbLeMa HQS.',
+            path: '/coevaluacion',
+            noindex: true,
+        });
+    }
+    ngOnInit() {
+        this.token = this.route.snapshot.paramMap.get('token') || '';
+        // El token solo se usa en el navegador (no en SSR/prerender).
+        if (!this.isBrowser) {
+            return;
+        }
+        if (!this.token) {
+            this.finishLoading(true);
+            return;
+        }
+        this.coevaluationService.getPublic(this.token).subscribe((data) => {
+            this.data = data;
+            this.scoreOptions = data.instrument.scale.map((s) => s.score);
+            this.scores = data.instrument.items.map(() => null);
+            this.groups = data.instrument.dimensions.map((dimension) => ({
+                code: dimension.code,
+                name: dimension.name,
+                items: data.instrument.items
+                    .filter((item) => item.dimension === dimension.code)
+                    .map((item) => ({ number: item.number, title: item.title, question: item.question })),
+            }));
+            this.finishLoading(false);
+        }, () => this.finishLoading(true));
+    }
+    finishLoading(notFound) {
+        this.loading = false;
+        this.notFound = notFound;
+        this.store.dispatch([new web_actions_1.SetIsLoadingPage(false)]);
+    }
+    get teacherName() {
+        return this.data
+            ? `${this.data.teacher.firstName || ''} ${this.data.teacher.lastName || ''}`.trim()
+            : '';
+    }
+    get firstName() {
+        return this.data ? (this.data.teacher.firstName || '').trim().split(' ')[0] : '';
+    }
+    get pendingItems() {
+        return this.scores.filter((score) => score === null).length;
+    }
+    get answeredItems() {
+        return this.scores.length - this.pendingItems;
+    }
+    get progressPercent() {
+        return this.scores.length ? Math.round((this.answeredItems / this.scores.length) * 100) : 0;
+    }
+    groupAnswered(group) {
+        return group.items.filter((item) => this.scores[item.number - 1] !== null).length;
+    }
+    scaleFor(score) {
+        if (score === null || !this.data) {
+            return null;
+        }
+        return this.data.instrument.scale.find((s) => s.score === score) || null;
+    }
+    get total() {
+        return this.scores.reduce((sum, score) => sum + (score || 0), 0);
+    }
+    setScore(itemNumber, score) {
+        if (this.submitting || this.submitted) {
+            return;
+        }
+        this.scores[itemNumber - 1] = score;
+        this.confirming = false;
+    }
+    askSubmit() {
+        if (this.pendingItems > 0) {
+            this.toastr.warning(`Faltan ${this.pendingItems} pregunta(s) por puntuar.`, 'Atención');
+            return;
+        }
+        this.confirming = true;
+    }
+    submit() {
+        if (this.submitting || this.submitted || this.pendingItems > 0) {
+            return;
+        }
+        this.submitting = true;
+        const payload = {
+            scores: this.scores.map((score, index) => ({ number: index + 1, score })),
+        };
+        this.coevaluationService.submitPublic(this.token, payload).subscribe(() => {
+            this.submitting = false;
+            this.confirming = false;
+            this.submitted = true;
+            if (typeof window !== 'undefined') {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        }, (err) => {
+            this.submitting = false;
+            this.confirming = false;
+            if (err.status === 404) {
+                this.notFound = true;
+                return;
+            }
+            const msg = err.error && err.error.message ? err.error.message : 'No se pudo registrar la coevaluación';
+            this.toastr.error(msg, 'Error');
+        });
+    }
+}
+exports.TeacherCoevaluationComponent = TeacherCoevaluationComponent;
 
 
 /***/ }),
@@ -349388,7 +350276,8 @@ Notification.undefinedValueNotification = new Notification('N', undefined);
 "use strict";
 
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.ɵ18 = exports.ɵ17 = exports.ɵ16 = exports.ɵ15 = exports.ɵ14 = exports.ɵ13 = exports.ɵ12 = exports.ɵ11 = exports.ɵ10 = exports.ɵ9 = exports.ɵ8 = exports.ɵ7 = exports.ɵ6 = exports.ɵ5 = exports.ɵ4 = exports.ɵ3 = exports.ɵ2 = exports.ɵ1 = exports.ɵ0 = exports.SCHOOL_DATA_CONFIG = void 0;
+exports.ɵ20 = exports.ɵ19 = exports.ɵ18 = exports.ɵ17 = exports.ɵ16 = exports.ɵ15 = exports.ɵ14 = exports.ɵ13 = exports.ɵ12 = exports.ɵ11 = exports.ɵ10 = exports.ɵ9 = exports.ɵ8 = exports.ɵ7 = exports.ɵ6 = exports.ɵ5 = exports.ɵ4 = exports.ɵ3 = exports.ɵ2 = exports.ɵ1 = exports.ɵ0 = exports.SCHOOL_DATA_CONFIG = void 0;
+const coevaluation_cell_component_1 = __webpack_require__("fOi9");
 const all_forms_1 = __webpack_require__("ZZJ6");
 const mostrarFeedback = (statusCode) => {
     return statusCode === 3;
@@ -349564,11 +350453,27 @@ const ɵ3 = (row) => {
         return true;
     else
         return false;
+}, ɵ7 = (row) => {
+    const data = row &&
+        (row.data ||
+            (typeof row.getData === "function" ? row.getData() : row));
+    return data && data.coevaluationLink
+        ? "teacher-row has-coevaluation-link"
+        : "teacher-row no-coevaluation-link";
+}, ɵ8 = (e) => {
+    if (e &&
+        e.action === "COPY_COEVALUATION" &&
+        e.data &&
+        typeof e.data.onCopyCoevaluationLink === "function") {
+        e.data.onCopyCoevaluationLink();
+    }
 };
 exports.ɵ3 = ɵ3;
 exports.ɵ4 = ɵ4;
 exports.ɵ5 = ɵ5;
 exports.ɵ6 = ɵ6;
+exports.ɵ7 = ɵ7;
+exports.ɵ8 = ɵ8;
 const tablaDocente = {
     component: "table",
     name: "teachersTable",
@@ -349593,10 +350498,39 @@ const tablaDocente = {
                 valuePrepareFunction: ɵ5,
                 filterFunction: ɵ6,
             },
+            // specialty: { // Para mostrar columna de especialidad
+            //   title: "Especialidad",
+            // },
+            // Coevaluación Docente HQS. La página la oculta (hiddenColumns) si el
+            // usuario no tiene el permiso teacher_coevaluation.
+            coevaluation: {
+                title: "Coevaluación",
+                type: "custom",
+                renderComponent: coevaluation_cell_component_1.CoevaluationCellComponent,
+                filter: false,
+                sort: false,
+            },
         },
         modalCode: "schoolDataConfigTablaDocente",
         tableCode: "schoolDataConfigTablaDocente",
         schoolDataConfigTablaDocente: [],
+        rowClassFunction: ɵ7,
+        actions: {
+            columnTitle: "Acciones",
+            add: false,
+            edit: false,
+            delete: true,
+            custom: [
+                { name: "VIEW", title: '<i class="icon-eye"></i>' },
+                { name: "EDIT", title: '<i class="icon-pencil"></i>' },
+                {
+                    name: "COPY_COEVALUATION",
+                    title: '<i class="icon-copy" title="Copiar enlace de coevaluación"></i>',
+                },
+                { name: "DELETE", title: '<i class="icon-trash"></i>' },
+            ],
+        },
+        onCustomAction: ɵ8,
         classes: {
             hideView: true,
             hideEdit: false,
@@ -349659,8 +350593,8 @@ const modalTablaDocente = {
         ],
     },
 };
-const ɵ7 = {};
-exports.ɵ7 = ɵ7;
+const ɵ9 = {};
+exports.ɵ9 = ɵ9;
 //* ------------------------------------------
 const formGradosYSecciones = {
     component: "form",
@@ -349670,18 +350604,18 @@ const formGradosYSecciones = {
         buttons: ["guardar"],
         tableCode: "schoolDataConfigTablaGradosSecciones",
         formType: "agregarGradoSeccion",
-        data: ɵ7,
+        data: ɵ9,
         fetcherMethod: "post",
     },
 };
-const ɵ8 = (row) => {
+const ɵ10 = (row) => {
     if (!row)
         return "";
     const grade = all_forms_1.formGradosSecciones.grades.options.find((d) => {
         return d.id === row;
     });
     return grade ? grade.name : "";
-}, ɵ9 = (cell, search) => {
+}, ɵ11 = (cell, search) => {
     const grade = all_forms_1.formGradosSecciones.grades.options.find((d) => {
         return d.id === cell;
     });
@@ -349691,7 +350625,7 @@ const ɵ8 = (row) => {
         return true;
     else
         return false;
-}, ɵ10 = (row, rowData) => {
+}, ɵ12 = (row, rowData) => {
     if (!row)
         return "";
     const teacher = all_forms_1.formGradosSecciones.docente.options.find((d) => {
@@ -349701,7 +350635,7 @@ const ɵ8 = (row) => {
     if (teacher)
         return teacher.name;
     return rowData && rowData.docenteName ? rowData.docenteName : "";
-}, ɵ11 = (cell, search) => {
+}, ɵ13 = (cell, search) => {
     const teacher = all_forms_1.formGradosSecciones.docente.options.find((d) => {
         return d.id === cell;
     });
@@ -349712,10 +350646,10 @@ const ɵ8 = (row) => {
     else
         return false;
 };
-exports.ɵ8 = ɵ8;
-exports.ɵ9 = ɵ9;
 exports.ɵ10 = ɵ10;
 exports.ɵ11 = ɵ11;
+exports.ɵ12 = ɵ12;
+exports.ɵ13 = ɵ13;
 const tablaGradosSecciones = {
     component: "table",
     name: "gradosYSeccionesTable",
@@ -349723,16 +350657,16 @@ const tablaGradosSecciones = {
         columns: {
             grades: {
                 title: "Grados",
-                valuePrepareFunction: ɵ8,
-                filterFunction: ɵ9,
+                valuePrepareFunction: ɵ10,
+                filterFunction: ɵ11,
             },
             section: {
                 title: "Secciones",
             },
             docente: {
                 title: "Docente",
-                valuePrepareFunction: ɵ10,
-                filterFunction: ɵ11,
+                valuePrepareFunction: ɵ12,
+                filterFunction: ɵ13,
             },
         },
         modalCode: "schoolDataConfigTablaGradosSecciones",
@@ -349800,8 +350734,8 @@ const modalTablaGradosSecciones = {
         ],
     },
 };
-const ɵ12 = {};
-exports.ɵ12 = ɵ12;
+const ɵ14 = {};
+exports.ɵ14 = ɵ14;
 //* ------------------------------------------
 const formEstudiantes = {
     component: "form",
@@ -349812,44 +350746,44 @@ const formEstudiantes = {
         tableCode: "schoolDataConfigTablaEstudiante",
         formType: "buscarEstudiante",
         // isOneRow: true,
-        data: ɵ12,
+        data: ɵ14,
         fetcherMethod: "post",
         methodUrlPlus: "section",
         tableRefreshName: "estudiantesTable",
     },
 };
-const ɵ13 = (row) => {
+const ɵ15 = (row) => {
     if (row)
         return row.prependInput;
     else
         return "";
-}, ɵ14 = (cell, search) => {
+}, ɵ16 = (cell, search) => {
     let value = cell.prependInput;
     value = value.toUpperCase();
     if (value.includes(search.toUpperCase()) || search === "")
         return true;
     else
         return false;
-}, ɵ15 = (row) => {
+}, ɵ17 = (row) => {
     if (row)
         return row == "1" ? "Femenino" : "Masculino";
     else
         return "";
-}, ɵ16 = (cell, search) => {
+}, ɵ18 = (cell, search) => {
     let value = cell == "1" ? "Femenino" : "Masculino";
     value = value.toUpperCase();
     if (value.includes(search.toUpperCase()) || search === "")
         return true;
     else
         return false;
-}, ɵ17 = (row) => {
+}, ɵ19 = (row) => {
     let getAge = (birthDate) => Math.floor((new Date().getTime() - new Date(birthDate).getTime()) /
         3.15576e10);
     if (row)
         return getAge(row).toString();
     else
         return "";
-}, ɵ18 = (cell, search) => {
+}, ɵ20 = (cell, search) => {
     let getAge = (birthDate) => Math.floor((new Date().getTime() - new Date(birthDate).getTime()) /
         3.15576e10);
     let value = getAge(cell).toString();
@@ -349859,12 +350793,12 @@ const ɵ13 = (row) => {
     else
         return false;
 };
-exports.ɵ13 = ɵ13;
-exports.ɵ14 = ɵ14;
 exports.ɵ15 = ɵ15;
 exports.ɵ16 = ɵ16;
 exports.ɵ17 = ɵ17;
 exports.ɵ18 = ɵ18;
+exports.ɵ19 = ɵ19;
+exports.ɵ20 = ɵ20;
 const tablaEstudiante = {
     component: "table",
     name: "estudiantesTable",
@@ -349879,18 +350813,18 @@ const tablaEstudiante = {
             },
             documentGroup: {
                 title: "Cédula",
-                valuePrepareFunction: ɵ13,
-                filterFunction: ɵ14,
-            },
-            gender: {
-                title: "Género",
                 valuePrepareFunction: ɵ15,
                 filterFunction: ɵ16,
             },
-            age: {
-                title: "Edad",
+            gender: {
+                title: "Género",
                 valuePrepareFunction: ɵ17,
                 filterFunction: ɵ18,
+            },
+            age: {
+                title: "Edad",
+                valuePrepareFunction: ɵ19,
+                filterFunction: ɵ20,
             },
         },
         modalCode: "schoolDataConfigTablaEstudiante",
@@ -353813,6 +354747,248 @@ class GalleryTemplate extends Template_1.Template {
     }
 }
 exports.GalleryTemplate = GalleryTemplate;
+
+
+/***/ }),
+
+/***/ "XzHJ":
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.CoordinatorEvaluationPageComponent = void 0;
+const tslib_1 = __webpack_require__("zOht");
+const store_1 = __webpack_require__("e1JD");
+const peca_state_1 = __webpack_require__("J12s");
+class CoordinatorEvaluationPageComponent {
+    constructor(evaluationService, toastr) {
+        this.evaluationService = evaluationService;
+        this.toastr = toastr;
+        this.pecaId = null;
+        this.canAccess = false;
+        this.permissionsChecked = false;
+        this.loading = false;
+        this.loadError = false;
+        this.saving = false;
+        this.confirmSave = false;
+        this.detail = null;
+        this.draftAnswers = {};
+        this.pecaSub = null;
+        this.loadSub = null;
+        this.saveSub = null;
+    }
+    ngOnInit() {
+        this.pecaSub = this.pecaContent$.subscribe((peca) => {
+            if (!peca || !peca.user) {
+                return;
+            }
+            const permissions = Array.isArray(peca.user.permissions)
+                ? peca.user.permissions
+                : [];
+            const nextCanAccess = permissions.includes('teacher_coevaluation');
+            const nextPecaId = peca.activePecaContent && peca.activePecaContent.id
+                ? peca.activePecaContent.id
+                : null;
+            this.permissionsChecked = true;
+            this.canAccess = nextCanAccess;
+            if (!nextCanAccess) {
+                this.cancelRequests();
+                this.pecaId = null;
+                this.detail = null;
+                this.draftAnswers = {};
+                this.loading = false;
+                this.loadError = false;
+                this.confirmSave = false;
+                return;
+            }
+            if (!nextPecaId) {
+                return;
+            }
+            if (nextPecaId !== this.pecaId) {
+                this.pecaId = nextPecaId;
+                this.confirmSave = false;
+                this.detail = null;
+                this.draftAnswers = {};
+                this.load();
+            }
+            else if (!this.detail && !this.loading && !this.loadError) {
+                this.load();
+            }
+        }, (error) => console.error(error));
+    }
+    ngOnDestroy() {
+        if (this.pecaSub) {
+            this.pecaSub.unsubscribe();
+            this.pecaSub = null;
+        }
+        this.cancelRequests();
+    }
+    cancelRequests() {
+        if (this.loadSub) {
+            this.loadSub.unsubscribe();
+            this.loadSub = null;
+        }
+        if (this.saveSub) {
+            this.saveSub.unsubscribe();
+            this.saveSub = null;
+        }
+    }
+    load() {
+        if (!this.pecaId || !this.canAccess) {
+            return;
+        }
+        if (this.loadSub) {
+            this.loadSub.unsubscribe();
+        }
+        const targetPecaId = this.pecaId;
+        this.loading = true;
+        this.loadError = false;
+        this.loadSub = this.evaluationService.getEvaluation(targetPecaId).subscribe((detail) => {
+            if (targetPecaId !== this.pecaId) {
+                return;
+            }
+            this.loading = false;
+            this.setDetail(detail);
+        }, (err) => {
+            if (targetPecaId !== this.pecaId) {
+                return;
+            }
+            this.loading = false;
+            this.loadError = true;
+            this.toastr.error(this.errorMessage(err, 'No se pudo cargar la valoración general de la escuela'), 'Error');
+        });
+    }
+    setDetail(detail) {
+        this.detail = detail;
+        this.draftAnswers = {};
+        (detail.answers || []).forEach((answer) => {
+            if (answer.option) {
+                this.draftAnswers[answer.number] = answer.option;
+            }
+        });
+    }
+    get isCompleted() {
+        return !!this.detail && this.detail.status === 'completed';
+    }
+    get showScores() {
+        return !!this.detail && !!this.detail.showScores;
+    }
+    get isReadOnlyPending() {
+        return !!this.detail && !this.isCompleted && !this.detail.canEvaluate;
+    }
+    get totalQuestions() {
+        return this.detail && this.detail.instrument && this.detail.instrument.questions
+            ? this.detail.instrument.questions.length
+            : 0;
+    }
+    get answeredCount() {
+        if (!this.detail || !this.detail.instrument || !this.detail.instrument.questions) {
+            return 0;
+        }
+        return this.detail.instrument.questions.filter((q) => !!this.draftAnswers[q.number]).length;
+    }
+    get allAnswered() {
+        return this.totalQuestions > 0 && this.answeredCount === this.totalQuestions;
+    }
+    get headerStatusText() {
+        if (this.loading && !this.detail) {
+            return 'Cargando...';
+        }
+        if (this.loadError && !this.detail) {
+            return 'Sin conexión';
+        }
+        if (!this.detail) {
+            return 'Pendiente';
+        }
+        if (this.isCompleted) {
+            if (this.showScores) {
+                const total = this.formatNumber(this.detail.totalScore);
+                const maxTotal = this.formatNumber(this.detail.instrument.maxTotal);
+                return `Completada · ${total} / ${maxTotal}`;
+            }
+            return 'Completada';
+        }
+        return this.detail.statusLabel || 'Pendiente';
+    }
+    selectOption(questionNumber, optionCode) {
+        if (!this.detail || !this.detail.canEvaluate || this.saving) {
+            return;
+        }
+        this.draftAnswers[questionNumber] = optionCode;
+        this.confirmSave = false;
+    }
+    answerFor(questionNumber) {
+        if (!this.detail || !this.detail.answers) {
+            return null;
+        }
+        return this.detail.answers.find((a) => a.number === questionNumber) || null;
+    }
+    askSave() {
+        if (!this.allAnswered) {
+            const remaining = this.totalQuestions - this.answeredCount;
+            this.toastr.warning(`Faltan ${remaining} pregunta(s) por responder.`, 'Atención');
+            return;
+        }
+        this.confirmSave = true;
+    }
+    save() {
+        if (!this.detail ||
+            !this.pecaId ||
+            !this.detail.canEvaluate ||
+            this.saving ||
+            !this.allAnswered) {
+            return;
+        }
+        this.saving = true;
+        const payload = {
+            answers: this.detail.instrument.questions.map((q) => ({
+                number: q.number,
+                option: this.draftAnswers[q.number],
+            })),
+        };
+        if (this.saveSub) {
+            this.saveSub.unsubscribe();
+        }
+        const targetPecaId = this.pecaId;
+        this.saveSub = this.evaluationService
+            .submitEvaluation(targetPecaId, payload)
+            .subscribe((detail) => {
+            this.saving = false;
+            this.confirmSave = false;
+            this.setDetail(detail);
+            this.toastr.success('Valoración general de la escuela registrada', 'Éxito');
+        }, (err) => {
+            this.saving = false;
+            this.confirmSave = false;
+            this.toastr.error(this.errorMessage(err, 'No se pudo guardar la valoración general de la escuela'), 'Error');
+            if (err && err.status === 409) {
+                this.load();
+            }
+        });
+    }
+    formatNumber(value) {
+        if (value === null || value === undefined) {
+            return '—';
+        }
+        return Number.isInteger(value)
+            ? `${value}`
+            : value.toFixed(2).replace(/\.?0+$/, '');
+    }
+    errorMessage(err, fallback) {
+        if (err && err.status === 403) {
+            return 'No tiene permiso para registrar la valoración general de la escuela.';
+        }
+        if (err && err.status === 409) {
+            return 'La valoración general de la escuela ya fue registrada para este año escolar.';
+        }
+        return err && err.error && err.error.message ? err.error.message : fallback;
+    }
+}
+tslib_1.__decorate([
+    store_1.Select(peca_state_1.PecaState.getActivePecaContent)
+], CoordinatorEvaluationPageComponent.prototype, "pecaContent$", void 0);
+exports.CoordinatorEvaluationPageComponent = CoordinatorEvaluationPageComponent;
 
 
 /***/ }),
@@ -358245,7 +359421,7 @@ const i15 = tslib_1.__importStar(__webpack_require__("Nv++"));
 const i16 = tslib_1.__importStar(__webpack_require__("tKwJ"));
 const i17 = tslib_1.__importStar(__webpack_require__("iTUp"));
 const i18 = tslib_1.__importStar(__webpack_require__("ULbE"));
-var WebModuleNgFactory = i0.ɵcmf(i1.WebModule, [], function (_l) { return i0.ɵmod([i0.ɵmpd(512, i0.ComponentFactoryResolver, i0.ɵCodegenComponentFactoryResolver, [[8, [i2.ɵangular_packages_router_router_lNgFactory, i3.WebComponentNgFactory]], [3, i0.ComponentFactoryResolver], i0.NgModuleRef]), i0.ɵmpd(4608, i4.NgLocalization, i4.NgLocaleLocalization, [i0.LOCALE_ID]), i0.ɵmpd(4608, i5.ɵangular_packages_forms_forms_n, i5.ɵangular_packages_forms_forms_n, []), i0.ɵmpd(4608, i5.FormBuilder, i5.FormBuilder, []), i0.ɵmpd(4608, i6.ɵf, i6.ɵg, []), i0.ɵmpd(5120, i6.ɵe, i6.ɵh, [i6.ɵf, i0.PLATFORM_ID]), i0.ɵmpd(4608, i6.ɵw, i6.ɵw, [i7.EventManager]), i0.ɵmpd(4608, i6.ɵm, i6.ɵn, []), i0.ɵmpd(5120, i6.ɵl, i6.ɵo, [i6.ɵm, i0.PLATFORM_ID]), i0.ɵmpd(4608, i6.ɵc, i6.ɵc, [i0.ErrorHandler]), i0.ɵmpd(4608, i8.ReCaptchaV3Service, i8.ReCaptchaV3Service, [i0.NgZone, i8.RECAPTCHA_V3_SITE_KEY, i0.PLATFORM_ID, [2, i8.RECAPTCHA_BASE_URL], [2, i8.RECAPTCHA_NONCE], [2, i8.RECAPTCHA_LANGUAGE]]), i0.ɵmpd(1073742336, i4.CommonModule, i4.CommonModule, []), i0.ɵmpd(1073742336, i9.RouterModule, i9.RouterModule, [[2, i9.ɵangular_packages_router_router_a], [2, i9.Router]]), i0.ɵmpd(1073742336, i10.WebRoutingModule, i10.WebRoutingModule, []), i0.ɵmpd(1073742336, i5.ɵangular_packages_forms_forms_d, i5.ɵangular_packages_forms_forms_d, []), i0.ɵmpd(1073742336, i5.FormsModule, i5.FormsModule, []), i0.ɵmpd(1073742336, i5.ReactiveFormsModule, i5.ReactiveFormsModule, []), i0.ɵmpd(1073742336, i11.NgSelectModule, i11.NgSelectModule, []), i0.ɵmpd(1073742336, i12.OwlModule, i12.OwlModule, []), i0.ɵmpd(1073742336, i6.CarouselModule, i6.CarouselModule, []), i0.ɵmpd(1073742336, i13.AngularSvgIconModule, i13.AngularSvgIconModule, []), i0.ɵmpd(1073742336, i14.SharedModule, i14.SharedModule, []), i0.ɵmpd(1073742336, i8.RecaptchaV3Module, i8.RecaptchaV3Module, []), i0.ɵmpd(1073742336, i15.FontAwesomeModule, i15.FontAwesomeModule, []), i0.ɵmpd(1073742336, i16.NbThemeModule, i16.NbThemeModule, []), i0.ɵmpd(1073742336, i16.ɵb, i16.ɵb, []), i0.ɵmpd(1073742336, i16.NbInputModule, i16.NbInputModule, []), i0.ɵmpd(1073742336, i16.NbIconModule, i16.NbIconModule, [i16.NbIconLibraries]), i0.ɵmpd(1073742336, i17.PipesModule, i17.PipesModule, []), i0.ɵmpd(1073742336, i1.WebModule, i1.WebModule, []), i0.ɵmpd(1024, i9.ROUTES, function () { return [[{ path: "", component: i18.WebComponent, children: [{ path: "", loadChildren: "./pages/home/home.module#HomeModule" }, { path: "nosotros", loadChildren: "./pages/about/about.module#AboutModule" }, { path: "padrinos", loadChildren: "./pages/sponsors/sponsors.module#SponsorsModule" }, { path: "coordinadores", loadChildren: "./pages/coordinators/coordinators.module#CoordinatorsModule" }, { path: "escuelas", loadChildren: "./pages/school/school.module#SchoolModule" }, { path: "blog", loadChildren: "./pages/blog/blog.module#BlogModule" }, { path: "evaluacion-ambiente/:token", loadChildren: "./pages/environmental-evaluation/environmental-evaluation.module#EnvironmentalEvaluationModule" }] }]]; }, []), i0.ɵmpd(256, i11.SELECTION_MODEL_FACTORY, i11.ɵb, []), i0.ɵmpd(256, i8.RECAPTCHA_V3_SITE_KEY, i1.ɵ0, []), i0.ɵmpd(256, i8.RECAPTCHA_NONCE, i1.ɵ1, [])]); });
+var WebModuleNgFactory = i0.ɵcmf(i1.WebModule, [], function (_l) { return i0.ɵmod([i0.ɵmpd(512, i0.ComponentFactoryResolver, i0.ɵCodegenComponentFactoryResolver, [[8, [i2.ɵangular_packages_router_router_lNgFactory, i3.WebComponentNgFactory]], [3, i0.ComponentFactoryResolver], i0.NgModuleRef]), i0.ɵmpd(4608, i4.NgLocalization, i4.NgLocaleLocalization, [i0.LOCALE_ID]), i0.ɵmpd(4608, i5.ɵangular_packages_forms_forms_n, i5.ɵangular_packages_forms_forms_n, []), i0.ɵmpd(4608, i5.FormBuilder, i5.FormBuilder, []), i0.ɵmpd(4608, i6.ɵf, i6.ɵg, []), i0.ɵmpd(5120, i6.ɵe, i6.ɵh, [i6.ɵf, i0.PLATFORM_ID]), i0.ɵmpd(4608, i6.ɵw, i6.ɵw, [i7.EventManager]), i0.ɵmpd(4608, i6.ɵm, i6.ɵn, []), i0.ɵmpd(5120, i6.ɵl, i6.ɵo, [i6.ɵm, i0.PLATFORM_ID]), i0.ɵmpd(4608, i6.ɵc, i6.ɵc, [i0.ErrorHandler]), i0.ɵmpd(4608, i8.ReCaptchaV3Service, i8.ReCaptchaV3Service, [i0.NgZone, i8.RECAPTCHA_V3_SITE_KEY, i0.PLATFORM_ID, [2, i8.RECAPTCHA_BASE_URL], [2, i8.RECAPTCHA_NONCE], [2, i8.RECAPTCHA_LANGUAGE]]), i0.ɵmpd(1073742336, i4.CommonModule, i4.CommonModule, []), i0.ɵmpd(1073742336, i9.RouterModule, i9.RouterModule, [[2, i9.ɵangular_packages_router_router_a], [2, i9.Router]]), i0.ɵmpd(1073742336, i10.WebRoutingModule, i10.WebRoutingModule, []), i0.ɵmpd(1073742336, i5.ɵangular_packages_forms_forms_d, i5.ɵangular_packages_forms_forms_d, []), i0.ɵmpd(1073742336, i5.FormsModule, i5.FormsModule, []), i0.ɵmpd(1073742336, i5.ReactiveFormsModule, i5.ReactiveFormsModule, []), i0.ɵmpd(1073742336, i11.NgSelectModule, i11.NgSelectModule, []), i0.ɵmpd(1073742336, i12.OwlModule, i12.OwlModule, []), i0.ɵmpd(1073742336, i6.CarouselModule, i6.CarouselModule, []), i0.ɵmpd(1073742336, i13.AngularSvgIconModule, i13.AngularSvgIconModule, []), i0.ɵmpd(1073742336, i14.SharedModule, i14.SharedModule, []), i0.ɵmpd(1073742336, i8.RecaptchaV3Module, i8.RecaptchaV3Module, []), i0.ɵmpd(1073742336, i15.FontAwesomeModule, i15.FontAwesomeModule, []), i0.ɵmpd(1073742336, i16.NbThemeModule, i16.NbThemeModule, []), i0.ɵmpd(1073742336, i16.ɵb, i16.ɵb, []), i0.ɵmpd(1073742336, i16.NbInputModule, i16.NbInputModule, []), i0.ɵmpd(1073742336, i16.NbIconModule, i16.NbIconModule, [i16.NbIconLibraries]), i0.ɵmpd(1073742336, i17.PipesModule, i17.PipesModule, []), i0.ɵmpd(1073742336, i1.WebModule, i1.WebModule, []), i0.ɵmpd(1024, i9.ROUTES, function () { return [[{ path: "", component: i18.WebComponent, children: [{ path: "", loadChildren: "./pages/home/home.module#HomeModule" }, { path: "nosotros", loadChildren: "./pages/about/about.module#AboutModule" }, { path: "padrinos", loadChildren: "./pages/sponsors/sponsors.module#SponsorsModule" }, { path: "coordinadores", loadChildren: "./pages/coordinators/coordinators.module#CoordinatorsModule" }, { path: "escuelas", loadChildren: "./pages/school/school.module#SchoolModule" }, { path: "blog", loadChildren: "./pages/blog/blog.module#BlogModule" }, { path: "evaluacion-ambiente/:token", loadChildren: "./pages/environmental-evaluation/environmental-evaluation.module#EnvironmentalEvaluationModule" }, { path: "coevaluacion/:token", loadChildren: "./pages/teacher-coevaluation/teacher-coevaluation.module#TeacherCoevaluationModule" }] }]]; }, []), i0.ɵmpd(256, i11.SELECTION_MODEL_FACTORY, i11.ɵb, []), i0.ɵmpd(256, i8.RECAPTCHA_V3_SITE_KEY, i1.ɵ0, []), i0.ɵmpd(256, i8.RECAPTCHA_NONCE, i1.ɵ1, [])]); });
 exports.WebModuleNgFactory = WebModuleNgFactory;
 
 
@@ -369969,6 +371145,10 @@ const routes = [
             {
                 path: "evaluacion-ambiente/:token",
                 loadChildren: "./pages/environmental-evaluation/environmental-evaluation.module#EnvironmentalEvaluationModule"
+            },
+            {
+                path: "coevaluacion/:token",
+                loadChildren: "./pages/teacher-coevaluation/teacher-coevaluation.module#TeacherCoevaluationModule"
             }
         ]
     }
@@ -370286,6 +371466,22 @@ module.exports = function(module) {
 	}
 	return module;
 };
+
+
+/***/ }),
+
+/***/ "Yvkj":
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.TeacherCoevaluationRoutingModule = void 0;
+const teacher_coevaluation_component_1 = __webpack_require__("VPL5");
+const routes = [{ path: '', component: teacher_coevaluation_component_1.TeacherCoevaluationComponent }];
+class TeacherCoevaluationRoutingModule {
+}
+exports.TeacherCoevaluationRoutingModule = TeacherCoevaluationRoutingModule;
 
 
 /***/ }),
@@ -376263,78 +377459,81 @@ const i19 = tslib_1.__importStar(__webpack_require__("Kico"));
 const i20 = tslib_1.__importStar(__webpack_require__("NvKH"));
 const i21 = tslib_1.__importStar(__webpack_require__("2RWU"));
 const i22 = tslib_1.__importStar(__webpack_require__("lg/D"));
-const i23 = tslib_1.__importStar(__webpack_require__("nvTg"));
-const i24 = tslib_1.__importStar(__webpack_require__("jXVt"));
-const i25 = tslib_1.__importStar(__webpack_require__("5RL4"));
-const i26 = tslib_1.__importStar(__webpack_require__("Im/N"));
-const i27 = tslib_1.__importStar(__webpack_require__("BEUG"));
-const i28 = tslib_1.__importStar(__webpack_require__("m1ag"));
-const i29 = tslib_1.__importStar(__webpack_require__("7MPS"));
-const i30 = tslib_1.__importStar(__webpack_require__("B0RC"));
-const i31 = tslib_1.__importStar(__webpack_require__("7AFn"));
-const i32 = tslib_1.__importStar(__webpack_require__("7u7U"));
-const i33 = tslib_1.__importStar(__webpack_require__("VDbE"));
-const i34 = tslib_1.__importStar(__webpack_require__("8j9s"));
-const i35 = tslib_1.__importStar(__webpack_require__("v2TY"));
-const i36 = tslib_1.__importStar(__webpack_require__("1LeY"));
-const i37 = tslib_1.__importStar(__webpack_require__("9jft"));
-const i38 = tslib_1.__importStar(__webpack_require__("Rz0x"));
-const i39 = tslib_1.__importStar(__webpack_require__("L9Km"));
-const i40 = tslib_1.__importStar(__webpack_require__("c0vS"));
-const i41 = tslib_1.__importStar(__webpack_require__("QtTf"));
-const i42 = tslib_1.__importStar(__webpack_require__("zyza"));
-const i43 = tslib_1.__importStar(__webpack_require__("I44b"));
-const i44 = tslib_1.__importStar(__webpack_require__("+rUJ"));
-const i45 = tslib_1.__importStar(__webpack_require__("nF/7"));
-const i46 = tslib_1.__importStar(__webpack_require__("SVse"));
-const i47 = tslib_1.__importStar(__webpack_require__("s7LF"));
-const i48 = tslib_1.__importStar(__webpack_require__("tKwJ"));
-const i49 = tslib_1.__importStar(__webpack_require__("iInd"));
-const i50 = tslib_1.__importStar(__webpack_require__("7KAL"));
-const i51 = tslib_1.__importStar(__webpack_require__("1O3W"));
-const i52 = tslib_1.__importStar(__webpack_require__("SCoL"));
-const i53 = tslib_1.__importStar(__webpack_require__("9gLZ"));
-const i54 = tslib_1.__importStar(__webpack_require__("TYxm"));
-const i55 = tslib_1.__importStar(__webpack_require__("IheW"));
-const i56 = tslib_1.__importStar(__webpack_require__("KMir"));
-const i57 = tslib_1.__importStar(__webpack_require__("cUpR"));
-const i58 = tslib_1.__importStar(__webpack_require__("alHs"));
-const i59 = tslib_1.__importStar(__webpack_require__("YEUz"));
-const i60 = tslib_1.__importStar(__webpack_require__("QQUL"));
-const i61 = tslib_1.__importStar(__webpack_require__("yPVt"));
-const i62 = tslib_1.__importStar(__webpack_require__("/SPs"));
-const i63 = tslib_1.__importStar(__webpack_require__("XoTT"));
-const i64 = tslib_1.__importStar(__webpack_require__("1z/I"));
-const i65 = tslib_1.__importStar(__webpack_require__("DjsD"));
-const i66 = tslib_1.__importStar(__webpack_require__("wTG2"));
-const i67 = tslib_1.__importStar(__webpack_require__("bjCr"));
-const i68 = tslib_1.__importStar(__webpack_require__("7qXh"));
-const i69 = tslib_1.__importStar(__webpack_require__("Nv++"));
-const i70 = tslib_1.__importStar(__webpack_require__("q7NV"));
-const i71 = tslib_1.__importStar(__webpack_require__("gF1S"));
-const i72 = tslib_1.__importStar(__webpack_require__("iTUp"));
-const i73 = tslib_1.__importStar(__webpack_require__("GJrD"));
-const i74 = tslib_1.__importStar(__webpack_require__("gANO"));
-const i75 = tslib_1.__importStar(__webpack_require__("AB16"));
-const i76 = tslib_1.__importStar(__webpack_require__("dd+x"));
-const i77 = tslib_1.__importStar(__webpack_require__("0R9l"));
-const i78 = tslib_1.__importStar(__webpack_require__("83ec"));
-const i79 = tslib_1.__importStar(__webpack_require__("QtH7"));
-const i80 = tslib_1.__importStar(__webpack_require__("dtnl"));
-const i81 = tslib_1.__importStar(__webpack_require__("1sl+"));
-const i82 = tslib_1.__importStar(__webpack_require__("A+Eo"));
-const i83 = tslib_1.__importStar(__webpack_require__("RdvU"));
-const i84 = tslib_1.__importStar(__webpack_require__("OrI+"));
-const i85 = tslib_1.__importStar(__webpack_require__("pEjB"));
-const i86 = tslib_1.__importStar(__webpack_require__("fAgg"));
-const i87 = tslib_1.__importStar(__webpack_require__("ptD/"));
-const i88 = tslib_1.__importStar(__webpack_require__("a690"));
-const i89 = tslib_1.__importStar(__webpack_require__("DYuM"));
-const i90 = tslib_1.__importStar(__webpack_require__("tvQj"));
-const i91 = tslib_1.__importStar(__webpack_require__("FJ8B"));
-const i92 = tslib_1.__importStar(__webpack_require__("611a"));
-const i93 = tslib_1.__importStar(__webpack_require__("yyIe"));
-var PecaModuleNgFactory = i0.ɵcmf(i1.PecaModule, [], function (_l) { return i0.ɵmod([i0.ɵmpd(512, i0.ComponentFactoryResolver, i0.ɵCodegenComponentFactoryResolver, [[8, [i2.ɵangular_packages_router_router_lNgFactory, i3.PecaComponentNgFactory, i4.InitialWorkshopPageComponentNgFactory, i5.SchoolDataPageComponentNgFactory, i6.PreviousScholarYearEnrollmentPageComponentNgFactory, i7.InitialDiagnosticPageComponentNgFactory, i8.ProfilePageComponentNgFactory, i9.SchedulingPlanningPageComponentNgFactory, i10.AmblemonedaPageComponentNgFactory, i11.AnnualConventionPageComponentNgFactory, i12.AnnualConventionPreparationPageComponentNgFactory, i13.SpecialActivityPageComponentNgFactory, i14.GenericActivityPageComponentNgFactory, i15.MathOlympicsPageComponentNgFactory, i16.ReadingOlympicsPageComponentNgFactory, i17.TeacherTestimonyPageComponentNgFactory, i18.EnvironmentalProjectPageComponentNgFactory, i19.FormatoRegistroComponentNgFactory, i20.MonitoringStrategyPageComponentNgFactory, i21.SchedulePageComponentNgFactory, i22.SchoolPicturesPageComponentNgFactory, i23.YearbookPageComponentNgFactory, i24.NbContextMenuComponentNgFactory, i25.TabsBlockComponentNgFactory, i26.TableBlockComponentNgFactory, i27.AccordionBlockComponentNgFactory, i28.TextsButtonsSetBlockComponentNgFactory, i29.FormBlockComponentNgFactory, i30.ProfileBlockComponentNgFactory, i31.SliderBlockComponentNgFactory, i32.FormReviewComponentNgFactory, i33.StepperBlockComponentNgFactory, i34.ChecklistBlockComponentNgFactory, i35.ScheduleBlockComponentNgFactory, i36.ModalBlockComponentNgFactory, i37.GraphicsBlockComponentNgFactory, i38.GenericActivityBlockComponentNgFactory, i39.GraphicsMatheBlockComponentNgFactory, i40.GraphicsLogicComponentNgFactory, i41.GraphicsEnvironmentComponentNgFactory, i42.SummaryBlockComponentNgFactory, i43.FormTableComponentNgFactory, i44.FormatDownloadBlockNgFactory, i45.StoreLineOptionsBlockComponentNgFactory]], [3, i0.ComponentFactoryResolver], i0.NgModuleRef]), i0.ɵmpd(4608, i46.NgLocalization, i46.NgLocaleLocalization, [i0.LOCALE_ID]), i0.ɵmpd(4608, i47.ɵangular_packages_forms_forms_n, i47.ɵangular_packages_forms_forms_n, []), i0.ɵmpd(4608, i48.NbRestoreScrollTopHelper, i48.NbRestoreScrollTopHelper, [i49.Router]), i0.ɵmpd(4608, i48.NbLayoutScrollService, i48.NbLayoutScrollService, []), i0.ɵmpd(135680, i48.NbScrollDispatcherAdapter, i48.NbScrollDispatcherAdapter, [i0.NgZone, i48.NbPlatform, i48.NbLayoutScrollService]), i0.ɵmpd(6144, i50.ScrollDispatcher, null, [i48.NbScrollDispatcherAdapter]), i0.ɵmpd(4608, i48.NbLayoutRulerService, i48.NbLayoutRulerService, []), i0.ɵmpd(135680, i48.NbViewportRulerAdapter, i48.NbViewportRulerAdapter, [i48.NbPlatform, i0.NgZone, i48.NbLayoutRulerService, i48.NbLayoutScrollService]), i0.ɵmpd(6144, i48.NB_DOCUMENT, null, [i46.DOCUMENT]), i0.ɵmpd(4608, i48.NbScrollStrategyOptions, i48.NbScrollStrategyOptions, [i48.NbLayoutScrollService, i50.ScrollDispatcher, i48.NbViewportRulerAdapter, i0.NgZone, i48.NB_DOCUMENT]), i0.ɵmpd(6144, i51.ScrollStrategyOptions, null, [i48.NbScrollStrategyOptions]), i0.ɵmpd(135680, i48.NbOverlayContainerAdapter, i48.NbOverlayContainerAdapter, [i46.DOCUMENT, i52.Platform]), i0.ɵmpd(6144, i51.OverlayContainer, null, [i48.NbOverlayContainerAdapter]), i0.ɵmpd(4608, i51.Overlay, i51.Overlay, [i51.ScrollStrategyOptions, i51.OverlayContainer, i0.ComponentFactoryResolver, i51.OverlayPositionBuilder, i51.OverlayKeyboardDispatcher, i0.Injector, i0.NgZone, i46.DOCUMENT, i53.Directionality, i46.Location, i51.OverlayOutsideClickDispatcher]), i0.ɵmpd(5120, i51.ɵangular_material_src_cdk_overlay_overlay_e, i51.ɵangular_material_src_cdk_overlay_overlay_f, [i51.Overlay]), i0.ɵmpd(4608, i47.FormBuilder, i47.FormBuilder, []), i0.ɵmpd(4608, i54.LocalDataFactory, i54.LocalDataFactory, []), i0.ɵmpd(4608, i54.RemoteDataFactory, i54.RemoteDataFactory, [i55.HttpClient]), i0.ɵmpd(4608, i54.CompleterService, i54.CompleterService, [i54.LocalDataFactory, i54.RemoteDataFactory]), i0.ɵmpd(4608, i56.ɵf, i56.ɵg, []), i0.ɵmpd(5120, i56.ɵe, i56.ɵh, [i56.ɵf, i0.PLATFORM_ID]), i0.ɵmpd(4608, i56.ɵw, i56.ɵw, [i57.EventManager]), i0.ɵmpd(4608, i56.ɵm, i56.ɵn, []), i0.ɵmpd(5120, i56.ɵl, i56.ɵo, [i56.ɵm, i0.PLATFORM_ID]), i0.ɵmpd(4608, i56.ɵc, i56.ɵc, [i0.ErrorHandler]), i0.ɵmpd(4608, i58.QuillService, i58.QuillService, [i58.QUILL_CONFIG_TOKEN]), i0.ɵmpd(5120, i48.NB_WINDOW, i48.windowFactory, [i0.PLATFORM_ID]), i0.ɵmpd(4608, i48.NbJSThemesRegistry, i48.NbJSThemesRegistry, [i48.NB_BUILT_IN_JS_THEMES, i48.NB_JS_THEMES]), i0.ɵmpd(4608, i48.NbMediaBreakpointsService, i48.NbMediaBreakpointsService, [i48.NB_MEDIA_BREAKPOINTS]), i0.ɵmpd(4608, i48.NbThemeService, i48.NbThemeService, [i48.NB_THEME_OPTIONS, i48.NbMediaBreakpointsService, i48.NbJSThemesRegistry]), i0.ɵmpd(4608, i48.NbSpinnerService, i48.NbSpinnerService, [i48.NB_DOCUMENT]), i0.ɵmpd(4608, i48.NbLayoutDirectionService, i48.NbLayoutDirectionService, [[2, i48.NB_LAYOUT_DIRECTION]]), i0.ɵmpd(4608, i48.NbOverlayPositionBuilder, i48.NbOverlayPositionBuilder, [i50.ViewportRuler, i46.DOCUMENT, i52.Platform, i51.OverlayContainer]), i0.ɵmpd(4608, i48.NbPositionBuilderService, i48.NbPositionBuilderService, [i48.NB_DOCUMENT, i48.NbViewportRulerAdapter, i48.NbPlatform, i48.NbOverlayPositionBuilder, i48.NbOverlayContainerAdapter]), i0.ɵmpd(4608, i48.NbTriggerStrategyBuilderService, i48.NbTriggerStrategyBuilderService, [i48.NB_DOCUMENT]), i0.ɵmpd(4608, i48.NbOverlay, i48.NbOverlay, [i51.ScrollStrategyOptions, i51.OverlayContainer, i0.ComponentFactoryResolver, i51.OverlayPositionBuilder, i51.OverlayKeyboardDispatcher, i0.Injector, i0.NgZone, i46.DOCUMENT, i53.Directionality, i46.Location, i51.OverlayOutsideClickDispatcher]), i0.ɵmpd(4608, i48.NbOverlayService, i48.NbOverlayService, [i48.NbOverlay, i48.NbLayoutDirectionService]), i0.ɵmpd(4608, i48.NbPositionHelper, i48.NbPositionHelper, [i48.NbLayoutDirectionService]), i0.ɵmpd(4608, i48.NbBlockScrollStrategyAdapter, i48.NbBlockScrollStrategyAdapter, [i48.NB_DOCUMENT, i48.NbViewportRulerAdapter, i48.NbLayoutScrollService]), i0.ɵmpd(6144, i48.NbOverlayContainer, null, [i48.NbOverlayContainerAdapter]), i0.ɵmpd(4608, i48.NbFocusTrapFactoryService, i48.NbFocusTrapFactoryService, [i59.InteractivityChecker, i0.NgZone, i48.NB_DOCUMENT]), i0.ɵmpd(4608, i48.ɵc, i48.ɵc, []), i0.ɵmpd(4608, i48.ɵd, i48.ɵd, []), i0.ɵmpd(4608, i48.NbFocusMonitor, i59.FocusMonitor, [i0.NgZone, i52.Platform, [2, i46.DOCUMENT], [2, i59.FOCUS_MONITOR_DEFAULT_OPTIONS]]), i0.ɵmpd(4608, i48.NbSidebarService, i48.NbSidebarService, []), i0.ɵmpd(4608, i48.NbMenuService, i48.NbMenuService, []), i0.ɵmpd(4608, i48.ɵa, i48.ɵa, [i46.Location]), i0.ɵmpd(4608, i60.NbTokenStorage, i60.NbTokenLocalStorage, [i60.NbAuthTokenParceler]), i0.ɵmpd(4608, i61.NgxImageCompressService, i61.NgxImageCompressService, [i0.RendererFactory2]), i0.ɵmpd(1073742336, i46.CommonModule, i46.CommonModule, []), i0.ɵmpd(1073742336, i49.RouterModule, i49.RouterModule, [[2, i49.ɵangular_packages_router_router_a], [2, i49.Router]]), i0.ɵmpd(1073742336, i62.PecaRoutingModule, i62.PecaRoutingModule, []), i0.ɵmpd(1073742336, i47.ɵangular_packages_forms_forms_d, i47.ɵangular_packages_forms_forms_d, []), i0.ɵmpd(1073742336, i47.FormsModule, i47.FormsModule, []), i0.ɵmpd(1073742336, i48.ɵb, i48.ɵb, []), i0.ɵmpd(1073742336, i48.NbAlertModule, i48.NbAlertModule, []), i0.ɵmpd(1073742336, i48.NbThemeModule, i48.NbThemeModule, []), i0.ɵmpd(1073742336, i48.NbLayoutModule, i48.NbLayoutModule, []), i0.ɵmpd(1073742336, i63.NbEvaIconsModule, i63.NbEvaIconsModule, [i48.NbIconLibraries]), i0.ɵmpd(1073742336, i48.NbIconModule, i48.NbIconModule, [i48.NbIconLibraries]), i0.ɵmpd(1073742336, i48.NbSidebarModule, i48.NbSidebarModule, []), i0.ɵmpd(1073742336, i53.BidiModule, i53.BidiModule, []), i0.ɵmpd(1073742336, i64.PortalModule, i64.PortalModule, []), i0.ɵmpd(1073742336, i52.PlatformModule, i52.PlatformModule, []), i0.ɵmpd(1073742336, i50.CdkScrollableModule, i50.CdkScrollableModule, []), i0.ɵmpd(1073742336, i50.ScrollingModule, i50.ScrollingModule, []), i0.ɵmpd(1073742336, i51.OverlayModule, i51.OverlayModule, []), i0.ɵmpd(1073742336, i48.NbCdkMappingModule, i48.NbCdkMappingModule, []), i0.ɵmpd(1073742336, i48.NbCdkAdapterModule, i48.NbCdkAdapterModule, []), i0.ɵmpd(1073742336, i48.NbOverlayModule, i48.NbOverlayModule, []), i0.ɵmpd(1073742336, i48.NbBadgeModule, i48.NbBadgeModule, []), i0.ɵmpd(1073742336, i48.NbMenuModule, i48.NbMenuModule, []), i0.ɵmpd(1073742336, i48.NbContextMenuModule, i48.NbContextMenuModule, []), i0.ɵmpd(1073742336, i48.NbTabsetModule, i48.NbTabsetModule, []), i0.ɵmpd(1073742336, i48.NbCardModule, i48.NbCardModule, []), i0.ɵmpd(1073742336, i48.NbAccordionModule, i48.NbAccordionModule, []), i0.ɵmpd(1073742336, i47.ReactiveFormsModule, i47.ReactiveFormsModule, []), i0.ɵmpd(1073742336, i54.Ng2CompleterModule, i54.Ng2CompleterModule, []), i0.ɵmpd(1073742336, i65.ɵa, i65.ɵa, []), i0.ɵmpd(1073742336, i65.ɵn, i65.ɵn, []), i0.ɵmpd(1073742336, i65.ɵw, i65.ɵw, []), i0.ɵmpd(1073742336, i65.ɵy, i65.ɵy, []), i0.ɵmpd(1073742336, i65.ɵbd, i65.ɵbd, []), i0.ɵmpd(1073742336, i65.Ng2SmartTableModule, i65.Ng2SmartTableModule, []), i0.ɵmpd(1073742336, i66.NgSelectModule, i66.NgSelectModule, []), i0.ɵmpd(1073742336, i48.NbActionsModule, i48.NbActionsModule, []), i0.ɵmpd(1073742336, i48.NbUserModule, i48.NbUserModule, []), i0.ɵmpd(1073742336, i48.NbStepperModule, i48.NbStepperModule, []), i0.ɵmpd(1073742336, i48.NbButtonModule, i48.NbButtonModule, []), i0.ɵmpd(1073742336, i56.CarouselModule, i56.CarouselModule, []), i0.ɵmpd(1073742336, i67.OwlModule, i67.OwlModule, []), i0.ɵmpd(1073742336, i48.NbCheckboxModule, i48.NbCheckboxModule, []), i0.ɵmpd(1073742336, i68.ScheduleModule, i68.ScheduleModule, []), i0.ɵmpd(1073742336, i69.FontAwesomeModule, i69.FontAwesomeModule, []), i0.ɵmpd(1073742336, i70.NgSlimScrollModule, i70.NgSlimScrollModule, []), i0.ɵmpd(1073742336, i71.NgDatepickerModule, i71.NgDatepickerModule, []), i0.ɵmpd(1073742336, i72.PipesModule, i72.PipesModule, []), i0.ɵmpd(1073742336, i58.QuillModule, i58.QuillModule, []), i0.ɵmpd(1073742336, i1.PecaModule, i1.PecaModule, []), i0.ɵmpd(1024, i49.ROUTES, function () { return [[{ path: "", component: i73.PecaComponent, children: [{ path: "lapso/:lapsoNumber/taller-inicial", component: i74.InitialWorkshopPageComponent }, { path: "datos-escuela", component: i75.SchoolDataPageComponent }, { path: "matricula-escolar-anterior", component: i76.PreviousScholarYearEnrollmentPageComponent }, { path: "lapso/:lapsoNumber/diagnostico-inicial", component: i77.InitialDiagnosticPageComponent }, { path: "perfil-usuario", component: i78.ProfilePageComponent }, { path: "lapso/:lapsoNumber/planificacion-lapso", component: i79.SchedulingPlanningPageComponent }, { path: "lapso/:lapsoNumber/amblemoneda-page", component: i80.AmblemonedaPageComponent }, { path: "lapso/:lapsoNumber/convencion-anual", component: i81.AnnualConventionPageComponent }, { path: "lapso/:lapsoNumber/preparacion-convencion-anual", component: i82.AnnualConventionPreparationPageComponent }, { path: "lapso/:lapsoNumber/actividad-especial", component: i83.SpecialActivityPageComponent }, { path: "lapso/:lapsoNumber/actividad/:activityId", component: i84.GenericActivityPageComponent }, { path: "lapso/:lapsoNumber/olimpiadas-matematicas", component: i85.MathOlympicsPageComponent }, { path: "lapso/:lapsoNumber/olimpiadas-lectura", component: i86.ReadingOlympicsPageComponent }, { path: "testimonio-docentes", component: i87.TeacherTestimonyPageComponent }, { path: "tematica-ambiental", component: i88.EnvironmentalProjectPageComponent }, { path: "formato-registro-estudiantes", component: i89.FormatoRegistroComponent }, { path: "estrategia-seguimiento", component: i90.MonitoringStrategyPageComponent }, { path: "agenda-page", component: i91.SchedulePageComponent }, { path: "imagenes-escuela", component: i92.SchoolPicturesPageComponent }, { path: "anuario-page", component: i93.YearbookPageComponent }] }]]; }, []), i0.ɵmpd(256, i66.SELECTION_MODEL_FACTORY, i66.ɵb, []), i0.ɵmpd(256, i58.QUILL_CONFIG_TOKEN, { modules: { toolbar: [["bold", "italic", "underline", "strike"], [{ list: "ordered" }, { list: "bullet" }], ["link"], ["clean"]] } }, []), i0.ɵmpd(256, i48.NB_THEME_OPTIONS, { name: "default" }, []), i0.ɵmpd(256, i48.NB_BUILT_IN_JS_THEMES, i48.BUILT_IN_THEMES, []), i0.ɵmpd(256, i48.NB_JS_THEMES, [], []), i0.ɵmpd(256, i48.NB_MEDIA_BREAKPOINTS, i48.DEFAULT_MEDIA_BREAKPOINTS, []), i0.ɵmpd(256, i48.NB_LAYOUT_DIRECTION, "ltr", [])]); });
+const i23 = tslib_1.__importStar(__webpack_require__("rE52"));
+const i24 = tslib_1.__importStar(__webpack_require__("nvTg"));
+const i25 = tslib_1.__importStar(__webpack_require__("jXVt"));
+const i26 = tslib_1.__importStar(__webpack_require__("5RL4"));
+const i27 = tslib_1.__importStar(__webpack_require__("Im/N"));
+const i28 = tslib_1.__importStar(__webpack_require__("BEUG"));
+const i29 = tslib_1.__importStar(__webpack_require__("m1ag"));
+const i30 = tslib_1.__importStar(__webpack_require__("7MPS"));
+const i31 = tslib_1.__importStar(__webpack_require__("B0RC"));
+const i32 = tslib_1.__importStar(__webpack_require__("7AFn"));
+const i33 = tslib_1.__importStar(__webpack_require__("7u7U"));
+const i34 = tslib_1.__importStar(__webpack_require__("VDbE"));
+const i35 = tslib_1.__importStar(__webpack_require__("8j9s"));
+const i36 = tslib_1.__importStar(__webpack_require__("v2TY"));
+const i37 = tslib_1.__importStar(__webpack_require__("1LeY"));
+const i38 = tslib_1.__importStar(__webpack_require__("9jft"));
+const i39 = tslib_1.__importStar(__webpack_require__("Rz0x"));
+const i40 = tslib_1.__importStar(__webpack_require__("L9Km"));
+const i41 = tslib_1.__importStar(__webpack_require__("c0vS"));
+const i42 = tslib_1.__importStar(__webpack_require__("QtTf"));
+const i43 = tslib_1.__importStar(__webpack_require__("zyza"));
+const i44 = tslib_1.__importStar(__webpack_require__("I44b"));
+const i45 = tslib_1.__importStar(__webpack_require__("+rUJ"));
+const i46 = tslib_1.__importStar(__webpack_require__("nF/7"));
+const i47 = tslib_1.__importStar(__webpack_require__("hq8g"));
+const i48 = tslib_1.__importStar(__webpack_require__("SVse"));
+const i49 = tslib_1.__importStar(__webpack_require__("s7LF"));
+const i50 = tslib_1.__importStar(__webpack_require__("tKwJ"));
+const i51 = tslib_1.__importStar(__webpack_require__("iInd"));
+const i52 = tslib_1.__importStar(__webpack_require__("7KAL"));
+const i53 = tslib_1.__importStar(__webpack_require__("1O3W"));
+const i54 = tslib_1.__importStar(__webpack_require__("SCoL"));
+const i55 = tslib_1.__importStar(__webpack_require__("9gLZ"));
+const i56 = tslib_1.__importStar(__webpack_require__("TYxm"));
+const i57 = tslib_1.__importStar(__webpack_require__("IheW"));
+const i58 = tslib_1.__importStar(__webpack_require__("KMir"));
+const i59 = tslib_1.__importStar(__webpack_require__("cUpR"));
+const i60 = tslib_1.__importStar(__webpack_require__("alHs"));
+const i61 = tslib_1.__importStar(__webpack_require__("YEUz"));
+const i62 = tslib_1.__importStar(__webpack_require__("QQUL"));
+const i63 = tslib_1.__importStar(__webpack_require__("yPVt"));
+const i64 = tslib_1.__importStar(__webpack_require__("/SPs"));
+const i65 = tslib_1.__importStar(__webpack_require__("XoTT"));
+const i66 = tslib_1.__importStar(__webpack_require__("1z/I"));
+const i67 = tslib_1.__importStar(__webpack_require__("DjsD"));
+const i68 = tslib_1.__importStar(__webpack_require__("wTG2"));
+const i69 = tslib_1.__importStar(__webpack_require__("bjCr"));
+const i70 = tslib_1.__importStar(__webpack_require__("7qXh"));
+const i71 = tslib_1.__importStar(__webpack_require__("Nv++"));
+const i72 = tslib_1.__importStar(__webpack_require__("q7NV"));
+const i73 = tslib_1.__importStar(__webpack_require__("gF1S"));
+const i74 = tslib_1.__importStar(__webpack_require__("iTUp"));
+const i75 = tslib_1.__importStar(__webpack_require__("GJrD"));
+const i76 = tslib_1.__importStar(__webpack_require__("gANO"));
+const i77 = tslib_1.__importStar(__webpack_require__("AB16"));
+const i78 = tslib_1.__importStar(__webpack_require__("dd+x"));
+const i79 = tslib_1.__importStar(__webpack_require__("0R9l"));
+const i80 = tslib_1.__importStar(__webpack_require__("83ec"));
+const i81 = tslib_1.__importStar(__webpack_require__("QtH7"));
+const i82 = tslib_1.__importStar(__webpack_require__("dtnl"));
+const i83 = tslib_1.__importStar(__webpack_require__("1sl+"));
+const i84 = tslib_1.__importStar(__webpack_require__("A+Eo"));
+const i85 = tslib_1.__importStar(__webpack_require__("RdvU"));
+const i86 = tslib_1.__importStar(__webpack_require__("OrI+"));
+const i87 = tslib_1.__importStar(__webpack_require__("pEjB"));
+const i88 = tslib_1.__importStar(__webpack_require__("fAgg"));
+const i89 = tslib_1.__importStar(__webpack_require__("ptD/"));
+const i90 = tslib_1.__importStar(__webpack_require__("a690"));
+const i91 = tslib_1.__importStar(__webpack_require__("DYuM"));
+const i92 = tslib_1.__importStar(__webpack_require__("tvQj"));
+const i93 = tslib_1.__importStar(__webpack_require__("FJ8B"));
+const i94 = tslib_1.__importStar(__webpack_require__("611a"));
+const i95 = tslib_1.__importStar(__webpack_require__("XzHJ"));
+const i96 = tslib_1.__importStar(__webpack_require__("yyIe"));
+var PecaModuleNgFactory = i0.ɵcmf(i1.PecaModule, [], function (_l) { return i0.ɵmod([i0.ɵmpd(512, i0.ComponentFactoryResolver, i0.ɵCodegenComponentFactoryResolver, [[8, [i2.ɵangular_packages_router_router_lNgFactory, i3.PecaComponentNgFactory, i4.InitialWorkshopPageComponentNgFactory, i5.SchoolDataPageComponentNgFactory, i6.PreviousScholarYearEnrollmentPageComponentNgFactory, i7.InitialDiagnosticPageComponentNgFactory, i8.ProfilePageComponentNgFactory, i9.SchedulingPlanningPageComponentNgFactory, i10.AmblemonedaPageComponentNgFactory, i11.AnnualConventionPageComponentNgFactory, i12.AnnualConventionPreparationPageComponentNgFactory, i13.SpecialActivityPageComponentNgFactory, i14.GenericActivityPageComponentNgFactory, i15.MathOlympicsPageComponentNgFactory, i16.ReadingOlympicsPageComponentNgFactory, i17.TeacherTestimonyPageComponentNgFactory, i18.EnvironmentalProjectPageComponentNgFactory, i19.FormatoRegistroComponentNgFactory, i20.MonitoringStrategyPageComponentNgFactory, i21.SchedulePageComponentNgFactory, i22.SchoolPicturesPageComponentNgFactory, i23.CoordinatorEvaluationPageComponentNgFactory, i24.YearbookPageComponentNgFactory, i25.NbContextMenuComponentNgFactory, i26.TabsBlockComponentNgFactory, i27.TableBlockComponentNgFactory, i28.AccordionBlockComponentNgFactory, i29.TextsButtonsSetBlockComponentNgFactory, i30.FormBlockComponentNgFactory, i31.ProfileBlockComponentNgFactory, i32.SliderBlockComponentNgFactory, i33.FormReviewComponentNgFactory, i34.StepperBlockComponentNgFactory, i35.ChecklistBlockComponentNgFactory, i36.ScheduleBlockComponentNgFactory, i37.ModalBlockComponentNgFactory, i38.GraphicsBlockComponentNgFactory, i39.GenericActivityBlockComponentNgFactory, i40.GraphicsMatheBlockComponentNgFactory, i41.GraphicsLogicComponentNgFactory, i42.GraphicsEnvironmentComponentNgFactory, i43.SummaryBlockComponentNgFactory, i44.FormTableComponentNgFactory, i45.FormatDownloadBlockNgFactory, i46.StoreLineOptionsBlockComponentNgFactory, i47.CoevaluationCellComponentNgFactory]], [3, i0.ComponentFactoryResolver], i0.NgModuleRef]), i0.ɵmpd(4608, i48.NgLocalization, i48.NgLocaleLocalization, [i0.LOCALE_ID]), i0.ɵmpd(4608, i49.ɵangular_packages_forms_forms_n, i49.ɵangular_packages_forms_forms_n, []), i0.ɵmpd(4608, i50.NbRestoreScrollTopHelper, i50.NbRestoreScrollTopHelper, [i51.Router]), i0.ɵmpd(4608, i50.NbLayoutScrollService, i50.NbLayoutScrollService, []), i0.ɵmpd(135680, i50.NbScrollDispatcherAdapter, i50.NbScrollDispatcherAdapter, [i0.NgZone, i50.NbPlatform, i50.NbLayoutScrollService]), i0.ɵmpd(6144, i52.ScrollDispatcher, null, [i50.NbScrollDispatcherAdapter]), i0.ɵmpd(4608, i50.NbLayoutRulerService, i50.NbLayoutRulerService, []), i0.ɵmpd(135680, i50.NbViewportRulerAdapter, i50.NbViewportRulerAdapter, [i50.NbPlatform, i0.NgZone, i50.NbLayoutRulerService, i50.NbLayoutScrollService]), i0.ɵmpd(6144, i50.NB_DOCUMENT, null, [i48.DOCUMENT]), i0.ɵmpd(4608, i50.NbScrollStrategyOptions, i50.NbScrollStrategyOptions, [i50.NbLayoutScrollService, i52.ScrollDispatcher, i50.NbViewportRulerAdapter, i0.NgZone, i50.NB_DOCUMENT]), i0.ɵmpd(6144, i53.ScrollStrategyOptions, null, [i50.NbScrollStrategyOptions]), i0.ɵmpd(135680, i50.NbOverlayContainerAdapter, i50.NbOverlayContainerAdapter, [i48.DOCUMENT, i54.Platform]), i0.ɵmpd(6144, i53.OverlayContainer, null, [i50.NbOverlayContainerAdapter]), i0.ɵmpd(4608, i53.Overlay, i53.Overlay, [i53.ScrollStrategyOptions, i53.OverlayContainer, i0.ComponentFactoryResolver, i53.OverlayPositionBuilder, i53.OverlayKeyboardDispatcher, i0.Injector, i0.NgZone, i48.DOCUMENT, i55.Directionality, i48.Location, i53.OverlayOutsideClickDispatcher]), i0.ɵmpd(5120, i53.ɵangular_material_src_cdk_overlay_overlay_e, i53.ɵangular_material_src_cdk_overlay_overlay_f, [i53.Overlay]), i0.ɵmpd(4608, i49.FormBuilder, i49.FormBuilder, []), i0.ɵmpd(4608, i56.LocalDataFactory, i56.LocalDataFactory, []), i0.ɵmpd(4608, i56.RemoteDataFactory, i56.RemoteDataFactory, [i57.HttpClient]), i0.ɵmpd(4608, i56.CompleterService, i56.CompleterService, [i56.LocalDataFactory, i56.RemoteDataFactory]), i0.ɵmpd(4608, i58.ɵf, i58.ɵg, []), i0.ɵmpd(5120, i58.ɵe, i58.ɵh, [i58.ɵf, i0.PLATFORM_ID]), i0.ɵmpd(4608, i58.ɵw, i58.ɵw, [i59.EventManager]), i0.ɵmpd(4608, i58.ɵm, i58.ɵn, []), i0.ɵmpd(5120, i58.ɵl, i58.ɵo, [i58.ɵm, i0.PLATFORM_ID]), i0.ɵmpd(4608, i58.ɵc, i58.ɵc, [i0.ErrorHandler]), i0.ɵmpd(4608, i60.QuillService, i60.QuillService, [i60.QUILL_CONFIG_TOKEN]), i0.ɵmpd(5120, i50.NB_WINDOW, i50.windowFactory, [i0.PLATFORM_ID]), i0.ɵmpd(4608, i50.NbJSThemesRegistry, i50.NbJSThemesRegistry, [i50.NB_BUILT_IN_JS_THEMES, i50.NB_JS_THEMES]), i0.ɵmpd(4608, i50.NbMediaBreakpointsService, i50.NbMediaBreakpointsService, [i50.NB_MEDIA_BREAKPOINTS]), i0.ɵmpd(4608, i50.NbThemeService, i50.NbThemeService, [i50.NB_THEME_OPTIONS, i50.NbMediaBreakpointsService, i50.NbJSThemesRegistry]), i0.ɵmpd(4608, i50.NbSpinnerService, i50.NbSpinnerService, [i50.NB_DOCUMENT]), i0.ɵmpd(4608, i50.NbLayoutDirectionService, i50.NbLayoutDirectionService, [[2, i50.NB_LAYOUT_DIRECTION]]), i0.ɵmpd(4608, i50.NbOverlayPositionBuilder, i50.NbOverlayPositionBuilder, [i52.ViewportRuler, i48.DOCUMENT, i54.Platform, i53.OverlayContainer]), i0.ɵmpd(4608, i50.NbPositionBuilderService, i50.NbPositionBuilderService, [i50.NB_DOCUMENT, i50.NbViewportRulerAdapter, i50.NbPlatform, i50.NbOverlayPositionBuilder, i50.NbOverlayContainerAdapter]), i0.ɵmpd(4608, i50.NbTriggerStrategyBuilderService, i50.NbTriggerStrategyBuilderService, [i50.NB_DOCUMENT]), i0.ɵmpd(4608, i50.NbOverlay, i50.NbOverlay, [i53.ScrollStrategyOptions, i53.OverlayContainer, i0.ComponentFactoryResolver, i53.OverlayPositionBuilder, i53.OverlayKeyboardDispatcher, i0.Injector, i0.NgZone, i48.DOCUMENT, i55.Directionality, i48.Location, i53.OverlayOutsideClickDispatcher]), i0.ɵmpd(4608, i50.NbOverlayService, i50.NbOverlayService, [i50.NbOverlay, i50.NbLayoutDirectionService]), i0.ɵmpd(4608, i50.NbPositionHelper, i50.NbPositionHelper, [i50.NbLayoutDirectionService]), i0.ɵmpd(4608, i50.NbBlockScrollStrategyAdapter, i50.NbBlockScrollStrategyAdapter, [i50.NB_DOCUMENT, i50.NbViewportRulerAdapter, i50.NbLayoutScrollService]), i0.ɵmpd(6144, i50.NbOverlayContainer, null, [i50.NbOverlayContainerAdapter]), i0.ɵmpd(4608, i50.NbFocusTrapFactoryService, i50.NbFocusTrapFactoryService, [i61.InteractivityChecker, i0.NgZone, i50.NB_DOCUMENT]), i0.ɵmpd(4608, i50.ɵc, i50.ɵc, []), i0.ɵmpd(4608, i50.ɵd, i50.ɵd, []), i0.ɵmpd(4608, i50.NbFocusMonitor, i61.FocusMonitor, [i0.NgZone, i54.Platform, [2, i48.DOCUMENT], [2, i61.FOCUS_MONITOR_DEFAULT_OPTIONS]]), i0.ɵmpd(4608, i50.NbSidebarService, i50.NbSidebarService, []), i0.ɵmpd(4608, i50.NbMenuService, i50.NbMenuService, []), i0.ɵmpd(4608, i50.ɵa, i50.ɵa, [i48.Location]), i0.ɵmpd(4608, i62.NbTokenStorage, i62.NbTokenLocalStorage, [i62.NbAuthTokenParceler]), i0.ɵmpd(4608, i63.NgxImageCompressService, i63.NgxImageCompressService, [i0.RendererFactory2]), i0.ɵmpd(1073742336, i48.CommonModule, i48.CommonModule, []), i0.ɵmpd(1073742336, i51.RouterModule, i51.RouterModule, [[2, i51.ɵangular_packages_router_router_a], [2, i51.Router]]), i0.ɵmpd(1073742336, i64.PecaRoutingModule, i64.PecaRoutingModule, []), i0.ɵmpd(1073742336, i49.ɵangular_packages_forms_forms_d, i49.ɵangular_packages_forms_forms_d, []), i0.ɵmpd(1073742336, i49.FormsModule, i49.FormsModule, []), i0.ɵmpd(1073742336, i50.ɵb, i50.ɵb, []), i0.ɵmpd(1073742336, i50.NbAlertModule, i50.NbAlertModule, []), i0.ɵmpd(1073742336, i50.NbThemeModule, i50.NbThemeModule, []), i0.ɵmpd(1073742336, i50.NbLayoutModule, i50.NbLayoutModule, []), i0.ɵmpd(1073742336, i65.NbEvaIconsModule, i65.NbEvaIconsModule, [i50.NbIconLibraries]), i0.ɵmpd(1073742336, i50.NbIconModule, i50.NbIconModule, [i50.NbIconLibraries]), i0.ɵmpd(1073742336, i50.NbSidebarModule, i50.NbSidebarModule, []), i0.ɵmpd(1073742336, i55.BidiModule, i55.BidiModule, []), i0.ɵmpd(1073742336, i66.PortalModule, i66.PortalModule, []), i0.ɵmpd(1073742336, i54.PlatformModule, i54.PlatformModule, []), i0.ɵmpd(1073742336, i52.CdkScrollableModule, i52.CdkScrollableModule, []), i0.ɵmpd(1073742336, i52.ScrollingModule, i52.ScrollingModule, []), i0.ɵmpd(1073742336, i53.OverlayModule, i53.OverlayModule, []), i0.ɵmpd(1073742336, i50.NbCdkMappingModule, i50.NbCdkMappingModule, []), i0.ɵmpd(1073742336, i50.NbCdkAdapterModule, i50.NbCdkAdapterModule, []), i0.ɵmpd(1073742336, i50.NbOverlayModule, i50.NbOverlayModule, []), i0.ɵmpd(1073742336, i50.NbBadgeModule, i50.NbBadgeModule, []), i0.ɵmpd(1073742336, i50.NbMenuModule, i50.NbMenuModule, []), i0.ɵmpd(1073742336, i50.NbContextMenuModule, i50.NbContextMenuModule, []), i0.ɵmpd(1073742336, i50.NbTabsetModule, i50.NbTabsetModule, []), i0.ɵmpd(1073742336, i50.NbCardModule, i50.NbCardModule, []), i0.ɵmpd(1073742336, i50.NbAccordionModule, i50.NbAccordionModule, []), i0.ɵmpd(1073742336, i49.ReactiveFormsModule, i49.ReactiveFormsModule, []), i0.ɵmpd(1073742336, i56.Ng2CompleterModule, i56.Ng2CompleterModule, []), i0.ɵmpd(1073742336, i67.ɵa, i67.ɵa, []), i0.ɵmpd(1073742336, i67.ɵn, i67.ɵn, []), i0.ɵmpd(1073742336, i67.ɵw, i67.ɵw, []), i0.ɵmpd(1073742336, i67.ɵy, i67.ɵy, []), i0.ɵmpd(1073742336, i67.ɵbd, i67.ɵbd, []), i0.ɵmpd(1073742336, i67.Ng2SmartTableModule, i67.Ng2SmartTableModule, []), i0.ɵmpd(1073742336, i68.NgSelectModule, i68.NgSelectModule, []), i0.ɵmpd(1073742336, i50.NbActionsModule, i50.NbActionsModule, []), i0.ɵmpd(1073742336, i50.NbUserModule, i50.NbUserModule, []), i0.ɵmpd(1073742336, i50.NbStepperModule, i50.NbStepperModule, []), i0.ɵmpd(1073742336, i50.NbButtonModule, i50.NbButtonModule, []), i0.ɵmpd(1073742336, i58.CarouselModule, i58.CarouselModule, []), i0.ɵmpd(1073742336, i69.OwlModule, i69.OwlModule, []), i0.ɵmpd(1073742336, i50.NbCheckboxModule, i50.NbCheckboxModule, []), i0.ɵmpd(1073742336, i70.ScheduleModule, i70.ScheduleModule, []), i0.ɵmpd(1073742336, i71.FontAwesomeModule, i71.FontAwesomeModule, []), i0.ɵmpd(1073742336, i72.NgSlimScrollModule, i72.NgSlimScrollModule, []), i0.ɵmpd(1073742336, i73.NgDatepickerModule, i73.NgDatepickerModule, []), i0.ɵmpd(1073742336, i74.PipesModule, i74.PipesModule, []), i0.ɵmpd(1073742336, i60.QuillModule, i60.QuillModule, []), i0.ɵmpd(1073742336, i1.PecaModule, i1.PecaModule, []), i0.ɵmpd(1024, i51.ROUTES, function () { return [[{ path: "", component: i75.PecaComponent, children: [{ path: "lapso/:lapsoNumber/taller-inicial", component: i76.InitialWorkshopPageComponent }, { path: "datos-escuela", component: i77.SchoolDataPageComponent }, { path: "matricula-escolar-anterior", component: i78.PreviousScholarYearEnrollmentPageComponent }, { path: "lapso/:lapsoNumber/diagnostico-inicial", component: i79.InitialDiagnosticPageComponent }, { path: "perfil-usuario", component: i80.ProfilePageComponent }, { path: "lapso/:lapsoNumber/planificacion-lapso", component: i81.SchedulingPlanningPageComponent }, { path: "lapso/:lapsoNumber/amblemoneda-page", component: i82.AmblemonedaPageComponent }, { path: "lapso/:lapsoNumber/convencion-anual", component: i83.AnnualConventionPageComponent }, { path: "lapso/:lapsoNumber/preparacion-convencion-anual", component: i84.AnnualConventionPreparationPageComponent }, { path: "lapso/:lapsoNumber/actividad-especial", component: i85.SpecialActivityPageComponent }, { path: "lapso/:lapsoNumber/actividad/:activityId", component: i86.GenericActivityPageComponent }, { path: "lapso/:lapsoNumber/olimpiadas-matematicas", component: i87.MathOlympicsPageComponent }, { path: "lapso/:lapsoNumber/olimpiadas-lectura", component: i88.ReadingOlympicsPageComponent }, { path: "testimonio-docentes", component: i89.TeacherTestimonyPageComponent }, { path: "tematica-ambiental", component: i90.EnvironmentalProjectPageComponent }, { path: "formato-registro-estudiantes", component: i91.FormatoRegistroComponent }, { path: "estrategia-seguimiento", component: i92.MonitoringStrategyPageComponent }, { path: "agenda-page", component: i93.SchedulePageComponent }, { path: "imagenes-escuela", component: i94.SchoolPicturesPageComponent }, { path: "valoracion-coordinador", component: i95.CoordinatorEvaluationPageComponent }, { path: "anuario-page", component: i96.YearbookPageComponent }] }]]; }, []), i0.ɵmpd(256, i68.SELECTION_MODEL_FACTORY, i68.ɵb, []), i0.ɵmpd(256, i60.QUILL_CONFIG_TOKEN, { modules: { toolbar: [["bold", "italic", "underline", "strike"], [{ list: "ordered" }, { list: "bullet" }], ["link"], ["clean"]] } }, []), i0.ɵmpd(256, i50.NB_THEME_OPTIONS, { name: "default" }, []), i0.ɵmpd(256, i50.NB_BUILT_IN_JS_THEMES, i50.BUILT_IN_THEMES, []), i0.ɵmpd(256, i50.NB_JS_THEMES, [], []), i0.ɵmpd(256, i50.NB_MEDIA_BREAKPOINTS, i50.DEFAULT_MEDIA_BREAKPOINTS, []), i0.ɵmpd(256, i50.NB_LAYOUT_DIRECTION, "ltr", [])]); });
 exports.PecaModuleNgFactory = PecaModuleNgFactory;
 
 
@@ -398934,6 +400133,49 @@ exports.FaStackComponentNgFactory = FaStackComponentNgFactory;
 
 /***/ }),
 
+/***/ "fOi9":
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.CoevaluationCellComponent = void 0;
+// Solo el coordinador entra al PECA. Acción principal (Coevaluar) mientras le falte
+// su parte; secundaria (consultar / reenviar enlace) cuando ya guardó.
+const ACTION_LABELS = {
+    not_started: 'Coevaluar',
+    pending_teacher: 'Ver detalle',
+    pending_coordinator: 'Coevaluar',
+    completed: 'Ver resultado',
+};
+// Celda custom de ng2-smart-table (recibe value y rowData). No implementa ViewCell
+// porque su value está tipado como string | number.
+class CoevaluationCellComponent {
+    constructor(coevaluationService) {
+        this.coevaluationService = coevaluationService;
+    }
+    /** El coordinador aún no guarda su parte: la acción es coevaluar. */
+    get isPrimary() {
+        return (!!this.value &&
+            (this.value.status === 'not_started' ||
+                this.value.status === 'pending_coordinator'));
+    }
+    get actionLabel() {
+        return (this.value && ACTION_LABELS[this.value.status]) || 'Coevaluar';
+    }
+    onOpen(event) {
+        event.stopPropagation();
+        this.coevaluationService.open({
+            pecaId: this.value.pecaId,
+            teacherId: this.value.teacherId,
+        });
+    }
+}
+exports.CoevaluationCellComponent = CoevaluationCellComponent;
+
+
+/***/ }),
+
 /***/ "fR/l":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -401523,7 +402765,8 @@ exports.teacherPermissions = {
         "teacher_view",
         "teacher_create",
         "teacher_edit",
-        "teacher_delete"
+        "teacher_delete",
+        "teacher_coevaluation"
     ]
 };
 exports.teacherTestimonialPermissions = {
@@ -407268,6 +408511,44 @@ module.exports = endOfISOYear
     return my;
 
 })));
+
+
+/***/ }),
+
+/***/ "hq8g":
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.CoevaluationCellComponentNgFactory = exports.View_CoevaluationCellComponent_Host_0 = exports.View_CoevaluationCellComponent_0 = exports.RenderType_CoevaluationCellComponent = void 0;
+const tslib_1 = __webpack_require__("zOht");
+/**
+ * @fileoverview This file was generated by the Angular template compiler. Do not edit.
+ *
+ * @suppress {suspiciousCode,uselessCode,missingProperties,missingOverride,checkTypes,extraRequire}
+ * tslint:disable
+ */
+const i0 = tslib_1.__importStar(__webpack_require__("8Y7J"));
+const i1 = tslib_1.__importStar(__webpack_require__("SVse"));
+const i2 = tslib_1.__importStar(__webpack_require__("fOi9"));
+const i3 = tslib_1.__importStar(__webpack_require__("MFOH"));
+var styles_CoevaluationCellComponent = [".coevaluation-cell[_ngcontent-%COMP%] {\n        display: flex;\n        flex-direction: column;\n        align-items: flex-start;\n        gap: 6px;\n      }\n\n      \n      .coevaluation-status[_ngcontent-%COMP%] {\n        display: inline-flex;\n        align-items: center;\n        gap: 6px;\n        font-size: 0.78rem;\n        line-height: 1.2;\n        color: #6c757d;\n        cursor: default;\n      }\n      .status-dot[_ngcontent-%COMP%] {\n        width: 8px;\n        height: 8px;\n        border-radius: 50%;\n        background-color: currentColor;\n        flex-shrink: 0;\n      }\n      .coevaluation-status.is-completed[_ngcontent-%COMP%] {\n        color: #00722e;\n        font-weight: 600;\n      }\n      .coevaluation-status.is-pending_teacher[_ngcontent-%COMP%], .coevaluation-status.is-pending_coordinator[_ngcontent-%COMP%] {\n        color: #a87600;\n      }\n\n      \n      .btn-coevaluation[_ngcontent-%COMP%] {\n        display: inline-flex;\n        align-items: center;\n        gap: 6px;\n        padding: 5px 12px;\n        font-size: 0.8rem;\n        font-weight: 600;\n        line-height: 1.2;\n        white-space: nowrap;\n        color: #fff;\n        background-color: #81b03e;\n        border: 1px solid #6f9a33;\n        border-radius: 6px;\n        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);\n        cursor: pointer;\n        transition: background-color 0.15s ease, box-shadow 0.15s ease,\n          transform 0.15s ease;\n      }\n      .btn-coevaluation[_ngcontent-%COMP%]:hover {\n        background-color: #6f9a33;\n        box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);\n        transform: translateY(-1px);\n      }\n      .btn-coevaluation[_ngcontent-%COMP%]:active {\n        transform: translateY(0);\n        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);\n      }\n      .btn-coevaluation[_ngcontent-%COMP%]:focus {\n        outline: none;\n      }\n      .btn-coevaluation[_ngcontent-%COMP%]:focus-visible {\n        box-shadow: 0 0 0 3px rgba(129, 176, 62, 0.45);\n      }\n\n      \n      .btn-coevaluation.is-secondary[_ngcontent-%COMP%] {\n        color: #5a8226;\n        background-color: #fff;\n        border-color: #81b03e;\n      }\n      .btn-coevaluation.is-secondary[_ngcontent-%COMP%]:hover {\n        color: #fff;\n        background-color: #81b03e;\n      }\n\n      .btn-icon[_ngcontent-%COMP%] {\n        flex-shrink: 0;\n      }"];
+var RenderType_CoevaluationCellComponent = i0.ɵcrt({ encapsulation: 0, styles: styles_CoevaluationCellComponent, data: {} });
+exports.RenderType_CoevaluationCellComponent = RenderType_CoevaluationCellComponent;
+function View_CoevaluationCellComponent_3(_l) { return i0.ɵvid(0, [(_l()(), i0.ɵeld(0, 0, null, null, 0, ":svg:path", [["d", "M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zm17.71-10.21a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"], ["fill", "currentColor"]], null, null, null, null, null))], null, null); }
+function View_CoevaluationCellComponent_4(_l) { return i0.ɵvid(0, [(_l()(), i0.ɵeld(0, 0, null, null, 0, ":svg:path", [["d", "M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17a5 5 0 1 1 0-10 5 5 0 0 1 0 10zm0-8a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"], ["fill", "currentColor"]], null, null, null, null, null))], null, null); }
+function View_CoevaluationCellComponent_2(_l) { return i0.ɵvid(0, [(_l()(), i0.ɵeld(0, 0, null, null, 7, "button", [["class", "btn-coevaluation"], ["title", "Abrir coevaluaci\u00F3n"], ["type", "button"]], [[2, "is-secondary", null], [1, "aria-label", 0]], [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
+        var pd_0 = (_co.onOpen($event) !== false);
+        ad = (pd_0 && ad);
+    } return ad; }, null, null)), (_l()(), i0.ɵeld(1, 0, null, null, 4, ":svg:svg", [["aria-hidden", "true"], ["class", "btn-icon"], ["focusable", "false"], ["height", "14"], ["viewBox", "0 0 24 24"], ["width", "14"]], null, null, null, null, null)), (_l()(), i0.ɵand(16777216, null, null, 1, null, View_CoevaluationCellComponent_3)), i0.ɵdid(3, 16384, null, 0, i1.NgIf, [i0.ViewContainerRef, i0.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i0.ɵand(16777216, null, null, 1, null, View_CoevaluationCellComponent_4)), i0.ɵdid(5, 16384, null, 0, i1.NgIf, [i0.ViewContainerRef, i0.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i0.ɵeld(6, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i0.ɵted(7, null, ["", ""]))], function (_ck, _v) { var _co = _v.component; var currVal_2 = _co.isPrimary; _ck(_v, 3, 0, currVal_2); var currVal_3 = !_co.isPrimary; _ck(_v, 5, 0, currVal_3); }, function (_ck, _v) { var _co = _v.component; var currVal_0 = !_co.isPrimary; var currVal_1 = (_co.actionLabel + " coevaluaci\u00F3n del docente"); _ck(_v, 0, 0, currVal_0, currVal_1); var currVal_4 = _co.actionLabel; _ck(_v, 7, 0, currVal_4); }); }
+function View_CoevaluationCellComponent_1(_l) { return i0.ɵvid(0, [(_l()(), i0.ɵeld(0, 0, null, null, 6, "div", [["class", "coevaluation-cell"]], null, null, null, null, null)), (_l()(), i0.ɵeld(1, 0, null, null, 3, "span", [["class", "coevaluation-status"]], null, null, null, null, null)), i0.ɵdid(2, 278528, null, 0, i1.NgClass, [i0.IterableDiffers, i0.KeyValueDiffers, i0.ElementRef, i0.Renderer2], { klass: [0, "klass"], ngClass: [1, "ngClass"] }, null), (_l()(), i0.ɵeld(3, 0, null, null, 0, "span", [["aria-hidden", "true"], ["class", "status-dot"]], null, null, null, null, null)), (_l()(), i0.ɵted(4, null, [" ", " "])), (_l()(), i0.ɵand(16777216, null, null, 1, null, View_CoevaluationCellComponent_2)), i0.ɵdid(6, 16384, null, 0, i1.NgIf, [i0.ViewContainerRef, i0.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_0 = "coevaluation-status"; var currVal_1 = ("is-" + _co.value.status); _ck(_v, 2, 0, currVal_0, currVal_1); var currVal_3 = _co.value.canOpen; _ck(_v, 6, 0, currVal_3); }, function (_ck, _v) { var _co = _v.component; var currVal_2 = (_co.value.levelLabel || _co.value.statusLabel); _ck(_v, 4, 0, currVal_2); }); }
+function View_CoevaluationCellComponent_0(_l) { return i0.ɵvid(0, [(_l()(), i0.ɵand(16777216, null, null, 1, null, View_CoevaluationCellComponent_1)), i0.ɵdid(1, 16384, null, 0, i1.NgIf, [i0.ViewContainerRef, i0.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.value; _ck(_v, 1, 0, currVal_0); }, null); }
+exports.View_CoevaluationCellComponent_0 = View_CoevaluationCellComponent_0;
+function View_CoevaluationCellComponent_Host_0(_l) { return i0.ɵvid(0, [(_l()(), i0.ɵeld(0, 0, null, null, 1, "peca-coevaluation-cell", [], null, null, null, View_CoevaluationCellComponent_0, RenderType_CoevaluationCellComponent)), i0.ɵdid(1, 49152, null, 0, i2.CoevaluationCellComponent, [i3.TeacherCoevaluationService], null, null)], null, null); }
+exports.View_CoevaluationCellComponent_Host_0 = View_CoevaluationCellComponent_Host_0;
+var CoevaluationCellComponentNgFactory = i0.ɵccf("peca-coevaluation-cell", i2.CoevaluationCellComponent, View_CoevaluationCellComponent_Host_0, { value: "value", rowData: "rowData" }, {}, []);
+exports.CoevaluationCellComponentNgFactory = CoevaluationCellComponentNgFactory;
 
 
 /***/ }),
@@ -430009,6 +431290,25 @@ var WeakMap = Object(_getNative_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a
 
 /***/ }),
 
+/***/ "m6BD":
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.styles = void 0;
+/**
+ * @fileoverview This file was generated by the Angular template compiler. Do not edit.
+ *
+ * @suppress {suspiciousCode,uselessCode,missingProperties,missingOverride,checkTypes,extraRequire}
+ * tslint:disable
+ */
+var styles = [".coevaluation-modal[_ngcontent-%COMP%]{border:none;border-radius:14px;overflow:hidden;font-family:Montserrat,Open Sans,Roboto,sans-serif;color:#01474e}.coevaluation-modal[_ngcontent-%COMP%]   .coev-header[_ngcontent-%COMP%]{display:flex;align-items:flex-start;gap:16px;background:#00809a;border-bottom:4px solid #81b03e;color:#fff;padding:18px 24px}.coevaluation-modal[_ngcontent-%COMP%]   .coev-header-text[_ngcontent-%COMP%]{flex:1;min-width:0}.coevaluation-modal[_ngcontent-%COMP%]   .eyebrow[_ngcontent-%COMP%]{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.85;margin-bottom:2px}.coevaluation-modal[_ngcontent-%COMP%]   .teacher-name[_ngcontent-%COMP%]{font-size:1.35rem;font-weight:800;color:#fff;margin-bottom:8px}.coevaluation-modal[_ngcontent-%COMP%]   .chips[_ngcontent-%COMP%]{list-style:none;display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0}.coevaluation-modal[_ngcontent-%COMP%]   .chips[_ngcontent-%COMP%]   li[_ngcontent-%COMP%]{background:hsla(0,0%,100%,.16);border:1px solid hsla(0,0%,100%,.28);border-radius:999px;padding:2px 10px;font-size:.78rem;font-weight:600;word-break:break-word}.coevaluation-modal[_ngcontent-%COMP%]   .close-btn[_ngcontent-%COMP%]{border:none;background:hsla(0,0%,100%,.16);color:#fff;width:34px;height:34px;border-radius:50%;font-size:1.4rem;line-height:1;flex:0 0 34px}.coevaluation-modal[_ngcontent-%COMP%]   .close-btn[_ngcontent-%COMP%]:hover{background:hsla(0,0%,100%,.28)}.coevaluation-modal[_ngcontent-%COMP%]   li[_ngcontent-%COMP%]{color:inherit!important;font-size:inherit;line-height:inherit}.coevaluation-modal[_ngcontent-%COMP%]   .coev-header[_ngcontent-%COMP%]   .chips[_ngcontent-%COMP%]   li[_ngcontent-%COMP%], .coevaluation-modal[_ngcontent-%COMP%]   .coev-header[_ngcontent-%COMP%]   .eyebrow[_ngcontent-%COMP%], .coevaluation-modal[_ngcontent-%COMP%]   .coev-header[_ngcontent-%COMP%]   .teacher-name[_ngcontent-%COMP%]{color:#fff!important}.coevaluation-modal[_ngcontent-%COMP%]   .coev-header[_ngcontent-%COMP%]   .chips[_ngcontent-%COMP%]   li[_ngcontent-%COMP%]{font-size:.78rem;line-height:1.4}.coevaluation-modal[_ngcontent-%COMP%]   .modal-body[_ngcontent-%COMP%]{background:#f4f7f6;padding:20px 24px;overflow-y:auto;-webkit-overflow-scrolling:touch}.coevaluation-modal[_ngcontent-%COMP%]   .coev-spinner[_ngcontent-%COMP%]{color:#00809a}.coevaluation-modal[_ngcontent-%COMP%]   .status-line[_ngcontent-%COMP%]{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;background:#fff;border-radius:12px;box-shadow:0 1px 6px rgba(0,53,58,.08);padding:14px 18px;margin-bottom:8px}.coevaluation-modal[_ngcontent-%COMP%]   .steps[_ngcontent-%COMP%]{display:flex;align-items:center;list-style:none;padding:0;margin:0;flex:1 1 460px}.coevaluation-modal[_ngcontent-%COMP%]   .step[_ngcontent-%COMP%]{display:flex;align-items:center;gap:8px;flex:1;position:relative}.coevaluation-modal[_ngcontent-%COMP%]   .step[_ngcontent-%COMP%]:not(:last-child):after{content:\"\";flex:1;height:2px;background:#d7e2e4;margin:0 10px;min-width:16px}.coevaluation-modal[_ngcontent-%COMP%]   .step[_ngcontent-%COMP%]:last-child{flex:0 0 auto}.coevaluation-modal[_ngcontent-%COMP%]   .step.is-done[_ngcontent-%COMP%]:not(:last-child):after{background:#81b03e}.coevaluation-modal[_ngcontent-%COMP%]   .step-dot[_ngcontent-%COMP%]{flex:0 0 28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:800;border:2px solid #d7e2e4;color:#5f7076;background:#fff}.coevaluation-modal[_ngcontent-%COMP%]   .step-text[_ngcontent-%COMP%]{display:flex;flex-direction:column;line-height:1.2;white-space:nowrap}.coevaluation-modal[_ngcontent-%COMP%]   .step-text[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%]{font-size:.84rem;color:#00353a}.coevaluation-modal[_ngcontent-%COMP%]   .step-text[_ngcontent-%COMP%]   small[_ngcontent-%COMP%]{font-size:.74rem;color:#5f7076}.coevaluation-modal[_ngcontent-%COMP%]   .step.is-done[_ngcontent-%COMP%]   .step-dot[_ngcontent-%COMP%]{background:#00722e;border-color:#00722e;color:#fff}.coevaluation-modal[_ngcontent-%COMP%]   .step.is-done[_ngcontent-%COMP%]   small[_ngcontent-%COMP%]{color:#00722e}.coevaluation-modal[_ngcontent-%COMP%]   .step.is-active[_ngcontent-%COMP%]   .step-dot[_ngcontent-%COMP%]{background:#00809a;border-color:#00809a;color:#fff}.coevaluation-modal[_ngcontent-%COMP%]   .step.is-active[_ngcontent-%COMP%]   small[_ngcontent-%COMP%]{color:#00809a;font-weight:700}.coevaluation-modal[_ngcontent-%COMP%]   .link-alert[_ngcontent-%COMP%], .coevaluation-modal[_ngcontent-%COMP%]   .link-note[_ngcontent-%COMP%]{font-size:.8rem;margin:0 4px 14px;color:#5f7076}.coevaluation-modal[_ngcontent-%COMP%]   .link-alert[_ngcontent-%COMP%]{color:#a87600;font-weight:700}.coevaluation-modal[_ngcontent-%COMP%]   .confirm-inline[_ngcontent-%COMP%]{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.coevaluation-modal[_ngcontent-%COMP%]   .confirm-inline[_ngcontent-%COMP%]   span[_ngcontent-%COMP%]{font-size:.84rem;color:#a87600;font-weight:600}.coevaluation-modal[_ngcontent-%COMP%]   .btn-green[_ngcontent-%COMP%]{background:#81b03e;border:2px solid #81b03e;color:#fff;font-weight:700;border-radius:999px;padding-left:20px;padding-right:20px}.coevaluation-modal[_ngcontent-%COMP%]   .btn-green[_ngcontent-%COMP%]:hover:not(:disabled){background:#6b9233;border-color:#6b9233;color:#fff}.coevaluation-modal[_ngcontent-%COMP%]   .btn-green[_ngcontent-%COMP%]:disabled{background:#c9d6cf;border-color:#c9d6cf;color:#fff;opacity:1;cursor:not-allowed}.coevaluation-modal[_ngcontent-%COMP%]   .btn-outline-blue[_ngcontent-%COMP%]{background:#fff;border:2px solid #00809a;color:#00809a;font-weight:700;border-radius:999px;padding-left:18px;padding-right:18px}.coevaluation-modal[_ngcontent-%COMP%]   .btn-outline-blue[_ngcontent-%COMP%]:hover:not(:disabled){background:#00809a;color:#fff}.coevaluation-modal[_ngcontent-%COMP%]   .btn-ghost[_ngcontent-%COMP%]{background:#fff;border:2px solid #d7e2e4;color:#01474e;font-weight:600;border-radius:999px}.coevaluation-modal[_ngcontent-%COMP%]   .btn-ghost[_ngcontent-%COMP%]:hover:not(:disabled){border-color:#00809a;color:#00809a}.coevaluation-modal[_ngcontent-%COMP%]   .btn-link-blue[_ngcontent-%COMP%]{border:none;background:none;padding:0;color:#00809a;font-weight:700;font-size:.84rem;text-decoration:underline}.coevaluation-modal[_ngcontent-%COMP%]   .result-card[_ngcontent-%COMP%]{display:flex;flex-wrap:wrap;align-items:center;gap:20px 28px;background:#fff;border-radius:12px;border-left:4px solid #00722e;box-shadow:0 1px 6px rgba(0,53,58,.08);padding:16px 20px;margin-bottom:16px}.coevaluation-modal[_ngcontent-%COMP%]   .ring[_ngcontent-%COMP%]{position:relative;width:96px;height:96px;flex:0 0 96px}.coevaluation-modal[_ngcontent-%COMP%]   .ring[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%]{transform:rotate(-90deg)}.coevaluation-modal[_ngcontent-%COMP%]   .ring[_ngcontent-%COMP%]   .ring-track[_ngcontent-%COMP%], .coevaluation-modal[_ngcontent-%COMP%]   .ring[_ngcontent-%COMP%]   .ring-value[_ngcontent-%COMP%]{fill:none;stroke-width:8}.coevaluation-modal[_ngcontent-%COMP%]   .ring[_ngcontent-%COMP%]   .ring-track[_ngcontent-%COMP%]{stroke:#e6eeee}.coevaluation-modal[_ngcontent-%COMP%]   .ring[_ngcontent-%COMP%]   .ring-value[_ngcontent-%COMP%]{stroke:#00809a;stroke-linecap:round}.coevaluation-modal[_ngcontent-%COMP%]   .ring[_ngcontent-%COMP%]   .ring-label[_ngcontent-%COMP%]{position:absolute;top:0;right:0;bottom:0;left:0;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1}.coevaluation-modal[_ngcontent-%COMP%]   .ring[_ngcontent-%COMP%]   .ring-label[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%]{font-size:1.3rem;font-weight:800;color:#00353a}.coevaluation-modal[_ngcontent-%COMP%]   .ring[_ngcontent-%COMP%]   .ring-label[_ngcontent-%COMP%]   small[_ngcontent-%COMP%]{font-size:.72rem;color:#5f7076}.coevaluation-modal[_ngcontent-%COMP%]   .result-main[_ngcontent-%COMP%]{display:flex;flex-direction:column;align-items:flex-start;gap:6px}.coevaluation-modal[_ngcontent-%COMP%]   .result-main[_ngcontent-%COMP%]   .result-percent[_ngcontent-%COMP%]{font-size:1.6rem;font-weight:800;color:#00353a;line-height:1}.coevaluation-modal[_ngcontent-%COMP%]   .result-main[_ngcontent-%COMP%]   .result-dates[_ngcontent-%COMP%]{font-size:.74rem;color:#5f7076}.coevaluation-modal[_ngcontent-%COMP%]   .level-badge[_ngcontent-%COMP%]{display:inline-block;padding:3px 12px;border-radius:999px;color:#fff;font-weight:700;font-size:.8rem;background:#6b7c85}.coevaluation-modal[_ngcontent-%COMP%]   .level-badge.level-excellence[_ngcontent-%COMP%]{background:#00722e}.coevaluation-modal[_ngcontent-%COMP%]   .level-badge.level-commitment[_ngcontent-%COMP%]{background:#81b03e}.coevaluation-modal[_ngcontent-%COMP%]   .level-badge.level-progress[_ngcontent-%COMP%]{background:#a87600}.coevaluation-modal[_ngcontent-%COMP%]   .level-badge.level-beginning[_ngcontent-%COMP%]{background:#6b7c85}.coevaluation-modal[_ngcontent-%COMP%]   .subtotals[_ngcontent-%COMP%]{flex:1 1 280px;list-style:none;padding:0;margin:0}.coevaluation-modal[_ngcontent-%COMP%]   .subtotals[_ngcontent-%COMP%]   li[_ngcontent-%COMP%]{display:flex;align-items:center;gap:10px;padding:6px 0;font-size:.82rem}.coevaluation-modal[_ngcontent-%COMP%]   .subtotals[_ngcontent-%COMP%]   li[_ngcontent-%COMP%] + li[_ngcontent-%COMP%]{border-top:1px solid #eef2f3}.coevaluation-modal[_ngcontent-%COMP%]   .subtotals[_ngcontent-%COMP%]   .subtotal-name[_ngcontent-%COMP%]{flex:1}.coevaluation-modal[_ngcontent-%COMP%]   .subtotals[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%]{color:#00353a;white-space:nowrap}.coevaluation-modal[_ngcontent-%COMP%]   .scale-toggle[_ngcontent-%COMP%]{margin-bottom:10px}.coevaluation-modal[_ngcontent-%COMP%]   .scale-grid[_ngcontent-%COMP%]{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;list-style:none;padding:0;margin:0 0 16px}.coevaluation-modal[_ngcontent-%COMP%]   .scale-grid[_ngcontent-%COMP%]   li[_ngcontent-%COMP%]{display:flex;gap:8px;align-items:flex-start;background:#fff;border:1px solid #d7e2e4;border-radius:10px;padding:8px 10px}.coevaluation-modal[_ngcontent-%COMP%]   .scale-grid[_ngcontent-%COMP%]   .scale-score[_ngcontent-%COMP%]{flex:0 0 26px;height:26px;border-radius:7px;border:2px solid #81b03e;color:#00722e;font-weight:800;font-size:.85rem;display:flex;align-items:center;justify-content:center}.coevaluation-modal[_ngcontent-%COMP%]   .scale-grid[_ngcontent-%COMP%]   .scale-text[_ngcontent-%COMP%]{font-size:.78rem;line-height:1.3}.coevaluation-modal[_ngcontent-%COMP%]   .scale-grid[_ngcontent-%COMP%]   .scale-text[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%]{color:#00353a;display:block}.coevaluation-modal[_ngcontent-%COMP%]   .scale-grid[_ngcontent-%COMP%]   .scale-text[_ngcontent-%COMP%]   small[_ngcontent-%COMP%]{color:#5f7076}.coevaluation-modal[_ngcontent-%COMP%]   .items-head[_ngcontent-%COMP%]{display:grid;grid-template-columns:minmax(0,1fr) 88px 288px 76px;gap:12px;padding:0 16px 6px 20px;font-size:.72rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#5f7076}.coevaluation-modal[_ngcontent-%COMP%]   .items-head[_ngcontent-%COMP%]   span[_ngcontent-%COMP%]:not(:first-child){text-align:center}.coevaluation-modal[_ngcontent-%COMP%]   .dimension[_ngcontent-%COMP%]{margin-bottom:18px}.coevaluation-modal[_ngcontent-%COMP%]   .dimension-head[_ngcontent-%COMP%]{display:flex;align-items:center;gap:10px;margin-bottom:8px}.coevaluation-modal[_ngcontent-%COMP%]   .dimension-badge[_ngcontent-%COMP%]{flex:0 0 30px;height:30px;border-radius:8px;background:#00809a;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}.coevaluation-modal[_ngcontent-%COMP%]   .dimension-badge.small[_ngcontent-%COMP%]{flex-basis:22px;height:22px;border-radius:6px;font-size:.72rem}.coevaluation-modal[_ngcontent-%COMP%]   .dimension-name[_ngcontent-%COMP%]{flex:1;font-size:.95rem;font-weight:700;color:#00353a;margin:0}.coevaluation-modal[_ngcontent-%COMP%]   .dimension-count[_ngcontent-%COMP%]{font-size:.74rem;font-weight:700;color:#5f7076;background:#fff;border:1px solid #d7e2e4;border-radius:999px;padding:2px 10px;white-space:nowrap}.coevaluation-modal[_ngcontent-%COMP%]   .dimension-count.is-done[_ngcontent-%COMP%]{color:#00722e;border-color:#81b03e}.coevaluation-modal[_ngcontent-%COMP%]   .item[_ngcontent-%COMP%]{display:grid;grid-template-columns:minmax(0,1fr) 88px 288px 76px;gap:12px;align-items:center;background:#fff;border-radius:10px;border-left:4px solid #d7e2e4;box-shadow:0 1px 6px rgba(0,53,58,.08);padding:12px 16px;margin-bottom:8px}.coevaluation-modal[_ngcontent-%COMP%]   .item.is-scored[_ngcontent-%COMP%]{border-left-color:#81b03e}.coevaluation-modal[_ngcontent-%COMP%]   .item-text[_ngcontent-%COMP%]{display:flex;gap:10px;min-width:0}.coevaluation-modal[_ngcontent-%COMP%]   .item-number[_ngcontent-%COMP%]{flex:0 0 24px;height:24px;border-radius:50%;background:#e6f2f4;color:#00809a;font-weight:800;font-size:.75rem;display:flex;align-items:center;justify-content:center}.coevaluation-modal[_ngcontent-%COMP%]   .item-title[_ngcontent-%COMP%]{display:block;font-size:.86rem;color:#00353a}.coevaluation-modal[_ngcontent-%COMP%]   .item-question[_ngcontent-%COMP%]{font-size:.83rem;color:#01474e;margin:0}.coevaluation-modal[_ngcontent-%COMP%]   .cell[_ngcontent-%COMP%]{display:flex;justify-content:center;align-items:center}.coevaluation-modal[_ngcontent-%COMP%]   .cell-label[_ngcontent-%COMP%]{display:none}.coevaluation-modal[_ngcontent-%COMP%]   .pill[_ngcontent-%COMP%]{display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:30px;padding:0 10px;border-radius:999px;background:#eef6e3;color:#00722e;font-weight:800}.coevaluation-modal[_ngcontent-%COMP%]   .pill.is-pending[_ngcontent-%COMP%]{background:#eef2f3;color:#5f7076;font-weight:600;font-size:.74rem}.coevaluation-modal[_ngcontent-%COMP%]   .average[_ngcontent-%COMP%]{font-size:1.05rem;font-weight:800;color:#00722e}.coevaluation-modal[_ngcontent-%COMP%]   .average.is-empty[_ngcontent-%COMP%]{color:#5f7076;font-weight:600}.coevaluation-modal[_ngcontent-%COMP%]   .score-picker[_ngcontent-%COMP%]{display:flex;gap:4px}.coevaluation-modal[_ngcontent-%COMP%]   .score-picker[_ngcontent-%COMP%]   button[_ngcontent-%COMP%]{width:32px;height:32px;border-radius:8px;border:2px solid #81b03e;background:#fff;color:#00722e;font-weight:800;font-size:.9rem;padding:0;transition:background .15s ease,color .15s ease}.coevaluation-modal[_ngcontent-%COMP%]   .score-picker[_ngcontent-%COMP%]   button[_ngcontent-%COMP%]:hover:not(:disabled):not(.active){background:#f1f7e8}.coevaluation-modal[_ngcontent-%COMP%]   .score-picker[_ngcontent-%COMP%]   button.active[_ngcontent-%COMP%]{background:#81b03e;color:#fff}.coevaluation-modal[_ngcontent-%COMP%]   .score-picker[_ngcontent-%COMP%]   button[_ngcontent-%COMP%]:focus{outline:none}.coevaluation-modal[_ngcontent-%COMP%]   .score-picker[_ngcontent-%COMP%]   button[_ngcontent-%COMP%]:focus-visible{outline:3px solid #00809a;outline-offset:2px}.coevaluation-modal[_ngcontent-%COMP%]   .score-picker[_ngcontent-%COMP%]   button[_ngcontent-%COMP%]:disabled{opacity:.6}.coevaluation-modal[_ngcontent-%COMP%]   .calc-note[_ngcontent-%COMP%]{font-size:.8rem;color:#5f7076;margin:4px 0 0}.coevaluation-modal[_ngcontent-%COMP%]   .coev-footer[_ngcontent-%COMP%]{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;background:#fff;border-top:1px solid #d7e2e4;padding:12px 24px}.coevaluation-modal[_ngcontent-%COMP%]   .footer-progress[_ngcontent-%COMP%]{flex:1 1 240px;display:flex;flex-direction:column;gap:6px}.coevaluation-modal[_ngcontent-%COMP%]   .footer-progress[_ngcontent-%COMP%]   .footer-count[_ngcontent-%COMP%]{font-size:.82rem;color:#5f7076}.coevaluation-modal[_ngcontent-%COMP%]   .footer-progress[_ngcontent-%COMP%]   .footer-count[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%]{color:#00353a}.coevaluation-modal[_ngcontent-%COMP%]   .footer-progress[_ngcontent-%COMP%]   .bar[_ngcontent-%COMP%]{height:8px;max-width:360px;background:#e6eeee;border-radius:999px;overflow:hidden}.coevaluation-modal[_ngcontent-%COMP%]   .footer-progress[_ngcontent-%COMP%]   .bar-fill[_ngcontent-%COMP%]{height:100%;background:#81b03e;border-radius:999px;transition:width .25s ease}@media (max-width:1199px){.coevaluation-modal[_ngcontent-%COMP%]   .scale-grid[_ngcontent-%COMP%]{grid-template-columns:repeat(2,1fr)}}@media (max-width:991px){.coevaluation-modal[_ngcontent-%COMP%]   .items-head[_ngcontent-%COMP%]{display:none}.coevaluation-modal[_ngcontent-%COMP%]   .item[_ngcontent-%COMP%]{grid-template-columns:1fr 1fr;gap:10px}.coevaluation-modal[_ngcontent-%COMP%]   .item-text[_ngcontent-%COMP%]{grid-column:1/-1}.coevaluation-modal[_ngcontent-%COMP%]   .cell[_ngcontent-%COMP%]{flex-direction:column;gap:4px;align-items:flex-start}.coevaluation-modal[_ngcontent-%COMP%]   .cell-coord[_ngcontent-%COMP%]{grid-column:1/-1}.coevaluation-modal[_ngcontent-%COMP%]   .cell-coord[_ngcontent-%COMP%]   .score-picker[_ngcontent-%COMP%]{width:100%}.coevaluation-modal[_ngcontent-%COMP%]   .cell-coord[_ngcontent-%COMP%]   .score-picker[_ngcontent-%COMP%]   button[_ngcontent-%COMP%]{flex:1 1 0;min-width:0;max-width:38px;height:34px}.coevaluation-modal[_ngcontent-%COMP%]   .cell-label[_ngcontent-%COMP%]{display:block;font-size:.7rem;font-weight:700;text-transform:uppercase;color:#5f7076}}@media (max-width:767px){.coevaluation-modal[_ngcontent-%COMP%]   .coev-footer[_ngcontent-%COMP%], .coevaluation-modal[_ngcontent-%COMP%]   .coev-header[_ngcontent-%COMP%], .coevaluation-modal[_ngcontent-%COMP%]   .modal-body[_ngcontent-%COMP%]{padding-left:16px;padding-right:16px}.coevaluation-modal[_ngcontent-%COMP%]   .steps[_ngcontent-%COMP%]{flex-direction:column;align-items:flex-start;gap:8px}.coevaluation-modal[_ngcontent-%COMP%]   .step[_ngcontent-%COMP%]:not(:last-child):after{display:none}.coevaluation-modal[_ngcontent-%COMP%]   .scale-grid[_ngcontent-%COMP%]{grid-template-columns:1fr}}"];
+exports.styles = styles;
+
+
+/***/ }),
+
 /***/ "m7nI":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -435577,6 +436877,11 @@ class PdfYearbookService {
     getPrintOptions(pecaProjectId) {
         return this.http
             .get(`/pecaprojects/${pecaProjectId}/printoptions`)
+            .toPromise();
+    }
+    getYearbookDownloadStatus(pecaProjectId) {
+        return this.http
+            .get(`/pecaprojects/${pecaProjectId}/yearbook-download`)
             .toPromise();
     }
 }
@@ -443071,6 +444376,84 @@ class StatusSelectorComponent {
     }
 }
 exports.StatusSelectorComponent = StatusSelectorComponent;
+
+
+/***/ }),
+
+/***/ "rE52":
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.CoordinatorEvaluationPageComponentNgFactory = exports.View_CoordinatorEvaluationPageComponent_Host_0 = exports.View_CoordinatorEvaluationPageComponent_0 = exports.RenderType_CoordinatorEvaluationPageComponent = void 0;
+const tslib_1 = __webpack_require__("zOht");
+/**
+ * @fileoverview This file was generated by the Angular template compiler. Do not edit.
+ *
+ * @suppress {suspiciousCode,uselessCode,missingProperties,missingOverride,checkTypes,extraRequire}
+ * tslint:disable
+ */
+const i0 = tslib_1.__importStar(__webpack_require__("OeYZ"));
+const i1 = tslib_1.__importStar(__webpack_require__("8Y7J"));
+const i2 = tslib_1.__importStar(__webpack_require__("SVse"));
+const i3 = tslib_1.__importStar(__webpack_require__("jXVt"));
+const i4 = tslib_1.__importStar(__webpack_require__("tKwJ"));
+const i5 = tslib_1.__importStar(__webpack_require__("XzHJ"));
+const i6 = tslib_1.__importStar(__webpack_require__("7JnD"));
+const i7 = tslib_1.__importStar(__webpack_require__("EApP"));
+var styles_CoordinatorEvaluationPageComponent = [i0.styles];
+var RenderType_CoordinatorEvaluationPageComponent = i1.ɵcrt({ encapsulation: 0, styles: styles_CoordinatorEvaluationPageComponent, data: {} });
+exports.RenderType_CoordinatorEvaluationPageComponent = RenderType_CoordinatorEvaluationPageComponent;
+function View_CoordinatorEvaluationPageComponent_1(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 6, "div", [["class", "coord-eval-denied"], ["role", "alert"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "span", [["class", "coord-eval-eyebrow"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Acceso restringido"])), (_l()(), i1.ɵeld(3, 0, null, null, 1, "h5", [["class", "coord-eval-denied-title"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["No tienes permiso para acceder a esta secci\u00F3n"])), (_l()(), i1.ɵeld(5, 0, null, null, 1, "p", [["class", "coord-eval-denied-text"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [" La Valoraci\u00F3n general de la escuela (AmbLeMa HQS) solo est\u00E1 disponible para usuarios con permiso de coevaluaci\u00F3n docente. "]))], null, null); }
+function View_CoordinatorEvaluationPageComponent_4(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 3, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [" Coordinador: "])), (_l()(), i1.ɵeld(2, 0, null, null, 1, "strong", [], null, null, null, null, null)), (_l()(), i1.ɵted(3, null, ["", ""]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.detail.coordinator.name; _ck(_v, 3, 0, currVal_0); }); }
+function View_CoordinatorEvaluationPageComponent_5(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [" \u00B7 "]))], null, null); }
+function View_CoordinatorEvaluationPageComponent_6(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(1, null, ["", ""]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.detail.schoolYear.name; _ck(_v, 1, 0, currVal_0); }); }
+function View_CoordinatorEvaluationPageComponent_3(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 6, "p", [["class", "coord-eval-subtitle"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_CoordinatorEvaluationPageComponent_4)), i1.ɵdid(2, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_CoordinatorEvaluationPageComponent_5)), i1.ɵdid(4, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_CoordinatorEvaluationPageComponent_6)), i1.ɵdid(6, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_0 = (_co.detail.coordinator && _co.detail.coordinator.name); _ck(_v, 2, 0, currVal_0); var currVal_1 = ((_co.detail.coordinator && _co.detail.coordinator.name) && ((_co.detail.schoolYear == null) ? null : _co.detail.schoolYear.name)); _ck(_v, 4, 0, currVal_1); var currVal_2 = ((_co.detail.schoolYear == null) ? null : _co.detail.schoolYear.name); _ck(_v, 6, 0, currVal_2); }, null); }
+function View_CoordinatorEvaluationPageComponent_7(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 5, "div", [["class", "coord-eval-state"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 2, "div", [["class", "spinner-border coord-eval-spinner"], ["role", "status"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 1, "span", [["class", "sr-only"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Cargando..."])), (_l()(), i1.ɵeld(4, 0, null, null, 1, "p", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Cargando valoraci\u00F3n general de la escuela..."]))], null, null); }
+function View_CoordinatorEvaluationPageComponent_8(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 4, "div", [["class", "coord-eval-state"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "p", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["No se pudo cargar la valoraci\u00F3n general de la escuela."])), (_l()(), i1.ɵeld(3, 0, null, null, 1, "button", [["class", "btn-ghost"], ["type", "button"]], null, [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
+        var pd_0 = (_co.load() !== false);
+        ad = (pd_0 && ad);
+    } return ad; }, null, null)), (_l()(), i1.ɵted(-1, null, ["Reintentar"]))], null, null); }
+function View_CoordinatorEvaluationPageComponent_10(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "div", [["class", "readonly-notice"], ["role", "status"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [" Solo el coordinador asignado al proyecto puede responder esta valoraci\u00F3n. En vista de administrador las opciones se muestran deshabilitadas. "]))], null, null); }
+function View_CoordinatorEvaluationPageComponent_12(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 7, "div", [["class", "completed-score"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "span", [["class", "completed-score-label"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Puntaje total"])), (_l()(), i1.ɵeld(3, 0, null, null, 4, "div", [["class", "completed-score-value"]], null, null, null, null, null)), (_l()(), i1.ɵeld(4, 0, null, null, 1, "strong", [], null, null, null, null, null)), (_l()(), i1.ɵted(5, null, ["", ""])), (_l()(), i1.ɵeld(6, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(7, null, ["/ ", ""]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.formatNumber(_co.detail.totalScore); _ck(_v, 5, 0, currVal_0); var currVal_1 = _co.formatNumber(_co.detail.instrument.maxTotal); _ck(_v, 7, 0, currVal_1); }); }
+function View_CoordinatorEvaluationPageComponent_13(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 5, "div", [["class", "completed-meta-item"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "span", [["class", "meta-label"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Registrada el"])), (_l()(), i1.ɵeld(3, 0, null, null, 2, "strong", [], null, null, null, null, null)), (_l()(), i1.ɵted(4, null, ["", ""])), i1.ɵppd(5, 2)], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = i1.ɵunv(_v, 4, 0, _ck(_v, 5, 0, i1.ɵnov(_v.parent.parent.parent.parent, 0), _co.detail.submittedAt, "dd/MM/yyyy h:mm a")); _ck(_v, 4, 0, currVal_0); }); }
+function View_CoordinatorEvaluationPageComponent_14(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 4, "div", [["class", "completed-meta-item"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "span", [["class", "meta-label"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Coordinador"])), (_l()(), i1.ɵeld(3, 0, null, null, 1, "strong", [], null, null, null, null, null)), (_l()(), i1.ɵted(4, null, ["", ""]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.detail.coordinator.name; _ck(_v, 4, 0, currVal_0); }); }
+function View_CoordinatorEvaluationPageComponent_11(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 9, "div", [["class", "completed-summary"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_CoordinatorEvaluationPageComponent_12)), i1.ɵdid(2, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(3, 0, null, null, 6, "div", [["class", "completed-meta"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_CoordinatorEvaluationPageComponent_13)), i1.ɵdid(5, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_CoordinatorEvaluationPageComponent_14)), i1.ɵdid(7, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(8, 0, null, null, 1, "div", [["class", "completed-meta-note"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [" Evaluaci\u00F3n registrada en modo solo lectura. "]))], function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.showScores; _ck(_v, 2, 0, currVal_0); var currVal_1 = _co.detail.submittedAt; _ck(_v, 5, 0, currVal_1); var currVal_2 = (_co.detail.coordinator && _co.detail.coordinator.name); _ck(_v, 7, 0, currVal_2); }, null); }
+function View_CoordinatorEvaluationPageComponent_16(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [["class", "scale-pts"]], null, null, null, null, null)), (_l()(), i1.ɵted(1, null, [" ", " pts "]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.formatNumber(_v.parent.context.$implicit.score); _ck(_v, 1, 0, currVal_0); }); }
+function View_CoordinatorEvaluationPageComponent_15(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 7, "div", [["class", "scale-item"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 4, "div", [["class", "scale-item-head"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 1, "span", [["class", "scale-label"]], null, null, null, null, null)), (_l()(), i1.ɵted(3, null, ["", ""])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_CoordinatorEvaluationPageComponent_16)), i1.ɵdid(5, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(6, 0, null, null, 1, "p", [["class", "scale-desc"]], null, null, null, null, null)), (_l()(), i1.ɵted(7, null, ["", ""]))], function (_ck, _v) { var _co = _v.component; var currVal_1 = ((_co.showScores && (_v.context.$implicit.score !== null)) && (_v.context.$implicit.score !== undefined)); _ck(_v, 5, 0, currVal_1); }, function (_ck, _v) { var currVal_0 = _v.context.$implicit.label; _ck(_v, 3, 0, currVal_0); var currVal_2 = _v.context.$implicit.description; _ck(_v, 7, 0, currVal_2); }); }
+function View_CoordinatorEvaluationPageComponent_20(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [["class", "option-score"]], null, null, null, null, null)), (_l()(), i1.ɵted(1, null, [" ", " pts "]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.formatNumber(_v.parent.context.$implicit.score); _ck(_v, 1, 0, currVal_0); }); }
+function View_CoordinatorEvaluationPageComponent_19(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 4, "button", [["class", "option-btn"], ["role", "radio"], ["type", "button"]], [[2, "active", null], [1, "aria-checked", 0], [8, "disabled", 0]], [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
+        var pd_0 = (_co.selectOption(_v.parent.parent.context.$implicit.number, _v.context.$implicit.code) !== false);
+        ad = (pd_0 && ad);
+    } return ad; }, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "span", [["class", "option-label"]], null, null, null, null, null)), (_l()(), i1.ɵted(2, null, ["", ""])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_CoordinatorEvaluationPageComponent_20)), i1.ɵdid(4, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_4 = ((_co.showScores && (_v.context.$implicit.score !== null)) && (_v.context.$implicit.score !== undefined)); _ck(_v, 4, 0, currVal_4); }, function (_ck, _v) { var _co = _v.component; var currVal_0 = (_co.draftAnswers[_v.parent.parent.context.$implicit.number] === _v.context.$implicit.code); var currVal_1 = (_co.draftAnswers[_v.parent.parent.context.$implicit.number] === _v.context.$implicit.code); var currVal_2 = (_co.saving || !_co.detail.canEvaluate); _ck(_v, 0, 0, currVal_0, currVal_1, currVal_2); var currVal_3 = _v.context.$implicit.label; _ck(_v, 2, 0, currVal_3); }); }
+function View_CoordinatorEvaluationPageComponent_18(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, "div", [["class", "options-grid"], ["role", "radiogroup"]], [[1, "aria-label", 0]], null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_CoordinatorEvaluationPageComponent_19)), i1.ɵdid(2, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_1 = _co.detail.instrument.options; _ck(_v, 2, 0, currVal_1); }, function (_ck, _v) { var currVal_0 = ((("Pregunta " + _v.parent.context.$implicit.number) + ": ") + _v.parent.context.$implicit.dimension); _ck(_v, 0, 0, currVal_0); }); }
+function View_CoordinatorEvaluationPageComponent_23(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [["class", "readonly-pill"]], null, null, null, null, null)), (_l()(), i1.ɵted(1, null, [" ", " "]))], null, function (_ck, _v) { var currVal_0 = _v.parent.context.ngIf.optionLabel; _ck(_v, 1, 0, currVal_0); }); }
+function View_CoordinatorEvaluationPageComponent_24(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [["class", "readonly-score"]], null, null, null, null, null)), (_l()(), i1.ɵted(1, null, [" ", " / ", " pts "]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.formatNumber(_v.parent.context.ngIf.score); var currVal_1 = _co.formatNumber(_co.detail.instrument.maxQuestionScore); _ck(_v, 1, 0, currVal_0, currVal_1); }); }
+function View_CoordinatorEvaluationPageComponent_22(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 4, "div", [["class", "readonly-answer"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_CoordinatorEvaluationPageComponent_23)), i1.ɵdid(2, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"], ngIfElse: [1, "ngIfElse"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_CoordinatorEvaluationPageComponent_24)), i1.ɵdid(4, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_0 = _v.context.ngIf.optionLabel; var currVal_1 = i1.ɵnov(_v.parent, 2); _ck(_v, 2, 0, currVal_0, currVal_1); var currVal_2 = ((_co.showScores && (_v.context.ngIf.score !== null)) && (_v.context.ngIf.score !== undefined)); _ck(_v, 4, 0, currVal_2); }, null); }
+function View_CoordinatorEvaluationPageComponent_25(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, "div", [["class", "readonly-answer"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "span", [["class", "readonly-pill is-empty"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Sin respuesta"]))], null, null); }
+function View_CoordinatorEvaluationPageComponent_21(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵand(16777216, null, null, 1, null, View_CoordinatorEvaluationPageComponent_22)), i1.ɵdid(1, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"], ngIfElse: [1, "ngIfElse"] }, null), (_l()(), i1.ɵand(0, [["noAnswer", 2]], null, 0, null, View_CoordinatorEvaluationPageComponent_25))], function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.answerFor(_v.parent.context.$implicit.number); var currVal_1 = i1.ɵnov(_v, 2); _ck(_v, 1, 0, currVal_0, currVal_1); }, null); }
+function View_CoordinatorEvaluationPageComponent_17(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 11, "div", [["class", "question-card"]], [[2, "is-answered", null]], null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 7, "div", [["class", "question-head"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 1, "span", [["class", "question-number"]], null, null, null, null, null)), (_l()(), i1.ɵted(3, null, ["", ""])), (_l()(), i1.ɵeld(4, 0, null, null, 4, "div", [["class", "question-text-wrap"]], null, null, null, null, null)), (_l()(), i1.ɵeld(5, 0, null, null, 1, "span", [["class", "question-dimension"]], null, null, null, null, null)), (_l()(), i1.ɵted(6, null, ["", ""])), (_l()(), i1.ɵeld(7, 0, null, null, 1, "p", [["class", "question-text"]], null, null, null, null, null)), (_l()(), i1.ɵted(8, null, ["", ""])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_CoordinatorEvaluationPageComponent_18)), i1.ɵdid(10, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"], ngIfElse: [1, "ngIfElse"] }, null), (_l()(), i1.ɵand(0, [["readOnlyAnswer", 2]], null, 0, null, View_CoordinatorEvaluationPageComponent_21))], function (_ck, _v) { var _co = _v.component; var currVal_4 = !_co.isCompleted; var currVal_5 = i1.ɵnov(_v, 11); _ck(_v, 10, 0, currVal_4, currVal_5); }, function (_ck, _v) { var _co = _v.component; var tmp_0_0 = null; var currVal_0 = (!_co.isCompleted ? !!_co.draftAnswers[_v.context.$implicit.number] : !!(((tmp_0_0 = _co.answerFor(_v.context.$implicit.number)) == null) ? null : tmp_0_0.option)); _ck(_v, 0, 0, currVal_0); var currVal_1 = _v.context.$implicit.number; _ck(_v, 3, 0, currVal_1); var currVal_2 = _v.context.$implicit.dimension; _ck(_v, 6, 0, currVal_2); var currVal_3 = _v.context.$implicit.question; _ck(_v, 8, 0, currVal_3); }); }
+function View_CoordinatorEvaluationPageComponent_27(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 2, null, null, null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "button", [["class", "btn-green"], ["type", "button"]], [[8, "disabled", 0], [1, "title", 0]], [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
+        var pd_0 = (_co.askSave() !== false);
+        ad = (pd_0 && ad);
+    } return ad; }, null, null)), (_l()(), i1.ɵted(-1, null, [" Guardar valoraci\u00F3n "]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = (_co.saving || !_co.allAnswered); var currVal_1 = (!_co.allAnswered ? "Responda las 4 preguntas para guardar la valoraci\u00F3n" : null); _ck(_v, 1, 0, currVal_0, currVal_1); }); }
+function View_CoordinatorEvaluationPageComponent_28(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 7, "div", [["class", "confirm-inline"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "span", [["class", "confirm-warning"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [" Esta valoraci\u00F3n se registra una sola vez y no podr\u00E1 modificarse. \u00BFConfirma? "])), (_l()(), i1.ɵeld(3, 0, null, null, 4, "div", [["class", "confirm-actions"]], null, null, null, null, null)), (_l()(), i1.ɵeld(4, 0, null, null, 1, "button", [["class", "btn-ghost"], ["type", "button"]], [[8, "disabled", 0]], [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
+        var pd_0 = ((_co.confirmSave = false) !== false);
+        ad = (pd_0 && ad);
+    } return ad; }, null, null)), (_l()(), i1.ɵted(-1, null, [" Cancelar "])), (_l()(), i1.ɵeld(6, 0, null, null, 1, "button", [["class", "btn-green"], ["type", "button"]], [[8, "disabled", 0]], [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
+        var pd_0 = (_co.save() !== false);
+        ad = (pd_0 && ad);
+    } return ad; }, null, null)), (_l()(), i1.ɵted(7, null, [" ", " "]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.saving; _ck(_v, 4, 0, currVal_0); var currVal_1 = _co.saving; _ck(_v, 6, 0, currVal_1); var currVal_2 = (_co.saving ? "Guardando..." : "S\u00ED, guardar"); _ck(_v, 7, 0, currVal_2); }); }
+function View_CoordinatorEvaluationPageComponent_26(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 9, "div", [["class", "coord-eval-footer"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 4, "div", [["class", "footer-progress"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 3, "span", [], null, null, null, null, null)), (_l()(), i1.ɵeld(3, 0, null, null, 1, "strong", [], null, null, null, null, null)), (_l()(), i1.ɵted(4, null, ["", " de ", ""])), (_l()(), i1.ɵted(-1, null, [" preguntas respondidas "])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_CoordinatorEvaluationPageComponent_27)), i1.ɵdid(7, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_CoordinatorEvaluationPageComponent_28)), i1.ɵdid(9, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_2 = !_co.confirmSave; _ck(_v, 7, 0, currVal_2); var currVal_3 = _co.confirmSave; _ck(_v, 9, 0, currVal_3); }, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.answeredCount; var currVal_1 = _co.totalQuestions; _ck(_v, 4, 0, currVal_0, currVal_1); }); }
+function View_CoordinatorEvaluationPageComponent_9(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 15, null, null, null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_CoordinatorEvaluationPageComponent_10)), i1.ɵdid(2, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_CoordinatorEvaluationPageComponent_11)), i1.ɵdid(4, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(5, 0, null, null, 5, "div", [["class", "scale-box"]], null, null, null, null, null)), (_l()(), i1.ɵeld(6, 0, null, null, 1, "div", [["class", "scale-box-title"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Escala de valoraci\u00F3n de referencia"])), (_l()(), i1.ɵeld(8, 0, null, null, 2, "div", [["class", "scale-grid"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_CoordinatorEvaluationPageComponent_15)), i1.ɵdid(10, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null), (_l()(), i1.ɵeld(11, 0, null, null, 2, "div", [["class", "questions-list"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_CoordinatorEvaluationPageComponent_17)), i1.ɵdid(13, 278528, null, 0, i2.NgForOf, [i1.ViewContainerRef, i1.TemplateRef, i1.IterableDiffers], { ngForOf: [0, "ngForOf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_CoordinatorEvaluationPageComponent_26)), i1.ɵdid(15, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(0, null, null, 0))], function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.isReadOnlyPending; _ck(_v, 2, 0, currVal_0); var currVal_1 = _co.isCompleted; _ck(_v, 4, 0, currVal_1); var currVal_2 = _co.detail.instrument.options; _ck(_v, 10, 0, currVal_2); var currVal_3 = _co.detail.instrument.questions; _ck(_v, 13, 0, currVal_3); var currVal_4 = _co.detail.canEvaluate; _ck(_v, 15, 0, currVal_4); }, null); }
+function View_CoordinatorEvaluationPageComponent_2(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 18, "section", [["aria-label", "Valoraci\u00F3n general de la escuela AmbLeMa HQS"], ["class", "coord-eval-card"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 10, "div", [["class", "coord-eval-header"]], null, null, null, null, null)), (_l()(), i1.ɵeld(2, 0, null, null, 9, "div", [["class", "coord-eval-title-wrap"]], null, null, null, null, null)), (_l()(), i1.ɵeld(3, 0, null, null, 4, "div", [["class", "coord-eval-title-row"]], null, null, null, null, null)), (_l()(), i1.ɵeld(4, 0, null, null, 1, "span", [["class", "coord-eval-eyebrow"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["AmbLeMa HQS"])), (_l()(), i1.ɵeld(6, 0, null, null, 1, "span", [["class", "coord-eval-badge"]], [[2, "is-completed", null], [2, "is-loading", null]], null, null, null, null)), (_l()(), i1.ɵted(7, null, [" ", " "])), (_l()(), i1.ɵeld(8, 0, null, null, 1, "h5", [["class", "coord-eval-title"]], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Instrumento de Valoraci\u00F3n general de la escuela"])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_CoordinatorEvaluationPageComponent_3)), i1.ɵdid(11, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(12, 0, null, null, 6, "div", [["class", "coord-eval-body"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_CoordinatorEvaluationPageComponent_7)), i1.ɵdid(14, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_CoordinatorEvaluationPageComponent_8)), i1.ɵdid(16, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_CoordinatorEvaluationPageComponent_9)), i1.ɵdid(18, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_3 = _co.detail; _ck(_v, 11, 0, currVal_3); var currVal_4 = (!_co.pecaId || _co.loading); _ck(_v, 14, 0, currVal_4); var currVal_5 = ((_co.pecaId && !_co.loading) && _co.loadError); _ck(_v, 16, 0, currVal_5); var currVal_6 = (((_co.pecaId && !_co.loading) && !_co.loadError) && _co.detail); _ck(_v, 18, 0, currVal_6); }, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.isCompleted; var currVal_1 = (!_co.pecaId || (_co.loading && !_co.detail)); _ck(_v, 6, 0, currVal_0, currVal_1); var currVal_2 = _co.headerStatusText; _ck(_v, 7, 0, currVal_2); }); }
+function View_CoordinatorEvaluationPageComponent_0(_l) { return i1.ɵvid(0, [i1.ɵpid(0, i2.DatePipe, [i1.LOCALE_ID]), (_l()(), i1.ɵeld(1, 0, null, null, 5, "nb-card", [], [[2, "size-tiny", null], [2, "size-small", null], [2, "size-medium", null], [2, "size-large", null], [2, "size-giant", null], [2, "status-primary", null], [2, "status-info", null], [2, "status-success", null], [2, "status-warning", null], [2, "status-danger", null], [2, "status-basic", null], [2, "status-control", null], [2, "accent", null], [2, "accent-primary", null], [2, "accent-info", null], [2, "accent-success", null], [2, "accent-warning", null], [2, "accent-danger", null], [2, "accent-basic", null], [2, "accent-control", null]], null, null, i3.View_NbCardComponent_0, i3.RenderType_NbCardComponent)), i1.ɵdid(2, 49152, null, 0, i4.NbCardComponent, [], null, null), (_l()(), i1.ɵeld(3, 0, null, 1, 3, "nb-card-body", [], null, null, null, i3.View_NbCardBodyComponent_0, i3.RenderType_NbCardBodyComponent)), i1.ɵdid(4, 49152, null, 0, i4.NbCardBodyComponent, [], null, null), (_l()(), i1.ɵeld(5, 0, null, 0, 1, "h1", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, ["Valoraci\u00F3n general de la escuela"])), (_l()(), i1.ɵeld(7, 0, null, null, 8, "nb-card", [], [[2, "size-tiny", null], [2, "size-small", null], [2, "size-medium", null], [2, "size-large", null], [2, "size-giant", null], [2, "status-primary", null], [2, "status-info", null], [2, "status-success", null], [2, "status-warning", null], [2, "status-danger", null], [2, "status-basic", null], [2, "status-control", null], [2, "accent", null], [2, "accent-primary", null], [2, "accent-info", null], [2, "accent-success", null], [2, "accent-warning", null], [2, "accent-danger", null], [2, "accent-basic", null], [2, "accent-control", null]], null, null, i3.View_NbCardComponent_0, i3.RenderType_NbCardComponent)), i1.ɵdid(8, 49152, null, 0, i4.NbCardComponent, [], null, null), (_l()(), i1.ɵeld(9, 0, null, 1, 6, "nb-card-body", [], null, null, null, i3.View_NbCardBodyComponent_0, i3.RenderType_NbCardBodyComponent)), i1.ɵdid(10, 49152, null, 0, i4.NbCardBodyComponent, [], null, null), (_l()(), i1.ɵeld(11, 0, null, 0, 4, "div", [["class", "coord-eval-page"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_CoordinatorEvaluationPageComponent_1)), i1.ɵdid(13, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_CoordinatorEvaluationPageComponent_2)), i1.ɵdid(15, 16384, null, 0, i2.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_40 = (_co.permissionsChecked && !_co.canAccess); _ck(_v, 13, 0, currVal_40); var currVal_41 = (!_co.permissionsChecked || _co.canAccess); _ck(_v, 15, 0, currVal_41); }, function (_ck, _v) { var currVal_0 = i1.ɵnov(_v, 2).tiny; var currVal_1 = i1.ɵnov(_v, 2).small; var currVal_2 = i1.ɵnov(_v, 2).medium; var currVal_3 = i1.ɵnov(_v, 2).large; var currVal_4 = i1.ɵnov(_v, 2).giant; var currVal_5 = i1.ɵnov(_v, 2).primary; var currVal_6 = i1.ɵnov(_v, 2).info; var currVal_7 = i1.ɵnov(_v, 2).success; var currVal_8 = i1.ɵnov(_v, 2).warning; var currVal_9 = i1.ɵnov(_v, 2).danger; var currVal_10 = i1.ɵnov(_v, 2).basic; var currVal_11 = i1.ɵnov(_v, 2).control; var currVal_12 = i1.ɵnov(_v, 2).hasAccent; var currVal_13 = i1.ɵnov(_v, 2).primaryAccent; var currVal_14 = i1.ɵnov(_v, 2).infoAccent; var currVal_15 = i1.ɵnov(_v, 2).successAccent; var currVal_16 = i1.ɵnov(_v, 2).warningAccent; var currVal_17 = i1.ɵnov(_v, 2).dangerAccent; var currVal_18 = i1.ɵnov(_v, 2).basicAccent; var currVal_19 = i1.ɵnov(_v, 2).controlAccent; _ck(_v, 1, 1, [currVal_0, currVal_1, currVal_2, currVal_3, currVal_4, currVal_5, currVal_6, currVal_7, currVal_8, currVal_9, currVal_10, currVal_11, currVal_12, currVal_13, currVal_14, currVal_15, currVal_16, currVal_17, currVal_18, currVal_19]); var currVal_20 = i1.ɵnov(_v, 8).tiny; var currVal_21 = i1.ɵnov(_v, 8).small; var currVal_22 = i1.ɵnov(_v, 8).medium; var currVal_23 = i1.ɵnov(_v, 8).large; var currVal_24 = i1.ɵnov(_v, 8).giant; var currVal_25 = i1.ɵnov(_v, 8).primary; var currVal_26 = i1.ɵnov(_v, 8).info; var currVal_27 = i1.ɵnov(_v, 8).success; var currVal_28 = i1.ɵnov(_v, 8).warning; var currVal_29 = i1.ɵnov(_v, 8).danger; var currVal_30 = i1.ɵnov(_v, 8).basic; var currVal_31 = i1.ɵnov(_v, 8).control; var currVal_32 = i1.ɵnov(_v, 8).hasAccent; var currVal_33 = i1.ɵnov(_v, 8).primaryAccent; var currVal_34 = i1.ɵnov(_v, 8).infoAccent; var currVal_35 = i1.ɵnov(_v, 8).successAccent; var currVal_36 = i1.ɵnov(_v, 8).warningAccent; var currVal_37 = i1.ɵnov(_v, 8).dangerAccent; var currVal_38 = i1.ɵnov(_v, 8).basicAccent; var currVal_39 = i1.ɵnov(_v, 8).controlAccent; _ck(_v, 7, 1, [currVal_20, currVal_21, currVal_22, currVal_23, currVal_24, currVal_25, currVal_26, currVal_27, currVal_28, currVal_29, currVal_30, currVal_31, currVal_32, currVal_33, currVal_34, currVal_35, currVal_36, currVal_37, currVal_38, currVal_39]); }); }
+exports.View_CoordinatorEvaluationPageComponent_0 = View_CoordinatorEvaluationPageComponent_0;
+function View_CoordinatorEvaluationPageComponent_Host_0(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "peca-coordinator-evaluation-page", [], null, null, null, View_CoordinatorEvaluationPageComponent_0, RenderType_CoordinatorEvaluationPageComponent)), i1.ɵdid(1, 245760, null, 0, i5.CoordinatorEvaluationPageComponent, [i6.CoordinatorEvaluationService, i7.ToastrService], null, null)], function (_ck, _v) { _ck(_v, 1, 0); }, null); }
+exports.View_CoordinatorEvaluationPageComponent_Host_0 = View_CoordinatorEvaluationPageComponent_Host_0;
+var CoordinatorEvaluationPageComponentNgFactory = i1.ɵccf("peca-coordinator-evaluation-page", i5.CoordinatorEvaluationPageComponent, View_CoordinatorEvaluationPageComponent_Host_0, {}, {}, []);
+exports.CoordinatorEvaluationPageComponentNgFactory = CoordinatorEvaluationPageComponentNgFactory;
 
 
 /***/ }),
@@ -589367,6 +590750,20 @@ exports.MESSAGES = {
 
 /***/ }),
 
+/***/ "vvu+":
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.TeacherCoevaluationModule = void 0;
+class TeacherCoevaluationModule {
+}
+exports.TeacherCoevaluationModule = TeacherCoevaluationModule;
+
+
+/***/ }),
+
 /***/ "w/wX":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -612092,6 +613489,7 @@ var map = {
 	"./pages/home/home.module.ngfactory": "GF7C",
 	"./pages/school/school.module.ngfactory": "+EjT",
 	"./pages/sponsors/sponsors.module.ngfactory": "Go7e",
+	"./pages/teacher-coevaluation/teacher-coevaluation.module.ngfactory": "Cma3",
 	"./peca/peca-page/pdf-templates/pdf-templates.module.ngfactory": "2qL6",
 	"./peca/peca.module.ngfactory": "a9Rg",
 	"./peca/school-selection/school-selection.module.ngfactory": "TJ8n",

@@ -132,7 +132,7 @@ export class CoordinatorEvaluationPageComponent implements OnInit, OnDestroy {
         this.loading = false;
         this.loadError = true;
         this.toastr.error(
-          this.errorMessage(err, 'No se pudo cargar la valoración del coordinador'),
+          this.errorMessage(err, 'No se pudo cargar la valoración general de la escuela'),
           'Error'
         );
       }
@@ -258,13 +258,13 @@ export class CoordinatorEvaluationPageComponent implements OnInit, OnDestroy {
           this.saving = false;
           this.confirmSave = false;
           this.setDetail(detail);
-          this.toastr.success('Valoración del coordinador registrada', 'Éxito');
+          this.toastr.success('Valoración general de la escuela registrada', 'Éxito');
         },
         (err) => {
           this.saving = false;
           this.confirmSave = false;
           this.toastr.error(
-            this.errorMessage(err, 'No se pudo guardar la valoración del coordinador'),
+            this.errorMessage(err, 'No se pudo guardar la valoración general de la escuela'),
             'Error'
           );
           if (err && err.status === 409) {
@@ -285,10 +285,10 @@ export class CoordinatorEvaluationPageComponent implements OnInit, OnDestroy {
 
   private errorMessage(err: any, fallback: string): string {
     if (err && err.status === 403) {
-      return 'No tiene permiso para registrar la valoración del coordinador.';
+      return 'No tiene permiso para registrar la valoración general de la escuela.';
     }
     if (err && err.status === 409) {
-      return 'La valoración del coordinador ya fue registrada para este año escolar.';
+      return 'La valoración general de la escuela ya fue registrada para este año escolar.';
     }
     return err && err.error && err.error.message ? err.error.message : fallback;
   }

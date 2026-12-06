@@ -1,6 +1,6 @@
 <nb-card>
   <nb-card-body>
-    <h1>Valoración del Coordinador</h1>
+    <h1>Valoración general de la escuela</h1>
   </nb-card-body>
 </nb-card>
 
@@ -12,7 +12,7 @@
         <span class="coord-eval-eyebrow">Acceso restringido</span>
         <h5 class="coord-eval-denied-title">No tienes permiso para acceder a esta sección</h5>
         <p class="coord-eval-denied-text">
-          La Valoración del Coordinador (AmbLeMa HQS) solo está disponible para usuarios con permiso de coevaluación docente.
+          La Valoración general de la escuela (AmbLeMa HQS) solo está disponible para usuarios con permiso de coevaluación docente.
         </p>
       </div>
 
@@ -20,7 +20,7 @@
       <section
         class="coord-eval-card"
         *ngIf="!permissionsChecked || canAccess"
-        aria-label="Valoración del Coordinador AmbLeMa HQS"
+        aria-label="Valoración general de la escuela AmbLeMa HQS"
       >
         <div class="coord-eval-header">
           <div class="coord-eval-title-wrap">
@@ -34,7 +34,7 @@
                 {{ headerStatusText }}
               </span>
             </div>
-            <h5 class="coord-eval-title">Instrumento de Valoración del Coordinador</h5>
+            <h5 class="coord-eval-title">Instrumento de Valoración general de la escuela</h5>
             <p class="coord-eval-subtitle" *ngIf="detail">
               <span *ngIf="detail.coordinator && detail.coordinator.name">
                 Coordinador: <strong>{{ detail.coordinator.name }}</strong>
@@ -50,11 +50,11 @@
             <div class="spinner-border coord-eval-spinner" role="status">
               <span class="sr-only">Cargando...</span>
             </div>
-            <p>Cargando valoración del coordinador...</p>
+            <p>Cargando valoración general de la escuela...</p>
           </div>
 
           <div *ngIf="pecaId && !loading && loadError" class="coord-eval-state">
-            <p>No se pudo cargar la valoración del coordinador.</p>
+            <p>No se pudo cargar la valoración general de la escuela.</p>
             <button type="button" class="btn-ghost" (click)="load()">Reintentar</button>
           </div>
 
