@@ -223,7 +223,8 @@
           "options": {
             "browserTarget": "amblema-web:build:production",
             "serverTarget": "amblema-web:server:production",
-            "routesFile": "prerender-routes.txt"
+            "routesFile": "prerender-routes.txt",
+            "numProcesses": 5
           },
           "configurations": {
             "production": {}

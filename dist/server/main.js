@@ -298960,6 +298960,7 @@ class YearbookPdfTemplateComponent {
             '5': '5to Grado',
             '6': '6to Grado',
         };
+        const sectionStoreId = (s) => `school-section__grade-${s.sectionGrade}-section-${s.sectionLetter}`;
         const processedSectionIds = new Set();
         for (let index = 0; index < schoolSections.length; index++) {
             const section = schoolSections[index];
@@ -298967,6 +298968,11 @@ class YearbookPdfTemplateComponent {
                 continue;
             // Group Photo Filter
             if (groupPhoto && groupPhoto.groupedSections && groupPhoto.groupedSections.includes(section.sectionId)) {
+                continue;
+            }
+            // Respetar el check "Añadir al PDF" de cada sección (incluso cuando está agrupada)
+            if (!this.willPrintedSection(sectionStoreId(section))) {
+                processedSectionIds.add(section.sectionId);
                 continue;
             }
             const { sectionGrade, sectionLetter, sectionName, sectionImg, sectionStudents, teacher, } = section;
@@ -298985,6 +298991,11 @@ class YearbookPdfTemplateComponent {
                 let hasInvalidMember = false;
                 for (const pId of pairedIds) {
                     const pairedSection = schoolSections.find(s => s.sectionId === pId);
+                    if (pairedSection &&
+                        !this.willPrintedSection(sectionStoreId(pairedSection))) {
+                        // Sección desmarcada en "Añadir al PDF": se excluye del grupo sin afectar a las marcadas
+                        continue;
+                    }
                     if (!pairedSection ||
                         processedSectionIds.has(pairedSection.sectionId) ||
                         (groupPhoto && groupPhoto.groupedSections && groupPhoto.groupedSections.includes(pairedSection.sectionId)) ||
@@ -299226,7 +299237,8 @@ class YearbookPdfTemplateComponent {
         return match ? match[1] : null;
     }
     willPrintedSection(store) {
-        const disabledSection = this.printOptions.disablePages.find((disabledSection) => disabledSection === store);
+        const normalized = store ? store.toLowerCase() : '';
+        const disabledSection = this.printOptions.disablePages.find((disabledSection) => disabledSection && disabledSection.toLowerCase() === normalized);
         if (disabledSection)
             return false;
         return true;
