@@ -1,14 +1,15 @@
 import { API_URL, BASE_URL } from './playwright.config';
-import { COORDINATOR, WEB_ABOUT_US_TEXT } from './tests/data';
+import { COORDINATOR, WEB_ABOUT_US_TEXT, YEARBOOK_HISTORICAL_REVIEW } from './tests/data';
 
 /**
  * Abort the run unless the front talks to the local API, the local backend answers with
- * the QA seed and the seed includes the public web content.
+ * the QA seed and the seed includes the public web content and the approved yearbook.
  */
 export default async function globalSetup(): Promise<void> {
   await assertFrontendUsesLocalApi();
   await assertBackendHasQaSeed();
   await assertBackendHasWebContent();
+  await assertBackendHasApprovedYearbook();
 }
 
 /**
@@ -85,7 +86,7 @@ async function assertBackendHasQaSeed(): Promise<void> {
   if (response.status !== 200) {
     throw new Error(
       `QA coordinator login failed (${response.status}). Start the backend with ` +
-        'docker-compose.e2e.yml and run scripts/seed_qa.py --reset --with-webcontent.',
+        'docker-compose.e2e.yml and run scripts/seed_qa.py --reset --with-webcontent --with-yearbook.',
     );
   }
 }
@@ -100,7 +101,42 @@ async function assertBackendHasWebContent(): Promise<void> {
   if (body?.homePage?.aboutUsText !== WEB_ABOUT_US_TEXT) {
     throw new Error(
       'The seed has no public web content. Run ' +
-        'scripts/seed_qa.py --reset --with-webcontent in the backend.',
+        'scripts/seed_qa.py --reset --with-webcontent --with-yearbook in the backend.',
     );
+  }
+}
+
+/**
+ * The yearbook of the QA school (QA001) must be approved and have its seeded historical
+ * review, which only exists when the seed ran with --with-yearbook. Logs in as the QA
+ * coordinator, finds the PECA of QA001 and reads its detail.
+ */
+async function assertBackendHasApprovedYearbook(): Promise<void> {
+  const hint =
+    'Run scripts/seed_qa.py --reset --with-webcontent --with-yearbook in the backend.';
+  const login = await fetch(`${API_URL}/auth/login?site=peca`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ email: COORDINATOR.email, password: COORDINATOR.password }),
+  });
+  const headers = { Authorization: `Bearer ${(await login.json()).token_access?.access_token}` };
+  const list = await fetch(`${API_URL}/pecaprojects`, { headers });
+  const records: Array<{ id: string; project?: { school?: { code?: string } } }> = list.ok
+    ? ((await list.json()).records ?? [])
+    : [];
+  const peca = records.find((record) => record.project?.school?.code === 'QA001');
+  if (!peca) {
+    throw new Error(`Cannot find the PECA of QA001. ${hint}`);
+  }
+  const detail = await fetch(`${API_URL}/pecaprojects/${peca.id}`, { headers });
+  const yearbook = detail.ok ? (await detail.json()).yearbook : null;
+  const history: Array<{ status: string }> = yearbook?.approvalHistory ?? [];
+  if (
+    !yearbook ||
+    yearbook.isInApproval ||
+    history.at(-1)?.status !== '2' ||
+    yearbook.historicalReview?.content !== YEARBOOK_HISTORICAL_REVIEW
+  ) {
+    throw new Error(`The yearbook of QA001 is not the approved seeded one. ${hint}`);
   }
 }

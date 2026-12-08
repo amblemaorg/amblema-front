@@ -14,7 +14,7 @@ infraestructura.
 - Front: contenedor `amblema-front-dev-qa` (`ng serve` en `:2007`) o la build compilada
   (`npm run build:dist`, servida en `:2008`).
 - Semilla con el contenido web:
-  `docker exec -w /home amblema_development_back python scripts/seed_qa.py --reset --with-webcontent`
+  `docker exec -w /home amblema_development_back python scripts/seed_qa.py --reset --with-webcontent --with-yearbook`
   (`npm run verify` ya la lanza).
 - Chromium de Playwright 1.52 (`npx playwright install chromium` si falta).
 - RAM de 7,8 GB: no levantar a la vez el contenedor del backoffice y el del front.
@@ -27,7 +27,7 @@ infraestructura.
 | `npm run test:update-baseline` | Regenera las referencias que han cambiado. Solo a propósito. |
 | `npm run build:dist` | Build AOT de la configuración por defecto en el contenedor hacia `.dist/`. |
 | `npm run build:prerender` | Prerenderiza las rutas públicas en el contenedor hacia `.prerender/` (unos 10 minutos). |
-| `npm run verify` | Semilla `--reset --with-webcontent`, suite y comprobación de que la BD no cambia. |
+| `npm run verify` | Semilla `--reset --with-webcontent --with-yearbook`, suite y comprobación de que la BD no cambia. |
 | `npm run verify:dist` | Igual, contra la build compilada (`E2E_FRONTEND=dist`, `:2008`). |
 | `npm run report` | Abre el informe HTML. |
 

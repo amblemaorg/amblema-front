@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
-# Verification run: fresh seed (with the public web content), one run of the read-only
+# Verification run: fresh seed (with the public web content and the approved yearbook), one run of the read-only
 # suite, and a check that the read-only tests did not change amblema_qa (document counts
 # before == after).
 # Usage: tools/verify.sh [extra playwright args]
 set -euo pipefail
 cd "$(dirname "$0")/.."
-echo "== seed_qa.py --reset --with-webcontent"
-docker exec -w /home amblema_development_back python scripts/seed_qa.py --reset --with-webcontent | tail -1
+echo "== seed_qa.py --reset --with-webcontent --with-yearbook"
+docker exec -w /home amblema_development_back python scripts/seed_qa.py --reset --with-webcontent --with-yearbook | tail -1
 before=$(bash tools/qa-db-counts.sh)
 echo "== readonly suite"
 status=0
