@@ -3,7 +3,7 @@ import { DOCUMENT } from "@angular/common";
 import { Meta, Title } from "@angular/platform-browser";
 import { Router } from "@angular/router";
 
-// Dominio canónico: también en staging/local, para que solo se indexe producción
+// Dominio canónico: también en local, para que solo se indexe producción
 export const SITE_URL = "https://amblema.org";
 export const SITE_NAME = "AmbLeMa";
 export const DEFAULT_SHARE_IMAGE = `${SITE_URL}/assets/images/og-amblema.jpg`;
