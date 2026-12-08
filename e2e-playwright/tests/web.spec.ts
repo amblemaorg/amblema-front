@@ -1,0 +1,201 @@
+import path from 'node:path';
+import { Locator, Page } from '@playwright/test';
+import { API_URL } from '../playwright.config';
+import { SCHOOL_SLUG, WEB_ABOUT_US_TEXT, WEB_POST_TITLES, WEB_QUILL2_POST_TITLE } from './data';
+import { expect, settle, test } from './fixtures';
+
+// Public pages: no session, fixed clock, read-only navigation (no form is submitted).
+test.use({ storageState: { cookies: [], origins: [] } });
+
+const MOBILE = { width: 390, height: 844 };
+const STYLE_PATH = path.join(__dirname, 'web-screenshots.css');
+
+/**
+ * Carousels that advance on their own (cover slides every 5 s, testimonial cards of the
+ * sponsors and coordinators pages) and cannot be stopped from outside: the page decides the
+ * slide shown at capture time, so they are masked. Every other carousel has autoplay off.
+ *
+ * :param page: Page under test.
+ */
+function autoplayCarousels(page: Page): Locator[] {
+  return [page.locator('web-cover owl-carousel-o'), page.locator('.testimonials-carousel')];
+}
+
+/**
+ * Open a public route and wait until it is fully rendered: page loader hidden, lazy images
+ * loaded (the page is scrolled to the bottom and back) and layout settled.
+ *
+ * :param page: Page under test.
+ * :param url: Route to open.
+ */
+async function openPage(page: Page, url: string): Promise<void> {
+  await page.clock.setFixedTime('2026-12-01T10:00:00-04:00');
+  await page.goto(url);
+  await expect(page.locator('.page-loader--visible')).toHaveCount(0);
+  await loadLazyImages(page);
+  await settle(page);
+}
+
+/**
+ * Scroll through the page so `loading="lazy"` images are fetched, wait for the rendered ones (images hidden by the layout never load) and go back
+ * to the top.
+ *
+ * :param page: Page under test.
+ */
+async function loadLazyImages(page: Page): Promise<void> {
+  await page.evaluate(async () => {
+    const step = Math.max(window.innerHeight / 2, 300);
+    for (let y = 0; y < document.scrollingElement!.scrollHeight + step; y += step) {
+      window.scrollTo(0, y);
+      await new Promise((resolve) => setTimeout(resolve, 80));
+    }
+    window.scrollTo(0, 0);
+  });
+  await expect
+    .poll(() => page.evaluate(() => [...document.images].filter((img) => !img.complete && img.getClientRects().length > 0).map((img) => img.currentSrc || img.src)))
+    .toEqual([]);
+}
+
+/**
+ * Full-page screenshot of a settled page with the standard style (maps hidden).
+ *
+ * :param page: Page under test.
+ * :param name: Reference file name.
+ */
+async function capture(page: Page, name: string): Promise<void> {
+  await settle(page);
+  await expect(page).toHaveScreenshot(name, {
+    fullPage: true,
+    stylePath: STYLE_PATH,
+    mask: autoplayCarousels(page),
+  });
+}
+
+/**
+ * Id of the Quill 2 post of the seed, looked up by title (it changes on every seed run).
+ *
+ * :param request: Playwright API request context.
+ */
+async function quill2PostId(request: Page['request']): Promise<string> {
+  const response = await request.get(`${API_URL}/webcontent/posts`);
+  expect(response.ok()).toBe(true);
+  const { records } = (await response.json()) as { records: { id: string; title: string }[] };
+  const post = records.find((record) => record.title === WEB_QUILL2_POST_TITLE);
+  expect(post, `post "${WEB_QUILL2_POST_TITLE}" in the seed`).toBeDefined();
+  return post!.id;
+}
+
+test.describe('web desktop', () => {
+  test('home', async ({ page }) => {
+    await openPage(page, '/');
+    await expect(page.locator('body')).toContainText(WEB_ABOUT_US_TEXT);
+    await capture(page, 'home-desktop.png');
+  });
+
+  test('about', async ({ page }) => {
+    await openPage(page, '/nosotros');
+    await expect(page.locator('body')).toContainText(WEB_ABOUT_US_TEXT);
+    await expect(page.locator('body')).toContainText('Premio Escuela Verde de prueba');
+    await capture(page, 'about.png');
+  });
+
+  test('sponsors', async ({ page }) => {
+    await openPage(page, '/padrinos');
+    await expect(page.locator('body')).toContainText('El padrino AmbLeMa, es un grupo empresarial');
+    await expect(page.locator('body')).toContainText('Primer paso de prueba');
+    await capture(page, 'sponsors.png');
+  });
+
+  test('coordinators', async ({ page }) => {
+    await openPage(page, '/coordinadores');
+    await expect(page.locator('body')).toContainText('El coordinador AmbLeMa es la persona encargada');
+    await expect(page.locator('body')).toContainText('Primer paso de prueba');
+    await capture(page, 'coordinators.png');
+  });
+
+  test('schools', async ({ page }) => {
+    await openPage(page, '/escuelas');
+    await expect(page.locator('.school-list')).toContainText('U.E. Los Samanes');
+    await capture(page, 'schools.png');
+  });
+
+  test('school detail', async ({ page }) => {
+    await openPage(page, `/escuelas/${SCHOOL_SLUG}`);
+    await expect(page.locator('.school-name').first()).toHaveText('U.E. Los Samanes');
+    await expect(page.locator('.school-enrollment')).toContainText(/Matrícula estudiantil:\s*[1-9]\d*/);
+    await capture(page, 'school-detail.png');
+  });
+
+  test('blog', async ({ page }) => {
+    await openPage(page, '/blog');
+    for (const title of WEB_POST_TITLES) {
+      await expect(page.locator('body')).toContainText(title);
+    }
+    await capture(page, 'blog.png');
+  });
+
+  test('post quill2', async ({ page, request }) => {
+    await openPage(page, `/blog/post/${await quill2PostId(request)}`);
+    await expect(page.locator('body')).toContainText(WEB_QUILL2_POST_TITLE);
+    await expect(page.locator('ol')).toHaveCount(2);
+    await expect(page.locator('ol').filter({ hasText: 'Primera estación de juegos' })).toBeVisible();
+    await expect(page.locator('ol').filter({ hasText: 'Inscripción de los grupos' })).toBeVisible();
+    await capture(page, 'post-quill2-desktop.png');
+  });
+
+  test('not found', async ({ page }) => {
+    await openPage(page, '/no-existe');
+    await expect(page.getByRole('heading', { name: '¡Página no encontrada!' })).toBeVisible();
+    await capture(page, 'not-found.png');
+  });
+
+  const forms = [
+    { name: 'sponsor', button: 'Padrino', wizard: '.sponsor-form-wizard' },
+    { name: 'coordinator', button: 'Coordinador', wizard: '.coordinator-form-wizard' },
+    { name: 'school', button: 'AmbLeMa', wizard: '.school-form-wizard' },
+  ];
+  for (const { name, button, wizard } of forms) {
+    // One test per form: each one opens the page and settles twice, which is slow on ng serve.
+    test(`request form ${name}`, async ({ page }) => {
+      await openPage(page, '/');
+      // The form is drawn over the page: a mask would paint over it, so the autoplay carousels
+      // behind the offcanvas are hidden instead (layout kept).
+      await page.addStyleTag({ content: 'web-cover owl-carousel-o, .testimonials-carousel { visibility: hidden !important; }' });
+      await page.locator('footer .footer-btn').filter({ has: page.locator('strong', { hasText: button }) }).click();
+      await expect(page.locator('.offcanvas.opened')).toBeVisible();
+      await expect(page.locator(`.offcanvas.opened ${wizard} input:visible`).first()).toBeVisible();
+      await settle(page);
+      await expect(page.locator('.offcanvas.opened')).toHaveScreenshot(`request-form-${name}.png`, {
+        stylePath: STYLE_PATH,
+      });
+    });
+  }
+});
+
+test.describe('web mobile', () => {
+  test.use({ viewport: MOBILE });
+
+  test('home', async ({ page }) => {
+    await openPage(page, '/');
+    await expect(page.locator('body')).toContainText(WEB_ABOUT_US_TEXT);
+    await capture(page, 'home-mobile.png');
+  });
+
+  test('post quill2', async ({ page, request }) => {
+    await openPage(page, `/blog/post/${await quill2PostId(request)}`);
+    await expect(page.locator('body')).toContainText(WEB_QUILL2_POST_TITLE);
+    await expect(page.locator('ol').filter({ hasText: 'Primera estación de juegos' })).toBeVisible();
+    await expect(page.locator('ol').filter({ hasText: 'Inscripción de los grupos' })).toBeVisible();
+    await capture(page, 'post-quill2-mobile.png');
+  });
+
+  test('menu', async ({ page }) => {
+    await openPage(page, '/');
+    await page.locator('button.menu-toggle').click();
+    const menu = page.locator('#mobile-menu.open');
+    await expect(menu).toBeVisible();
+    await expect(menu.getByRole('link', { name: 'Sistema PECA' })).toBeVisible();
+    await settle(page);
+    await expect(page).toHaveScreenshot('menu-mobile.png', { stylePath: STYLE_PATH });
+  });
+});

@@ -100,7 +100,7 @@ export const test = base.extend<Fixtures>({
 export { expect };
 
 /**
- * Wait until the page is visually settled before a screenshot: no pending requests, web
+ * Wait until the page is visually settled before a screenshot: no pending requests (best effort), web
  * fonts resolved, layout rebuilt from scratch and two animation frames. The document height
  * and the number of loaded resources must stay the same for three polls in a row (~1.2 s)
  * so late API-driven growth does not change the full-page decision.
@@ -108,7 +108,9 @@ export { expect };
  * :param page: Page to settle.
  */
 export async function settle(page: Page): Promise<void> {
-  await page.waitForLoadState('networkidle');
+  // With the fixed clock installed Chromium sometimes never reports "networkidle" although the
+  // page is idle, so the wait is bounded and the quiet-polls check below is the real guard.
+  await page.waitForLoadState('networkidle', { timeout: 3_000 }).catch(() => undefined);
   let last = '';
   let quietPolls = 0;
   await expect

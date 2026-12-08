@@ -1,0 +1,5 @@
+/* Google Maps never loads (hosts aborted): hide the empty map canvas, keep its layout. */
+#map,
+.gm-style {
+  visibility: hidden !important;
+}
