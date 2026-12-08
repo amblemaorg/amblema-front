@@ -28,6 +28,9 @@ backend.
 - Sin restos de GitLab CI/CD (no se usa).
 - Una suite Playwright `readonly` que fije el aspecto y el HTML prerenderizado en Angular 11
   y se mantenga en verde en cada punto de control hasta Angular 21.
+- Una suite `mutating` que fije los flujos de carga de PECA (estudiantes, docentes,
+  secciones, diagnósticos, olimpiadas) y el amblemario de punta a punta. Ampliación de
+  Fidel del 2026-12-08, que sustituye a su decisión anterior de solo `readonly`.
 
 ## No objetivos
 
@@ -36,7 +39,6 @@ backend.
 - Corregir bugs de frontal conocidos. Si aparecen, se anotan y se dejan para otro trabajo.
 - Cambiar el backend. Si un salto obliga a tocarlo, se para y se consulta. La única
   excepción prevista es ampliar `scripts/seed_qa.py` para el E2E (ver «Suite readonly»).
-- Una suite `mutating` como la del backoffice. Fidel pidió solo `readonly` (2026-12-08).
 - Desplegar las versiones intermedias.
 
 ## Anti-objetivos (fracaso aunque compile)
@@ -224,6 +226,17 @@ el seed sin contenido web; así no hay que regenerarlas ni reabrir el backoffice
 - **PDF:** descarga de los PDF de diagnóstico de PECA y comparación del texto normalizado
   (como las exportaciones del backoffice), porque `pdfmake` y `chart.js` intervienen.
 - Mapas (Google Maps) se abortan y se ocultan en las capturas; reCAPTCHA se aborta.
+- **Suite `mutating` (ampliación del 2026-12-08):** proyecto aparte como el del
+  backoffice (serie, seed reiniciado antes de cada spec, correo bloqueado comprobado,
+  oráculo de escrituras normalizadas más capturas). Cubre en `datos-escuela` crear,
+  editar y borrar docentes, secciones y estudiantes, e importar estudiantes desde Excel
+  (una sección y varias); registrar diagnósticos de lectura y matemáticas; inscribir,
+  editar y quitar estudiantes de las olimpiadas; y el amblemario: el coordinador sube
+  descripción y fotos de la reseña, secciones y actividades, el seed aprueba la solicitud
+  (`--approve-yearbook`, sin levantar el backoffice), y se comprueban la página, la vista
+  previa y el texto del PDF. El seed gana `--with-yearbook` (anuario aprobado con imágenes
+  y descarga habilitada, decisión de Fidel) y la limpieza de las carpetas de subidas de
+  `amblema_qa` en `--reset`. Fuera: flujos que envían correo.
 
 Tolerancia de capturas: la del backoffice (`maxDiffPixels: 50`), salvo que la fase 0b
 demuestre que una página no es determinista; en ese caso se enmascara la zona, no se sube
