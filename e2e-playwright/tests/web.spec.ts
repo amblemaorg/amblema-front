@@ -1,7 +1,7 @@
 import path from 'node:path';
 import { Locator, Page } from '@playwright/test';
 import { API_URL } from '../playwright.config';
-import { SCHOOL_SLUG, WEB_ABOUT_US_TEXT, WEB_POST_TITLES, WEB_QUILL2_POST_TITLE } from './data';
+import { WEB_ABOUT_US_TEXT, WEB_POST_TITLES, WEB_QUILL2_POST_TITLE } from './data';
 import { expect, settle, test } from './fixtures';
 
 // Public pages: no session, fixed clock, read-only navigation (no form is submitted).
@@ -85,6 +85,20 @@ async function quill2PostId(request: Page['request']): Promise<string> {
   return post!.id;
 }
 
+/**
+ * Slug of the school with a PECA ("U.E. Los Samanes") from `GET /schoolspage`.
+ *
+ * :param request: Playwright API request context.
+ */
+async function schoolSlug(request: Page['request']): Promise<string> {
+  const response = await request.get(`${API_URL}/schoolspage`);
+  expect(response.ok()).toBe(true);
+  const { records } = (await response.json()) as { records: { name: string; slug: string }[] };
+  const school = records.find((record) => record.name === 'U.E. Los Samanes');
+  expect(school, 'school "U.E. Los Samanes" in the seed').toBeDefined();
+  return school!.slug;
+}
+
 test.describe('web desktop', () => {
   test('home', async ({ page }) => {
     await openPage(page, '/');
@@ -119,8 +133,8 @@ test.describe('web desktop', () => {
     await capture(page, 'schools.png');
   });
 
-  test('school detail', async ({ page }) => {
-    await openPage(page, `/escuelas/${SCHOOL_SLUG}`);
+  test('school detail', async ({ page, request }) => {
+    await openPage(page, `/escuelas/${await schoolSlug(request)}`);
     await expect(page.locator('.school-name').first()).toHaveText('U.E. Los Samanes');
     await expect(page.locator('.school-enrollment')).toContainText(/Matrícula estudiantil:\s*[1-9]\d*/);
     await capture(page, 'school-detail.png');

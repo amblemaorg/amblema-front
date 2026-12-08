@@ -1,4 +1,4 @@
-import { Page, Route, test as base, expect } from '@playwright/test';
+import { Page, Route, errors, test as base, expect } from '@playwright/test';
 import { API_URL, BASE_URL } from '../playwright.config';
 
 /** Hosts the front may request during the E2E run: the front itself and the local API. */
@@ -46,6 +46,24 @@ type Fixtures = {
 /** Backend 5xx responses of each page, filled by the `page` fixture. */
 const SERVER_ERRORS = new WeakMap<Page, string[]>();
 
+/** Init script: sets the Chart.js 2 animation durations to 0 when the library registers itself. */
+const FREEZE_CHARTS_SCRIPT = `(() => {
+  let chart;
+  Object.defineProperty(window, 'Chart', {
+    configurable: true,
+    get: () => chart,
+    set: (value) => {
+      chart = value;
+      const global = value && value.defaults && value.defaults.global;
+      if (global) {
+        global.animation = Object.assign({}, global.animation, { duration: 0 });
+        global.responsiveAnimationDuration = 0;
+        global.hover = Object.assign({}, global.hover, { animationDuration: 0 });
+      }
+    },
+  });
+})();`;
+
 /**
  * Abort a request to an external host.
  *
@@ -81,6 +99,9 @@ export const test = base.extend<Fixtures>({
         serverErrors.push(`${response.status()} ${response.request().method()} ${response.url()}`);
       }
     });
+    // Chart.js 2 draws with an animation the quiet-polls check of settle() cannot see: switch it
+    // off as soon as the library assigns `window.Chart` (before any chart is created).
+    await page.addInitScript(FREEZE_CHARTS_SCRIPT);
     // Every host outside the local stack is aborted; unknown ones are also reported above.
     await page.route(
       (url) => url.protocol.startsWith('http') && !ALLOWED_HOSTS.has(url.host),
@@ -110,7 +131,13 @@ export { expect };
 export async function settle(page: Page): Promise<void> {
   // With the fixed clock installed Chromium sometimes never reports "networkidle" although the
   // page is idle, so the wait is bounded and the quiet-polls check below is the real guard.
-  await page.waitForLoadState('networkidle', { timeout: 3_000 }).catch(() => undefined);
+  try {
+    await page.waitForLoadState('networkidle', { timeout: 3_000 });
+  } catch (error) {
+    if (!(error instanceof errors.TimeoutError)) {
+      throw error;
+    }
+  }
   let last = '';
   let quietPolls = 0;
   await expect
