@@ -63,10 +63,12 @@ test.describe('prerendered HTML', () => {
   for (const route of routes) {
     test(`route ${referenceName(route)}`, async ({ page }) => {
       const snapshot = await snapshotOf(page, route);
-      // The post id (in og:url and the canonical) changes on every seed run.
+      // The post id (a 24-hex Mongo ObjectId) changes on every seed run: mask it only in its
+      // `/blog/post/<id>` paths (og:url, canonical, links), never as a loose substring.
       const postId = route.startsWith('/blog/post/') ? route.split('/').pop()! : null;
       const json = JSON.stringify(snapshot, null, 2) + '\n';
-      expect(postId ? json.split(postId).join('<post-id>') : json).toMatchSnapshot(referenceName(route));
+      const masked = postId ? json.split(`/blog/post/${postId}`).join('/blog/post/<post-id>') : json;
+      expect(masked).toMatchSnapshot(referenceName(route));
     });
   }
 });
