@@ -1,5 +1,6 @@
 {
   "title": "Blog | AmbLeMa",
+  "lang": "es",
   "meta": {
     "description": "Conoce los detalles de todas nuestras actividades en Ambiente, Lectura y Matemática a través de las noticias de nuestro blog.",
     "og:description": "Conoce los detalles de todas nuestras actividades en Ambiente, Lectura y Matemática a través de las noticias de nuestro blog.",
@@ -10,6 +11,7 @@
     "og:title": "Blog | AmbLeMa",
     "og:type": "website",
     "og:url": "https://amblema.org/blog",
+    "robots": "index, follow",
     "twitter:card": "summary_large_image",
     "twitter:description": "Conoce los detalles de todas nuestras actividades en Ambiente, Lectura y Matemática a través de las noticias de nuestro blog.",
     "twitter:image": "https://amblema.org/assets/images/og-amblema.jpg",

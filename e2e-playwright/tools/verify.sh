@@ -11,7 +11,7 @@ before=$(bash tools/qa-db-counts.sh)
 echo "== readonly suite"
 status=0
 start=$(date +%s)
-npx playwright test --project=readonly "$@" || status=$?
+npx playwright test --project=readonly --update-snapshots=none "$@" || status=$?
 echo "== duration: $(( $(date +%s) - start ))s"
 after=$(bash tools/qa-db-counts.sh)
 if [ "$before" != "$after" ]; then

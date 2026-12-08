@@ -1,5 +1,6 @@
 {
   "title": "Coordinadores | AmbLeMa",
+  "lang": "es",
   "meta": {
     "description": "El coordinador AmbLeMa es una persona de la comunidad donde se encuentra la escuela y desea aportar su valioso grano de arena para ayudar a implementar…",
     "og:description": "El coordinador AmbLeMa es una persona de la comunidad donde se encuentra la escuela y desea aportar su valioso grano de arena para ayudar a implementar…",
@@ -10,6 +11,7 @@
     "og:title": "Coordinadores | AmbLeMa",
     "og:type": "website",
     "og:url": "https://amblema.org/coordinadores",
+    "robots": "index, follow",
     "twitter:card": "summary_large_image",
     "twitter:description": "El coordinador AmbLeMa es una persona de la comunidad donde se encuentra la escuela y desea aportar su valioso grano de arena para ayudar a implementar…",
     "twitter:image": "https://amblema.org/assets/images/og-amblema.jpg",

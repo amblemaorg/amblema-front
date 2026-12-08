@@ -26,7 +26,7 @@ cada salto de versión se da con esta suite en verde (o con el diff explicado y 
 | --- | --- |
 | `npm run test:readonly` | Suite de solo lectura contra `ng serve` (`:2007`). |
 | `npm run test:update-baseline` | Regenera las referencias que han cambiado. Solo a propósito. |
-| `npm run build:dist` | Build AOT de la configuración por defecto en el contenedor hacia `.dist/`. |
+| `npm run build:dist` | Build AOT con la configuración `e2e` (sin `fileReplacements`: `environment.ts`) en el contenedor hacia `.dist/`, con `.dist/.build-stamp`. |
 | `npm run build:prerender` | Prerenderiza las rutas públicas en el contenedor hacia `.prerender/` (unos 5 minutos con la caché caliente). |
 | `npm run verify` | Semilla `--reset --with-webcontent --with-yearbook`, suite y comprobación de que la BD no cambia. |
 | `npm run verify:dist` | Igual, contra la build compilada (`E2E_FRONTEND=dist`, `:2008`). |
@@ -70,7 +70,13 @@ cada salto de versión se da con esta suite en verde (o con el diff explicado y 
 - **Verificar:** `npm run verify:dist` (semilla completa, suite contra la build AOT en `:2008` y
   comprobación de que la BD no cambia) y `npm run verify:mutating`. Antes de dar por bueno un
   cambio, dos veces seguidas en verde. `verify:dist` exige `npm run build:dist` y
-  `npm run build:prerender` previos.
+  `npm run build:prerender` previos. Ambos escriben un `.build-stamp` (hash del árbol de `src/`,
+  `angular.json`, `package*.json`…, versión de `@angular/core` y HEAD); `global-setup.ts` (lo lee
+  por HTTP del servidor de `:2008`, así que también caza un servidor viejo reutilizado) y
+  `prerender.spec.ts` fallan con un mensaje «Rebuild it» si no coincide con el árbol actual.
+  Los `verify*` pasan `--update-snapshots=none`: una referencia que falta es un fallo, nunca se
+  escribe sola. El proyecto `readonly` falla además ante cualquier POST/PUT/PATCH/DELETE a la
+  API (`READONLY_ALLOWED_WRITES` en `tests/fixtures.ts`, vacío).
 - **Regenerar referencias:** solo a propósito, con la causa anotada en el registro de cambios
   visuales: `npm run test:update-baseline` para `readonly`, y
   `npx playwright test --project=mutating --workers=1 --update-snapshots=changed` para `mutating`.
@@ -137,9 +143,10 @@ esperado y se anota en el registro de cambios visuales.
 
 - Carpetas huérfanas en `resources/files/school_years` del backend (4, con PDF de root, creadas el
   08-12 entre las 13:44 y las 13:48): anteriores a la limpieza de la tarea 9, sin tocar; Fidel decide.
-- Chart.js 2: `FREEZE_CHARTS_SCRIPT` (`tests/fixtures.ts`) fija `Chart.defaults.global`. Con chart.js 3+
-  ese objeto ya no existe y el script pasaría a ser un no-op silencioso: el plan 2 debe adaptarlo o
-  comprobar que se aplicó.
+- Gráficas: `settle()` espera a que todos los `<canvas>` visibles dejen de cambiar (`toDataURL`
+  idéntico en 6 fotogramas seguidos, falla si no se estabilizan), sea cual sea la librería.
+  `FREEZE_CHARTS_SCRIPT` (`tests/fixtures.ts`, solo Chart.js 2) queda como acelerador; con chart.js 3+
+  no hace nada y no pasa nada: la espera es la puerta.
 - Los builds del contenedor usan `NG_BUILD_MAX_WORKERS=2` y `NODE_OPTIONS=--max-old-space-size=3072`
   (sin ellos hay OOM con `ng serve` en marcha); los scripts ya los pasan.
 

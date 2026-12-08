@@ -1,5 +1,6 @@
 {
   "title": "AmbLeMa | Ambiente, Lectura y Matemática en escuelas de Venezuela",
+  "lang": "es",
   "meta": {
     "description": "AmbLeMa es una herramienta socio-educativa, que busca motivar a muchos docentes para alcanzar una educación de calidad en toda Venezuela con aportes de…",
     "og:description": "AmbLeMa es una herramienta socio-educativa, que busca motivar a muchos docentes para alcanzar una educación de calidad en toda Venezuela con aportes de…",
@@ -10,6 +11,7 @@
     "og:title": "AmbLeMa | Ambiente, Lectura y Matemática en escuelas de Venezuela",
     "og:type": "website",
     "og:url": "https://amblema.org/",
+    "robots": "index, follow",
     "twitter:card": "summary_large_image",
     "twitter:description": "AmbLeMa es una herramienta socio-educativa, que busca motivar a muchos docentes para alcanzar una educación de calidad en toda Venezuela con aportes de…",
     "twitter:image": "https://amblema.org/assets/images/og-amblema.jpg",

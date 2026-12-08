@@ -106,6 +106,38 @@ test.describe('web desktop', () => {
     await capture(page, 'home-desktop.png');
   });
 
+  // The only unmasked capture of an autoplay carousel (cover of the home, 5 s per slide): every
+  // other shot masks it, so a library swap (ngx-owl-carousel-o 5 -> 6+) that broke the slides but
+  // kept the box would pass. Here the clock is installed and paused before the page loads and only
+  // advanced by hand, in steps, for less than the 5 s autoplay timeout, so the first slide is shown
+  // whatever the machine speed. `settle` is not used: it needs `requestAnimationFrame`, which the
+  // paused clock holds back.
+  test('home cover carousel, first slide, unmasked', async ({ page }) => {
+    await page.clock.install({ time: new Date('2026-12-01T10:00:00-04:00') });
+    await page.clock.pauseAt(new Date('2026-12-01T10:00:01-04:00'));
+    await page.goto('/');
+    const cover = page.locator('web-cover');
+    const slide = cover.locator('.owl-item.active').first();
+    let advanced = 0;
+    await expect
+      .poll(
+        async () => {
+          if (advanced < 3_000) {
+            await page.clock.runFor(100);
+            advanced += 100;
+          }
+          return slide.locator('img').first().evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth > 0);
+        },
+        { message: 'first cover slide rendered with a loaded image', timeout: 30_000, intervals: [100] },
+      )
+      .toBe(true);
+    // The title and description of the first slide are rendered text, not part of the image.
+    await expect(slide.locator('.web-cover__content-title').first()).not.toBeEmpty();
+    await expect(page.locator('.page-loader--visible')).toHaveCount(0);
+    await page.evaluate(() => document.fonts.ready);
+    await expect(cover).toHaveScreenshot('home-cover-first-slide.png', { stylePath: STYLE_PATH });
+  });
+
   test('about', async ({ page }) => {
     await openPage(page, '/nosotros');
     await expect(page.locator('body')).toContainText(WEB_ABOUT_US_TEXT);

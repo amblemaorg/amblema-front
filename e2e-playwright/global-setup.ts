@@ -1,15 +1,31 @@
-import { API_URL, BASE_URL } from './playwright.config';
+import { API_URL, BASE_URL, FRONTEND } from './playwright.config';
 import { COORDINATOR, WEB_ABOUT_US_TEXT, YEARBOOK_HISTORICAL_REVIEW } from './tests/data';
+import { assertFreshBuild } from './tests/stamp';
 
 /**
  * Abort the run unless the front talks to the local API, the local backend answers with
  * the QA seed and the seed includes the public web content and the approved yearbook.
  */
 export default async function globalSetup(): Promise<void> {
+  if (FRONTEND === 'dist') {
+    await assertServedBuildIsFresh();
+  }
   await assertFrontendUsesLocalApi();
   await assertBackendHasQaSeed();
   await assertBackendHasWebContent();
   await assertBackendHasApprovedYearbook();
+}
+
+/**
+ * The build served on :2008 must come from the current tree. Reads the stamp through HTTP (not
+ * from disk) so a server that was already running (`reuseExistingServer`) on another directory
+ * or with an old build is caught too.
+ */
+async function assertServedBuildIsFresh(): Promise<void> {
+  const response = await fetch(new URL('/.build-stamp', BASE_URL));
+  const body = await response.text();
+  // A server without the stamp falls back to index.html: treat anything but a stamp as missing.
+  assertFreshBuild(body.startsWith('tree=') ? body : null, `The build served at ${BASE_URL}`, 'npm run build:dist');
 }
 
 /**

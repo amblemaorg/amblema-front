@@ -3,7 +3,9 @@ import { Page } from '@playwright/test';
 /** Stable view of a prerendered page: no hashes, `_ngcontent-*` attributes or `ng-version`. */
 export type PrerenderSnapshot = {
   title: string;
-  /** `description`, `og:*` and `twitter:*` tags, by name/property. */
+  /** `<html lang>`. */
+  lang: string;
+  /** `description`, `robots`, `og:*` and `twitter:*` tags, by name/property. */
   meta: Record<string, string>;
   canonical: string | null;
   /** Visible text of the `<body>` without `<script>`/`<style>`, whitespace collapsed. */
@@ -23,7 +25,7 @@ export async function normalizePrerendered(page: Page, html: string): Promise<Pr
     const meta: Record<string, string> = {};
     doc.querySelectorAll('meta').forEach((tag) => {
       const key = tag.getAttribute('name') ?? tag.getAttribute('property') ?? '';
-      if (key === 'description' || key.startsWith('og:') || key.startsWith('twitter:')) {
+      if (key === 'description' || key === 'robots' || key.startsWith('og:') || key.startsWith('twitter:')) {
         meta[key] = tag.getAttribute('content') ?? '';
       }
     });
@@ -31,6 +33,7 @@ export async function normalizePrerendered(page: Page, html: string): Promise<Pr
     body.querySelectorAll('script, style, noscript').forEach((node) => node.remove());
     return {
       title: doc.title.trim(),
+      lang: doc.documentElement.lang,
       meta: Object.fromEntries(Object.entries(meta).sort(([a], [b]) => a.localeCompare(b))),
       canonical: doc.querySelector('link[rel="canonical"]')?.getAttribute('href') ?? null,
       text: (body.textContent ?? '').replace(/\s+/g, ' ').trim(),

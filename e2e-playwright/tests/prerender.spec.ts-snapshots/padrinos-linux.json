@@ -1,5 +1,6 @@
 {
   "title": "Padrinos | AmbLeMa",
+  "lang": "es",
   "meta": {
     "description": "El padrino es una empresa, finca o familia que patrocina AmbLeMa en una escuela pública de su comunidad. Esta inversión social rinde beneficios tangibles e…",
     "og:description": "El padrino es una empresa, finca o familia que patrocina AmbLeMa en una escuela pública de su comunidad. Esta inversión social rinde beneficios tangibles e…",
@@ -10,6 +11,7 @@
     "og:title": "Padrinos | AmbLeMa",
     "og:type": "website",
     "og:url": "https://amblema.org/padrinos",
+    "robots": "index, follow",
     "twitter:card": "summary_large_image",
     "twitter:description": "El padrino es una empresa, finca o familia que patrocina AmbLeMa en una escuela pública de su comunidad. Esta inversión social rinde beneficios tangibles e…",
     "twitter:image": "https://amblema.org/assets/images/og-amblema.jpg",

@@ -75,8 +75,6 @@ async function shotChart(page: Page, name: string): Promise<void> {
   await page.getByRole('button', { name: 'Ver estadísticas' }).click();
   const modal = page.locator('.modal:visible');
   await expect(modal.locator('canvas').first()).toBeVisible();
-  // Chart.js animates the bars in: wait for the animation to finish before the capture.
-  await page.waitForTimeout(1_500);
   await page.mouse.move(0, 0);
   await capture(page, name, { fullPage: false });
   await closeModal(page);

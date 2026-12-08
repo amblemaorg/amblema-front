@@ -3,11 +3,18 @@ import path from 'node:path';
 import { WEB_ABOUT_US_TEXT } from './data';
 import { expect, test } from './fixtures';
 import { normalizePrerendered } from './prerender';
+import { assertFreshBuild } from './stamp';
 
 const ROOT = path.join(__dirname, '..');
 const PRERENDER_DIR = path.join(ROOT, '.prerender');
 const ROUTES_FILE = path.join(ROOT, '.prerender-routes.txt');
 const MISSING = 'Prerender output not found: run npm run build:prerender (needs the backend seeded with --with-webcontent).';
+
+/** Contents of the build stamp written by tools/build-prerender.sh, or null. */
+function readStamp(): string | null {
+  const file = path.join(PRERENDER_DIR, '.build-stamp');
+  return fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : null;
+}
 
 /**
  * Prerendered routes written by tools/build-prerender.sh. A missing oracle fails the run on
@@ -17,6 +24,7 @@ function prerenderedRoutes(): string[] {
   if (!fs.existsSync(PRERENDER_DIR) || !fs.existsSync(ROUTES_FILE)) {
     throw new Error(MISSING);
   }
+  assertFreshBuild(readStamp(), '.prerender', 'npm run build:prerender');
   return fs.readFileSync(ROUTES_FILE, 'utf8').split('\n').filter(Boolean);
 }
 
@@ -40,6 +48,7 @@ function referenceName(route: string): string {
  * :param route: Prerendered route.
  */
 async function snapshotOf(page: Parameters<typeof normalizePrerendered>[0], route: string) {
+  assertFreshBuild(readStamp(), '.prerender', 'npm run build:prerender');
   const file = path.join(PRERENDER_DIR, route, 'index.html');
   expect(fs.existsSync(file), `${file} exists`).toBe(true);
   return normalizePrerendered(page, fs.readFileSync(file, 'utf8'));

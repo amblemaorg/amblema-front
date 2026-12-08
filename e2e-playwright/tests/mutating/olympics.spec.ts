@@ -9,7 +9,8 @@ import { expectStatuses, expectWrites, recordWrites } from './writes';
 // third grade (the page only offers the batch modal), edits one of the new students and removes
 // him. The front sends different requests to remove a student: PATCH in math and
 // `DELETE ...?type=reading` in reading; the oracle pins what the front sends, as it is. The math
-// PATCH is answered 405 by the backend (its route only has PUT and DELETE): the front shows an error
+// PATCH goes to `/pecaprojects/olympics/<peca>/1`, a route that only allows GET and POST, so the backend
+// answers 405 (the PUT and DELETE route is the one with a studentId, which the front does not use for math): the front shows an error
 // toast, yet the table drops the row locally. That broken state is the baseline and is pinned as it is. In math, enrolling
 // also sends a second POST without student (the front registers an empty one after the batch); it is
 // pinned too.

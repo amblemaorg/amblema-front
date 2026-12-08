@@ -1,5 +1,6 @@
 {
   "title": "Nosotros | AmbLeMa",
+  "lang": "es",
   "meta": {
     "description": "Damos herramientas eficaces que motivan a los docentes de calidad para mejorar los indicadores clave de gestión docente con actividades diarias y actividades…",
     "og:description": "Damos herramientas eficaces que motivan a los docentes de calidad para mejorar los indicadores clave de gestión docente con actividades diarias y actividades…",
@@ -10,6 +11,7 @@
     "og:title": "Nosotros | AmbLeMa",
     "og:type": "website",
     "og:url": "https://amblema.org/nosotros",
+    "robots": "index, follow",
     "twitter:card": "summary_large_image",
     "twitter:description": "Damos herramientas eficaces que motivan a los docentes de calidad para mejorar los indicadores clave de gestión docente con actividades diarias y actividades…",
     "twitter:image": "https://amblema.org/assets/images/og-amblema.jpg",

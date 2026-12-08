@@ -29,6 +29,6 @@ trap reseed EXIT
 echo "== mutating suite"
 status=0
 start=$(date +%s)
-npx playwright test --project=mutating --workers=1 "$@" || status=$?
+npx playwright test --project=mutating --workers=1 --update-snapshots=none "$@" || status=$?
 echo "== duration: $(( $(date +%s) - start ))s"
 exit $status

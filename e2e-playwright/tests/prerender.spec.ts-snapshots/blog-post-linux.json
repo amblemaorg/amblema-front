@@ -1,5 +1,6 @@
 {
   "title": "Olimpíadas de matemática con Quill 2 | Blog AmbLeMa",
+  "lang": "es",
   "meta": {
     "description": "Resumen de las olimpíadas de matemática de la escuela de prueba. Primera estación de juegos Segunda estación de cálculo Inscripción de los grupos Entrega de…",
     "og:description": "Resumen de las olimpíadas de matemática de la escuela de prueba. Primera estación de juegos Segunda estación de cálculo Inscripción de los grupos Entrega de…",
@@ -10,6 +11,7 @@
     "og:title": "Olimpíadas de matemática con Quill 2 | Blog AmbLeMa",
     "og:type": "article",
     "og:url": "https://amblema.org/blog/post/<post-id>",
+    "robots": "index, follow",
     "twitter:card": "summary_large_image",
     "twitter:description": "Resumen de las olimpíadas de matemática de la escuela de prueba. Primera estación de juegos Segunda estación de cálculo Inscripción de los grupos Entrega de…",
     "twitter:image": "http://localhost:10505/resources/images/posts/qa-web-f1de0bb283b5.png",

@@ -1,5 +1,6 @@
 {
   "title": "Escuelas | AmbLeMa",
+  "lang": "es",
   "meta": {
     "description": "Para formar parte de la red AmbLeMa de escuelas, la fundación AmbLeMa te ayuda y orienta para identificar un posible padrino en tu comunidad, hacer el primer…",
     "og:description": "Para formar parte de la red AmbLeMa de escuelas, la fundación AmbLeMa te ayuda y orienta para identificar un posible padrino en tu comunidad, hacer el primer…",
@@ -10,6 +11,7 @@
     "og:title": "Escuelas | AmbLeMa",
     "og:type": "website",
     "og:url": "https://amblema.org/escuelas",
+    "robots": "index, follow",
     "twitter:card": "summary_large_image",
     "twitter:description": "Para formar parte de la red AmbLeMa de escuelas, la fundación AmbLeMa te ayuda y orienta para identificar un posible padrino en tu comunidad, hacer el primer…",
     "twitter:image": "https://amblema.org/assets/images/og-amblema.jpg",

@@ -46,7 +46,12 @@ type Fixtures = {
 /** Backend 5xx responses of each page, filled by the `page` fixture. */
 const SERVER_ERRORS = new WeakMap<Page, string[]>();
 
-/** Init script: sets the Chart.js 2 animation durations to 0 when the library registers itself. */
+/**
+ * Init script, only a speed-up for Chart.js 2: sets its animation durations to 0 when the library
+ * registers itself as `window.Chart`. Chart.js 3+ never assigns `window.Chart`, so this does
+ * nothing there. The gate is `waitForStableCanvases` (called by `settle`), which works for any
+ * chart library.
+ */
 const FREEZE_CHARTS_SCRIPT = `(() => {
   let chart;
   Object.defineProperty(window, 'Chart', {
@@ -63,6 +68,17 @@ const FREEZE_CHARTS_SCRIPT = `(() => {
     },
   });
 })();`;
+
+/** HTTP methods that never change data. */
+const SAFE_METHODS = new Set(['GET', 'HEAD', 'OPTIONS']);
+
+/**
+ * Requests to the backend API the `readonly` project may issue even though they are not safe
+ * methods. None today: the session of the private area comes from the storage state of the
+ * `setup` project (tests/auth.setup.ts, the only login), and no read-only page posts on load.
+ * Add an entry (method + path regex, with the reason) only for a call that is proven to be a read.
+ */
+const READONLY_ALLOWED_WRITES: Array<{ method: string; path: RegExp }> = [];
 
 /**
  * Abort a request to an external host.
@@ -87,6 +103,8 @@ export const test = base.extend<Fixtures>({
   page: async ({ page }, use, testInfo) => {
     const foreign: string[] = [];
     const serverErrors: string[] = [];
+    const writes: string[] = [];
+    const isReadonly = testInfo.project.name === 'readonly';
     SERVER_ERRORS.set(page, serverErrors);
     page.on('request', (request) => {
       const url = new URL(request.url());
@@ -94,6 +112,17 @@ export const test = base.extend<Fixtures>({
         foreign.push(request.url());
       }
     });
+    if (isReadonly) {
+      // A modal that saves on close, or a page that PUTs on load, changes existing documents
+      // without changing the collection counts that verify.sh compares.
+      page.on('request', (request) => {
+        const method = request.method();
+        if (!request.url().startsWith(API_URL) || SAFE_METHODS.has(method)) return;
+        const { pathname } = new URL(request.url());
+        if (READONLY_ALLOWED_WRITES.some((rule) => rule.method === method && rule.path.test(pathname))) return;
+        writes.push(`${method} ${request.url()}`);
+      });
+    }
     page.on('response', (response) => {
       if (response.url().startsWith(API_URL) && response.status() >= 500) {
         serverErrors.push(`${response.status()} ${response.request().method()} ${response.url()}`);
@@ -112,6 +141,7 @@ export const test = base.extend<Fixtures>({
       testInfo.annotations.push({ type: 'api-5xx', description: error });
     }
     expect(foreign, 'requests outside the local stack').toEqual([]);
+    expect(writes, 'write requests to the API in the readonly project').toEqual([]);
   },
   apiServerErrors: async ({ page }, use) => {
     await use(SERVER_ERRORS.get(page) ?? []);
@@ -124,7 +154,8 @@ export { expect };
  * Wait until the page is visually settled before a screenshot: no pending requests (best effort), web
  * fonts resolved, layout rebuilt from scratch and two animation frames. The document height
  * and the number of loaded resources must stay the same for three polls in a row (~1.2 s)
- * so late API-driven growth does not change the full-page decision.
+ * so late API-driven growth does not change the full-page decision. Every visible canvas
+ * (charts, whatever the library) must also stop changing (see `waitForStableCanvases`).
  *
  * :param page: Page to settle.
  */
@@ -163,4 +194,34 @@ export async function settle(page: Page): Promise<void> {
     void body.offsetHeight; // rebuild it with the loaded fonts
     await new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)));
   });
+  await waitForStableCanvases(page);
+}
+
+/**
+ * Wait until every visible `<canvas>` stops changing: its pixels (`toDataURL`) must be identical
+ * on six consecutive animation frames. Library-agnostic: it covers the draw-in animation of
+ * Chart.js 2, 3 and 4 alike without knowing the library. It fails, instead of passing, when a
+ * canvas keeps changing for ~600 frames (or cannot be read, e.g. a tainted canvas). Needs
+ * `requestAnimationFrame` to run, so it must not be used with a paused fake clock.
+ *
+ * :param page: Page to wait on.
+ */
+export async function waitForStableCanvases(page: Page): Promise<void> {
+  const result = await page.evaluate(async () => {
+    const canvases = [...document.querySelectorAll('canvas')].filter(
+      (canvas) => canvas.width > 0 && canvas.height > 0 && canvas.getClientRects().length > 0,
+    );
+    if (!canvases.length) return { canvases: 0, stable: true };
+    const snapshot = () => canvases.map((canvas) => canvas.toDataURL()).join('|');
+    let previous = snapshot();
+    let same = 0;
+    for (let frame = 0; frame < 600 && same < 6; frame++) {
+      await new Promise((resolve) => requestAnimationFrame(resolve));
+      const current = snapshot();
+      same = current === previous ? same + 1 : 0;
+      previous = current;
+    }
+    return { canvases: canvases.length, stable: same >= 6 };
+  });
+  expect(result.stable, `${result.canvases} canvas(es) never stopped changing`).toBe(true);
 }

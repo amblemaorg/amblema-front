@@ -135,8 +135,9 @@ test.describe('private area: other sections', () => {
   test('activity schedule', async ({ page }) => {
     await openPrivate(page, '/peca/agenda-page', page.getByText('Diciembre 2026'));
     await expect(page.getByText('Agenda de actividades', { exact: true }).first()).toBeVisible();
-    // Syncfusion may paint a trial-license banner: mask it if it shows.
-    await capture(page, 'schedule.png', { mask: [page.locator('div', { hasText: /Syncfusion.*(trial|license)/i }).last()] });
+    // No mask on purpose: a Syncfusion trial/licence banner (shown by v20.1+ without a registered key)
+    // is what real users would see, so it must break this capture and force a decision.
+    await capture(page, 'schedule.png');
   });
 
   test('school pictures', async ({ page }) => {

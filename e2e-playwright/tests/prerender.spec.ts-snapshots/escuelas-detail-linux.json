@@ -1,5 +1,6 @@
 {
   "title": "U.E. Los Samanes | Escuelas AmbLeMa",
+  "lang": "es",
   "meta": {
     "description": "U.E. Los Samanes: escuela de la red AmbLeMa en Iribarren, Lara, Venezuela. 15 estudiantes. Proyectos de Ambiente, Lectura y Matemática, diagnósticos y…",
     "og:description": "U.E. Los Samanes: escuela de la red AmbLeMa en Iribarren, Lara, Venezuela. 15 estudiantes. Proyectos de Ambiente, Lectura y Matemática, diagnósticos y…",
@@ -10,6 +11,7 @@
     "og:title": "U.E. Los Samanes | Escuelas AmbLeMa",
     "og:type": "website",
     "og:url": "https://amblema.org/escuelas/QA001_U-E--Los-Samanes",
+    "robots": "index, follow",
     "twitter:card": "summary_large_image",
     "twitter:description": "U.E. Los Samanes: escuela de la red AmbLeMa en Iribarren, Lara, Venezuela. 15 estudiantes. Proyectos de Ambiente, Lectura y Matemática, diagnósticos y…",
     "twitter:image": "https://amblema.org/assets/images/og-amblema.jpg",
