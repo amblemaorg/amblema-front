@@ -1,0 +1,63 @@
+# Flujos que escriben en amblema_qa (proyecto `mutating`, en serie)
+
+Cada spec resiembra `amblema_qa` (con `--with-webcontent --with-yearbook`) y vuelve a iniciar
+sesión como coordinador QA en su `beforeAll` (`session.ts`), así que no depende del orden de los
+ficheros. Antes de resembrar, `reseedAndLogin` falla si la ejecución incluye otro proyecto
+(`run-guard.ts`) o si el backend puede enviar correo. Dentro de un spec, las pruebas se ejecutan
+en serie y cada una parte del estado que dejó la anterior.
+
+Una resiembra cambia los ids, así que invalida el JWT: el login espera además a que el estado
+NGXS `peca` esté en `localStorage` (como `tests/auth.setup.ts`), o las páginas se pintan en blanco.
+
+**Oráculo:** cada flujo registra las escrituras que el navegador envía al backend (POST, PUT,
+PATCH, DELETE, salvo el login), las normaliza (`writes.ts`) y las compara con un JSON de
+referencia (`<spec>.spec.ts-snapshots/*-linux.json`). Además se comprueban el toast y la tabla
+recargada, y se captura la tabla (`*-linux.png`, `maxDiffPixels: 50`).
+
+## Specs
+
+| Spec | Flujos | Referencias |
+|---|---|---|
+| `school-data.spec.ts` | `/peca/datos-escuela`: docente (alta, edición, borrado), sección (alta, edición, borrado), estudiante (alta en la sección nueva, edición, cambio de sección, borrado), «Importar» con `files/students-single.xlsx`, «Importar múltiple» con `files/students-multiple.xlsx` y envío del formulario de la escuela | `teacher-*`, `section-*`, `student-*`, `import-single`, `import-multiple`, `school-form-request` (`.json` y `.png`) |
+
+Soporte: `session.ts` (`reseedAndLogin`, `approveYearbook`), `run-guard.ts`, `writes.ts`,
+`files/*.xlsx` (se regeneran con `node tools/make-student-fixtures.js`).
+
+## Normalización de las escrituras
+
+| Dato | Se guarda como |
+|---|---|
+| Ruta | relativa a la API, con su query string |
+| Ids de 24 hex (en la ruta o el cuerpo) | `<id:N>`, numerados por primera aparición |
+| `password`, `createdAt`, `updatedAt`, `coordinate` | `<masked>` |
+| Cuerpo `multipart/form-data` | objeto con sus campos; los ficheros, `<file>` |
+| Imágenes en data URI | `<image>` |
+| URLs de imágenes subidas (`/resources/images/`) | `<image-url>` |
+| Fecha del día (`yyyy-mm-dd`, `dd-mm-yyyy`, `dd/mm/yyyy`) | `<date>` |
+
+## Hechos de comportamiento que fijan las pruebas
+
+- **No hay modales de alta:** docentes, secciones y estudiantes se crean con el formulario que
+  hay sobre cada tabla (pestañas Docentes, Grados y secciones, Estudiantes). Editar y borrar
+  abren un modal desde los iconos de la fila.
+- **El seed no crea los catálogos «Grado de instrucción» y «Cargo»**, que el formulario del
+  docente exige. El `beforeAll` los crea por la API (`POST /specialty` y `/work-position`).
+- **Pestaña Estudiantes:** tras agregar, editar o importar, la página pierde el grado y la
+  sección elegidos y la tabla queda vacía hasta volver a elegirlos. Las pruebas los eligen de
+  nuevo antes de comprobar la tabla.
+- **Importación:** responde 201 (no 200). Los ficheros usan las cabeceras de la plantilla
+  `formato_estudiantes.xls` y cédulas `42xxxxxxx`; el resto de altas usan `40xxxxxx` y `41xxxxxx`.
+- **Formulario de la escuela:** el seed lo deja inválido (apellido de la directora con un dígito y
+  correo con TLD `.invalid`), así que «Enviar Solicitud» está deshabilitado hasta corregirlos;
+  esa corrección es el cambio. El PUT crea la solicitud de aprobación y, al recargar, la página
+  muestra los valores solicitados con el formulario de solo lectura.
+- **Toasts:** son de `ngx-toastr` (`#toast-container .ngx-toastr`); algunos tardan en irse, así que
+  la prueba los cierra con un clic antes de capturar.
+- **Cursor:** antes de cada captura el puntero se aparca fuera de la tabla (una fila con el cursor
+  encima se pinta más oscura).
+
+## Aviso: correo
+
+`tools/verify-mutating.sh` y `reseedAndLogin` comprueban que el backend responde «SMTP credenciales
+no configuradas» a `POST /test-email` y abortan, sin resembrar, si no es así. Fuera de alcance, por
+enviar correo: «copiar enlace de coevaluación» y su envío. Nunca llames a `/cron/*`.

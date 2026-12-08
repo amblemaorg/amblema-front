@@ -1,0 +1,15 @@
+[
+  {
+    "method": "PUT",
+    "path": "/pecaprojects/students/<id:1>/<id:2>/<id:3>",
+    "status": 200,
+    "body": {
+      "firstName": "Estudianteeditado",
+      "lastName": "Prueba",
+      "cardType": "1",
+      "cardId": "41000001",
+      "gender": "1",
+      "birthdate": "2016-03-15T00:00:00.000Z"
+    }
+  }
+]

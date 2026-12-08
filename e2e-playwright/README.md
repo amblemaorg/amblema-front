@@ -29,6 +29,9 @@ infraestructura.
 | `npm run build:prerender` | Prerenderiza las rutas públicas en el contenedor hacia `.prerender/` (unos 10 minutos). |
 | `npm run verify` | Semilla `--reset --with-webcontent --with-yearbook`, suite y comprobación de que la BD no cambia. |
 | `npm run verify:dist` | Igual, contra la build compilada (`E2E_FRONTEND=dist`, `:2008`). |
+| `npm run test:mutating` | Flujos que escriben en `amblema_qa` (proyecto `mutating`, en serie y siempre solo). |
+| `npm run verify:mutating` | Igual, con la guarda de correo y una resiembra completa al terminar (`:2007`). |
+| `npm run verify:mutating:dist` | Igual, contra la build compilada (`:2008`). |
 | `npm run report` | Abre el informe HTML. |
 
 `E2E_WORKERS` (4 por defecto), `E2E_BASE_URL` y `E2E_API_URL` ajustan la ejecución.
@@ -55,8 +58,12 @@ infraestructura.
   lo comparan con `tests/prerender.spec.ts-snapshots/<ruta>.json`. Si falta `.prerender/`
   la prueba falla ("run npm run build:prerender"): no se salta, para no ocultar que falta
   el oráculo. Por eso `npm run verify:dist` exige un `npm run build:prerender` previo.
-- `tools/`: `build-dist.sh`, `build-prerender.sh`, `serve-dist.js`, `verify.sh`,
-  `qa-db-counts.sh`.
+- `tests/mutating/`: proyecto `mutating` (escrituras reales en la BD de QA, con oráculo de
+  escrituras y capturas). Ver `tests/mutating/README.md`. Nunca se ejecuta junto con `readonly`
+  (`run-guard.ts` lo impide) y `readonly` lo ignora (`testIgnore`). `playwright.config.ts`
+  exporta también `MUTATING_STATE`.
+- `tools/`: `make-student-fixtures.js` (regenera `tests/mutating/files/*.xlsx`), `build-dist.sh`, `build-prerender.sh`, `serve-dist.js`, `verify.sh`,
+  `verify-mutating.sh`, `qa-db-counts.sh`.
 
 ## Hosts externos abortados
 

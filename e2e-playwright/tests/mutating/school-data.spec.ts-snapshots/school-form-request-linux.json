@@ -1,0 +1,26 @@
+[
+  {
+    "method": "PUT",
+    "path": "/pecaprojects/school/<id:1>?userId=<id:2>",
+    "status": 200,
+    "body": {
+      "name": "U.E. Los Samanes",
+      "code": "QA001",
+      "phoneEscuela": "02511000001",
+      "addressState": "<id:3>",
+      "addressMunicipality": "<id:4>",
+      "address": "Calle 1 con Av. Principal",
+      "addressCity": "Iribarren",
+      "principalFirstName": "Directora",
+      "principalLastName": "Escuela",
+      "principalPhone": "04160000001",
+      "principalEmail": "qa-directora1@example.test",
+      "nTeachers": 3,
+      "nAdministrativeStaff": 2,
+      "nLaborStaff": 3,
+      "nStudents": 21,
+      "nGrades": 4,
+      "slider": []
+    }
+  }
+]

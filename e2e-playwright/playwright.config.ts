@@ -21,6 +21,8 @@ export const BASE_URL =
 export const API_URL = process.env.E2E_API_URL ?? 'http://localhost:10505';
 /** Storage state of the QA coordinator, written by tests/auth.setup.ts. */
 export const COORDINATOR_STATE = '.auth/coordinator.json';
+/** Storage state of the "mutating" project, rewritten by `reseedAndLogin` (tests/mutating/session.ts). */
+export const MUTATING_STATE = '.auth/mutating.json';
 
 for (const url of [BASE_URL, API_URL]) {
   const { hostname } = new URL(url);
@@ -41,12 +43,15 @@ const browser = {
 
 export default defineConfig({
   testDir: './tests',
-  // Read-only tests run in parallel.
+  // Read-only tests run in parallel. Mutating flows must run alone (`npm run verify:mutating`):
+  // the "mutating" project is limited to one worker and reseedAndLogin refuses a run shared
+  // with other projects (run guard).
   workers: Number(process.env.E2E_WORKERS ?? 4),
   // The private area pages (yearbook, diagnostics) take 15-20 s to render under four workers.
   timeout: 90_000,
   retries: 0,
-  reporter: [['list'], ['html', { open: 'never' }]],
+  // The run guard prints nothing; it must stay registered (see tests/mutating/run-guard.ts).
+  reporter: [['list'], ['html', { open: 'never' }], ['./tests/mutating/run-guard.ts']],
   globalSetup: './global-setup.ts',
   webServer: FRONTEND === 'dist'
     ? {
@@ -81,7 +86,17 @@ export default defineConfig({
       fullyParallel: true,
       use: browser,
       dependencies: ['setup'],
-      testIgnore: [/auth\.setup\.ts/],
+      testIgnore: [/auth\.setup\.ts/, /mutating\//],
+    },
+    {
+      // Flows that write to amblema_qa: serial, after a fresh seed. Each spec calls reseedAndLogin()
+      // in beforeAll, which writes MUTATING_STATE: the reseed invalidates the "setup" session, so the
+      // project does not depend on it. One worker even without --workers=1: the specs share amblema_qa.
+      name: 'mutating',
+      fullyParallel: false,
+      workers: 1,
+      use: { ...browser, storageState: MUTATING_STATE },
+      testMatch: /mutating\/.*\.spec\.ts/,
     },
   ],
 });

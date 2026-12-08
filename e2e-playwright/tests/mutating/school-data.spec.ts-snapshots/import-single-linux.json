@@ -1,0 +1,35 @@
+[
+  {
+    "method": "POST",
+    "path": "/section/load/<id:1>",
+    "status": 201,
+    "body": {
+      "action": "import",
+      "students": [
+        {
+          "nombre": "Importadoa",
+          "apellido": "Primeroa",
+          "tipo_de_documento": "1",
+          "documento_de_identidad": "42000001",
+          "fecha_de_nacimiento": "15-03-2018",
+          "genero": "F",
+          "grado": "1er Grado",
+          "seccion": "A",
+          "fila": 2
+        },
+        {
+          "nombre": "Importadob",
+          "apellido": "Primerob",
+          "tipo_de_documento": "1",
+          "documento_de_identidad": "42000002",
+          "fecha_de_nacimiento": "02-07-2017",
+          "genero": "M",
+          "grado": "1er Grado",
+          "seccion": "A",
+          "fila": 3
+        }
+      ],
+      "section": "<id:2>"
+    }
+  }
+]

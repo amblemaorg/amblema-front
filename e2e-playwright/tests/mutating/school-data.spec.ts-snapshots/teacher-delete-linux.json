@@ -1,0 +1,8 @@
+[
+  {
+    "method": "DELETE",
+    "path": "/schools/teachers/<id:1>/<id:2>",
+    "status": 200,
+    "body": null
+  }
+]

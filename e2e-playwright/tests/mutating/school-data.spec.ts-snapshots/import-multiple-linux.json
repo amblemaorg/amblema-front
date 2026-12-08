@@ -1,0 +1,60 @@
+[
+  {
+    "method": "POST",
+    "path": "/section/load/<id:1>",
+    "status": 201,
+    "body": {
+      "action": "import_multiple",
+      "students": [
+        {
+          "nombre": "Multiplea",
+          "apellido": "Segundoa",
+          "tipo_de_documento": "1",
+          "documento_de_identidad": "42000011",
+          "fecha_de_nacimiento": "21-05-2016",
+          "genero": "F",
+          "grado": "2do Grado",
+          "seccion": "A",
+          "section": "<id:2>",
+          "fila": 2
+        },
+        {
+          "nombre": "Multipleb",
+          "apellido": "Segundob",
+          "tipo_de_documento": "2",
+          "documento_de_identidad": "42000012",
+          "fecha_de_nacimiento": "09-11-2016",
+          "genero": "M",
+          "grado": "2do Grado",
+          "seccion": "A",
+          "section": "<id:2>",
+          "fila": 3
+        },
+        {
+          "nombre": "Multiplec",
+          "apellido": "Terceroa",
+          "tipo_de_documento": "1",
+          "documento_de_identidad": "42000013",
+          "fecha_de_nacimiento": "30-01-2015",
+          "genero": "F",
+          "grado": "3er Grado",
+          "seccion": "A",
+          "section": "<id:3>",
+          "fila": 4
+        },
+        {
+          "nombre": "Multipled",
+          "apellido": "Terceroa",
+          "tipo_de_documento": "1",
+          "documento_de_identidad": "42000014",
+          "fecha_de_nacimiento": "12-08-2015",
+          "genero": "M",
+          "grado": "3er Grado",
+          "seccion": "A",
+          "section": "<id:3>",
+          "fila": 5
+        }
+      ]
+    }
+  }
+]

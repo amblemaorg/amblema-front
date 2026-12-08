@@ -1,0 +1,22 @@
+[
+  {
+    "method": "POST",
+    "path": "/students/change/section/<id:1>",
+    "status": 201,
+    "body": {
+      "section_previus": "<id:2>",
+      "section_new": "<id:3>",
+      "students": [
+        {
+          "id": "<id:4>",
+          "firstName": "Estudianteeditado",
+          "lastName": "Prueba",
+          "cardId": "41000001",
+          "cardType": "1",
+          "birthdate": "2016-03-15 00:00:00",
+          "gender": "1"
+        }
+      ]
+    }
+  }
+]

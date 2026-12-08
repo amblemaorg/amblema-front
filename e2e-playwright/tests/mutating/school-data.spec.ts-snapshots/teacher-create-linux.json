@@ -1,0 +1,23 @@
+[
+  {
+    "method": "POST",
+    "path": "/schools/teachers/<id:1>",
+    "status": 200,
+    "body": {
+      "firstName": "Docentenuevo",
+      "lastName": "Prueba",
+      "email": "docente.nuevo@example.test",
+      "status": "1",
+      "cardType": "1",
+      "cardId": "40000001",
+      "phone": "04141234567",
+      "addressState": "<id:2>",
+      "addressMunicipality": "<id:3>",
+      "address": "Calle 2",
+      "addressCity": "Barquisimeto",
+      "gender": "1",
+      "specialty": "<id:4>",
+      "workPosition": "<id:5>"
+    }
+  }
+]

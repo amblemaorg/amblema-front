@@ -1,0 +1,12 @@
+[
+  {
+    "method": "PUT",
+    "path": "/pecaprojects/sections/<id:1>/<id:2>",
+    "status": 200,
+    "body": {
+      "grade": "4",
+      "name": "B",
+      "teacher": "<id:3>"
+    }
+  }
+]

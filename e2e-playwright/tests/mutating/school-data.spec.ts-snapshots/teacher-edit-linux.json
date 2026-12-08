@@ -1,0 +1,33 @@
+[
+  {
+    "method": "PUT",
+    "path": "/schools/teachers/<id:1>/<id:2>",
+    "status": 200,
+    "body": {
+      "firstName": "Docenteeditado",
+      "lastName": "Prueba",
+      "gender": "1",
+      "email": "docente.nuevo@example.test",
+      "status": "1",
+      "cardType": "1",
+      "cardId": "40000001",
+      "phone": "04141234567",
+      "addressState": "<id:3>",
+      "addressMunicipality": "<id:4>",
+      "address": "Calle 2",
+      "addressCity": "Barquisimeto",
+      "specialty": "<id:5>",
+      "workPosition": "<id:6>",
+      "coevaluation": {
+        "pecaId": "<id:7>",
+        "teacherId": "<id:2>",
+        "canOpen": true,
+        "status": "not_started",
+        "statusLabel": "Sin iniciar",
+        "levelLabel": null
+      },
+      "coevaluationLink": null,
+      "onCopyCoevaluationLink": null
+    }
+  }
+]
