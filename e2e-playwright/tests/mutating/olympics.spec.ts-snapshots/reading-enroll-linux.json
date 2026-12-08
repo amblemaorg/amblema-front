@@ -1,0 +1,14 @@
+[
+  {
+    "method": "POST",
+    "path": "/peca/grade/<id:1>",
+    "status": 201,
+    "body": {
+      "grades": [
+        "3"
+      ],
+      "lapse": "2",
+      "olympicsType": "reading"
+    }
+  }
+]

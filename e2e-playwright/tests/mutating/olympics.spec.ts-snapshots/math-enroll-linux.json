@@ -1,0 +1,20 @@
+[
+  {
+    "method": "POST",
+    "path": "/peca/grade/<id:1>",
+    "status": 201,
+    "body": {
+      "grades": [
+        "3"
+      ],
+      "lapse": "1",
+      "olympicsType": "math"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/pecaprojects/olympics/<id:1>/1",
+    "status": 200,
+    "body": {}
+  }
+]

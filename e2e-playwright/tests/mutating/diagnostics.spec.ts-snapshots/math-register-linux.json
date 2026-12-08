@@ -1,0 +1,13 @@
+[
+  {
+    "method": "POST",
+    "path": "/pecaprojects/diagnostics/math/1/<id:1>/<id:2>/<id:3>",
+    "status": 200,
+    "body": {
+      "id": "<id:3>",
+      "multiplicationsPerMin": "1",
+      "operationsPerMin": "1",
+      "sectionId": "<id:2>"
+    }
+  }
+]

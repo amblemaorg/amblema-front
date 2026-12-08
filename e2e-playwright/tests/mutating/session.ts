@@ -89,6 +89,21 @@ export async function reseedAndLogin(browser: Browser): Promise<void> {
   // extend the calling hook by the reseed timeout.
   test.info().setTimeout(test.info().timeout + 120_000);
   runSeed(['--reset', '--with-webcontent', '--with-yearbook']);
+  await loginAsCoordinator(browser);
+}
+
+/**
+ * Log in as the QA coordinator in a clean context and write the session to `MUTATING_STATE`.
+ *
+ * The app keeps the PECA content (students, olympics...) it received at login in localStorage and
+ * some pages do not refetch it, so calling this again after a write gives the next test a state
+ * that includes what the backend now holds.
+ *
+ * Must be called inside a test or hook: the base URL comes from the project config.
+ *
+ * :param browser: Browser used to open a clean context for the login.
+ */
+export async function loginAsCoordinator(browser: Browser): Promise<void> {
   // The fixture browser applies the project options to new contexts: an explicit empty
   // state avoids reading MUTATING_STATE (missing on the first run, stale after a reseed).
   const context = await browser.newContext({

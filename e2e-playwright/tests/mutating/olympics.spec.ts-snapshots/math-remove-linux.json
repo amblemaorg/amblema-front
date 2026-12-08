@@ -1,0 +1,13 @@
+[
+  {
+    "method": "PATCH",
+    "path": "/pecaprojects/olympics/<id:1>/1",
+    "status": 405,
+    "body": {
+      "students": [
+        "<id:2>"
+      ],
+      "olympicsType": "math"
+    }
+  }
+]

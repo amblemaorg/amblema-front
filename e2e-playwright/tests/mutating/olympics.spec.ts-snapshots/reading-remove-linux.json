@@ -1,0 +1,8 @@
+[
+  {
+    "method": "DELETE",
+    "path": "/pecaprojects/olympics/<id:1>/2/<id:2>?type=reading",
+    "status": 200,
+    "body": null
+  }
+]
