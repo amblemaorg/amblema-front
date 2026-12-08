@@ -1,0 +1,85 @@
+import { defineConfig, devices } from '@playwright/test';
+
+/**
+ * E2E baseline for the Angular 11 -> 21 upgrade of the public web and the PECA area.
+ *
+ * Runs only against the local stack: front dev server (container amblema-front-dev-qa)
+ * and backend started with docker-compose.e2e.yml on the amblema_qa database.
+ * See README.md.
+ */
+/**
+ * Front under test:
+ * - "serve" (default): `ng serve` of the dev container on :2007 (JIT);
+ * - "dist": compiled AOT build of the default configuration (environment.ts, local API)
+ *   served by tools/serve-dist.js on :2008. Never a production build: global-setup
+ *   aborts if the bundle references the production API.
+ */
+export const FRONTEND = process.env.E2E_FRONTEND === 'dist' ? 'dist' : 'serve';
+const DIST_PORT = 2008;
+export const BASE_URL =
+  process.env.E2E_BASE_URL ?? (FRONTEND === 'dist' ? `http://localhost:${DIST_PORT}` : 'http://localhost:2007');
+export const API_URL = process.env.E2E_API_URL ?? 'http://localhost:10505';
+/** Storage state of the QA coordinator, written by tests/auth.setup.ts. */
+export const COORDINATOR_STATE = '.auth/coordinator.json';
+
+for (const url of [BASE_URL, API_URL]) {
+  const { hostname } = new URL(url);
+  if (!['localhost', '127.0.0.1'].includes(hostname)) {
+    throw new Error(`E2E must run against the local stack, got ${url}`);
+  }
+}
+
+/** Chromium flags for deterministic text rendering (see README, "Estabilidad"). */
+const DETERMINISTIC_TEXT = ['--disable-font-subpixel-positioning', '--disable-lcd-text', '--font-render-hinting=none'];
+
+const browser = {
+  ...devices['Desktop Chrome'],
+  viewport: { width: 1366, height: 800 },
+  storageState: COORDINATOR_STATE,
+  launchOptions: { args: DETERMINISTIC_TEXT },
+};
+
+export default defineConfig({
+  testDir: './tests',
+  // Read-only tests run in parallel.
+  workers: Number(process.env.E2E_WORKERS ?? 4),
+  retries: 0,
+  reporter: [['list'], ['html', { open: 'never' }]],
+  globalSetup: './global-setup.ts',
+  webServer: FRONTEND === 'dist'
+    ? {
+        command: `node tools/serve-dist.js .dist ${DIST_PORT}`,
+        url: `http://localhost:${DIST_PORT}`,
+        reuseExistingServer: true,
+      }
+    : undefined,
+  snapshotPathTemplate: '{testDir}/{testFilePath}-snapshots/{arg}-{platform}{ext}',
+  expect: {
+    timeout: 10_000,
+    toHaveScreenshot: {
+      // Absolute tolerance for anti-aliasing only. A ratio (e.g. 1%) is too loose on
+      // full pages: a status label or a badge changing went unnoticed.
+      maxDiffPixels: 50,
+      animations: 'disabled',
+    },
+  },
+  use: {
+    baseURL: BASE_URL,
+    viewport: { width: 1366, height: 800 },
+    locale: 'es-VE',
+    timezoneId: 'America/Caracas',
+    trace: 'retain-on-failure',
+    screenshot: 'only-on-failure',
+  },
+  projects: [
+    { name: 'setup', testMatch: /auth\.setup\.ts/ },
+    {
+      // Navigation only: no form is submitted, nothing is written to amblema_qa.
+      name: 'readonly',
+      fullyParallel: true,
+      use: browser,
+      dependencies: ['setup'],
+      testIgnore: [/auth\.setup\.ts/],
+    },
+  ],
+});

@@ -1,0 +1,7 @@
+node_modules/
+.dist/
+.prerender/
+.auth/
+.cache/
+test-results/
+playwright-report/

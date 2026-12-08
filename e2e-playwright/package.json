@@ -1,0 +1,20 @@
+{
+  "name": "amblema-front-e2e",
+  "private": true,
+  "description": "Playwright E2E baseline for the public web and PECA stack upgrade (independent from the Angular toolchain)",
+  "scripts": {
+    "test": "npm run test:readonly",
+    "test:readonly": "playwright test --project=readonly",
+    "test:update-baseline": "playwright test --project=readonly --update-snapshots=changed",
+    "build:dist": "bash tools/build-dist.sh",
+    "build:prerender": "bash tools/build-prerender.sh",
+    "verify": "bash tools/verify.sh",
+    "verify:dist": "E2E_FRONTEND=dist bash tools/verify.sh",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.52.0",
+    "@types/node": "22.15.3",
+    "pdfjs-dist": "6.5.438"
+  }
+}
