@@ -43,6 +43,8 @@ export default defineConfig({
   testDir: './tests',
   // Read-only tests run in parallel.
   workers: Number(process.env.E2E_WORKERS ?? 4),
+  // The private area pages (yearbook, diagnostics) take 15-20 s to render under four workers.
+  timeout: 90_000,
   retries: 0,
   reporter: [['list'], ['html', { open: 'never' }]],
   globalSetup: './global-setup.ts',
