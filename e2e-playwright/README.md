@@ -20,6 +20,23 @@ cada salto de versión se da con esta suite en verde (o con el diff explicado y 
 - Chromium de Playwright 1.52 (`npx playwright install chromium` si falta).
 - RAM de 7,8 GB: no levantar a la vez el contenedor del backoffice y el del front.
 
+## Comandos
+
+| Comando | Qué hace |
+| --- | --- |
+| `npm run test:readonly` | Suite de solo lectura contra `ng serve` (`:2007`). |
+| `npm run test:update-baseline` | Regenera las referencias que han cambiado. Solo a propósito. |
+| `npm run build:dist` | Build AOT de la configuración por defecto en el contenedor hacia `.dist/`. |
+| `npm run build:prerender` | Prerenderiza las rutas públicas en el contenedor hacia `.prerender/` (unos 5 minutos con la caché caliente). |
+| `npm run verify` | Semilla `--reset --with-webcontent --with-yearbook`, suite y comprobación de que la BD no cambia. |
+| `npm run verify:dist` | Igual, contra la build compilada (`E2E_FRONTEND=dist`, `:2008`). |
+| `npm run test:mutating` | Flujos que escriben en `amblema_qa` (proyecto `mutating`, en serie y siempre solo). |
+| `npm run verify:mutating` | Igual, con la guarda de correo y una resiembra completa al terminar (`:2007`). |
+| `npm run verify:mutating:dist` | Igual, contra la build compilada (`:2008`). |
+| `npm run report` | Abre el informe HTML. |
+
+`E2E_WORKERS` (4 por defecto), `E2E_BASE_URL` y `E2E_API_URL` ajustan la ejecución.
+
 ## Protecciones
 
 - **Solo el stack local:** `playwright.config.ts` falla si `E2E_BASE_URL` o `E2E_API_URL` no son
@@ -126,25 +143,10 @@ esperado y se anota en el registro de cambios visuales.
 - Los builds del contenedor usan `NG_BUILD_MAX_WORKERS=2` y `NODE_OPTIONS=--max-old-space-size=3072`
   (sin ellos hay OOM con `ng serve` en marcha); los scripts ya los pasan.
 
-| Comando | Qué hace |
-| --- | --- |
-| `npm run test:readonly` | Suite de solo lectura contra `ng serve` (`:2007`). |
-| `npm run test:update-baseline` | Regenera las referencias que han cambiado. Solo a propósito. |
-| `npm run build:dist` | Build AOT de la configuración por defecto en el contenedor hacia `.dist/`. |
-| `npm run build:prerender` | Prerenderiza las rutas públicas en el contenedor hacia `.prerender/` (unos 10 minutos). |
-| `npm run verify` | Semilla `--reset --with-webcontent --with-yearbook`, suite y comprobación de que la BD no cambia. |
-| `npm run verify:dist` | Igual, contra la build compilada (`E2E_FRONTEND=dist`, `:2008`). |
-| `npm run test:mutating` | Flujos que escriben en `amblema_qa` (proyecto `mutating`, en serie y siempre solo). |
-| `npm run verify:mutating` | Igual, con la guarda de correo y una resiembra completa al terminar (`:2007`). |
-| `npm run verify:mutating:dist` | Igual, contra la build compilada (`:2008`). |
-| `npm run report` | Abre el informe HTML. |
-
-`E2E_WORKERS` (4 por defecto), `E2E_BASE_URL` y `E2E_API_URL` ajustan la ejecución.
-
 ## Estructura
 
 - `playwright.config.ts`: exporta `FRONTEND`, `BASE_URL`, `API_URL` y `COORDINATOR_STATE`.
-  Proyectos `setup` (login) y `readonly` (en paralelo).
+  Proyectos `setup` (login), `readonly` (en paralelo) y `mutating` (en serie).
 - `global-setup.ts`: aborta la ejecución si (1) el bundle servido apunta a `amblema.org/api`
   o no usa el API local, (2) el login del coordinador QA falla (el backend no apunta a
   `amblema_qa`) o (3) `GET /webcontent?page=homePage` no devuelve el texto de la semilla
@@ -191,7 +193,7 @@ aborta y hace fallar la prueba: hay que añadirlo a `ABORTED_HOSTS` si es legít
   escribe en `dist/` del repositorio (versionado y desplegado): el script falla si
   `git status --short dist/` no queda vacío. Con Angular 11 el builder escribe directamente
   en `--output-path`; con el application builder (Angular 17+) lo hace en `browser/`. El
-  script detecta ambos casos. Tarda unos 9 minutos con Angular 11 (webpack AOT).
+  script detecta ambos casos. Con Angular 11 (webpack AOT) tarda unos 3 minutos con la caché caliente y hasta unos 9 en frío.
 - `build-prerender.sh` escribe `.prerender-routes.txt` (rutas públicas; el slug de la escuela
   y el id del post Quill 2 se consultan en `localhost:10505`, así que el backend debe estar
   levantado con la semilla `--with-webcontent`), ejecuta `ng run amblema-web:prerender:e2e`
