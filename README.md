@@ -1,6 +1,6 @@
 # AmbLeMa Web
 
-Este proyecto fue generado con [Angular CLI](https://github.com/angular/angular-cli) versión 8.3.25.
+Este proyecto fue generado con [Angular CLI](https://github.com/angular/angular-cli) versión 8.3.25 cuando se creó; hoy el proyecto está en Angular 11 (CLI 11.0.x, Node 14 en el contenedor de desarrollo) y la subida a Angular 21 está en curso (ver `docs/superpowers/specs/2026-12-08-angular-21-upgrade-design.md`).
 
 ## Despliegue a producción
 

@@ -135,15 +135,14 @@ la misma sustitución, se copia su solución:
 
 | Actual | Propuesta |
 |--------|-----------|
-| `ngx-owl-carousel` (jQuery + `owl.carousel`) | `ngx-owl-carousel-o`, que ya está en el proyecto; se retiran jQuery, `owl.carousel` y sus `scripts` de `angular.json` si nada más los usa |
-| `ng2-smart-table` 1.7 | `angular2-smart-table` (como el backoffice) |
-| `ng2-completer` | `@ng-select/ng-select` (ya está en el proyecto, como el backoffice) |
+| `ngx-owl-carousel` (jQuery + `owl.carousel`) | `ngx-owl-carousel-o`, que ya está en el proyecto; se retira `owl.carousel` (y su `script` de `angular.json`). **jQuery se queda**, declarado en `package.json` con `@types/jquery` (lo usan 10 ficheros de `src/app` y los modales de Bootstrap 4; ver inventario, hallazgos 1 y 2) |
+| `ng2-smart-table` 1.7 | `angular2-smart-table` (como el backoffice); `ng2-completer` se va con ella (ningún uso propio) |
 | `ngx-embed-video` | componente propio mínimo con `DomSanitizer` (iframe de YouTube/Vimeo) o librería mantenida si context7 muestra una |
 | `@ngx-share/core` | `ngx-sharebuttons` (sucesor) o enlaces de compartir propios |
 | `angular2-counto` | directiva propia de contador (trivial) |
 | `ng2-datepicker` | `@ng-bootstrap/ng-bootstrap` datepicker (ya está en el proyecto) |
 | `@nguniversal/*`, `@angular-builders/custom-webpack`, `webpack-node-externals`, `ts-loader`, `webpack-cli`, `domino`, `localstorage-polyfill` | `@angular/ssr` (fase 4) |
-| `bootstrap.native`, `popper.js` | quitar si el inventario confirma que no se usan; si se usan, la versión mantenida |
+| `popper.js` | se queda mientras `bootstrap.min.js` 4 use sus modales (Bootstrap 4 lo exige); `bootstrap.native` ya se retiró en la fase 0a |
 
 Se actualizan sin cambiar de librería, cada una en su salto: `@nebular/*` (6 → 17),
 `@ngxs/*` (3.7 → 21), `@ng-bootstrap/ng-bootstrap`, `@ng-select/ng-select`,
@@ -154,8 +153,7 @@ Se actualizan sin cambiar de librería, cada una en su salto: `@nebular/*` (6 �
 `typescript`. Si una no tiene versión compatible con el salto que toca, se sustituye en ese
 salto; nunca se fuerzan peer dependencies.
 
-Librerías sin dependencia de Angular (`pdfmake`, `pdfmake-wrapper`, `html2pdf.js`,
-`html-to-pdfmake`, `xlsx`, `lodash-es`, `file-saver`…): se actualizan solo si bloquean el
+Librerías sin dependencia de Angular (`pdfmake`, `pdfmake-wrapper`, `xlsx`, `lodash-es`, `file-saver`…): se actualizan solo si bloquean el
 build o tienen vulnerabilidades conocidas, y con la comprobación de PDF de la suite delante.
 
 **Quill:** el front pinta el HTML que guarda el backoffice, que ya usa Quill 2 (listas como

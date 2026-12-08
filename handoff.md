@@ -38,8 +38,8 @@ Detalle en `e2e-playwright/README.md`, secciones «Defectos previos fijados» y 
   sin cobertura de `evaluacion-ambiente/:token`, `historical/...`, `pdf-template` fuera del anuario,
   envíos de formularios públicos ni flujos con correo.
 - Entorno: 4 carpetas huérfanas (PDF de root) en `resources/files/school_years` del backend; Fidel decide.
-- Para el plan 2: el script que congela las animaciones de Chart.js 2 (`FREEZE_CHARTS_SCRIPT`)
-  dejaría de aplicarse en chart.js 3+ sin avisar: adaptarlo o comprobar que se aplicó. El PDF del
+- Gráficas: `settle()` espera a canvas estables (cualquier librería); `FREEZE_CHARTS_SCRIPT` es solo
+  un acelerador de Chart.js 2. El PDF del
   anuario es raster: recomendable una comparación de píxeles antes de cambiar de librería de PDF.
 
 ## Próxima sesión
@@ -54,5 +54,25 @@ Detalle en `e2e-playwright/README.md`, secciones «Defectos previos fijados» y 
   `@ngx-share/core` y `angular2-counto` por componentes o enlaces propios.
 - [ ] Mantener `npm run verify:dist` y `npm run verify:mutating` en verde en cada salto; regenerar
   referencias solo con la entrada anotada en el registro de cambios visuales.
+- [ ] **Notas para el plan 2** (cierre de fase 0, endurecimiento del oráculo):
+  - Tras cada cambio del lockfile: `docker exec amblema-front-dev-qa npm ci` y
+    `docker restart amblema-front-dev-qa` (el `ng serve` en marcha se queda con errores viejos).
+    Después `npm run build:dist` y `npm run build:prerender`: el `.build-stamp` hace fallar
+    `verify:dist` si no se reconstruyó.
+  - Quitar los scripts mixtos `build:ssr`, `build:client-and-server-bundles` y
+    `build:client-and-server-all-bundles` de `package.json` en el plan 6 como muy tarde (mezclan un
+    build por defecto con `server:production`; `npm run build` escribe un build de desarrollo en el
+    `dist/browser` versionado).
+  - Roturas ruidosas **esperadas** en el plan 2 que NO se arreglan regenerando referencias: (1) Angular 12
+    pasa el `build` a `production` por defecto (`build-dist.sh` ya fuerza `--configuration=e2e`; si
+    aun así falla la guarda de `amblema.org/api`, es un fallo real de configuración); (2) la
+    animación de chart.js 3 (la espera de canvas estables de `settle()` es la puerta; si no
+    se estabiliza, es un fallo); (3) el banner de licencia de Syncfusion (la captura de la agenda ya no
+    lleva máscara: la decisión es registrar la clave, no enmascarar); (4) los breakpoints del sidebar de
+    Nebular; (5) el marcado de `ngx-owl-carousel-o` (la captura `home-cover-first-slide` del héroe va
+    sin máscara). Cada una se decide con Fidel y se anota en el registro de cambios visuales.
+  - **Antes de la primera subida de Syncfusion:** sembrar al menos un evento de la agenda en
+    diciembre de 2026 detrás de un flag nuevo de `seed_qa.py` (`--reset` sin opciones no puede
+    cambiar), porque hoy `schedule.png` fija solo la cuadrícula vacía del mes.
 - [ ] Antes de arrancar: backend con `docker-compose.e2e.yml` y contenedor `amblema-front-dev-qa`
   levantados; el contenedor del backoffice, apagado (RAM de 7,8 GB).
