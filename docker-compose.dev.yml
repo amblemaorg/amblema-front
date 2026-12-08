@@ -1,18 +1,17 @@
-#USO-LOCAL - Use command docker-compose -f docker-compose.dev.yml up to set this specific .yml and up the docker-compose
+#USO-LOCAL - Use command docker compose -f docker-compose.dev.yml up -d to start the Angular 11 dev server (Node 14)
 version: "3.5"
 
 services:
-  angular8local:
-    image: devbinaural/angular:8.0.0
-    container_name: angular_amblema
+  amblema_front_dev:
+    image: node:14.21.3-bullseye
+    container_name: amblema-front-dev-qa
+    user: "1000:1000"
+    working_dir: /app
+    network_mode: host
     volumes:
       - ".:/app"
-      #- "/app/node_modules"
-      - "./node_modules:/app/node_modules"
-    #command: bash -c "npm install && ng serve --host 0.0.0.0"
-    command: bash -c "npm install -g && npm install && ng serve --host 0.0.0.0"
-    ports:
-      - $OUT_PORT:4200
     environment:
       - CHOKIDAR_USEPOLLING=true
-      - G_MAPS_ID=$G_MAPS_ID
+      - G_MAPS_ID=${G_MAPS_ID:-}
+      - PATH=/app/node_modules/.bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+    command: sh -c "npm ci && ng serve --host 127.0.0.1 --port 2007"
