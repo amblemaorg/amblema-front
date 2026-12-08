@@ -17,4 +17,4 @@ services:
       - NODE_OPTIONS=--max-old-space-size=3072
       - G_MAPS_ID=${G_MAPS_ID:-}
       - PATH=/app/node_modules/.bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
-    command: sh -c "[ -x node_modules/.bin/ng ] || npm ci; ng serve --host 127.0.0.1 --port 2007"
+    command: sh -c "[ -x node_modules/.bin/ng ] || npm ci && ng serve --host 127.0.0.1 --port 2007"
