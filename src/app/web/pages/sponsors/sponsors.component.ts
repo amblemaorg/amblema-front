@@ -78,12 +78,11 @@ export class SponsorsComponent implements OnInit, OnDestroy {
       sponsorPage: true,
     },
     slides: [],
-    title: "¿Quién es un Padrino AmbLeMa?",
-    description:
-      "El padrino AmbLeMa, es un grupo empresarial y/o familiar que apoya económicamente la aplicación del método AmbLeMa en una o más escuelas de sus comunidades vecinas a lo largo de cada año escolar.",
   };
   sponsorsPageData: SponsorPage = {
     backgroundImage: "",
+    title: "",
+    description: "",
     testimonials: [],
     steps: [],
     sponsors: [],
@@ -136,8 +135,8 @@ export class SponsorsComponent implements OnInit, OnDestroy {
       this.sponsorsPageData = data.sponsorPage;
       this.coverData.slides.push({
         image: this.sponsorsPageData.backgroundImage,
-        title: this.coverData.title,
-        description: this.coverData.description,
+        title: this.sponsorsPageData.title,
+        description: this.sponsorsPageData.description,
       });
       const bgImages = [this.sponsorsPageData.backgroundImage];
       this.preloadImages(bgImages).then(() => {

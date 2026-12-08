@@ -7,7 +7,7 @@ import { StaticWebContentService } from "src/app/services/web/static-web-content
 import { faAngleLeft, faAngleRight } from "@fortawesome/free-solid-svg-icons";
 import { Post } from "src/app/models/web/blog.model";
 import { environment } from "src/environments/environment";
-import { BLOG_CONTENT, BLOG_COVER_IMAGE } from "../blog-static-content";
+import { BLOG_CONTENT } from "../blog-static-content";
 import { ActivatedRoute, Router, ParamMap } from "@angular/router";
 import { JwPaginationComponent } from "src/app/web/shared/jw-angular-pagination/lib/jw-pagination.component";
 import { BLOG_CATEGORIES } from "../categories";
@@ -118,35 +118,10 @@ export class BlogArchiveComponent implements OnInit, OnDestroy {
       this.postsList = this.adaptEndpointResponseToPost(data.records);
       this.updatePostsIndex(data.pagination.total_records);
       this.totalPages = data.pagination.total_pages;
-      this.preloadImages(BLOG_COVER_IMAGE).then(() => {
-        this.store.dispatch([new SetIsLoadingPage(false)]);
-      });
+      this.store.dispatch([new SetIsLoadingPage(false)]);
     }, (error) => {
       this.store.dispatch([new SetIsLoadingPage(false)]);
     });
-  }
-
-  preloadImages(images: any, timeoutMs: number = 3000): Promise<any> {
-    if (typeof window === 'undefined' || typeof Image === 'undefined') {
-      return Promise.resolve();
-    }
-    const flatList: string[] = Array.isArray(images) ? images.reduce((acc, val) => acc.concat(val), []) : [images];
-    const validImages = flatList.filter((src) => typeof src === 'string' && !!src);
-    if (validImages.length === 0) {
-      return Promise.resolve();
-    }
-    const loadPromise = Promise.all(
-      validImages.map((src: string) => {
-        return new Promise((resolve) => {
-          const img = new Image();
-          img.onload = () => resolve(true);
-          img.onerror = () => resolve(true);
-          img.src = src;
-        });
-      })
-    );
-    const timeoutPromise = new Promise((resolve) => setTimeout(resolve, timeoutMs));
-    return Promise.race([loadPromise, timeoutPromise]);
   }
 
   adaptEndpointResponseToPost(data: any) {

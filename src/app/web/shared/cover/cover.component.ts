@@ -1,6 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { OwlOptions } from 'ngx-owl-carousel-o';
 import { Input } from '@angular/core';
+import { DomSanitizer, SafeStyle } from '@angular/platform-browser';
 
 interface Slide {
   image: string;
@@ -15,6 +16,7 @@ interface Slide {
 export class CoverComponent implements OnInit {
   @Input() overlayImage;
   @Input() slides: Slide[];
+  @Input() titleAsHeading: boolean = false;
   @Input() options: {
     titleBold: boolean;
     sponsorPage: boolean;
@@ -42,7 +44,13 @@ export class CoverComponent implements OnInit {
     },
   };
 
-  constructor() {}
+  constructor(private sanitizer: DomSanitizer) {}
+
+  get signosUrl(): SafeStyle | null {
+    return this.overlayImage
+      ? this.sanitizer.bypassSecurityTrustStyle(`url("${this.overlayImage}")`)
+      : null;
+  }
 
   ngOnInit() {
     if (this.options) {
