@@ -3,8 +3,9 @@
 Proyecto Playwright independiente de la cadena de herramientas de Angular (su propio
 `package.json`, sin tocar el del front). Fija la línea base de solo lectura de la web
 pública y del área PECA antes de la actualización Angular 11 a 21: pantallas, HTML
-prerenderizado y PDF (tareas 7 a 9 del plan de la fase 0). Esta carpeta contiene solo la
-infraestructura.
+prerenderizado, PDF y flujos que escriben en la BD de QA. Es el oráculo de los planes 2 a 6:
+cada salto de versión se da con esta suite en verde (o con el diff explicado y anotado en
+`docs/superpowers/specs/2026-12-08-angular-21-visual-changes.md`).
 
 ## Requisitos
 
@@ -19,7 +20,111 @@ infraestructura.
 - Chromium de Playwright 1.52 (`npx playwright install chromium` si falta).
 - RAM de 7,8 GB: no levantar a la vez el contenedor del backoffice y el del front.
 
-## Comandos
+## Protecciones
+
+- **Solo el stack local:** `playwright.config.ts` falla si `E2E_BASE_URL` o `E2E_API_URL` no son
+  `localhost`/`127.0.0.1`; el fixture `page` aborta los hosts externos y falla ante uno desconocido.
+- **`global-setup.ts`:** aborta si el bundle apunta a `amblema.org/api`, si el login QA falla
+  (backend fuera de `amblema_qa`) o si falta el contenido web de la semilla.
+- **Correo bloqueado:** con `docker-compose.e2e.yml` el backend responde «SMTP credenciales no
+  configuradas» a `POST /test-email`; `verify:mutating` y `reseedAndLogin` lo comprueban y abortan
+  sin resembrar si no es así. Nunca se llama a `/cron/*`.
+- **`readonly` no escribe:** `verify.sh` compara los recuentos de `amblema_qa` antes y después.
+- **`mutating` siempre solo:** `run-guard.ts` impide mezclarlo con `readonly`; resiembra antes de
+  cada spec y `verify-mutating.sh` vuelve a sembrar al terminar.
+- **Builds:** nunca `--configuration=production`, nunca escriben en `dist/` (los scripts fallan si
+  `git status --short dist/` no queda vacío).
+- **Anuario:** se aprueba con `seed_qa.py --approve-yearbook`, nunca levantando el backoffice.
+- **Memoria (7,8 GB):** el backoffice y el front no se levantan a la vez, y los builds y las suites no
+  se lanzan en paralelo (el prerender nunca con una suite en marcha).
+
+## Proyectos
+
+| Proyecto | Qué hace | Ficheros |
+| --- | --- | --- |
+| `setup` | Login del coordinador QA (`.auth/coordinator.json`). | `tests/auth.setup.ts` |
+| `readonly` | Solo navegación, en paralelo (4 workers). Capturas de la web pública, HTML prerenderizado, área PECA y estructura de los PDF. | `tests/web.spec.ts`, `prerender.spec.ts`, `private-lapse.spec.ts`, `private-school-data.spec.ts`, `private-yearbook.spec.ts`, `pdf.spec.ts`, `smoke-setup.spec.ts` |
+| `mutating` | Flujos con escrituras reales en `amblema_qa`, en serie, con oráculo de escrituras y capturas. | `tests/mutating/` (ver su README) |
+
+## Uso
+
+- **Iterar:** `npm run test:readonly` (o `npx playwright test --project=readonly <fichero>`)
+  contra `ng serve` en `:2007`; con `npm run test:mutating` para los flujos que escriben.
+- **Verificar:** `npm run verify:dist` (semilla completa, suite contra la build AOT en `:2008` y
+  comprobación de que la BD no cambia) y `npm run verify:mutating`. Antes de dar por bueno un
+  cambio, dos veces seguidas en verde. `verify:dist` exige `npm run build:dist` y
+  `npm run build:prerender` previos.
+- **Regenerar referencias:** solo a propósito, con la causa anotada en el registro de cambios
+  visuales: `npm run test:update-baseline` para `readonly`, y
+  `npx playwright test --project=mutating --workers=1 --update-snapshots=changed` para `mutating`.
+  Después, doble verificación antes del commit.
+
+## Duración de una verificación completa
+
+Medido el 2026-12-08 en la máquina de desarrollo (7,8 GB de RAM, Angular 11, Node 14):
+
+| Paso | Duración (reloj) | Resultado |
+| --- | --- | --- |
+| `npm run build:dist` | 2 min 47 s (caché de Angular caliente) | `.dist/` listo, `dist/` intacto |
+| `npm run build:prerender` | 5 min 14 s | `.prerender/` con las 8 rutas, `dist/` intacto |
+| `npm run verify:dist` (1.ª) | 5 min 44 s (suite 313 s) | 66 pruebas en verde, `amblema_qa` sin cambios |
+| `npm run verify:dist` (2.ª) | 6 min 05 s (suite 334 s) | 66 pruebas en verde, `amblema_qa` sin cambios |
+| `npm run verify:mutating` (1.ª) | 16 min 41 s (suite 946 s, más la resiembra final) | 28 pruebas en verde |
+| `npm run verify:mutating` (2.ª) | 16 min 17 s (suite 967 s) | 28 pruebas en verde |
+
+Una verificación de solo lectura (`verify:dist`) ronda los 6 minutos y una de `mutating`, los 16.
+Una build en frío (sin caché de Angular) tarda bastante más (unos 9 minutos la de `build:dist`).
+
+## Qué cubre y qué no
+
+Cubre: 15 capturas de la web pública (inicio en escritorio y móvil, menú móvil, nosotros,
+padrinos, coordinadores, escuelas y detalle, blog, el post Quill 2 en escritorio y móvil, tres
+formularios de solicitud y la 404); HTML prerenderizado de 8 rutas públicas; el área PECA del coordinador (lapsos, diagnósticos,
+olimpíadas, actividades, datos de la escuela, anuario y su vista previa); estructura del PDF del
+anuario y del informe de diagnóstico; y, en `mutating`, altas, ediciones y borrados de docentes,
+secciones y estudiantes, importación de estudiantes, formulario de la escuela, diagnóstico
+inicial de lectura y matemática, olimpíadas y el anuario de punta a punta hasta el PDF.
+
+**No cubre (huecos conocidos):**
+
+- `evaluacion-ambiente/:token` (evaluación ambiental por enlace) y las rutas `historical/...`.
+- `pdf-template` fuera del anuario.
+- Envíos de los formularios públicos de solicitud (se capturan, no se envían).
+- Los flujos que envían correo: evaluadores del diagnóstico ambiental y envío o enlace de la
+  coevaluación docente.
+- `matricula-escolar-anterior` se queda en «Cargando...» con la semilla (el API responde 400: hace
+  falta un año escolar anterior); solo se captura ese estado.
+- El PDF del anuario es raster (html2canvas + jsPDF): se fija por estructura (páginas y tamaños) y por
+  el texto de la vista previa. Para la fase que cambie las librerías de PDF conviene añadir una
+  comparación de píxeles.
+
+## Defectos previos fijados en la línea base (no se corrigen aquí)
+
+Las referencias reproducen estos fallos del front o del backend; si un salto los arregla, el diff es
+esperado y se anota en el registro de cambios visuales.
+
+- Olimpíada de matemática, quitar un estudiante: el front envía `PATCH /pecaprojects/olympics/<peca>/1`,
+  el backend responde 405 (solo GET y POST). Toast de error, la fila desaparece y el total sigue en 8
+  (`math-remove`).
+- Olimpíada de matemática, inscribir: envía un segundo POST vacío (201 y luego 200, `math-enroll`).
+- Anuario: el PATCH de `printoptions` va a `//pecaprojects/<id>/printoptions` (doble barra, funciona);
+  cada «Guardar cambios» envía el anuario completo (4 POST en el flujo) y la etiqueta de estado
+  tras guardar es «Pendiente».
+- Vista previa del anuario: `[object Object]` en las páginas de diagnóstico; página final vacía en el PDF.
+- `GET /webcontent` responde 500 con la BD vacía (sin documento WebContent): la semilla
+  `--with-webcontent` lo crea.
+- «Taller inicial» aparece dos veces en la lista pública de actividades de la escuela (por comprobar).
+- Pestaña Estudiantes: tras agregar, editar o importar pierde el grado y la sección elegidos.
+
+## Notas de entorno
+
+- Carpetas huérfanas en `resources/files/school_years` del backend (4, con PDF de root, creadas el
+  08-12 entre las 13:44 y las 13:48): anteriores a la limpieza de la tarea 9, sin tocar; Fidel decide.
+- Chart.js 2: `FREEZE_CHARTS_SCRIPT` (`tests/fixtures.ts`) fija `Chart.defaults.global`. Con chart.js 3+
+  ese objeto ya no existe y el script pasaría a ser un no-op silencioso: el plan 2 debe adaptarlo o
+  comprobar que se aplicó.
+- Los builds del contenedor usan `NG_BUILD_MAX_WORKERS=2` y `NODE_OPTIONS=--max-old-space-size=3072`
+  (sin ellos hay OOM con `ng serve` en marcha); los scripts ya los pasan.
 
 | Comando | Qué hace |
 | --- | --- |

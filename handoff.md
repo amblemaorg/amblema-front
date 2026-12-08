@@ -1,18 +1,58 @@
 # handoff — amblema-front
 
-## Estado actual
-Rama `fix/amblemario-diagnosticos-lapso1` (desde `master`), sin commit. `tsc --noEmit` OK.
+Foto del estado a 2026-12-08, al cerrar las fases 0, 0a y 0b de la subida Angular 11 a 21.
 
-## Hecho
-- 2026-11-17 — AmbLeMario, diagnósticos lapso 1 (U.E.E. Víctor Lino Gómez 2026-2027):
-  - `peca/peca-page/mappers/amblemario-mapper.ts`: lectura, multiplicación y lógica incluyen todas las
-    secciones; sin valor => `0.00` (antes lectura/multiplicación omitían secciones con `null`).
-  - `DiagnosticTemplate.ts` `getDiagIndexFromGraphicsForProvDataTb`: la tabla provisional ahora agrupa por grado (promedio).
+## Estado de la rama
+- Rama `actualizacion-stack`, **solo local: no se ha subido nunca** (subirla requiere a Fidel).
+  Base `0657c76b` (plan de las fases 0, 0a y 0b), sobre `master` de `f095cafc`.
+- El backend (`~/Projects/ROIBACK/amblema---backend`, rama `actualizacion-stack`) sí se subió a
+  GitHub el 2026-12-08.
+- Árbol de trabajo limpio salvo lo de este cierre; sin stash.
+- `src/` no cambia de comportamiento en este plan; `dist/` intacto (versionado y desplegado).
 
-## Pendiente
-- Verificar a mano con el PECA real (esa escuela no está en la BD local).
-- Commit cuando el Ing. Fidel lo indique.
+## Qué entregaron las fases 0, 0a y 0b
+- **Fase 0:** contenedor de desarrollo en Node 14 (`amblema-front-dev-qa`, `ng serve` en `:2007`);
+  integradas `origin/ajustes-banner` y `origin/feat/coevaluacion-docente`; sembrado del backend con
+  contenido web y anuario aprobado (`seed_qa.py --with-webcontent --with-yearbook`, `--approve-yearbook`).
+- **Fase 0a (limpieza):** retirados GitLab CI/CD, configuración staging, ficheros sueltos,
+  dependencias sin uso, Protractor y 43 specs de Karma. Inventario de dependencias en
+  `docs/superpowers/specs/2026-12-08-angular-21-dependency-inventory.md`.
+- **Fase 0b (oráculo):** suite Playwright en `e2e-playwright/` (ver su README):
+  `readonly` (capturas de la web, HTML prerenderizado, área PECA, estructura de PDF) y `mutating`
+  (datos de la escuela, diagnósticos, olimpíadas y anuario de punta a punta). Verificación final
+  (2026-12-08): `verify:dist` 66 pruebas en verde dos veces (unos 6 min) y `verify:mutating`
+  28 en verde dos veces (unos 16 min); duraciones en el README.
+- Registro de cambios visuales iniciado:
+  `docs/superpowers/specs/2026-12-08-angular-21-visual-changes.md` (primera entrada: pérdida del
+  build ES5, aceptada el 2026-12-08).
 
-## Decisiones y notas
-- El backend guarda `null` en `section.diagnostics` cuando la sección no tiene datos; el front debe tratarlo como 0.
-- Efecto: lapsos sin ningún dato muestran tablas en cero para lectura/multiplicación (lógica ya lo hacía).
+## Hallazgos y defectos previos fijados (no se corrigen: se anotan)
+Detalle en `e2e-playwright/README.md`, secciones «Defectos previos fijados» y «Notas de entorno».
+- Olimpíada de matemática: quitar envía PATCH y el backend responde 405; inscribir envía un segundo
+  POST vacío.
+- Anuario: PATCH con doble barra, POST completo en cada guardado, estado «Pendiente» tras guardar,
+  `[object Object]` en la vista previa y página vacía final en el PDF.
+- `GET /webcontent` da 500 con la BD vacía; «Taller inicial» sale dos veces (por comprobar);
+  Estudiantes pierde grado y sección tras alta, edición o importación.
+- Hueco: `matricula-escolar-anterior` se queda en «Cargando...» (falta año escolar anterior);
+  sin cobertura de `evaluacion-ambiente/:token`, `historical/...`, `pdf-template` fuera del anuario,
+  envíos de formularios públicos ni flujos con correo.
+- Entorno: 4 carpetas huérfanas (PDF de root) en `resources/files/school_years` del backend; Fidel decide.
+- Para el plan 2: el script que congela las animaciones de Chart.js 2 (`FREEZE_CHARTS_SCRIPT`)
+  dejaría de aplicarse en chart.js 3+ sin avisar: adaptarlo o comprobar que se aplicó. El PDF del
+  anuario es raster: recomendable una comparación de píxeles antes de cambiar de librería de PDF.
+
+## Próxima sesión
+- [ ] Fidel revisa el punto de control de las fases 0, 0a y 0b y decide si sube la rama
+  (`git push`, nada se sube sin él) y qué hacer con las carpetas huérfanas del backend.
+- [ ] **Siguiente paso concreto: escribir el plan 2** (fase 1, Angular 11 a 12, y fase 2, sustitución
+  de las librerías View Engine), a partir del inventario. Sustituciones previstas:
+  `ngx-owl-carousel` por `ngx-owl-carousel-o` (declarando `jquery` y `@types/jquery` a la vez);
+  `ng2-charts` 2 y `chart.js` 2 por 3.1.2 y 3.9.1 (con `chartjs-plugin-annotation` 1.x y
+  `chartjs-plugin-datalabels` 2.x); `ng2-smart-table` por `angular2-smart-table` (y se va
+  `ng2-completer`); `ng2-datepicker` por el datepicker de `@ng-bootstrap`; `ngx-embed-video`,
+  `@ngx-share/core` y `angular2-counto` por componentes o enlaces propios.
+- [ ] Mantener `npm run verify:dist` y `npm run verify:mutating` en verde en cada salto; regenerar
+  referencias solo con la entrada anotada en el registro de cambios visuales.
+- [ ] Antes de arrancar: backend con `docker-compose.e2e.yml` y contenedor `amblema-front-dev-qa`
+  levantados; el contenedor del backoffice, apagado (RAM de 7,8 GB).

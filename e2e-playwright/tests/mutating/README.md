@@ -20,6 +20,8 @@ recargada, y se captura la tabla (`*-linux.png`, `maxDiffPixels: 50`).
 |---|---|---|
 | `school-data.spec.ts` | `/peca/datos-escuela`: docente (alta, edición, borrado), sección (alta, edición, borrado), estudiante (alta en la sección nueva, edición, cambio de sección, borrado), «Importar» con `files/students-single.xlsx`, «Importar múltiple» con `files/students-multiple.xlsx` y envío del formulario de la escuela | `teacher-*`, `section-*`, `student-*`, `import-single`, `import-multiple`, `school-form-request` (`.json` y `.png`) |
 | `yearbook.spec.ts` | `/peca/anuario-page`, en serie: edita el amblemario aprobado del seed (reseña histórica, imagen de una sección y dos actividades del lapso 1, «Huerto escolar» y «Olimpíada Recreativas de Matemática»), guarda cada formulario, apaga y enciende «Galería ampliada» y «Añadir al PDF», aprueba con `approveYearbook()` (nunca por el backoffice), recarga, abre la vista previa y descarga el PDF | `yearbook-save` (`.json`), `yearbook-pending`, `yearbook-approved-*`, `yearbook-preview-updated` (`.png`), `yearbook-updated.json` (estructura del PDF y texto de la vista previa) |
+| `diagnostics.spec.ts` | `/peca/lapso/1/diagnostico-inicial`, en serie, sobre un estudiante de 3er grado sin diagnósticos: lectura (alta, edición, borrado) y matemática (multiplicación y lógica); tabla y gráfico tras cada paso | `reading-register`, `math-register`, `reading-edit`, `reading-delete` (`.json`, `*-table.png`, `*-chart.png`) |
+| `olympics.spec.ts` | Olimpíadas de lectura y de matemática (`/peca/lapso/2/olimpiadas-lectura` y `/peca/lapso/1/olimpiadas-matematicas`): inscribir el 3er grado, editar resultado y estatus, quitar al estudiante | `reading-*` y `math-*` con `enroll`, `edit`, `remove` (`.json` y `.png`) |
 
 Soporte: `session.ts` (`reseedAndLogin`, `approveYearbook`), `run-guard.ts`, `writes.ts`,
 `files/*.xlsx` (se regeneran con `node tools/make-student-fixtures.js`) y `files/yearbook-*.png` (imágenes
@@ -66,6 +68,13 @@ sintéticas, `node tools/make-yearbook-images.js`).
   (html2canvas + jsPDF): sin capa de texto, se fija por estructura y el texto sale de la vista previa.
   `[object Object]` en las páginas de diagnóstico de la vista previa es un fallo previo del front que
   se mantiene en la referencia.
+
+- **Olimpíadas de matemática (fallos previos fijados):** quitar un estudiante envía
+  `PATCH /pecaprojects/olympics/<peca>/1` y el backend responde 405 (solo admite GET y POST): el
+  toast muestra el error, la fila desaparece de la tabla y el total sigue en 8
+  (`math-remove`). Inscribir envía además un segundo POST vacío (201 y luego 200,
+  `math-enroll`).
+- **Diagnóstico:** fuera de alcance la pestaña «Ambiente» (los evaluadores envían correo).
 
 ## Aviso: correo
 
