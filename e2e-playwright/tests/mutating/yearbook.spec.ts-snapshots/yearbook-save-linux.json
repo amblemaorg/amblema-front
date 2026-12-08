@@ -1,0 +1,4425 @@
+[
+  {
+    "method": "POST",
+    "path": "/pecaprojects/yearbook/<id:1>?userId=<id:2>",
+    "status": 200,
+    "body": {
+      "pecaId": "<id:1>",
+      "userId": "<id:2>",
+      "status": 2,
+      "comments": null,
+      "isInApproval": false,
+      "sponsor": {
+        "name": "Padrino",
+        "image": "<image-url>",
+        "content": "Padrino de prueba: apoya la escuela con materiales de lectura."
+      },
+      "coordinator": {
+        "name": "Coordinador",
+        "image": "<image-url>",
+        "content": "Coordinador de prueba: acompaña a la escuela durante el año."
+      },
+      "school": {
+        "name": "Escuela",
+        "image": "<image-url>",
+        "content": "Escuela de prueba: tres secciones que aprenden entre samanes."
+      },
+      "historicalReview": {
+        "name": "Reseña histórica",
+        "image": "<image>",
+        "content": "<p>Reseña histórica nueva del amblemario QA. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas</p>",
+        "testing": "testing"
+      },
+      "lapse1": {
+        "readingDiagnosticAnalysis": "<p>Análisis de lectura del amblemario QA</p>",
+        "mathDiagnosticAnalysis": "<p>Análisis de matemática del amblemario QA</p>",
+        "logicDiagnosticAnalysis": "<p>Análisis de lógica del amblemario QA</p>",
+        "diagnosticSummary": [
+          {
+            "grade": "1",
+            "name": "A",
+            "wordsPerMin": 45.67,
+            "wordsPerMinIndex": 4566.67,
+            "wordsPerMinCount": 3,
+            "multiplicationsPerMin": 15.67,
+            "multiplicationsPerMinIndex": 1566.67,
+            "multiplicationsPerMinCount": 3,
+            "operationsPerMin": 9,
+            "operationsPerMinIndex": 900,
+            "operationsPerMinCount": 3
+          },
+          {
+            "grade": "2",
+            "name": "A",
+            "wordsPerMin": 46,
+            "wordsPerMinIndex": 4600,
+            "wordsPerMinCount": 3,
+            "multiplicationsPerMin": 16,
+            "multiplicationsPerMinIndex": 1600,
+            "multiplicationsPerMinCount": 3,
+            "operationsPerMin": 9.33,
+            "operationsPerMinIndex": 933.33,
+            "operationsPerMinCount": 3
+          },
+          {
+            "grade": "3",
+            "name": "A",
+            "wordsPerMin": null,
+            "wordsPerMinIndex": null,
+            "wordsPerMinCount": 0,
+            "multiplicationsPerMin": null,
+            "multiplicationsPerMinIndex": null,
+            "multiplicationsPerMinCount": 0,
+            "operationsPerMin": null,
+            "operationsPerMinIndex": null,
+            "operationsPerMinCount": 0
+          }
+        ],
+        "activities": [
+          {
+            "id": "initialWorkshop",
+            "name": "Taller inicial",
+            "description": "Descripción del taller inicial del amblemario QA.",
+            "images": [
+              "<image-url>"
+            ],
+            "order": 1
+          },
+          {
+            "id": "lapsePlanning",
+            "name": "Planificación de lapso",
+            "description": "",
+            "images": [],
+            "order": 2
+          },
+          {
+            "id": "annualConvention",
+            "name": "Convención anual",
+            "description": "",
+            "images": [],
+            "order": 3
+          },
+          {
+            "id": "ambleCoins",
+            "name": "AmbLeMonedas",
+            "description": "",
+            "images": [],
+            "order": 4
+          },
+          {
+            "id": "olympics",
+            "name": "Olimpíada Recreativas de Matemática",
+            "description": "Descripción de la olimpíada de matemática del amblemario QA.",
+            "images": [
+              "<image-url>",
+              "<image-url>"
+            ],
+            "order": 5
+          },
+          {
+            "id": "<id:10>",
+            "name": "Huerto escolar",
+            "description": "Descripción del huerto escolar del amblemario QA.",
+            "images": [
+              "<image-url>"
+            ],
+            "order": 10
+          }
+        ],
+        "environmentalSummary": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "environmentalDiagnosticAnalysis": ""
+      },
+      "lapse2": {
+        "diagnosticSummary": [
+          {
+            "grade": "1",
+            "name": "A",
+            "wordsPerMin": null,
+            "wordsPerMinIndex": null,
+            "wordsPerMinCount": 0,
+            "multiplicationsPerMin": null,
+            "multiplicationsPerMinIndex": null,
+            "multiplicationsPerMinCount": 0,
+            "operationsPerMin": null,
+            "operationsPerMinIndex": null,
+            "operationsPerMinCount": 0
+          },
+          {
+            "grade": "2",
+            "name": "A",
+            "wordsPerMin": null,
+            "wordsPerMinIndex": null,
+            "wordsPerMinCount": 0,
+            "multiplicationsPerMin": null,
+            "multiplicationsPerMinIndex": null,
+            "multiplicationsPerMinCount": 0,
+            "operationsPerMin": null,
+            "operationsPerMinIndex": null,
+            "operationsPerMinCount": 0
+          },
+          {
+            "grade": "3",
+            "name": "A",
+            "wordsPerMin": null,
+            "wordsPerMinIndex": null,
+            "wordsPerMinCount": 0,
+            "multiplicationsPerMin": null,
+            "multiplicationsPerMinIndex": null,
+            "multiplicationsPerMinCount": 0,
+            "operationsPerMin": null,
+            "operationsPerMinIndex": null,
+            "operationsPerMinCount": 0
+          }
+        ],
+        "activities": [
+          {
+            "id": "lapsePlanning",
+            "name": "Planificación de lapso",
+            "description": "",
+            "images": [],
+            "order": 1
+          },
+          {
+            "id": "ambleCoins",
+            "name": "AmbLeMonedas",
+            "description": "",
+            "images": [],
+            "order": 2
+          },
+          {
+            "id": "readingolympics",
+            "name": "Olimpíada Recreativas de Lengua",
+            "description": "",
+            "images": [],
+            "order": 3
+          },
+          {
+            "id": "specialActivity",
+            "name": "Actividad especial de lapso 2",
+            "description": "",
+            "images": [],
+            "order": 4
+          }
+        ],
+        "environmentalSummary": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "environmentalDiagnosticAnalysis": ""
+      },
+      "lapse3": {
+        "diagnosticSummary": [
+          {
+            "grade": "1",
+            "name": "A",
+            "wordsPerMin": null,
+            "wordsPerMinIndex": null,
+            "wordsPerMinCount": 0,
+            "multiplicationsPerMin": null,
+            "multiplicationsPerMinIndex": null,
+            "multiplicationsPerMinCount": 0,
+            "operationsPerMin": null,
+            "operationsPerMinIndex": null,
+            "operationsPerMinCount": 0
+          },
+          {
+            "grade": "2",
+            "name": "A",
+            "wordsPerMin": null,
+            "wordsPerMinIndex": null,
+            "wordsPerMinCount": 0,
+            "multiplicationsPerMin": null,
+            "multiplicationsPerMinIndex": null,
+            "multiplicationsPerMinCount": 0,
+            "operationsPerMin": null,
+            "operationsPerMinIndex": null,
+            "operationsPerMinCount": 0
+          },
+          {
+            "grade": "3",
+            "name": "A",
+            "wordsPerMin": null,
+            "wordsPerMinIndex": null,
+            "wordsPerMinCount": 0,
+            "multiplicationsPerMin": null,
+            "multiplicationsPerMinIndex": null,
+            "multiplicationsPerMinCount": 0,
+            "operationsPerMin": null,
+            "operationsPerMinIndex": null,
+            "operationsPerMinCount": 0
+          }
+        ],
+        "activities": [
+          {
+            "id": "lapsePlanning",
+            "name": "Planificación de lapso",
+            "description": "",
+            "images": [],
+            "order": 1
+          },
+          {
+            "id": "olympics",
+            "name": "Olimpíada Recreativas de Matemática",
+            "description": "",
+            "images": [],
+            "order": 3
+          }
+        ],
+        "environmentalSummary": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "environmentalDiagnosticAnalysis": ""
+      },
+      "groupPhoto": {
+        "name": "Foto de grupo",
+        "image": "<image-url>",
+        "content": "Foto de grupo de prueba de toda la escuela.",
+        "groupedSections": [],
+        "groupedSectionsContent": []
+      },
+      "sections": [
+        {
+          "students": [
+            {
+              "id": "<id:13>",
+              "firstName": "Luis",
+              "lastName": "Pérez",
+              "cardId": "30000004",
+              "cardType": null,
+              "birthdate": "2016-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": 12,
+                "multiplicationsPerMinIndex": "1200.00",
+                "operationsPerMin": 7,
+                "operationsPerMinIndex": "700.00",
+                "wordsPerMin": 40,
+                "wordsPerMinIndex": "4000.00",
+                "readingDate": "2026-10-15T12:00:00",
+                "mathDate": "2026-10-15T12:00:00",
+                "logicDate": "2026-10-15T12:00:00"
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:14>",
+              "firstName": "Ana",
+              "lastName": "Gómez",
+              "cardId": "30000005",
+              "cardType": null,
+              "birthdate": "2016-03-10T00:00:00",
+              "gender": "2",
+              "lapse1": {
+                "multiplicationsPerMin": 15,
+                "multiplicationsPerMinIndex": "1500.00",
+                "operationsPerMin": 9,
+                "operationsPerMinIndex": "900.00",
+                "wordsPerMin": 45,
+                "wordsPerMinIndex": "4500.00",
+                "readingDate": "2026-10-15T12:00:00",
+                "mathDate": "2026-10-15T12:00:00",
+                "logicDate": "2026-10-15T12:00:00"
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:15>",
+              "firstName": "José",
+              "lastName": "Díaz",
+              "cardId": "30000006",
+              "cardType": null,
+              "birthdate": "2016-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": 20,
+                "multiplicationsPerMinIndex": "2000.00",
+                "operationsPerMin": 11,
+                "operationsPerMinIndex": "1100.00",
+                "wordsPerMin": 52,
+                "wordsPerMinIndex": "5200.00",
+                "readingDate": "2026-10-15T12:00:00",
+                "mathDate": "2026-10-15T12:00:00",
+                "logicDate": "2026-10-15T12:00:00"
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:16>",
+              "firstName": "Valentina",
+              "lastName": "Rivas",
+              "cardId": "30000007",
+              "cardType": null,
+              "birthdate": "2016-03-10T00:00:00",
+              "gender": "2",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:17>",
+              "firstName": "Miguel",
+              "lastName": "Castro",
+              "cardId": "30000008",
+              "cardType": null,
+              "birthdate": "2016-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            }
+          ],
+          "diagnostics": {
+            "lapse2": {
+              "operationsPerMinIndex": null,
+              "wordsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null
+            },
+            "lapse3": {
+              "operationsPerMinIndex": null,
+              "wordsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null
+            },
+            "lapse1": {
+              "operationsPerMinIndex": 900,
+              "wordsPerMinIndex": 4566.67,
+              "wordsPerMin": 45.67,
+              "operationsPerMin": 9,
+              "multiplicationsPerMinIndex": 1566.67,
+              "multiplicationsPerMin": 15.67
+            }
+          },
+          "grade": "1",
+          "name": "A",
+          "teacher": {
+            "firstName": "Docente1",
+            "id": "<id:18>",
+            "lastName": "Escuela1"
+          },
+          "goals": {
+            "multiplicationsPerMin": 1,
+            "operationsPerMin": 1,
+            "wordsPerMin": 1
+          },
+          "image": "<image-url>",
+          "id": "<id:20>",
+          "groupedWith": null
+        },
+        {
+          "students": [
+            {
+              "id": "<id:21>",
+              "firstName": "Luis",
+              "lastName": "Pérez",
+              "cardId": "30000009",
+              "cardType": null,
+              "birthdate": "2015-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": 10,
+                "multiplicationsPerMinIndex": "1000.00",
+                "operationsPerMin": 6,
+                "operationsPerMinIndex": "600.00",
+                "wordsPerMin": 35,
+                "wordsPerMinIndex": "3500.00",
+                "readingDate": "2026-10-15T12:00:00",
+                "mathDate": "2026-10-15T12:00:00",
+                "logicDate": "2026-10-15T12:00:00"
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:22>",
+              "firstName": "Ana",
+              "lastName": "Gómez",
+              "cardId": "30000010",
+              "cardType": null,
+              "birthdate": "2015-03-10T00:00:00",
+              "gender": "2",
+              "lapse1": {
+                "multiplicationsPerMin": 16,
+                "multiplicationsPerMinIndex": "1600.00",
+                "operationsPerMin": 10,
+                "operationsPerMinIndex": "1000.00",
+                "wordsPerMin": 48,
+                "wordsPerMinIndex": "4800.00",
+                "readingDate": "2026-10-15T12:00:00",
+                "mathDate": "2026-10-15T12:00:00",
+                "logicDate": "2026-10-15T12:00:00"
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:23>",
+              "firstName": "José",
+              "lastName": "Díaz",
+              "cardId": "30000011",
+              "cardType": null,
+              "birthdate": "2015-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": 22,
+                "multiplicationsPerMinIndex": "2200.00",
+                "operationsPerMin": 12,
+                "operationsPerMinIndex": "1200.00",
+                "wordsPerMin": 55,
+                "wordsPerMinIndex": "5500.00",
+                "readingDate": "2026-10-15T12:00:00",
+                "mathDate": "2026-10-15T12:00:00",
+                "logicDate": "2026-10-15T12:00:00"
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:24>",
+              "firstName": "Valentina",
+              "lastName": "Rivas",
+              "cardId": "30000012",
+              "cardType": null,
+              "birthdate": "2015-03-10T00:00:00",
+              "gender": "2",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:25>",
+              "firstName": "Miguel",
+              "lastName": "Castro",
+              "cardId": "30000013",
+              "cardType": null,
+              "birthdate": "2015-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            }
+          ],
+          "diagnostics": {
+            "lapse2": {
+              "operationsPerMinIndex": null,
+              "wordsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null
+            },
+            "lapse3": {
+              "operationsPerMinIndex": null,
+              "wordsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null
+            },
+            "lapse1": {
+              "operationsPerMinIndex": 933.33,
+              "wordsPerMinIndex": 4600,
+              "wordsPerMin": 46,
+              "operationsPerMin": 9.33,
+              "multiplicationsPerMinIndex": 1600,
+              "multiplicationsPerMin": 16
+            }
+          },
+          "grade": "2",
+          "name": "A",
+          "teacher": {
+            "firstName": "Docente2",
+            "id": "<id:26>",
+            "lastName": "Escuela1"
+          },
+          "goals": {
+            "multiplicationsPerMin": 1,
+            "operationsPerMin": 1,
+            "wordsPerMin": 1
+          },
+          "image": "<image-url>",
+          "id": "<id:28>",
+          "groupedWith": null
+        },
+        {
+          "students": [
+            {
+              "id": "<id:29>",
+              "firstName": "Luis",
+              "lastName": "Pérez",
+              "cardId": "30000014",
+              "cardType": null,
+              "birthdate": "2014-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:30>",
+              "firstName": "Ana",
+              "lastName": "Gómez",
+              "cardId": "30000015",
+              "cardType": null,
+              "birthdate": "2014-03-10T00:00:00",
+              "gender": "2",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:31>",
+              "firstName": "José",
+              "lastName": "Díaz",
+              "cardId": "30000016",
+              "cardType": null,
+              "birthdate": "2014-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:32>",
+              "firstName": "Valentina",
+              "lastName": "Rivas",
+              "cardId": "30000017",
+              "cardType": null,
+              "birthdate": "2014-03-10T00:00:00",
+              "gender": "2",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:33>",
+              "firstName": "Miguel",
+              "lastName": "Castro",
+              "cardId": "30000018",
+              "cardType": null,
+              "birthdate": "2014-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            }
+          ],
+          "diagnostics": {
+            "lapse2": {
+              "operationsPerMinIndex": null,
+              "wordsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null
+            },
+            "lapse3": {
+              "operationsPerMinIndex": null,
+              "wordsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null
+            },
+            "lapse1": {
+              "operationsPerMinIndex": null,
+              "wordsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null
+            }
+          },
+          "grade": "3",
+          "name": "A",
+          "teacher": {
+            "firstName": "Docente3",
+            "id": "<id:34>",
+            "lastName": "Escuela1"
+          },
+          "goals": {
+            "multiplicationsPerMin": 1,
+            "operationsPerMin": 1,
+            "wordsPerMin": 1
+          },
+          "image": "<image-url>",
+          "id": "<id:36>",
+          "groupedWith": null
+        }
+      ]
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/pecaprojects/yearbook/<id:1>?userId=<id:2>",
+    "status": 200,
+    "body": {
+      "pecaId": "<id:1>",
+      "userId": "<id:2>",
+      "status": 1,
+      "comments": null,
+      "isInApproval": true,
+      "sponsor": {
+        "name": "Padrino",
+        "image": "<image-url>",
+        "content": "Padrino de prueba: apoya la escuela con materiales de lectura."
+      },
+      "coordinator": {
+        "name": "Coordinador",
+        "image": "<image-url>",
+        "content": "Coordinador de prueba: acompaña a la escuela durante el año."
+      },
+      "school": {
+        "name": "Escuela",
+        "image": "<image-url>",
+        "content": "Escuela de prueba: tres secciones que aprenden entre samanes."
+      },
+      "historicalReview": {
+        "name": "Reseña histórica",
+        "image": "<image-url>",
+        "content": "<p>Reseña histórica nueva del amblemario QA. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas</p>"
+      },
+      "lapse1": {
+        "readingDiagnosticAnalysis": "<p>Análisis de lectura del amblemario QA</p>",
+        "mathDiagnosticAnalysis": "<p>Análisis de matemática del amblemario QA</p>",
+        "logicDiagnosticAnalysis": "<p>Análisis de lógica del amblemario QA</p>",
+        "diagnosticSummary": [
+          {
+            "grade": "1",
+            "name": "A",
+            "wordsPerMin": 45.67,
+            "wordsPerMinIndex": 4566.67,
+            "wordsPerMinCount": 3,
+            "multiplicationsPerMin": 15.67,
+            "multiplicationsPerMinIndex": 1566.67,
+            "multiplicationsPerMinCount": 3,
+            "operationsPerMin": 9,
+            "operationsPerMinIndex": 900,
+            "operationsPerMinCount": 3
+          },
+          {
+            "grade": "2",
+            "name": "A",
+            "wordsPerMin": 46,
+            "wordsPerMinIndex": 4600,
+            "wordsPerMinCount": 3,
+            "multiplicationsPerMin": 16,
+            "multiplicationsPerMinIndex": 1600,
+            "multiplicationsPerMinCount": 3,
+            "operationsPerMin": 9.33,
+            "operationsPerMinIndex": 933.33,
+            "operationsPerMinCount": 3
+          },
+          {
+            "grade": "3",
+            "name": "A",
+            "wordsPerMin": null,
+            "wordsPerMinIndex": null,
+            "wordsPerMinCount": 0,
+            "multiplicationsPerMin": null,
+            "multiplicationsPerMinIndex": null,
+            "multiplicationsPerMinCount": 0,
+            "operationsPerMin": null,
+            "operationsPerMinIndex": null,
+            "operationsPerMinCount": 0
+          }
+        ],
+        "activities": [
+          {
+            "id": "initialWorkshop",
+            "name": "Taller inicial",
+            "description": "Descripción del taller inicial del amblemario QA.",
+            "images": [
+              "<image-url>"
+            ],
+            "order": 1
+          },
+          {
+            "id": "lapsePlanning",
+            "name": "Planificación de lapso",
+            "description": "",
+            "images": [],
+            "order": 2
+          },
+          {
+            "id": "annualConvention",
+            "name": "Convención anual",
+            "description": "",
+            "images": [],
+            "order": 3
+          },
+          {
+            "id": "ambleCoins",
+            "name": "AmbLeMonedas",
+            "description": "",
+            "images": [],
+            "order": 4
+          },
+          {
+            "id": "olympics",
+            "name": "Olimpíada Recreativas de Matemática",
+            "description": "Descripción de la olimpíada de matemática del amblemario QA.",
+            "images": [
+              "<image-url>",
+              "<image-url>"
+            ],
+            "order": 5
+          },
+          {
+            "id": "<id:10>",
+            "name": "Huerto escolar",
+            "description": "Descripción del huerto escolar del amblemario QA.",
+            "images": [
+              "<image-url>"
+            ],
+            "order": 10
+          }
+        ],
+        "environmentalSummary": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "environmentalDiagnosticAnalysis": ""
+      },
+      "lapse2": {
+        "diagnosticSummary": [
+          {
+            "grade": "1",
+            "name": "A",
+            "wordsPerMin": null,
+            "wordsPerMinIndex": null,
+            "wordsPerMinCount": 0,
+            "multiplicationsPerMin": null,
+            "multiplicationsPerMinIndex": null,
+            "multiplicationsPerMinCount": 0,
+            "operationsPerMin": null,
+            "operationsPerMinIndex": null,
+            "operationsPerMinCount": 0
+          },
+          {
+            "grade": "2",
+            "name": "A",
+            "wordsPerMin": null,
+            "wordsPerMinIndex": null,
+            "wordsPerMinCount": 0,
+            "multiplicationsPerMin": null,
+            "multiplicationsPerMinIndex": null,
+            "multiplicationsPerMinCount": 0,
+            "operationsPerMin": null,
+            "operationsPerMinIndex": null,
+            "operationsPerMinCount": 0
+          },
+          {
+            "grade": "3",
+            "name": "A",
+            "wordsPerMin": null,
+            "wordsPerMinIndex": null,
+            "wordsPerMinCount": 0,
+            "multiplicationsPerMin": null,
+            "multiplicationsPerMinIndex": null,
+            "multiplicationsPerMinCount": 0,
+            "operationsPerMin": null,
+            "operationsPerMinIndex": null,
+            "operationsPerMinCount": 0
+          }
+        ],
+        "activities": [
+          {
+            "id": "lapsePlanning",
+            "name": "Planificación de lapso",
+            "description": "",
+            "images": [],
+            "order": 1
+          },
+          {
+            "id": "ambleCoins",
+            "name": "AmbLeMonedas",
+            "description": "",
+            "images": [],
+            "order": 2
+          },
+          {
+            "id": "readingolympics",
+            "name": "Olimpíada Recreativas de Lengua",
+            "description": "",
+            "images": [],
+            "order": 3
+          },
+          {
+            "id": "specialActivity",
+            "name": "Actividad especial de lapso 2",
+            "description": "",
+            "images": [],
+            "order": 4
+          }
+        ],
+        "environmentalSummary": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "environmentalDiagnosticAnalysis": ""
+      },
+      "lapse3": {
+        "diagnosticSummary": [
+          {
+            "grade": "1",
+            "name": "A",
+            "wordsPerMin": null,
+            "wordsPerMinIndex": null,
+            "wordsPerMinCount": 0,
+            "multiplicationsPerMin": null,
+            "multiplicationsPerMinIndex": null,
+            "multiplicationsPerMinCount": 0,
+            "operationsPerMin": null,
+            "operationsPerMinIndex": null,
+            "operationsPerMinCount": 0
+          },
+          {
+            "grade": "2",
+            "name": "A",
+            "wordsPerMin": null,
+            "wordsPerMinIndex": null,
+            "wordsPerMinCount": 0,
+            "multiplicationsPerMin": null,
+            "multiplicationsPerMinIndex": null,
+            "multiplicationsPerMinCount": 0,
+            "operationsPerMin": null,
+            "operationsPerMinIndex": null,
+            "operationsPerMinCount": 0
+          },
+          {
+            "grade": "3",
+            "name": "A",
+            "wordsPerMin": null,
+            "wordsPerMinIndex": null,
+            "wordsPerMinCount": 0,
+            "multiplicationsPerMin": null,
+            "multiplicationsPerMinIndex": null,
+            "multiplicationsPerMinCount": 0,
+            "operationsPerMin": null,
+            "operationsPerMinIndex": null,
+            "operationsPerMinCount": 0
+          }
+        ],
+        "activities": [
+          {
+            "id": "lapsePlanning",
+            "name": "Planificación de lapso",
+            "description": "",
+            "images": [],
+            "order": 1
+          },
+          {
+            "id": "olympics",
+            "name": "Olimpíada Recreativas de Matemática",
+            "description": "",
+            "images": [],
+            "order": 3
+          }
+        ],
+        "environmentalSummary": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "environmentalDiagnosticAnalysis": ""
+      },
+      "groupPhoto": {
+        "name": "Foto de grupo",
+        "image": "<image-url>",
+        "content": "Foto de grupo de prueba de toda la escuela.",
+        "groupedSections": [],
+        "groupedSectionsContent": []
+      },
+      "sections": [
+        {
+          "students": [
+            {
+              "id": "<id:13>",
+              "firstName": "Luis",
+              "lastName": "Pérez",
+              "cardId": "30000004",
+              "cardType": null,
+              "birthdate": "2016-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": 12,
+                "multiplicationsPerMinIndex": "1200.00",
+                "operationsPerMin": 7,
+                "operationsPerMinIndex": "700.00",
+                "wordsPerMin": 40,
+                "wordsPerMinIndex": "4000.00",
+                "readingDate": "2026-10-15T12:00:00",
+                "mathDate": "2026-10-15T12:00:00",
+                "logicDate": "2026-10-15T12:00:00"
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:14>",
+              "firstName": "Ana",
+              "lastName": "Gómez",
+              "cardId": "30000005",
+              "cardType": null,
+              "birthdate": "2016-03-10T00:00:00",
+              "gender": "2",
+              "lapse1": {
+                "multiplicationsPerMin": 15,
+                "multiplicationsPerMinIndex": "1500.00",
+                "operationsPerMin": 9,
+                "operationsPerMinIndex": "900.00",
+                "wordsPerMin": 45,
+                "wordsPerMinIndex": "4500.00",
+                "readingDate": "2026-10-15T12:00:00",
+                "mathDate": "2026-10-15T12:00:00",
+                "logicDate": "2026-10-15T12:00:00"
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:15>",
+              "firstName": "José",
+              "lastName": "Díaz",
+              "cardId": "30000006",
+              "cardType": null,
+              "birthdate": "2016-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": 20,
+                "multiplicationsPerMinIndex": "2000.00",
+                "operationsPerMin": 11,
+                "operationsPerMinIndex": "1100.00",
+                "wordsPerMin": 52,
+                "wordsPerMinIndex": "5200.00",
+                "readingDate": "2026-10-15T12:00:00",
+                "mathDate": "2026-10-15T12:00:00",
+                "logicDate": "2026-10-15T12:00:00"
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:16>",
+              "firstName": "Valentina",
+              "lastName": "Rivas",
+              "cardId": "30000007",
+              "cardType": null,
+              "birthdate": "2016-03-10T00:00:00",
+              "gender": "2",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:17>",
+              "firstName": "Miguel",
+              "lastName": "Castro",
+              "cardId": "30000008",
+              "cardType": null,
+              "birthdate": "2016-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            }
+          ],
+          "diagnostics": {
+            "lapse2": {
+              "operationsPerMinIndex": null,
+              "wordsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null
+            },
+            "lapse3": {
+              "operationsPerMinIndex": null,
+              "wordsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null
+            },
+            "lapse1": {
+              "operationsPerMinIndex": 900,
+              "wordsPerMinIndex": 4566.67,
+              "wordsPerMin": 45.67,
+              "operationsPerMin": 9,
+              "multiplicationsPerMinIndex": 1566.67,
+              "multiplicationsPerMin": 15.67
+            }
+          },
+          "grade": "1",
+          "name": "A",
+          "teacher": {
+            "firstName": "Docente1",
+            "id": "<id:18>",
+            "lastName": "Escuela1"
+          },
+          "goals": {
+            "multiplicationsPerMin": 1,
+            "operationsPerMin": 1,
+            "wordsPerMin": 1
+          },
+          "image": "<image>",
+          "id": "<id:20>",
+          "groupedWith": null
+        },
+        {
+          "students": [
+            {
+              "id": "<id:21>",
+              "firstName": "Luis",
+              "lastName": "Pérez",
+              "cardId": "30000009",
+              "cardType": null,
+              "birthdate": "2015-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": 10,
+                "multiplicationsPerMinIndex": "1000.00",
+                "operationsPerMin": 6,
+                "operationsPerMinIndex": "600.00",
+                "wordsPerMin": 35,
+                "wordsPerMinIndex": "3500.00",
+                "readingDate": "2026-10-15T12:00:00",
+                "mathDate": "2026-10-15T12:00:00",
+                "logicDate": "2026-10-15T12:00:00"
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:22>",
+              "firstName": "Ana",
+              "lastName": "Gómez",
+              "cardId": "30000010",
+              "cardType": null,
+              "birthdate": "2015-03-10T00:00:00",
+              "gender": "2",
+              "lapse1": {
+                "multiplicationsPerMin": 16,
+                "multiplicationsPerMinIndex": "1600.00",
+                "operationsPerMin": 10,
+                "operationsPerMinIndex": "1000.00",
+                "wordsPerMin": 48,
+                "wordsPerMinIndex": "4800.00",
+                "readingDate": "2026-10-15T12:00:00",
+                "mathDate": "2026-10-15T12:00:00",
+                "logicDate": "2026-10-15T12:00:00"
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:23>",
+              "firstName": "José",
+              "lastName": "Díaz",
+              "cardId": "30000011",
+              "cardType": null,
+              "birthdate": "2015-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": 22,
+                "multiplicationsPerMinIndex": "2200.00",
+                "operationsPerMin": 12,
+                "operationsPerMinIndex": "1200.00",
+                "wordsPerMin": 55,
+                "wordsPerMinIndex": "5500.00",
+                "readingDate": "2026-10-15T12:00:00",
+                "mathDate": "2026-10-15T12:00:00",
+                "logicDate": "2026-10-15T12:00:00"
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:24>",
+              "firstName": "Valentina",
+              "lastName": "Rivas",
+              "cardId": "30000012",
+              "cardType": null,
+              "birthdate": "2015-03-10T00:00:00",
+              "gender": "2",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:25>",
+              "firstName": "Miguel",
+              "lastName": "Castro",
+              "cardId": "30000013",
+              "cardType": null,
+              "birthdate": "2015-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            }
+          ],
+          "diagnostics": {
+            "lapse2": {
+              "operationsPerMinIndex": null,
+              "wordsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null
+            },
+            "lapse3": {
+              "operationsPerMinIndex": null,
+              "wordsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null
+            },
+            "lapse1": {
+              "operationsPerMinIndex": 933.33,
+              "wordsPerMinIndex": 4600,
+              "wordsPerMin": 46,
+              "operationsPerMin": 9.33,
+              "multiplicationsPerMinIndex": 1600,
+              "multiplicationsPerMin": 16
+            }
+          },
+          "grade": "2",
+          "name": "A",
+          "teacher": {
+            "firstName": "Docente2",
+            "id": "<id:26>",
+            "lastName": "Escuela1"
+          },
+          "goals": {
+            "multiplicationsPerMin": 1,
+            "operationsPerMin": 1,
+            "wordsPerMin": 1
+          },
+          "image": "<image-url>",
+          "id": "<id:28>",
+          "groupedWith": null
+        },
+        {
+          "students": [
+            {
+              "id": "<id:29>",
+              "firstName": "Luis",
+              "lastName": "Pérez",
+              "cardId": "30000014",
+              "cardType": null,
+              "birthdate": "2014-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:30>",
+              "firstName": "Ana",
+              "lastName": "Gómez",
+              "cardId": "30000015",
+              "cardType": null,
+              "birthdate": "2014-03-10T00:00:00",
+              "gender": "2",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:31>",
+              "firstName": "José",
+              "lastName": "Díaz",
+              "cardId": "30000016",
+              "cardType": null,
+              "birthdate": "2014-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:32>",
+              "firstName": "Valentina",
+              "lastName": "Rivas",
+              "cardId": "30000017",
+              "cardType": null,
+              "birthdate": "2014-03-10T00:00:00",
+              "gender": "2",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:33>",
+              "firstName": "Miguel",
+              "lastName": "Castro",
+              "cardId": "30000018",
+              "cardType": null,
+              "birthdate": "2014-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            }
+          ],
+          "diagnostics": {
+            "lapse2": {
+              "operationsPerMinIndex": null,
+              "wordsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null
+            },
+            "lapse3": {
+              "operationsPerMinIndex": null,
+              "wordsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null
+            },
+            "lapse1": {
+              "operationsPerMinIndex": null,
+              "wordsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null
+            }
+          },
+          "grade": "3",
+          "name": "A",
+          "teacher": {
+            "firstName": "Docente3",
+            "id": "<id:34>",
+            "lastName": "Escuela1"
+          },
+          "goals": {
+            "multiplicationsPerMin": 1,
+            "operationsPerMin": 1,
+            "wordsPerMin": 1
+          },
+          "image": "<image-url>",
+          "id": "<id:36>",
+          "groupedWith": null
+        }
+      ],
+      "requestId": "<id:38>"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/pecaprojects/yearbook/<id:1>?userId=<id:2>",
+    "status": 200,
+    "body": {
+      "pecaId": "<id:1>",
+      "userId": "<id:2>",
+      "status": 1,
+      "comments": null,
+      "isInApproval": true,
+      "sponsor": {
+        "name": "Padrino",
+        "image": "<image-url>",
+        "content": "Padrino de prueba: apoya la escuela con materiales de lectura."
+      },
+      "coordinator": {
+        "name": "Coordinador",
+        "image": "<image-url>",
+        "content": "Coordinador de prueba: acompaña a la escuela durante el año."
+      },
+      "school": {
+        "name": "Escuela",
+        "image": "<image-url>",
+        "content": "Escuela de prueba: tres secciones que aprenden entre samanes."
+      },
+      "historicalReview": {
+        "name": "Reseña histórica",
+        "image": "<image-url>",
+        "content": "<p>Reseña histórica nueva del amblemario QA. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas</p>"
+      },
+      "lapse1": {
+        "readingDiagnosticAnalysis": "<p>Análisis de lectura del amblemario QA</p>",
+        "mathDiagnosticAnalysis": "<p>Análisis de matemática del amblemario QA</p>",
+        "logicDiagnosticAnalysis": "<p>Análisis de lógica del amblemario QA</p>",
+        "diagnosticSummary": [
+          {
+            "grade": "1",
+            "name": "A",
+            "wordsPerMin": 45.67,
+            "wordsPerMinIndex": 4566.67,
+            "wordsPerMinCount": 3,
+            "multiplicationsPerMin": 15.67,
+            "multiplicationsPerMinIndex": 1566.67,
+            "multiplicationsPerMinCount": 3,
+            "operationsPerMin": 9,
+            "operationsPerMinIndex": 900,
+            "operationsPerMinCount": 3
+          },
+          {
+            "grade": "2",
+            "name": "A",
+            "wordsPerMin": 46,
+            "wordsPerMinIndex": 4600,
+            "wordsPerMinCount": 3,
+            "multiplicationsPerMin": 16,
+            "multiplicationsPerMinIndex": 1600,
+            "multiplicationsPerMinCount": 3,
+            "operationsPerMin": 9.33,
+            "operationsPerMinIndex": 933.33,
+            "operationsPerMinCount": 3
+          },
+          {
+            "grade": "3",
+            "name": "A",
+            "wordsPerMin": null,
+            "wordsPerMinIndex": null,
+            "wordsPerMinCount": 0,
+            "multiplicationsPerMin": null,
+            "multiplicationsPerMinIndex": null,
+            "multiplicationsPerMinCount": 0,
+            "operationsPerMin": null,
+            "operationsPerMinIndex": null,
+            "operationsPerMinCount": 0
+          }
+        ],
+        "activities": [
+          {
+            "id": "initialWorkshop",
+            "name": "Taller inicial",
+            "description": "Descripción del taller inicial del amblemario QA.",
+            "images": [
+              "<image-url>"
+            ],
+            "order": 1
+          },
+          {
+            "id": "lapsePlanning",
+            "name": "Planificación de lapso",
+            "description": "",
+            "images": [],
+            "order": 2
+          },
+          {
+            "id": "annualConvention",
+            "name": "Convención anual",
+            "description": "",
+            "images": [],
+            "order": 3
+          },
+          {
+            "id": "ambleCoins",
+            "name": "AmbLeMonedas",
+            "description": "",
+            "images": [],
+            "order": 4
+          },
+          {
+            "id": "olympics",
+            "name": "Olimpíada Recreativas de Matemática",
+            "description": "<p>Descripción nueva de la olimpíada de matemática del amblemario QA. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto si</p>",
+            "images": [
+              "<image-url>",
+              "<image-url>",
+              "<image>"
+            ],
+            "order": 5
+          },
+          {
+            "id": "<id:10>",
+            "name": "Huerto escolar",
+            "description": "Descripción del huerto escolar del amblemario QA.",
+            "images": [
+              "<image-url>"
+            ],
+            "order": 10
+          }
+        ],
+        "environmentalSummary": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "environmentalDiagnosticAnalysis": ""
+      },
+      "lapse2": {
+        "diagnosticSummary": [
+          {
+            "grade": "1",
+            "name": "A",
+            "wordsPerMin": null,
+            "wordsPerMinIndex": null,
+            "wordsPerMinCount": 0,
+            "multiplicationsPerMin": null,
+            "multiplicationsPerMinIndex": null,
+            "multiplicationsPerMinCount": 0,
+            "operationsPerMin": null,
+            "operationsPerMinIndex": null,
+            "operationsPerMinCount": 0
+          },
+          {
+            "grade": "2",
+            "name": "A",
+            "wordsPerMin": null,
+            "wordsPerMinIndex": null,
+            "wordsPerMinCount": 0,
+            "multiplicationsPerMin": null,
+            "multiplicationsPerMinIndex": null,
+            "multiplicationsPerMinCount": 0,
+            "operationsPerMin": null,
+            "operationsPerMinIndex": null,
+            "operationsPerMinCount": 0
+          },
+          {
+            "grade": "3",
+            "name": "A",
+            "wordsPerMin": null,
+            "wordsPerMinIndex": null,
+            "wordsPerMinCount": 0,
+            "multiplicationsPerMin": null,
+            "multiplicationsPerMinIndex": null,
+            "multiplicationsPerMinCount": 0,
+            "operationsPerMin": null,
+            "operationsPerMinIndex": null,
+            "operationsPerMinCount": 0
+          }
+        ],
+        "activities": [
+          {
+            "id": "lapsePlanning",
+            "name": "Planificación de lapso",
+            "description": "",
+            "images": [],
+            "order": 1
+          },
+          {
+            "id": "ambleCoins",
+            "name": "AmbLeMonedas",
+            "description": "",
+            "images": [],
+            "order": 2
+          },
+          {
+            "id": "readingolympics",
+            "name": "Olimpíada Recreativas de Lengua",
+            "description": "",
+            "images": [],
+            "order": 3
+          },
+          {
+            "id": "specialActivity",
+            "name": "Actividad especial de lapso 2",
+            "description": "",
+            "images": [],
+            "order": 4
+          }
+        ],
+        "environmentalSummary": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "environmentalDiagnosticAnalysis": ""
+      },
+      "lapse3": {
+        "diagnosticSummary": [
+          {
+            "grade": "1",
+            "name": "A",
+            "wordsPerMin": null,
+            "wordsPerMinIndex": null,
+            "wordsPerMinCount": 0,
+            "multiplicationsPerMin": null,
+            "multiplicationsPerMinIndex": null,
+            "multiplicationsPerMinCount": 0,
+            "operationsPerMin": null,
+            "operationsPerMinIndex": null,
+            "operationsPerMinCount": 0
+          },
+          {
+            "grade": "2",
+            "name": "A",
+            "wordsPerMin": null,
+            "wordsPerMinIndex": null,
+            "wordsPerMinCount": 0,
+            "multiplicationsPerMin": null,
+            "multiplicationsPerMinIndex": null,
+            "multiplicationsPerMinCount": 0,
+            "operationsPerMin": null,
+            "operationsPerMinIndex": null,
+            "operationsPerMinCount": 0
+          },
+          {
+            "grade": "3",
+            "name": "A",
+            "wordsPerMin": null,
+            "wordsPerMinIndex": null,
+            "wordsPerMinCount": 0,
+            "multiplicationsPerMin": null,
+            "multiplicationsPerMinIndex": null,
+            "multiplicationsPerMinCount": 0,
+            "operationsPerMin": null,
+            "operationsPerMinIndex": null,
+            "operationsPerMinCount": 0
+          }
+        ],
+        "activities": [
+          {
+            "id": "lapsePlanning",
+            "name": "Planificación de lapso",
+            "description": "",
+            "images": [],
+            "order": 1
+          },
+          {
+            "id": "olympics",
+            "name": "Olimpíada Recreativas de Matemática",
+            "description": "",
+            "images": [],
+            "order": 3
+          }
+        ],
+        "environmentalSummary": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "environmentalDiagnosticAnalysis": ""
+      },
+      "groupPhoto": {
+        "name": "Foto de grupo",
+        "image": "<image-url>",
+        "content": "Foto de grupo de prueba de toda la escuela.",
+        "groupedSections": [],
+        "groupedSectionsContent": []
+      },
+      "sections": [
+        {
+          "students": [
+            {
+              "id": "<id:13>",
+              "firstName": "Luis",
+              "lastName": "Pérez",
+              "cardId": "30000004",
+              "cardType": null,
+              "birthdate": "2016-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": 12,
+                "multiplicationsPerMinIndex": "1200.00",
+                "operationsPerMin": 7,
+                "operationsPerMinIndex": "700.00",
+                "wordsPerMin": 40,
+                "wordsPerMinIndex": "4000.00",
+                "readingDate": "2026-10-15T12:00:00",
+                "mathDate": "2026-10-15T12:00:00",
+                "logicDate": "2026-10-15T12:00:00"
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:14>",
+              "firstName": "Ana",
+              "lastName": "Gómez",
+              "cardId": "30000005",
+              "cardType": null,
+              "birthdate": "2016-03-10T00:00:00",
+              "gender": "2",
+              "lapse1": {
+                "multiplicationsPerMin": 15,
+                "multiplicationsPerMinIndex": "1500.00",
+                "operationsPerMin": 9,
+                "operationsPerMinIndex": "900.00",
+                "wordsPerMin": 45,
+                "wordsPerMinIndex": "4500.00",
+                "readingDate": "2026-10-15T12:00:00",
+                "mathDate": "2026-10-15T12:00:00",
+                "logicDate": "2026-10-15T12:00:00"
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:15>",
+              "firstName": "José",
+              "lastName": "Díaz",
+              "cardId": "30000006",
+              "cardType": null,
+              "birthdate": "2016-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": 20,
+                "multiplicationsPerMinIndex": "2000.00",
+                "operationsPerMin": 11,
+                "operationsPerMinIndex": "1100.00",
+                "wordsPerMin": 52,
+                "wordsPerMinIndex": "5200.00",
+                "readingDate": "2026-10-15T12:00:00",
+                "mathDate": "2026-10-15T12:00:00",
+                "logicDate": "2026-10-15T12:00:00"
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:16>",
+              "firstName": "Valentina",
+              "lastName": "Rivas",
+              "cardId": "30000007",
+              "cardType": null,
+              "birthdate": "2016-03-10T00:00:00",
+              "gender": "2",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:17>",
+              "firstName": "Miguel",
+              "lastName": "Castro",
+              "cardId": "30000008",
+              "cardType": null,
+              "birthdate": "2016-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            }
+          ],
+          "diagnostics": {
+            "lapse2": {
+              "operationsPerMinIndex": null,
+              "wordsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null
+            },
+            "lapse3": {
+              "operationsPerMinIndex": null,
+              "wordsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null
+            },
+            "lapse1": {
+              "operationsPerMinIndex": 900,
+              "wordsPerMinIndex": 4566.67,
+              "wordsPerMin": 45.67,
+              "operationsPerMin": 9,
+              "multiplicationsPerMinIndex": 1566.67,
+              "multiplicationsPerMin": 15.67
+            }
+          },
+          "grade": "1",
+          "name": "A",
+          "teacher": {
+            "firstName": "Docente1",
+            "id": "<id:18>",
+            "lastName": "Escuela1"
+          },
+          "goals": {
+            "multiplicationsPerMin": 1,
+            "operationsPerMin": 1,
+            "wordsPerMin": 1
+          },
+          "image": "<image-url>",
+          "id": "<id:20>",
+          "groupedWith": null
+        },
+        {
+          "students": [
+            {
+              "id": "<id:21>",
+              "firstName": "Luis",
+              "lastName": "Pérez",
+              "cardId": "30000009",
+              "cardType": null,
+              "birthdate": "2015-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": 10,
+                "multiplicationsPerMinIndex": "1000.00",
+                "operationsPerMin": 6,
+                "operationsPerMinIndex": "600.00",
+                "wordsPerMin": 35,
+                "wordsPerMinIndex": "3500.00",
+                "readingDate": "2026-10-15T12:00:00",
+                "mathDate": "2026-10-15T12:00:00",
+                "logicDate": "2026-10-15T12:00:00"
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:22>",
+              "firstName": "Ana",
+              "lastName": "Gómez",
+              "cardId": "30000010",
+              "cardType": null,
+              "birthdate": "2015-03-10T00:00:00",
+              "gender": "2",
+              "lapse1": {
+                "multiplicationsPerMin": 16,
+                "multiplicationsPerMinIndex": "1600.00",
+                "operationsPerMin": 10,
+                "operationsPerMinIndex": "1000.00",
+                "wordsPerMin": 48,
+                "wordsPerMinIndex": "4800.00",
+                "readingDate": "2026-10-15T12:00:00",
+                "mathDate": "2026-10-15T12:00:00",
+                "logicDate": "2026-10-15T12:00:00"
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:23>",
+              "firstName": "José",
+              "lastName": "Díaz",
+              "cardId": "30000011",
+              "cardType": null,
+              "birthdate": "2015-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": 22,
+                "multiplicationsPerMinIndex": "2200.00",
+                "operationsPerMin": 12,
+                "operationsPerMinIndex": "1200.00",
+                "wordsPerMin": 55,
+                "wordsPerMinIndex": "5500.00",
+                "readingDate": "2026-10-15T12:00:00",
+                "mathDate": "2026-10-15T12:00:00",
+                "logicDate": "2026-10-15T12:00:00"
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:24>",
+              "firstName": "Valentina",
+              "lastName": "Rivas",
+              "cardId": "30000012",
+              "cardType": null,
+              "birthdate": "2015-03-10T00:00:00",
+              "gender": "2",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:25>",
+              "firstName": "Miguel",
+              "lastName": "Castro",
+              "cardId": "30000013",
+              "cardType": null,
+              "birthdate": "2015-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            }
+          ],
+          "diagnostics": {
+            "lapse2": {
+              "operationsPerMinIndex": null,
+              "wordsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null
+            },
+            "lapse3": {
+              "operationsPerMinIndex": null,
+              "wordsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null
+            },
+            "lapse1": {
+              "operationsPerMinIndex": 933.33,
+              "wordsPerMinIndex": 4600,
+              "wordsPerMin": 46,
+              "operationsPerMin": 9.33,
+              "multiplicationsPerMinIndex": 1600,
+              "multiplicationsPerMin": 16
+            }
+          },
+          "grade": "2",
+          "name": "A",
+          "teacher": {
+            "firstName": "Docente2",
+            "id": "<id:26>",
+            "lastName": "Escuela1"
+          },
+          "goals": {
+            "multiplicationsPerMin": 1,
+            "operationsPerMin": 1,
+            "wordsPerMin": 1
+          },
+          "image": "<image-url>",
+          "id": "<id:28>",
+          "groupedWith": null
+        },
+        {
+          "students": [
+            {
+              "id": "<id:29>",
+              "firstName": "Luis",
+              "lastName": "Pérez",
+              "cardId": "30000014",
+              "cardType": null,
+              "birthdate": "2014-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:30>",
+              "firstName": "Ana",
+              "lastName": "Gómez",
+              "cardId": "30000015",
+              "cardType": null,
+              "birthdate": "2014-03-10T00:00:00",
+              "gender": "2",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:31>",
+              "firstName": "José",
+              "lastName": "Díaz",
+              "cardId": "30000016",
+              "cardType": null,
+              "birthdate": "2014-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:32>",
+              "firstName": "Valentina",
+              "lastName": "Rivas",
+              "cardId": "30000017",
+              "cardType": null,
+              "birthdate": "2014-03-10T00:00:00",
+              "gender": "2",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:33>",
+              "firstName": "Miguel",
+              "lastName": "Castro",
+              "cardId": "30000018",
+              "cardType": null,
+              "birthdate": "2014-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            }
+          ],
+          "diagnostics": {
+            "lapse2": {
+              "operationsPerMinIndex": null,
+              "wordsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null
+            },
+            "lapse3": {
+              "operationsPerMinIndex": null,
+              "wordsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null
+            },
+            "lapse1": {
+              "operationsPerMinIndex": null,
+              "wordsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null
+            }
+          },
+          "grade": "3",
+          "name": "A",
+          "teacher": {
+            "firstName": "Docente3",
+            "id": "<id:34>",
+            "lastName": "Escuela1"
+          },
+          "goals": {
+            "multiplicationsPerMin": 1,
+            "operationsPerMin": 1,
+            "wordsPerMin": 1
+          },
+          "image": "<image-url>",
+          "id": "<id:36>",
+          "groupedWith": null
+        }
+      ],
+      "requestId": "<id:38>"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/pecaprojects/yearbook/<id:1>?userId=<id:2>",
+    "status": 200,
+    "body": {
+      "pecaId": "<id:1>",
+      "userId": "<id:2>",
+      "status": 1,
+      "comments": null,
+      "isInApproval": true,
+      "sponsor": {
+        "name": "Padrino",
+        "image": "<image-url>",
+        "content": "Padrino de prueba: apoya la escuela con materiales de lectura."
+      },
+      "coordinator": {
+        "name": "Coordinador",
+        "image": "<image-url>",
+        "content": "Coordinador de prueba: acompaña a la escuela durante el año."
+      },
+      "school": {
+        "name": "Escuela",
+        "image": "<image-url>",
+        "content": "Escuela de prueba: tres secciones que aprenden entre samanes."
+      },
+      "historicalReview": {
+        "name": "Reseña histórica",
+        "image": "<image-url>",
+        "content": "<p>Reseña histórica nueva del amblemario QA. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas</p>"
+      },
+      "lapse1": {
+        "readingDiagnosticAnalysis": "<p>Análisis de lectura del amblemario QA</p>",
+        "mathDiagnosticAnalysis": "<p>Análisis de matemática del amblemario QA</p>",
+        "logicDiagnosticAnalysis": "<p>Análisis de lógica del amblemario QA</p>",
+        "diagnosticSummary": [
+          {
+            "grade": "1",
+            "name": "A",
+            "wordsPerMin": 45.67,
+            "wordsPerMinIndex": 4566.67,
+            "wordsPerMinCount": 3,
+            "multiplicationsPerMin": 15.67,
+            "multiplicationsPerMinIndex": 1566.67,
+            "multiplicationsPerMinCount": 3,
+            "operationsPerMin": 9,
+            "operationsPerMinIndex": 900,
+            "operationsPerMinCount": 3
+          },
+          {
+            "grade": "2",
+            "name": "A",
+            "wordsPerMin": 46,
+            "wordsPerMinIndex": 4600,
+            "wordsPerMinCount": 3,
+            "multiplicationsPerMin": 16,
+            "multiplicationsPerMinIndex": 1600,
+            "multiplicationsPerMinCount": 3,
+            "operationsPerMin": 9.33,
+            "operationsPerMinIndex": 933.33,
+            "operationsPerMinCount": 3
+          },
+          {
+            "grade": "3",
+            "name": "A",
+            "wordsPerMin": null,
+            "wordsPerMinIndex": null,
+            "wordsPerMinCount": 0,
+            "multiplicationsPerMin": null,
+            "multiplicationsPerMinIndex": null,
+            "multiplicationsPerMinCount": 0,
+            "operationsPerMin": null,
+            "operationsPerMinIndex": null,
+            "operationsPerMinCount": 0
+          }
+        ],
+        "activities": [
+          {
+            "id": "initialWorkshop",
+            "name": "Taller inicial",
+            "description": "Descripción del taller inicial del amblemario QA.",
+            "images": [
+              "<image-url>"
+            ],
+            "order": 1
+          },
+          {
+            "id": "lapsePlanning",
+            "name": "Planificación de lapso",
+            "description": "",
+            "images": [],
+            "order": 2
+          },
+          {
+            "id": "annualConvention",
+            "name": "Convención anual",
+            "description": "",
+            "images": [],
+            "order": 3
+          },
+          {
+            "id": "ambleCoins",
+            "name": "AmbLeMonedas",
+            "description": "",
+            "images": [],
+            "order": 4
+          },
+          {
+            "id": "olympics",
+            "name": "Olimpíada Recreativas de Matemática",
+            "description": "<p>Descripción nueva de la olimpíada de matemática del amblemario QA. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto si</p>",
+            "images": [
+              "<image-url>",
+              "<image-url>",
+              "<image-url>"
+            ],
+            "order": 5
+          },
+          {
+            "id": "<id:10>",
+            "name": "Huerto escolar",
+            "description": "<p>Descripción nueva del huerto escolar del amblemario QA. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de relleno que solo sirve para las pruebas del amblemario. Texto sintético de</p>",
+            "images": [
+              "<image-url>",
+              "<image>"
+            ],
+            "order": 10
+          }
+        ],
+        "environmentalSummary": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "environmentalDiagnosticAnalysis": ""
+      },
+      "lapse2": {
+        "diagnosticSummary": [
+          {
+            "grade": "1",
+            "name": "A",
+            "wordsPerMin": null,
+            "wordsPerMinIndex": null,
+            "wordsPerMinCount": 0,
+            "multiplicationsPerMin": null,
+            "multiplicationsPerMinIndex": null,
+            "multiplicationsPerMinCount": 0,
+            "operationsPerMin": null,
+            "operationsPerMinIndex": null,
+            "operationsPerMinCount": 0
+          },
+          {
+            "grade": "2",
+            "name": "A",
+            "wordsPerMin": null,
+            "wordsPerMinIndex": null,
+            "wordsPerMinCount": 0,
+            "multiplicationsPerMin": null,
+            "multiplicationsPerMinIndex": null,
+            "multiplicationsPerMinCount": 0,
+            "operationsPerMin": null,
+            "operationsPerMinIndex": null,
+            "operationsPerMinCount": 0
+          },
+          {
+            "grade": "3",
+            "name": "A",
+            "wordsPerMin": null,
+            "wordsPerMinIndex": null,
+            "wordsPerMinCount": 0,
+            "multiplicationsPerMin": null,
+            "multiplicationsPerMinIndex": null,
+            "multiplicationsPerMinCount": 0,
+            "operationsPerMin": null,
+            "operationsPerMinIndex": null,
+            "operationsPerMinCount": 0
+          }
+        ],
+        "activities": [
+          {
+            "id": "lapsePlanning",
+            "name": "Planificación de lapso",
+            "description": "",
+            "images": [],
+            "order": 1
+          },
+          {
+            "id": "ambleCoins",
+            "name": "AmbLeMonedas",
+            "description": "",
+            "images": [],
+            "order": 2
+          },
+          {
+            "id": "readingolympics",
+            "name": "Olimpíada Recreativas de Lengua",
+            "description": "",
+            "images": [],
+            "order": 3
+          },
+          {
+            "id": "specialActivity",
+            "name": "Actividad especial de lapso 2",
+            "description": "",
+            "images": [],
+            "order": 4
+          }
+        ],
+        "environmentalSummary": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "environmentalDiagnosticAnalysis": ""
+      },
+      "lapse3": {
+        "diagnosticSummary": [
+          {
+            "grade": "1",
+            "name": "A",
+            "wordsPerMin": null,
+            "wordsPerMinIndex": null,
+            "wordsPerMinCount": 0,
+            "multiplicationsPerMin": null,
+            "multiplicationsPerMinIndex": null,
+            "multiplicationsPerMinCount": 0,
+            "operationsPerMin": null,
+            "operationsPerMinIndex": null,
+            "operationsPerMinCount": 0
+          },
+          {
+            "grade": "2",
+            "name": "A",
+            "wordsPerMin": null,
+            "wordsPerMinIndex": null,
+            "wordsPerMinCount": 0,
+            "multiplicationsPerMin": null,
+            "multiplicationsPerMinIndex": null,
+            "multiplicationsPerMinCount": 0,
+            "operationsPerMin": null,
+            "operationsPerMinIndex": null,
+            "operationsPerMinCount": 0
+          },
+          {
+            "grade": "3",
+            "name": "A",
+            "wordsPerMin": null,
+            "wordsPerMinIndex": null,
+            "wordsPerMinCount": 0,
+            "multiplicationsPerMin": null,
+            "multiplicationsPerMinIndex": null,
+            "multiplicationsPerMinCount": 0,
+            "operationsPerMin": null,
+            "operationsPerMinIndex": null,
+            "operationsPerMinCount": 0
+          }
+        ],
+        "activities": [
+          {
+            "id": "lapsePlanning",
+            "name": "Planificación de lapso",
+            "description": "",
+            "images": [],
+            "order": 1
+          },
+          {
+            "id": "olympics",
+            "name": "Olimpíada Recreativas de Matemática",
+            "description": "",
+            "images": [],
+            "order": 3
+          }
+        ],
+        "environmentalSummary": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "environmentalDiagnosticAnalysis": ""
+      },
+      "groupPhoto": {
+        "name": "Foto de grupo",
+        "image": "<image-url>",
+        "content": "Foto de grupo de prueba de toda la escuela.",
+        "groupedSections": [],
+        "groupedSectionsContent": []
+      },
+      "sections": [
+        {
+          "students": [
+            {
+              "id": "<id:13>",
+              "firstName": "Luis",
+              "lastName": "Pérez",
+              "cardId": "30000004",
+              "cardType": null,
+              "birthdate": "2016-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": 12,
+                "multiplicationsPerMinIndex": "1200.00",
+                "operationsPerMin": 7,
+                "operationsPerMinIndex": "700.00",
+                "wordsPerMin": 40,
+                "wordsPerMinIndex": "4000.00",
+                "readingDate": "2026-10-15T12:00:00",
+                "mathDate": "2026-10-15T12:00:00",
+                "logicDate": "2026-10-15T12:00:00"
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:14>",
+              "firstName": "Ana",
+              "lastName": "Gómez",
+              "cardId": "30000005",
+              "cardType": null,
+              "birthdate": "2016-03-10T00:00:00",
+              "gender": "2",
+              "lapse1": {
+                "multiplicationsPerMin": 15,
+                "multiplicationsPerMinIndex": "1500.00",
+                "operationsPerMin": 9,
+                "operationsPerMinIndex": "900.00",
+                "wordsPerMin": 45,
+                "wordsPerMinIndex": "4500.00",
+                "readingDate": "2026-10-15T12:00:00",
+                "mathDate": "2026-10-15T12:00:00",
+                "logicDate": "2026-10-15T12:00:00"
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:15>",
+              "firstName": "José",
+              "lastName": "Díaz",
+              "cardId": "30000006",
+              "cardType": null,
+              "birthdate": "2016-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": 20,
+                "multiplicationsPerMinIndex": "2000.00",
+                "operationsPerMin": 11,
+                "operationsPerMinIndex": "1100.00",
+                "wordsPerMin": 52,
+                "wordsPerMinIndex": "5200.00",
+                "readingDate": "2026-10-15T12:00:00",
+                "mathDate": "2026-10-15T12:00:00",
+                "logicDate": "2026-10-15T12:00:00"
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:16>",
+              "firstName": "Valentina",
+              "lastName": "Rivas",
+              "cardId": "30000007",
+              "cardType": null,
+              "birthdate": "2016-03-10T00:00:00",
+              "gender": "2",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:17>",
+              "firstName": "Miguel",
+              "lastName": "Castro",
+              "cardId": "30000008",
+              "cardType": null,
+              "birthdate": "2016-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            }
+          ],
+          "diagnostics": {
+            "lapse2": {
+              "operationsPerMinIndex": null,
+              "wordsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null
+            },
+            "lapse3": {
+              "operationsPerMinIndex": null,
+              "wordsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null
+            },
+            "lapse1": {
+              "operationsPerMinIndex": 900,
+              "wordsPerMinIndex": 4566.67,
+              "wordsPerMin": 45.67,
+              "operationsPerMin": 9,
+              "multiplicationsPerMinIndex": 1566.67,
+              "multiplicationsPerMin": 15.67
+            }
+          },
+          "grade": "1",
+          "name": "A",
+          "teacher": {
+            "firstName": "Docente1",
+            "id": "<id:18>",
+            "lastName": "Escuela1"
+          },
+          "goals": {
+            "multiplicationsPerMin": 1,
+            "operationsPerMin": 1,
+            "wordsPerMin": 1
+          },
+          "image": "<image-url>",
+          "id": "<id:20>",
+          "groupedWith": null
+        },
+        {
+          "students": [
+            {
+              "id": "<id:21>",
+              "firstName": "Luis",
+              "lastName": "Pérez",
+              "cardId": "30000009",
+              "cardType": null,
+              "birthdate": "2015-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": 10,
+                "multiplicationsPerMinIndex": "1000.00",
+                "operationsPerMin": 6,
+                "operationsPerMinIndex": "600.00",
+                "wordsPerMin": 35,
+                "wordsPerMinIndex": "3500.00",
+                "readingDate": "2026-10-15T12:00:00",
+                "mathDate": "2026-10-15T12:00:00",
+                "logicDate": "2026-10-15T12:00:00"
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:22>",
+              "firstName": "Ana",
+              "lastName": "Gómez",
+              "cardId": "30000010",
+              "cardType": null,
+              "birthdate": "2015-03-10T00:00:00",
+              "gender": "2",
+              "lapse1": {
+                "multiplicationsPerMin": 16,
+                "multiplicationsPerMinIndex": "1600.00",
+                "operationsPerMin": 10,
+                "operationsPerMinIndex": "1000.00",
+                "wordsPerMin": 48,
+                "wordsPerMinIndex": "4800.00",
+                "readingDate": "2026-10-15T12:00:00",
+                "mathDate": "2026-10-15T12:00:00",
+                "logicDate": "2026-10-15T12:00:00"
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:23>",
+              "firstName": "José",
+              "lastName": "Díaz",
+              "cardId": "30000011",
+              "cardType": null,
+              "birthdate": "2015-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": 22,
+                "multiplicationsPerMinIndex": "2200.00",
+                "operationsPerMin": 12,
+                "operationsPerMinIndex": "1200.00",
+                "wordsPerMin": 55,
+                "wordsPerMinIndex": "5500.00",
+                "readingDate": "2026-10-15T12:00:00",
+                "mathDate": "2026-10-15T12:00:00",
+                "logicDate": "2026-10-15T12:00:00"
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:24>",
+              "firstName": "Valentina",
+              "lastName": "Rivas",
+              "cardId": "30000012",
+              "cardType": null,
+              "birthdate": "2015-03-10T00:00:00",
+              "gender": "2",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:25>",
+              "firstName": "Miguel",
+              "lastName": "Castro",
+              "cardId": "30000013",
+              "cardType": null,
+              "birthdate": "2015-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            }
+          ],
+          "diagnostics": {
+            "lapse2": {
+              "operationsPerMinIndex": null,
+              "wordsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null
+            },
+            "lapse3": {
+              "operationsPerMinIndex": null,
+              "wordsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null
+            },
+            "lapse1": {
+              "operationsPerMinIndex": 933.33,
+              "wordsPerMinIndex": 4600,
+              "wordsPerMin": 46,
+              "operationsPerMin": 9.33,
+              "multiplicationsPerMinIndex": 1600,
+              "multiplicationsPerMin": 16
+            }
+          },
+          "grade": "2",
+          "name": "A",
+          "teacher": {
+            "firstName": "Docente2",
+            "id": "<id:26>",
+            "lastName": "Escuela1"
+          },
+          "goals": {
+            "multiplicationsPerMin": 1,
+            "operationsPerMin": 1,
+            "wordsPerMin": 1
+          },
+          "image": "<image-url>",
+          "id": "<id:28>",
+          "groupedWith": null
+        },
+        {
+          "students": [
+            {
+              "id": "<id:29>",
+              "firstName": "Luis",
+              "lastName": "Pérez",
+              "cardId": "30000014",
+              "cardType": null,
+              "birthdate": "2014-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:30>",
+              "firstName": "Ana",
+              "lastName": "Gómez",
+              "cardId": "30000015",
+              "cardType": null,
+              "birthdate": "2014-03-10T00:00:00",
+              "gender": "2",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:31>",
+              "firstName": "José",
+              "lastName": "Díaz",
+              "cardId": "30000016",
+              "cardType": null,
+              "birthdate": "2014-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:32>",
+              "firstName": "Valentina",
+              "lastName": "Rivas",
+              "cardId": "30000017",
+              "cardType": null,
+              "birthdate": "2014-03-10T00:00:00",
+              "gender": "2",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            },
+            {
+              "id": "<id:33>",
+              "firstName": "Miguel",
+              "lastName": "Castro",
+              "cardId": "30000018",
+              "cardType": null,
+              "birthdate": "2014-03-10T00:00:00",
+              "gender": "1",
+              "lapse1": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse2": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "lapse3": {
+                "multiplicationsPerMin": null,
+                "multiplicationsPerMinIndex": null,
+                "operationsPerMin": null,
+                "operationsPerMinIndex": null,
+                "wordsPerMin": null,
+                "wordsPerMinIndex": null,
+                "readingDate": null,
+                "mathDate": null,
+                "logicDate": null
+              },
+              "createdAt": "<masked>",
+              "updatedAt": "<masked>"
+            }
+          ],
+          "diagnostics": {
+            "lapse2": {
+              "operationsPerMinIndex": null,
+              "wordsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null
+            },
+            "lapse3": {
+              "operationsPerMinIndex": null,
+              "wordsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null
+            },
+            "lapse1": {
+              "operationsPerMinIndex": null,
+              "wordsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null
+            }
+          },
+          "grade": "3",
+          "name": "A",
+          "teacher": {
+            "firstName": "Docente3",
+            "id": "<id:34>",
+            "lastName": "Escuela1"
+          },
+          "goals": {
+            "multiplicationsPerMin": 1,
+            "operationsPerMin": 1,
+            "wordsPerMin": 1
+          },
+          "image": "<image-url>",
+          "id": "<id:36>",
+          "groupedWith": null
+        }
+      ],
+      "requestId": "<id:38>"
+    }
+  },
+  {
+    "method": "PATCH",
+    "path": "//pecaprojects/<id:1>/printoptions",
+    "status": 200,
+    "body": {
+      "activitiesPrint": [
+        {
+          "name": "lapse1__Huerto escolar-<id:10>-section",
+          "print": true,
+          "expandGallery": false,
+          "lapse": "lapse1"
+        }
+      ]
+    }
+  },
+  {
+    "method": "PATCH",
+    "path": "//pecaprojects/<id:1>/printoptions",
+    "status": 200,
+    "body": {
+      "activitiesPrint": [
+        {
+          "name": "lapse1__Huerto escolar-<id:10>-section",
+          "print": true,
+          "expandGallery": true,
+          "lapse": "lapse1"
+        }
+      ]
+    }
+  },
+  {
+    "method": "PATCH",
+    "path": "//pecaprojects/<id:1>/printoptions",
+    "status": 200,
+    "body": {
+      "activitiesPrint": [
+        {
+          "name": "lapse1__Huerto escolar-<id:10>-section",
+          "print": false,
+          "expandGallery": true,
+          "lapse": "lapse1"
+        }
+      ]
+    }
+  },
+  {
+    "method": "PATCH",
+    "path": "//pecaprojects/<id:1>/printoptions",
+    "status": 200,
+    "body": {
+      "activitiesPrint": [
+        {
+          "name": "lapse1__Huerto escolar-<id:10>-section",
+          "print": true,
+          "expandGallery": true,
+          "lapse": "lapse1"
+        }
+      ]
+    }
+  }
+]

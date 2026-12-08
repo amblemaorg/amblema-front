@@ -19,9 +19,11 @@ recargada, y se captura la tabla (`*-linux.png`, `maxDiffPixels: 50`).
 | Spec | Flujos | Referencias |
 |---|---|---|
 | `school-data.spec.ts` | `/peca/datos-escuela`: docente (alta, edición, borrado), sección (alta, edición, borrado), estudiante (alta en la sección nueva, edición, cambio de sección, borrado), «Importar» con `files/students-single.xlsx`, «Importar múltiple» con `files/students-multiple.xlsx` y envío del formulario de la escuela | `teacher-*`, `section-*`, `student-*`, `import-single`, `import-multiple`, `school-form-request` (`.json` y `.png`) |
+| `yearbook.spec.ts` | `/peca/anuario-page`, en serie: edita el amblemario aprobado del seed (reseña histórica, imagen de una sección y dos actividades del lapso 1, «Huerto escolar» y «Olimpíada Recreativas de Matemática»), guarda cada formulario, apaga y enciende «Galería ampliada» y «Añadir al PDF», aprueba con `approveYearbook()` (nunca por el backoffice), recarga, abre la vista previa y descarga el PDF | `yearbook-save` (`.json`), `yearbook-pending`, `yearbook-approved-*`, `yearbook-preview-updated` (`.png`), `yearbook-updated.json` (estructura del PDF y texto de la vista previa) |
 
 Soporte: `session.ts` (`reseedAndLogin`, `approveYearbook`), `run-guard.ts`, `writes.ts`,
-`files/*.xlsx` (se regeneran con `node tools/make-student-fixtures.js`).
+`files/*.xlsx` (se regeneran con `node tools/make-student-fixtures.js`) y `files/yearbook-*.png` (imágenes
+sintéticas, `node tools/make-yearbook-images.js`).
 
 ## Normalización de las escrituras
 
@@ -55,6 +57,15 @@ Soporte: `session.ts` (`reseedAndLogin`, `approveYearbook`), `run-guard.ts`, `wr
   la prueba los cierra con un clic antes de capturar.
 - **Cursor:** antes de cada captura el puntero se aparca fuera de la tabla (una fila con el cursor
   encima se pinta más oscura).
+- **Amblemario:** cada «Guardar cambios» guarda su formulario y envía el amblemario completo
+  (`POST pecaprojects/yearbook/<id>?userId=<id>`, cuatro POST en el flujo); la reseña exige 800
+  caracteres como mínimo y una actividad, 1000. Tras cada guardado la página reconstruye el
+  acordeón (todo colapsado), así que la prueba espera al toast y a esa reconstrucción antes de seguir.
+  Los interruptores envían `PATCH //pecaprojects/<id>/printoptions` (doble barra, tal como lo
+  envía el front). Las imágenes de una actividad se añaden a las del seed. El PDF es raster
+  (html2canvas + jsPDF): sin capa de texto, se fija por estructura y el texto sale de la vista previa.
+  `[object Object]` en las páginas de diagnóstico de la vista previa es un fallo previo del front que
+  se mantiene en la referencia.
 
 ## Aviso: correo
 
