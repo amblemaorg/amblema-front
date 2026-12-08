@@ -26,7 +26,7 @@ infraestructura.
 | `npm run test:readonly` | Suite de solo lectura contra `ng serve` (`:2007`). |
 | `npm run test:update-baseline` | Regenera las referencias que han cambiado. Solo a propósito. |
 | `npm run build:dist` | Build AOT de la configuración por defecto en el contenedor hacia `.dist/`. |
-| `npm run build:prerender` | Prerender (tarea 8). |
+| `npm run build:prerender` | Prerenderiza las rutas públicas en el contenedor hacia `.prerender/` (unos 10 minutos). |
 | `npm run verify` | Semilla `--reset --with-webcontent`, suite y comprobación de que la BD no cambia. |
 | `npm run verify:dist` | Igual, contra la build compilada (`E2E_FRONTEND=dist`, `:2008`). |
 | `npm run report` | Abre el informe HTML. |
@@ -50,7 +50,13 @@ infraestructura.
   hosts externos conocidos y falla ante cualquier otro; anota las respuestas 5xx del API
   como `api-5xx`. Incluye `settle()` para esperar a que la página se estabilice antes de
   una captura.
-- `tools/`: `build-dist.sh`, `serve-dist.js`, `verify.sh`, `qa-db-counts.sh`.
+- `tests/prerender.ts` y `tests/prerender.spec.ts`: leen `.prerender/<ruta>/index.html` del
+  disco, lo reducen a `{ title, meta, canonical, text }` (sin hashes ni `_ngcontent-*`) y
+  lo comparan con `tests/prerender.spec.ts-snapshots/<ruta>.json`. Si falta `.prerender/`
+  la prueba falla ("run npm run build:prerender"): no se salta, para no ocultar que falta
+  el oráculo. Por eso `npm run verify:dist` exige un `npm run build:prerender` previo.
+- `tools/`: `build-dist.sh`, `build-prerender.sh`, `serve-dist.js`, `verify.sh`,
+  `qa-db-counts.sh`.
 
 ## Hosts externos abortados
 
@@ -74,6 +80,16 @@ aborta y hace fallar la prueba: hay que añadirlo a `ABORTED_HOSTS` si es legít
   `git status --short dist/` no queda vacío. Con Angular 11 el builder escribe directamente
   en `--output-path`; con el application builder (Angular 17+) lo hace en `browser/`. El
   script detecta ambos casos. Tarda unos 9 minutos con Angular 11 (webpack AOT).
+- `build-prerender.sh` escribe `.prerender-routes.txt` (rutas públicas; el slug de la escuela
+  y el id del post Quill 2 se consultan en `localhost:10505`, así que el backend debe estar
+  levantado con la semilla `--with-webcontent`), ejecuta `ng run amblema-web:prerender:e2e`
+  en el contenedor (configuraciones `e2e` de `angular.json`: AOT, salida en
+  `/tmp/e2e-prerender`, 2 procesos) y copia el resultado a `.prerender/`. Regenerarlo cuando
+  cambie `src/` o la semilla. Pasa `NG_BUILD_MAX_WORKERS=2` y `--max-old-space-size=3072` (un
+  primer build AOT murió por OOM) y `NODE_PATH=/app/node_modules` (el bundle del servidor
+  está en `/tmp` y necesita `domino`). Nunca con la suite en marcha (7,8 GB de RAM). Aplica
+  las mismas guardas que `build-dist.sh` y además falla si cambia `dist/`,
+  `src/sitemap.xml` o `prerender-routes.txt`.
 - `serve-dist.js <dir> <puerto>` sirve el fichero, o `<ruta>/index.html` si existe, o el
   `index.html` raíz (como el `try_files` de producción), para poder servir también el
   prerender.

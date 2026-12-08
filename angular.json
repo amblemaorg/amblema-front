@@ -80,6 +80,10 @@
                   "maximumError": "800kb"
                 }
               ]
+            },
+            "e2e": {
+              "aot": true,
+              "outputPath": "/tmp/e2e-prerender/browser"
             }
           }
         },
@@ -173,6 +177,9 @@
                 "scripts": false,
                 "styles": true
               }
+            },
+            "e2e": {
+              "outputPath": "/tmp/e2e-prerender/server"
             }
           }
         },
@@ -185,7 +192,13 @@
             "numProcesses": 5
           },
           "configurations": {
-            "production": {}
+            "production": {},
+            "e2e": {
+              "browserTarget": "amblema-web:build:e2e",
+              "serverTarget": "amblema-web:server:e2e",
+              "routesFile": "e2e-playwright/.prerender-routes.txt",
+              "numProcesses": 2
+            }
           }
         }
       }
