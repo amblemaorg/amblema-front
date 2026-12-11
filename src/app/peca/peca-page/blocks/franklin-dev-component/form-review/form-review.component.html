@@ -53,7 +53,7 @@
             isSaving ||
             (makingActionSubs$ | async).makingAction
           "
-          multiple
+          [attr.multiple]="settings.fields.inputImg.multiple ? '' : null"
         />
         <label
           [for]="settings.fields.inputImg.name"
@@ -67,6 +67,12 @@
         <p *ngIf="settings.fields.inputImg.sizeLimitMb">
           Las imágenes se optimizan automáticamente al cargarlas (máximo
           {{ maxSourceImageMb }} MB por archivo).
+        </p>
+        <p *ngIf="settings.fields.inputImg.aspectRatio">
+          Solo se permiten imágenes horizontales con relación de aspecto
+          {{ settings.fields.inputImg.aspectRatio.width }}:{{
+            settings.fields.inputImg.aspectRatio.height
+          }}.
         </p>
       </div>
       <ng2-smart-table
