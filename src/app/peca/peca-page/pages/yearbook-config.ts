@@ -34,6 +34,7 @@ export async function MapperYearBookWeb(
   contentOrder: YearbookContentOrder = {},
 ) {
   const inputFileSizeLimitMb = 1;
+  const inputImgAspectRatio = { width: 4, height: 3, tolerance: 0.02 };
 
   const pdfOptionsDefaultValues = await pdfYearbookService.getPrintOptions(
     yearBookData.pecaId,
@@ -317,6 +318,7 @@ export async function MapperYearBookWeb(
                 value: section.image,
                 disabled: /* yearBookData.isInApproval */ false,
                 sizeLimitMb: inputFileSizeLimitMb,
+                aspectRatio: inputImgAspectRatio,
               },
               button: {
                 text: 'Guardar cambios',
@@ -956,6 +958,7 @@ export async function MapperYearBookWeb(
                 value: images,
                 multiple: true,
                 sizeLimitMb: inputFileSizeLimitMb,
+                aspectRatio: inputImgAspectRatio,
               },
               description: {
                 label: `Descripción de ${name}`,
@@ -1082,6 +1085,7 @@ export async function MapperYearBookWeb(
                                   value: yearBookData.historicalReview.image,
                                   disabled: /* yearBookData.isInApproval */ false,
                                   sizeLimitMb: inputFileSizeLimitMb,
+                                  aspectRatio: inputImgAspectRatio,
                                 },
                                 description: {
                                   label: 'Descripción reseña histórica',
@@ -1132,6 +1136,7 @@ export async function MapperYearBookWeb(
                                   value: yearBookData.sponsor.image,
                                   disabled: /* yearBookData.isInApproval */ false,
                                   sizeLimitMb: inputFileSizeLimitMb,
+                                  aspectRatio: inputImgAspectRatio,
                                 },
                                 description: {
                                   label: 'Descripción de padrino',
@@ -1182,6 +1187,7 @@ export async function MapperYearBookWeb(
                                   value: yearBookData.coordinator.image,
                                   disabled: /* yearBookData.isInApproval */ false,
                                   sizeLimitMb: inputFileSizeLimitMb,
+                                  aspectRatio: inputImgAspectRatio,
                                 },
                                 description: {
                                   label: 'Descripción de coordinador',
@@ -1231,6 +1237,7 @@ export async function MapperYearBookWeb(
                                   value: yearBookData.school.image,
                                   disabled: /* yearBookData.isInApproval */ false,
                                   sizeLimitMb: inputFileSizeLimitMb,
+                                  aspectRatio: inputImgAspectRatio,
                                 },
                                 description: {
                                   label: 'Descripción de escuela',
@@ -1296,6 +1303,7 @@ export async function MapperYearBookWeb(
                                   value: yearBookData.groupPhoto ? yearBookData.groupPhoto.image : null,
                                   disabled: false,
                                   sizeLimitMb: inputFileSizeLimitMb,
+                                  aspectRatio: inputImgAspectRatio,
                                 },
                                 button: {
                                   text: 'Guardar cambios',

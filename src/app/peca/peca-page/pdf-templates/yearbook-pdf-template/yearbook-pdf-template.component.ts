@@ -559,6 +559,9 @@ export class YearbookPdfTemplateComponent implements OnInit, AfterViewInit {
       '6': '6to Grado',
     };
 
+    const sectionStoreId = (s: any) =>
+      `school-section__grade-${s.sectionGrade}-section-${s.sectionLetter}`;
+
     const processedSectionIds = new Set();
 
     for (let index = 0; index < schoolSections.length; index++) {
@@ -568,6 +571,12 @@ export class YearbookPdfTemplateComponent implements OnInit, AfterViewInit {
 
       // Group Photo Filter
       if (groupPhoto && groupPhoto.groupedSections && groupPhoto.groupedSections.includes(section.sectionId)) {
+        continue;
+      }
+
+      // Respetar el check "Añadir al PDF" de cada sección (incluso cuando está agrupada)
+      if (!this.willPrintedSection(sectionStoreId(section))) {
+        processedSectionIds.add(section.sectionId);
         continue;
       }
 
@@ -602,6 +611,13 @@ export class YearbookPdfTemplateComponent implements OnInit, AfterViewInit {
 
         for (const pId of pairedIds) {
           const pairedSection = schoolSections.find(s => s.sectionId === pId);
+          if (
+            pairedSection &&
+            !this.willPrintedSection(sectionStoreId(pairedSection))
+          ) {
+            // Sección desmarcada en "Añadir al PDF": se excluye del grupo sin afectar a las marcadas
+            continue;
+          }
           if (
             !pairedSection ||
             processedSectionIds.has(pairedSection.sectionId) ||
@@ -980,8 +996,10 @@ export class YearbookPdfTemplateComponent implements OnInit, AfterViewInit {
   }
 
   private willPrintedSection(store: string) {
+    const normalized = store ? store.toLowerCase() : '';
     const disabledSection = this.printOptions.disablePages.find(
-      (disabledSection) => disabledSection === store,
+      (disabledSection) =>
+        disabledSection && disabledSection.toLowerCase() === normalized,
     );
 
     if (disabledSection) return false;
