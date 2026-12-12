@@ -416,12 +416,25 @@ export class PecaComponent implements OnInit, OnDestroy {
         })
       })
       lapseOptions.sort((a, b) => a.order - b.order); 
+      if (i === 3) {
+        lapseOptions.push({
+          title: 'Valoración general de la escuela',
+          icon: 'icn-docentes',
+          link: 'valoracion-coordinador',
+          data: 'teacher_coevaluation',
+          parent: this.menu[i - 1],
+        })
+      }
       this.menu[i - 1].children = lapseOptions
     }
 
     const menu_items_to_hide = Object.keys(this.menu_permissions).reduce(
       (removable_items, permission) => {
-        if (permission.includes('_view') && !this.menu_permissions[permission])
+        if (
+          (permission.includes('_view') ||
+            permission === 'teacher_coevaluation') &&
+          !this.menu_permissions[permission]
+        )
           removable_items.push(permission)
         return removable_items
       },
