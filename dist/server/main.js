@@ -245132,7 +245132,7 @@ class PecaComponent {
               console.log(this.menu[i - 1]);
             }*/
             const lapse = pecaContent[`lapse${i}`];
-            const lapseOptions = this.menu[i - 1].children.reduce((options, option) => {
+            const fixedOptions = this.menu[i - 1].children.reduce((options, option) => {
                 if (i > 1 ||
                     ((option === null || option === void 0 ? void 0 : option.link) &&
                         (option.link != 'matricula-escolar-anterior' ||
@@ -245143,17 +245143,25 @@ class PecaComponent {
                     options.push(option);
                 return options;
             }, []);
+            const activityOptions = [];
             Object.keys(this.lapseOptionsConfig).map((lapsOpt) => {
                 if (lapsOpt !== 'activities' && lapse[lapsOpt]) {
                     const lapseOption = this.lapseOptionsConfig[lapsOpt];
-                    lapseOptions.push(Object.assign(Object.assign({}, lapseOption), { link: `lapso/${i}/${lapseOption.link}`, parent: this.menu[i - 1], order: lapse[lapsOpt].order ? lapse[lapsOpt].order : lapseOption.order }));
+                    const optOrder = typeof lapse[lapsOpt].order === 'number'
+                        ? lapse[lapsOpt].order
+                        : lapseOption.order;
+                    activityOptions.push(Object.assign(Object.assign({}, lapseOption), { link: `lapso/${i}/${lapseOption.link}`, parent: this.menu[i - 1], order: optOrder }));
                 }
             });
             lapse.activities.map((activity) => {
                 const { activities: lapseActivity } = this.lapseOptionsConfig;
-                lapseOptions.push(Object.assign(Object.assign({}, lapseActivity), { title: activity.name, link: `lapso/${i}/${lapseActivity.link}/${activity.devName}`, parent: this.menu[i - 1], order: activity.order ? activity.order : lapseActivity.order }));
+                const actOrder = typeof activity.order === 'number'
+                    ? activity.order
+                    : lapseActivity.order;
+                activityOptions.push(Object.assign(Object.assign({}, lapseActivity), { title: activity.name, link: `lapso/${i}/${lapseActivity.link}/${activity.devName}`, parent: this.menu[i - 1], order: actOrder }));
             });
-            lapseOptions.sort((a, b) => a.order - b.order);
+            activityOptions.sort((a, b) => a.order - b.order);
+            const lapseOptions = [...fixedOptions, ...activityOptions];
             if (i === 3) {
                 lapseOptions.push({
                     title: 'Valoración general de la escuela',
@@ -610132,15 +610140,24 @@ class YearbookPageComponent extends peca_page_component_1.PecaPageComponent {
                     yield this.loadContentOrder(data.activePecaContent.id);
                     const currentYearBook = Object.assign(Object.assign({}, data.activePecaContent.yearbook), { sections: sectionsArray, userId: data.user.id, pecaId: data.activePecaContent.id });
                     let { approvalHistory, isInApproval, pecaId, userId, } = currentYearBook;
-                    const yearbookHasNotApprovedRequest = !isInApproval && approvalHistory.length > 0;
                     const lastRequest = approvalHistory.length > 0
                         ? approvalHistory[approvalHistory.length - 1]
                         : null;
                     let currentStatus = lastRequest ? +lastRequest.status : 1;
                     let comments = lastRequest ? lastRequest.comments : null;
+                    const yearbookHasNotApprovedRequest = !isInApproval &&
+                        !!lastRequest &&
+                        currentStatus !== 2 &&
+                        currentStatus !== 4;
                     let newYearBook = Object.assign(Object.assign({}, currentYearBook), { status: currentStatus, comments });
                     if (isInApproval || yearbookHasNotApprovedRequest) {
                         const lastYearBookRequest = lastRequest.detail;
+                        const hasRichText = (value) => !!value &&
+                            String(value)
+                                .replace(/<[^>]*>/g, '')
+                                .replace(/&nbsp;/g, ' ')
+                                .trim().length > 0;
+                        const resolveText = (requested, fallback) => hasRichText(requested) ? requested : fallback || '';
                         // console.log('lastYearBookRequest', { lastRequest });
                         // Merge data from last yearbook in approval with updated yearbook data
                         newYearBook = {
@@ -610172,58 +610189,40 @@ class YearbookPageComponent extends peca_page_component_1.PecaPageComponent {
                                     .historicalReview.content }),
                             lapse1: Object.assign(Object.assign({}, currentYearBook.lapse1), { activities: currentYearBook.lapse1.activities.map((activity) => {
                                     const activityRequested = lastYearBookRequest.lapse1.activities.filter(({ id }) => activity.id === id);
-                                    const descriptionReturnValue = activityRequested.length > 0
+                                    const descriptionReturnValue = resolveText(activityRequested.length > 0
                                         ? activityRequested[0].description
-                                        : '';
+                                        : '', activity.description);
                                     const imagesReturnValue = activityRequested.length > 0
                                         ? activityRequested[0].images
                                         : [];
                                     return Object.assign(Object.assign({}, activity), { description: /* (this.ybData && lapse1Activities[activity.id] && lapse1Activities[activity.id].description && lapse1Activities[activity.id].description.length ? lapse1Activities[activity.id].description : false)
                                         ||  */ descriptionReturnValue, images: /* (this.ybData && lapse1Activities[activity.id] && lapse1Activities[activity.id].images && lapse1Activities[activity.id].images.length ? determineImgs(imagesReturnValue, lapse1Activities[activity.id].images) : false)
                                         ||  */ imagesReturnValue });
-                                }), logicDiagnosticAnalysis: 
-                                /* (this.ybData && this.ybData.lapse1.logicDiagnosticAnalysis && this.ybData.lapse1.logicDiagnosticAnalysis.length ? this.ybData.lapse1.logicDiagnosticAnalysis : false) ||  */ lastYearBookRequest
-                                    .lapse1.logicDiagnosticAnalysis, mathDiagnosticAnalysis: 
-                                /* (this.ybData && this.ybData.lapse1.mathDiagnosticAnalysis && this.ybData.lapse1.mathDiagnosticAnalysis.length ? this.ybData.lapse1.mathDiagnosticAnalysis : false) ||  */ lastYearBookRequest
-                                    .lapse1.mathDiagnosticAnalysis, readingDiagnosticAnalysis: 
-                                /* (this.ybData && this.ybData.lapse1.readingDiagnosticAnalysis && this.ybData.lapse1.readingDiagnosticAnalysis.length ? this.ybData.lapse1.readingDiagnosticAnalysis : false) ||  */ lastYearBookRequest
-                                    .lapse1.readingDiagnosticAnalysis, environmentalDiagnosticAnalysis: lastYearBookRequest.lapse1.environmentalDiagnosticAnalysis || '' }),
+                                }), logicDiagnosticAnalysis: resolveText(lastYearBookRequest.lapse1.logicDiagnosticAnalysis, currentYearBook.lapse1.logicDiagnosticAnalysis), mathDiagnosticAnalysis: resolveText(lastYearBookRequest.lapse1.mathDiagnosticAnalysis, currentYearBook.lapse1.mathDiagnosticAnalysis), readingDiagnosticAnalysis: resolveText(lastYearBookRequest.lapse1.readingDiagnosticAnalysis, currentYearBook.lapse1.readingDiagnosticAnalysis), environmentalDiagnosticAnalysis: resolveText(lastYearBookRequest.lapse1.environmentalDiagnosticAnalysis, currentYearBook.lapse1.environmentalDiagnosticAnalysis) }),
                             lapse2: Object.assign(Object.assign({}, currentYearBook.lapse2), { activities: currentYearBook.lapse2.activities.map((activity) => {
                                     const activityRequested = lastYearBookRequest.lapse2.activities.filter(({ id }) => activity.id === id);
-                                    const descriptionReturnValue = activityRequested.length > 0
+                                    const descriptionReturnValue = resolveText(activityRequested.length > 0
                                         ? activityRequested[0].description
-                                        : '';
+                                        : '', activity.description);
                                     const imagesReturnValue = activityRequested.length > 0
                                         ? activityRequested[0].images
                                         : [];
                                     return Object.assign(Object.assign({}, activity), { description: /* (this.ybData && lapse2Activities[activity.id] && lapse2Activities[activity.id].description && lapse2Activities[activity.id].description.length ? lapse2Activities[activity.id].description : false)
                                         ||  */ descriptionReturnValue, images: /* (this.ybData && lapse2Activities[activity.id] && lapse2Activities[activity.id].images && lapse2Activities[activity.id].images.length ? determineImgs(imagesReturnValue, lapse2Activities[activity.id].images) : false)
                                         ||  */ imagesReturnValue });
-                                }), logicDiagnosticAnalysis: 
-                                /* (this.ybData && this.ybData.lapse2.logicDiagnosticAnalysis && this.ybData.lapse2.logicDiagnosticAnalysis.length ? this.ybData.lapse2.logicDiagnosticAnalysis : false) ||  */ lastYearBookRequest
-                                    .lapse2.logicDiagnosticAnalysis, mathDiagnosticAnalysis: 
-                                /* (this.ybData && this.ybData.lapse2.mathDiagnosticAnalysis && this.ybData.lapse2.mathDiagnosticAnalysis.length ? this.ybData.lapse2.mathDiagnosticAnalysis : false) ||  */ lastYearBookRequest
-                                    .lapse2.mathDiagnosticAnalysis, readingDiagnosticAnalysis: 
-                                /* (this.ybData && this.ybData.lapse2.readingDiagnosticAnalysis && this.ybData.lapse2.readingDiagnosticAnalysis.length ? this.ybData.lapse2.readingDiagnosticAnalysis : false) ||  */ lastYearBookRequest
-                                    .lapse2.readingDiagnosticAnalysis, environmentalDiagnosticAnalysis: lastYearBookRequest.lapse2.environmentalDiagnosticAnalysis || '' }),
+                                }), logicDiagnosticAnalysis: resolveText(lastYearBookRequest.lapse2.logicDiagnosticAnalysis, currentYearBook.lapse2.logicDiagnosticAnalysis), mathDiagnosticAnalysis: resolveText(lastYearBookRequest.lapse2.mathDiagnosticAnalysis, currentYearBook.lapse2.mathDiagnosticAnalysis), readingDiagnosticAnalysis: resolveText(lastYearBookRequest.lapse2.readingDiagnosticAnalysis, currentYearBook.lapse2.readingDiagnosticAnalysis), environmentalDiagnosticAnalysis: resolveText(lastYearBookRequest.lapse2.environmentalDiagnosticAnalysis, currentYearBook.lapse2.environmentalDiagnosticAnalysis) }),
                             lapse3: Object.assign(Object.assign({}, currentYearBook.lapse3), { activities: currentYearBook.lapse3.activities.map((activity) => {
                                     const activityRequested = lastYearBookRequest.lapse3.activities.filter(({ id }) => activity.id === id);
-                                    const descriptionReturnValue = activityRequested.length > 0
+                                    const descriptionReturnValue = resolveText(activityRequested.length > 0
                                         ? activityRequested[0].description
-                                        : '';
+                                        : '', activity.description);
                                     const imagesReturnValue = activityRequested.length > 0
                                         ? activityRequested[0].images
                                         : [];
                                     return Object.assign(Object.assign({}, activity), { description: /* (this.ybData && lapse3Activities[activity.id] && lapse3Activities[activity.id].description && lapse3Activities[activity.id].description.length ? lapse3Activities[activity.id].description : false)
                                         ||  */ descriptionReturnValue, images: /* (this.ybData && lapse3Activities[activity.id] && lapse3Activities[activity.id].images && lapse3Activities[activity.id].images.length ? determineImgs(imagesReturnValue, lapse3Activities[activity.id].images) : false)
                                         ||  */ imagesReturnValue });
-                                }), logicDiagnosticAnalysis: 
-                                /* (this.ybData && this.ybData.lapse3.logicDiagnosticAnalysis && this.ybData.lapse3.logicDiagnosticAnalysis.length ? this.ybData.lapse3.logicDiagnosticAnalysis : false) ||  */ lastYearBookRequest
-                                    .lapse3.logicDiagnosticAnalysis, mathDiagnosticAnalysis: 
-                                /* (this.ybData && this.ybData.lapse3.mathDiagnosticAnalysis && this.ybData.lapse3.mathDiagnosticAnalysis.length ? this.ybData.lapse3.mathDiagnosticAnalysis : false) ||  */ lastYearBookRequest
-                                    .lapse3.mathDiagnosticAnalysis, readingDiagnosticAnalysis: 
-                                /* (this.ybData && this.ybData.lapse3.readingDiagnosticAnalysis && this.ybData.lapse3.readingDiagnosticAnalysis.length ? this.ybData.lapse3.readingDiagnosticAnalysis : false) ||  */ lastYearBookRequest
-                                    .lapse3.readingDiagnosticAnalysis, environmentalDiagnosticAnalysis: lastYearBookRequest.lapse3.environmentalDiagnosticAnalysis || '' }),
+                                }), logicDiagnosticAnalysis: resolveText(lastYearBookRequest.lapse3.logicDiagnosticAnalysis, currentYearBook.lapse3.logicDiagnosticAnalysis), mathDiagnosticAnalysis: resolveText(lastYearBookRequest.lapse3.mathDiagnosticAnalysis, currentYearBook.lapse3.mathDiagnosticAnalysis), readingDiagnosticAnalysis: resolveText(lastYearBookRequest.lapse3.readingDiagnosticAnalysis, currentYearBook.lapse3.readingDiagnosticAnalysis), environmentalDiagnosticAnalysis: resolveText(lastYearBookRequest.lapse3.environmentalDiagnosticAnalysis, currentYearBook.lapse3.environmentalDiagnosticAnalysis) }),
                             groupPhoto: lastYearBookRequest.groupPhoto || currentYearBook.groupPhoto || null,
                             sections: currentYearBook.sections.map((section) => {
                                 const sectionRequested = lastYearBookRequest.sections.filter(({ id }) => section.id === id);
@@ -610248,19 +610247,38 @@ class YearbookPageComponent extends peca_page_component_1.PecaPageComponent {
                         }
                     }
                     if (activePecaContentAmblemario) {
-                        // console.log(
-                        //   'yearbook with will pecaData have been overwritten',
-                        //   { activePecaContentAmblemario },
-                        // );
                         // Temporal solution while is fixed back-end problem
                         const { detail } = activePecaContentAmblemario;
-                        const pecaData = Object.assign(Object.assign({}, data.activePecaContent), { school: Object.assign(Object.assign({}, data.activePecaContent.school), { sections: sectionsArray }), yearbook: detail });
-                        // console.log('pecaData with yearbook overwritten', {
-                        //   pecaData,
-                        // });
+                        const mergeLapseForPdf = (detailLapse, approvedLapse) => {
+                            const baseLapse = detailLapse || approvedLapse || {};
+                            const approvedActivities = (approvedLapse && approvedLapse.activities) || [];
+                            const detailActivities = (detailLapse && detailLapse.activities) || [];
+                            const approvedById = approvedActivities.reduce((acc, act) => {
+                                acc[act.id] = act;
+                                return acc;
+                            }, {});
+                            const sourceActivities = detailActivities.length > 0
+                                ? detailActivities
+                                : approvedActivities;
+                            const activities = sourceActivities.map((act) => {
+                                const approvedAct = approvedById[act.id];
+                                return Object.assign(Object.assign({}, act), { description: approvedAct
+                                        ? approvedAct.description
+                                        : act.description });
+                            });
+                            return Object.assign(Object.assign({}, baseLapse), { activities, readingDiagnosticAnalysis: approvedLapse
+                                    ? approvedLapse.readingDiagnosticAnalysis
+                                    : baseLapse.readingDiagnosticAnalysis, mathDiagnosticAnalysis: approvedLapse
+                                    ? approvedLapse.mathDiagnosticAnalysis
+                                    : baseLapse.mathDiagnosticAnalysis, logicDiagnosticAnalysis: approvedLapse
+                                    ? approvedLapse.logicDiagnosticAnalysis
+                                    : baseLapse.logicDiagnosticAnalysis, environmentalDiagnosticAnalysis: approvedLapse
+                                    ? approvedLapse.environmentalDiagnosticAnalysis
+                                    : baseLapse.environmentalDiagnosticAnalysis });
+                        };
+                        const pecaData = Object.assign(Object.assign({}, data.activePecaContent), { school: Object.assign(Object.assign({}, data.activePecaContent.school), { sections: sectionsArray }), yearbook: Object.assign(Object.assign({}, detail), { lapse1: mergeLapseForPdf(detail.lapse1, currentYearBook.lapse1), lapse2: mergeLapseForPdf(detail.lapse2, currentYearBook.lapse2), lapse3: mergeLapseForPdf(detail.lapse3, currentYearBook.lapse3) }) });
                         this.setAmblemarioData(pecaData, lastRequest, amblemario_mapper_1.amblemarioMapper);
                         this.setPdfData(this.pecaData);
-                        // console.log({ pecaDataPDF: this.pecaData });
                     }
                     const diagnosticGoalTableData = yield this.pdfYearbookService.getGoalSettingsTable();
                     const yearBookConfig = yield yearbook_config_1.MapperYearBookWeb(newYearBook, diagnosticGoalTableData, this.pdfYearbookService, permissionsObj, this.store, this.contentOrder);

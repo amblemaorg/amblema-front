@@ -374,7 +374,7 @@ export class PecaComponent implements OnInit, OnDestroy {
         console.log(this.menu[i - 1]);
       }*/
       const lapse = pecaContent[`lapse${i}`]
-      const lapseOptions = this.menu[i - 1].children.reduce(
+      const fixedOptions = this.menu[i - 1].children.reduce(
         (options, option) => {
           if (
             i > 1 ||
@@ -391,31 +391,42 @@ export class PecaComponent implements OnInit, OnDestroy {
         [],
       )
 
+      const activityOptions = []
+
       Object.keys(this.lapseOptionsConfig).map((lapsOpt) => {
         if (lapsOpt !== 'activities' && lapse[lapsOpt]) {
           const lapseOption = this.lapseOptionsConfig[lapsOpt]
-          
-          lapseOptions.push({
+          const optOrder =
+            typeof lapse[lapsOpt].order === 'number'
+              ? lapse[lapsOpt].order
+              : lapseOption.order
+
+          activityOptions.push({
             ...lapseOption,
             link: `lapso/${i}/${lapseOption.link}`,
             parent: this.menu[i - 1],
-            order: lapse[lapsOpt].order ? lapse[lapsOpt].order : lapseOption.order
+            order: optOrder,
           })
         }
       })
 
       lapse.activities.map((activity) => {
         const { activities: lapseActivity } = this.lapseOptionsConfig
+        const actOrder =
+          typeof activity.order === 'number'
+            ? activity.order
+            : lapseActivity.order
 
-        lapseOptions.push({
+        activityOptions.push({
           ...lapseActivity,
           title: activity.name,
           link: `lapso/${i}/${lapseActivity.link}/${activity.devName}`,
           parent: this.menu[i - 1],
-          order: activity.order ? activity.order : lapseActivity.order
+          order: actOrder,
         })
       })
-      lapseOptions.sort((a, b) => a.order - b.order); 
+      activityOptions.sort((a, b) => a.order - b.order)
+      const lapseOptions = [...fixedOptions, ...activityOptions]
       if (i === 3) {
         lapseOptions.push({
           title: 'Valoración general de la escuela',
