@@ -141199,35 +141199,36 @@ function View_FormReviewComponent_3(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(
 function View_FormReviewComponent_5(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [" Cargar archivo "]))], null, null); }
 function View_FormReviewComponent_6(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [" Archivo cargado "]))], null, null); }
 function View_FormReviewComponent_7(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "p", [], null, null, null, null, null)), (_l()(), i1.ɵted(1, null, [" Las im\u00E1genes se optimizan autom\u00E1ticamente al cargarlas (m\u00E1ximo ", " MB por archivo). "]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.maxSourceImageMb; _ck(_v, 1, 0, currVal_0); }); }
-function View_FormReviewComponent_4(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 11, "div", [["class", "form-group text-left"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 2, "input", [["accept", "image/*"], ["class", "input-file"], ["multiple", ""], ["type", "file"]], [[8, "name", 0], [8, "id", 0], [8, "disabled", 0], [8, "readOnly", 0]], [[null, "change"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("change" === en)) {
+function View_FormReviewComponent_8(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "p", [], null, null, null, null, null)), (_l()(), i1.ɵted(1, null, [" Solo se permiten im\u00E1genes horizontales con relaci\u00F3n de aspecto ", ":", ". "]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.settings.fields.inputImg.aspectRatio.width; var currVal_1 = _co.settings.fields.inputImg.aspectRatio.height; _ck(_v, 1, 0, currVal_0, currVal_1); }); }
+function View_FormReviewComponent_4(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 13, "div", [["class", "form-group text-left"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 2, "input", [["accept", "image/*"], ["class", "input-file"], ["type", "file"]], [[8, "name", 0], [8, "id", 0], [8, "disabled", 0], [8, "readOnly", 0], [1, "multiple", 0]], [[null, "change"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("change" === en)) {
         var pd_0 = (_co.onUploadImage($event) !== false);
         ad = (pd_0 && ad);
-    } return ad; }, null, null)), i1.ɵpid(131072, i4.AsyncPipe, [i1.ChangeDetectorRef]), i1.ɵpid(131072, i4.AsyncPipe, [i1.ChangeDetectorRef]), (_l()(), i1.ɵeld(4, 0, null, null, 5, "label", [["class", "btn btn-tertiary js-labelFile"]], [[8, "htmlFor", 0]], null, null, null, null)), (_l()(), i1.ɵeld(5, 0, null, null, 4, "span", [["class", "js-fileName"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_5)), i1.ɵdid(7, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_6)), i1.ɵdid(9, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_7)), i1.ɵdid(11, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_5 = !_co.hasUploadedImage; _ck(_v, 7, 0, currVal_5); var currVal_6 = _co.hasUploadedImage; _ck(_v, 9, 0, currVal_6); var currVal_7 = _co.settings.fields.inputImg.sizeLimitMb; _ck(_v, 11, 0, currVal_7); }, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.settings.fields.inputImg.name; var currVal_1 = _co.settings.fields.inputImg.name; var currVal_2 = ((_co.settings.fields.inputImg.disabled || _co.isSaving) || i1.ɵunv(_v, 1, 2, i1.ɵnov(_v, 2).transform(_co.makingActionSubs$)).makingAction); var currVal_3 = ((_co.settings.fields.inputImg.disabled || _co.isSaving) || i1.ɵunv(_v, 1, 3, i1.ɵnov(_v, 3).transform(_co.makingActionSubs$)).makingAction); _ck(_v, 1, 0, currVal_0, currVal_1, currVal_2, currVal_3); var currVal_4 = _co.settings.fields.inputImg.name; _ck(_v, 4, 0, currVal_4); }); }
-function View_FormReviewComponent_8(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "ng2-smart-table", [], null, [[null, "custom"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("custom" === en)) {
+    } return ad; }, null, null)), i1.ɵpid(131072, i4.AsyncPipe, [i1.ChangeDetectorRef]), i1.ɵpid(131072, i4.AsyncPipe, [i1.ChangeDetectorRef]), (_l()(), i1.ɵeld(4, 0, null, null, 5, "label", [["class", "btn btn-tertiary js-labelFile"]], [[8, "htmlFor", 0]], null, null, null, null)), (_l()(), i1.ɵeld(5, 0, null, null, 4, "span", [["class", "js-fileName"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_5)), i1.ɵdid(7, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_6)), i1.ɵdid(9, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_7)), i1.ɵdid(11, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_8)), i1.ɵdid(13, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_6 = !_co.hasUploadedImage; _ck(_v, 7, 0, currVal_6); var currVal_7 = _co.hasUploadedImage; _ck(_v, 9, 0, currVal_7); var currVal_8 = _co.settings.fields.inputImg.sizeLimitMb; _ck(_v, 11, 0, currVal_8); var currVal_9 = _co.settings.fields.inputImg.aspectRatio; _ck(_v, 13, 0, currVal_9); }, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.settings.fields.inputImg.name; var currVal_1 = _co.settings.fields.inputImg.name; var currVal_2 = ((_co.settings.fields.inputImg.disabled || _co.isSaving) || i1.ɵunv(_v, 1, 2, i1.ɵnov(_v, 2).transform(_co.makingActionSubs$)).makingAction); var currVal_3 = ((_co.settings.fields.inputImg.disabled || _co.isSaving) || i1.ɵunv(_v, 1, 3, i1.ɵnov(_v, 3).transform(_co.makingActionSubs$)).makingAction); var currVal_4 = (_co.settings.fields.inputImg.multiple ? "" : null); _ck(_v, 1, 0, currVal_0, currVal_1, currVal_2, currVal_3, currVal_4); var currVal_5 = _co.settings.fields.inputImg.name; _ck(_v, 4, 0, currVal_5); }); }
+function View_FormReviewComponent_9(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "ng2-smart-table", [], null, [[null, "custom"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("custom" === en)) {
         var pd_0 = (_co.onTableActions($event) !== false);
         ad = (pd_0 && ad);
     } return ad; }, i5.View_Ng2SmartTableComponent_0, i5.RenderType_Ng2SmartTableComponent)), i1.ɵdid(1, 704512, null, 0, i6.Ng2SmartTableComponent, [], { source: [0, "source"], settings: [1, "settings"] }, { custom: "custom" })], function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.source; var currVal_1 = _co.tableImages; _ck(_v, 1, 0, currVal_0, currVal_1); }, null); }
-function View_FormReviewComponent_1(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 10, "div", [["class", "form-group"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "label", [["class", "label"]], null, null, null, null, null)), (_l()(), i1.ɵted(2, null, ["", ""])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_2)), i1.ɵdid(4, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_3)), i1.ɵdid(6, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_4)), i1.ɵdid(8, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_8)), i1.ɵdid(10, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_1 = (!_co.settings.fields.inputImg.multiple && _co.form.get("inputImg").value); _ck(_v, 4, 0, currVal_1); var currVal_2 = _co.msgErrorFile; _ck(_v, 6, 0, currVal_2); var currVal_3 = _co.settings.fields.inputImg; _ck(_v, 8, 0, currVal_3); var currVal_4 = _co.settings.fields.inputImg.multiple; _ck(_v, 10, 0, currVal_4); }, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.settings.fields.inputImg.label; _ck(_v, 2, 0, currVal_0); }); }
-function View_FormReviewComponent_11(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(1, null, ["/", ""]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.settings.fields.description.maxLength; _ck(_v, 1, 0, currVal_0); }); }
-function View_FormReviewComponent_12(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [" (Excedido) "]))], null, null); }
-function View_FormReviewComponent_13(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(1, null, [" (M\u00EDnimo ", ") "]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.settings.fields.description.minLength; _ck(_v, 1, 0, currVal_0); }); }
-function View_FormReviewComponent_10(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 10, "p", [], null, null, null, null, null)), i1.ɵdid(1, 278528, null, 0, i4.NgClass, [i1.IterableDiffers, i1.KeyValueDiffers, i1.ElementRef, i1.Renderer2], { ngClass: [0, "ngClass"] }, null), i1.ɵpod(2, { "text-danger": 0 }), (_l()(), i1.ɵted(3, null, [" Cantidad de caracteres: ", ""])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_11)), i1.ɵdid(5, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵted(-1, null, [". "])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_12)), i1.ɵdid(8, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_13)), i1.ɵdid(10, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_0 = _ck(_v, 2, 0, (_co.formControlHasError("description", "maxlength") || _co.formControlHasError("description", "minlength"))); _ck(_v, 1, 0, currVal_0); var currVal_2 = _co.settings.fields.description.maxLength; _ck(_v, 5, 0, currVal_2); var currVal_3 = _co.formControlHasError("description", "maxlength"); _ck(_v, 8, 0, currVal_3); var currVal_4 = _co.formControlHasError("description", "minlength"); _ck(_v, 10, 0, currVal_4); }, function (_ck, _v) { var _co = _v.component; var currVal_1 = _co.cleanTextLength(_co.form.get("description").value); _ck(_v, 3, 0, currVal_1); }); }
-function View_FormReviewComponent_9(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 12, "div", [["class", "form-group"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "label", [["class", "label"]], null, null, null, null, null)), (_l()(), i1.ɵted(2, null, [" ", " "])), (_l()(), i1.ɵeld(3, 0, null, null, 7, "quill-editor", [["class", "quill-editor--review"], ["formControlName", "description"]], [[2, "ng-untouched", null], [2, "ng-touched", null], [2, "ng-pristine", null], [2, "ng-dirty", null], [2, "ng-valid", null], [2, "ng-invalid", null], [2, "ng-pending", null]], [[null, "onEditorCreated"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("onEditorCreated" === en)) {
+function View_FormReviewComponent_1(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 10, "div", [["class", "form-group"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "label", [["class", "label"]], null, null, null, null, null)), (_l()(), i1.ɵted(2, null, ["", ""])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_2)), i1.ɵdid(4, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_3)), i1.ɵdid(6, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_4)), i1.ɵdid(8, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_9)), i1.ɵdid(10, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_1 = (!_co.settings.fields.inputImg.multiple && _co.form.get("inputImg").value); _ck(_v, 4, 0, currVal_1); var currVal_2 = _co.msgErrorFile; _ck(_v, 6, 0, currVal_2); var currVal_3 = _co.settings.fields.inputImg; _ck(_v, 8, 0, currVal_3); var currVal_4 = _co.settings.fields.inputImg.multiple; _ck(_v, 10, 0, currVal_4); }, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.settings.fields.inputImg.label; _ck(_v, 2, 0, currVal_0); }); }
+function View_FormReviewComponent_12(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(1, null, ["/", ""]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.settings.fields.description.maxLength; _ck(_v, 1, 0, currVal_0); }); }
+function View_FormReviewComponent_13(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(-1, null, [" (Excedido) "]))], null, null); }
+function View_FormReviewComponent_14(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "span", [], null, null, null, null, null)), (_l()(), i1.ɵted(1, null, [" (M\u00EDnimo ", ") "]))], null, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.settings.fields.description.minLength; _ck(_v, 1, 0, currVal_0); }); }
+function View_FormReviewComponent_11(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 10, "p", [], null, null, null, null, null)), i1.ɵdid(1, 278528, null, 0, i4.NgClass, [i1.IterableDiffers, i1.KeyValueDiffers, i1.ElementRef, i1.Renderer2], { ngClass: [0, "ngClass"] }, null), i1.ɵpod(2, { "text-danger": 0 }), (_l()(), i1.ɵted(3, null, [" Cantidad de caracteres: ", ""])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_12)), i1.ɵdid(5, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵted(-1, null, [". "])), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_13)), i1.ɵdid(8, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_14)), i1.ɵdid(10, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_0 = _ck(_v, 2, 0, (_co.formControlHasError("description", "maxlength") || _co.formControlHasError("description", "minlength"))); _ck(_v, 1, 0, currVal_0); var currVal_2 = _co.settings.fields.description.maxLength; _ck(_v, 5, 0, currVal_2); var currVal_3 = _co.formControlHasError("description", "maxlength"); _ck(_v, 8, 0, currVal_3); var currVal_4 = _co.formControlHasError("description", "minlength"); _ck(_v, 10, 0, currVal_4); }, function (_ck, _v) { var _co = _v.component; var currVal_1 = _co.cleanTextLength(_co.form.get("description").value); _ck(_v, 3, 0, currVal_1); }); }
+function View_FormReviewComponent_10(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 12, "div", [["class", "form-group"]], null, null, null, null, null)), (_l()(), i1.ɵeld(1, 0, null, null, 1, "label", [["class", "label"]], null, null, null, null, null)), (_l()(), i1.ɵted(2, null, [" ", " "])), (_l()(), i1.ɵeld(3, 0, null, null, 7, "quill-editor", [["class", "quill-editor--review"], ["formControlName", "description"]], [[2, "ng-untouched", null], [2, "ng-touched", null], [2, "ng-pristine", null], [2, "ng-dirty", null], [2, "ng-valid", null], [2, "ng-invalid", null], [2, "ng-pending", null]], [[null, "onEditorCreated"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("onEditorCreated" === en)) {
         var pd_0 = (_co.onEditorCreated($event) !== false);
         ad = (pd_0 && ad);
-    } return ad; }, i7.View_QuillEditorComponent_0, i7.RenderType_QuillEditorComponent)), i1.ɵdid(4, 4898816, null, 0, i8.QuillEditorComponent, [i1.ElementRef, i9.DomSanitizer, i4.DOCUMENT, i1.PLATFORM_ID, i1.Renderer2, i1.NgZone, i8.QuillService], { modules: [0, "modules"], readOnly: [1, "readOnly"], placeholder: [2, "placeholder"], styles: [3, "styles"] }, { onEditorCreated: "onEditorCreated" }), i1.ɵpod(5, { "min-height": 0 }), i1.ɵprd(1024, null, i10.NG_VALIDATORS, function (p0_0) { return [p0_0]; }, [i8.QuillEditorComponent]), i1.ɵprd(1024, null, i10.NG_VALUE_ACCESSOR, function (p0_0) { return [p0_0]; }, [i8.QuillEditorComponent]), i1.ɵdid(8, 671744, null, 0, i10.FormControlName, [[3, i10.ControlContainer], [6, i10.NG_VALIDATORS], [8, null], [6, i10.NG_VALUE_ACCESSOR], [2, i10.ɵangular_packages_forms_forms_p]], { name: [0, "name"] }, null), i1.ɵprd(2048, null, i10.NgControl, null, [i10.FormControlName]), i1.ɵdid(10, 16384, null, 0, i10.NgControlStatus, [[4, i10.NgControl]], null, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_10)), i1.ɵdid(12, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_8 = _co.quillModules; var currVal_9 = _co.settings.fields.description.disabled; var currVal_10 = _co.settings.fields.description.placeholder; var currVal_11 = _ck(_v, 5, 0, "180px"); _ck(_v, 4, 0, currVal_8, currVal_9, currVal_10, currVal_11); var currVal_12 = "description"; _ck(_v, 8, 0, currVal_12); var currVal_13 = (_co.settings.fields.description.maxLength || _co.settings.fields.description.minLength); _ck(_v, 12, 0, currVal_13); }, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.settings.fields.description.label; _ck(_v, 2, 0, currVal_0); var currVal_1 = i1.ɵnov(_v, 10).ngClassUntouched; var currVal_2 = i1.ɵnov(_v, 10).ngClassTouched; var currVal_3 = i1.ɵnov(_v, 10).ngClassPristine; var currVal_4 = i1.ɵnov(_v, 10).ngClassDirty; var currVal_5 = i1.ɵnov(_v, 10).ngClassValid; var currVal_6 = i1.ɵnov(_v, 10).ngClassInvalid; var currVal_7 = i1.ɵnov(_v, 10).ngClassPending; _ck(_v, 3, 0, currVal_1, currVal_2, currVal_3, currVal_4, currVal_5, currVal_6, currVal_7); }); }
-function View_FormReviewComponent_14(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 6, "button", [["class", "btn btn-danger col-12 col-lg-auto btn-cancel"], ["nbButton", ""], ["status", "danger"], ["type", "button"]], [[2, "d-none", null], [2, "appearance-filled", null], [2, "appearance-outline", null], [2, "appearance-ghost", null], [2, "appearance-hero", null], [2, "full-width", null], [1, "aria-disabled", 0], [2, "btn-disabled", null], [1, "tabindex", 0], [2, "size-tiny", null], [2, "size-small", null], [2, "size-medium", null], [2, "size-large", null], [2, "size-giant", null], [2, "status-primary", null], [2, "status-info", null], [2, "status-success", null], [2, "status-warning", null], [2, "status-danger", null], [2, "status-basic", null], [2, "status-control", null], [2, "shape-rectangle", null], [2, "shape-round", null], [2, "shape-semi-round", null], [2, "icon-start", null], [2, "icon-end", null]], [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
+    } return ad; }, i7.View_QuillEditorComponent_0, i7.RenderType_QuillEditorComponent)), i1.ɵdid(4, 4898816, null, 0, i8.QuillEditorComponent, [i1.ElementRef, i9.DomSanitizer, i4.DOCUMENT, i1.PLATFORM_ID, i1.Renderer2, i1.NgZone, i8.QuillService], { modules: [0, "modules"], readOnly: [1, "readOnly"], placeholder: [2, "placeholder"], styles: [3, "styles"] }, { onEditorCreated: "onEditorCreated" }), i1.ɵpod(5, { "min-height": 0 }), i1.ɵprd(1024, null, i10.NG_VALIDATORS, function (p0_0) { return [p0_0]; }, [i8.QuillEditorComponent]), i1.ɵprd(1024, null, i10.NG_VALUE_ACCESSOR, function (p0_0) { return [p0_0]; }, [i8.QuillEditorComponent]), i1.ɵdid(8, 671744, null, 0, i10.FormControlName, [[3, i10.ControlContainer], [6, i10.NG_VALIDATORS], [8, null], [6, i10.NG_VALUE_ACCESSOR], [2, i10.ɵangular_packages_forms_forms_p]], { name: [0, "name"] }, null), i1.ɵprd(2048, null, i10.NgControl, null, [i10.FormControlName]), i1.ɵdid(10, 16384, null, 0, i10.NgControlStatus, [[4, i10.NgControl]], null, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_11)), i1.ɵdid(12, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_8 = _co.quillModules; var currVal_9 = _co.settings.fields.description.disabled; var currVal_10 = _co.settings.fields.description.placeholder; var currVal_11 = _ck(_v, 5, 0, "180px"); _ck(_v, 4, 0, currVal_8, currVal_9, currVal_10, currVal_11); var currVal_12 = "description"; _ck(_v, 8, 0, currVal_12); var currVal_13 = (_co.settings.fields.description.maxLength || _co.settings.fields.description.minLength); _ck(_v, 12, 0, currVal_13); }, function (_ck, _v) { var _co = _v.component; var currVal_0 = _co.settings.fields.description.label; _ck(_v, 2, 0, currVal_0); var currVal_1 = i1.ɵnov(_v, 10).ngClassUntouched; var currVal_2 = i1.ɵnov(_v, 10).ngClassTouched; var currVal_3 = i1.ɵnov(_v, 10).ngClassPristine; var currVal_4 = i1.ɵnov(_v, 10).ngClassDirty; var currVal_5 = i1.ɵnov(_v, 10).ngClassValid; var currVal_6 = i1.ɵnov(_v, 10).ngClassInvalid; var currVal_7 = i1.ɵnov(_v, 10).ngClassPending; _ck(_v, 3, 0, currVal_1, currVal_2, currVal_3, currVal_4, currVal_5, currVal_6, currVal_7); }); }
+function View_FormReviewComponent_15(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 6, "button", [["class", "btn btn-danger col-12 col-lg-auto btn-cancel"], ["nbButton", ""], ["status", "danger"], ["type", "button"]], [[2, "d-none", null], [2, "appearance-filled", null], [2, "appearance-outline", null], [2, "appearance-ghost", null], [2, "appearance-hero", null], [2, "full-width", null], [1, "aria-disabled", 0], [2, "btn-disabled", null], [1, "tabindex", 0], [2, "size-tiny", null], [2, "size-small", null], [2, "size-medium", null], [2, "size-large", null], [2, "size-giant", null], [2, "status-primary", null], [2, "status-info", null], [2, "status-success", null], [2, "status-warning", null], [2, "status-danger", null], [2, "status-basic", null], [2, "status-control", null], [2, "shape-rectangle", null], [2, "shape-round", null], [2, "shape-semi-round", null], [2, "icon-start", null], [2, "icon-end", null]], [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
         var pd_0 = (i1.ɵnov(_v, 1).onClick($event) !== false);
         ad = (pd_0 && ad);
     } if (("click" === en)) {
         var pd_1 = (_co.settings.onCancel($event) !== false);
         ad = (pd_1 && ad);
     } return ad; }, i2.View_NbButtonComponent_0, i2.RenderType_NbButtonComponent)), i1.ɵdid(1, 4243456, null, 0, i3.NbButtonComponent, [i1.Renderer2, i1.ElementRef, i1.ChangeDetectorRef, i1.NgZone], { status: [0, "status"], disabled: [1, "disabled"] }, null), i1.ɵpid(131072, i4.AsyncPipe, [i1.ChangeDetectorRef]), i1.ɵpid(131072, i4.AsyncPipe, [i1.ChangeDetectorRef]), i1.ɵpid(131072, i4.AsyncPipe, [i1.ChangeDetectorRef]), (_l()(), i1.ɵted(5, 0, [" ", " "])), i1.ɵpid(131072, i4.AsyncPipe, [i1.ChangeDetectorRef])], function (_ck, _v) { var _co = _v.component; var currVal_26 = "danger"; var currVal_27 = ((_co.settings.fields.cancelButton.disabled || _co.isSaving) || i1.ɵunv(_v, 1, 1, i1.ɵnov(_v, 2).transform(_co.makingActionSubs$)).makingAction); _ck(_v, 1, 0, currVal_26, currVal_27); }, function (_ck, _v) { var _co = _v.component; var currVal_0 = (i1.ɵunv(_v, 0, 0, i1.ɵnov(_v, 3).transform(_co.makingActionSubs$)).makingAction && i1.ɵunv(_v, 0, 0, i1.ɵnov(_v, 4).transform(_co.makingActionSubs$)).wasSaving); var currVal_1 = i1.ɵnov(_v, 1).filled; var currVal_2 = i1.ɵnov(_v, 1).outline; var currVal_3 = i1.ɵnov(_v, 1).ghost; var currVal_4 = i1.ɵnov(_v, 1).hero; var currVal_5 = i1.ɵnov(_v, 1).fullWidth; var currVal_6 = i1.ɵnov(_v, 1).disabled; var currVal_7 = i1.ɵnov(_v, 1).disabled; var currVal_8 = i1.ɵnov(_v, 1).tabbable; var currVal_9 = i1.ɵnov(_v, 1).tiny; var currVal_10 = i1.ɵnov(_v, 1).small; var currVal_11 = i1.ɵnov(_v, 1).medium; var currVal_12 = i1.ɵnov(_v, 1).large; var currVal_13 = i1.ɵnov(_v, 1).giant; var currVal_14 = i1.ɵnov(_v, 1).primary; var currVal_15 = i1.ɵnov(_v, 1).info; var currVal_16 = i1.ɵnov(_v, 1).success; var currVal_17 = i1.ɵnov(_v, 1).warning; var currVal_18 = i1.ɵnov(_v, 1).danger; var currVal_19 = i1.ɵnov(_v, 1).basic; var currVal_20 = i1.ɵnov(_v, 1).control; var currVal_21 = i1.ɵnov(_v, 1).rectangle; var currVal_22 = i1.ɵnov(_v, 1).round; var currVal_23 = i1.ɵnov(_v, 1).semiRound; var currVal_24 = i1.ɵnov(_v, 1).iconLeft; var currVal_25 = i1.ɵnov(_v, 1).iconRight; _ck(_v, 0, 1, [currVal_0, currVal_1, currVal_2, currVal_3, currVal_4, currVal_5, currVal_6, currVal_7, currVal_8, currVal_9, currVal_10, currVal_11, currVal_12, currVal_13, currVal_14, currVal_15, currVal_16, currVal_17, currVal_18, currVal_19, currVal_20, currVal_21, currVal_22, currVal_23, currVal_24, currVal_25]); var currVal_28 = ((_co.isSaving || (_co.settings.fields.cancelButton.isMainBtn && i1.ɵunv(_v, 5, 0, i1.ɵnov(_v, 6).transform(_co.makingActionSubs$)).makingAction)) ? _co.settings.fields.cancelButton.ingAction : _co.settings.fields.cancelButton.text); _ck(_v, 5, 0, currVal_28); }); }
-function View_FormReviewComponent_15(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 5, "button", [["class", "btn btn-primary submit-btn col-12 col-lg-auto btn-normal"], ["nbButton", ""]], [[2, "appearance-filled", null], [2, "appearance-outline", null], [2, "appearance-ghost", null], [2, "appearance-hero", null], [2, "full-width", null], [1, "aria-disabled", 0], [2, "btn-disabled", null], [1, "tabindex", 0], [2, "size-tiny", null], [2, "size-small", null], [2, "size-medium", null], [2, "size-large", null], [2, "size-giant", null], [2, "status-primary", null], [2, "status-info", null], [2, "status-success", null], [2, "status-warning", null], [2, "status-danger", null], [2, "status-basic", null], [2, "status-control", null], [2, "shape-rectangle", null], [2, "shape-round", null], [2, "shape-semi-round", null], [2, "icon-start", null], [2, "icon-end", null]], [[null, "click"]], function (_v, en, $event) { var ad = true; if (("click" === en)) {
+function View_FormReviewComponent_16(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 5, "button", [["class", "btn btn-primary submit-btn col-12 col-lg-auto btn-normal"], ["nbButton", ""]], [[2, "appearance-filled", null], [2, "appearance-outline", null], [2, "appearance-ghost", null], [2, "appearance-hero", null], [2, "full-width", null], [1, "aria-disabled", 0], [2, "btn-disabled", null], [1, "tabindex", 0], [2, "size-tiny", null], [2, "size-small", null], [2, "size-medium", null], [2, "size-large", null], [2, "size-giant", null], [2, "status-primary", null], [2, "status-info", null], [2, "status-success", null], [2, "status-warning", null], [2, "status-danger", null], [2, "status-basic", null], [2, "status-control", null], [2, "shape-rectangle", null], [2, "shape-round", null], [2, "shape-semi-round", null], [2, "icon-start", null], [2, "icon-end", null]], [[null, "click"]], function (_v, en, $event) { var ad = true; if (("click" === en)) {
         var pd_0 = (i1.ɵnov(_v, 1).onClick($event) !== false);
         ad = (pd_0 && ad);
     } return ad; }, i2.View_NbButtonComponent_0, i2.RenderType_NbButtonComponent)), i1.ɵdid(1, 4243456, null, 0, i3.NbButtonComponent, [i1.Renderer2, i1.ElementRef, i1.ChangeDetectorRef, i1.NgZone], { disabled: [0, "disabled"] }, null), i1.ɵpid(131072, i4.AsyncPipe, [i1.ChangeDetectorRef]), (_l()(), i1.ɵted(3, 0, [" ", " "])), i1.ɵpid(131072, i4.AsyncPipe, [i1.ChangeDetectorRef]), i1.ɵpid(131072, i4.AsyncPipe, [i1.ChangeDetectorRef])], function (_ck, _v) { var _co = _v.component; var currVal_25 = (((_co.settings.fields.button.disabled || _co.isSaving) || i1.ɵunv(_v, 1, 0, i1.ɵnov(_v, 2).transform(_co.makingActionSubs$)).makingAction) || _co.form.invalid); _ck(_v, 1, 0, currVal_25); }, function (_ck, _v) { var _co = _v.component; var currVal_0 = i1.ɵnov(_v, 1).filled; var currVal_1 = i1.ɵnov(_v, 1).outline; var currVal_2 = i1.ɵnov(_v, 1).ghost; var currVal_3 = i1.ɵnov(_v, 1).hero; var currVal_4 = i1.ɵnov(_v, 1).fullWidth; var currVal_5 = i1.ɵnov(_v, 1).disabled; var currVal_6 = i1.ɵnov(_v, 1).disabled; var currVal_7 = i1.ɵnov(_v, 1).tabbable; var currVal_8 = i1.ɵnov(_v, 1).tiny; var currVal_9 = i1.ɵnov(_v, 1).small; var currVal_10 = i1.ɵnov(_v, 1).medium; var currVal_11 = i1.ɵnov(_v, 1).large; var currVal_12 = i1.ɵnov(_v, 1).giant; var currVal_13 = i1.ɵnov(_v, 1).primary; var currVal_14 = i1.ɵnov(_v, 1).info; var currVal_15 = i1.ɵnov(_v, 1).success; var currVal_16 = i1.ɵnov(_v, 1).warning; var currVal_17 = i1.ɵnov(_v, 1).danger; var currVal_18 = i1.ɵnov(_v, 1).basic; var currVal_19 = i1.ɵnov(_v, 1).control; var currVal_20 = i1.ɵnov(_v, 1).rectangle; var currVal_21 = i1.ɵnov(_v, 1).round; var currVal_22 = i1.ɵnov(_v, 1).semiRound; var currVal_23 = i1.ɵnov(_v, 1).iconLeft; var currVal_24 = i1.ɵnov(_v, 1).iconRight; _ck(_v, 0, 1, [currVal_0, currVal_1, currVal_2, currVal_3, currVal_4, currVal_5, currVal_6, currVal_7, currVal_8, currVal_9, currVal_10, currVal_11, currVal_12, currVal_13, currVal_14, currVal_15, currVal_16, currVal_17, currVal_18, currVal_19, currVal_20, currVal_21, currVal_22, currVal_23, currVal_24]); var currVal_26 = (((_co.isSaving && i1.ɵunv(_v, 3, 0, i1.ɵnov(_v, 4).transform(_co.makingActionSubs$)).makingAction) && i1.ɵunv(_v, 3, 0, i1.ɵnov(_v, 5).transform(_co.makingActionSubs$)).wasSaving) ? _co.settings.fields.button.ingAction : _co.settings.fields.button.text); _ck(_v, 3, 0, currVal_26); }); }
-function View_FormReviewComponent_16(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 5, "button", [["class", "btn btn-primary submit-btn col-12 col-lg-auto btn-normal"], ["nbButton", ""], ["type", "button"]], [[2, "appearance-filled", null], [2, "appearance-outline", null], [2, "appearance-ghost", null], [2, "appearance-hero", null], [2, "full-width", null], [1, "aria-disabled", 0], [2, "btn-disabled", null], [1, "tabindex", 0], [2, "size-tiny", null], [2, "size-small", null], [2, "size-medium", null], [2, "size-large", null], [2, "size-giant", null], [2, "status-primary", null], [2, "status-info", null], [2, "status-success", null], [2, "status-warning", null], [2, "status-danger", null], [2, "status-basic", null], [2, "status-control", null], [2, "shape-rectangle", null], [2, "shape-round", null], [2, "shape-semi-round", null], [2, "icon-start", null], [2, "icon-end", null]], [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
+function View_FormReviewComponent_17(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 5, "button", [["class", "btn btn-primary submit-btn col-12 col-lg-auto btn-normal"], ["nbButton", ""], ["type", "button"]], [[2, "appearance-filled", null], [2, "appearance-outline", null], [2, "appearance-ghost", null], [2, "appearance-hero", null], [2, "full-width", null], [1, "aria-disabled", 0], [2, "btn-disabled", null], [1, "tabindex", 0], [2, "size-tiny", null], [2, "size-small", null], [2, "size-medium", null], [2, "size-large", null], [2, "size-giant", null], [2, "status-primary", null], [2, "status-info", null], [2, "status-success", null], [2, "status-warning", null], [2, "status-danger", null], [2, "status-basic", null], [2, "status-control", null], [2, "shape-rectangle", null], [2, "shape-round", null], [2, "shape-semi-round", null], [2, "icon-start", null], [2, "icon-end", null]], [[null, "click"]], function (_v, en, $event) { var ad = true; var _co = _v.component; if (("click" === en)) {
         var pd_0 = (i1.ɵnov(_v, 1).onClick($event) !== false);
         ad = (pd_0 && ad);
     } if (("click" === en)) {
@@ -141243,7 +141244,7 @@ function View_FormReviewComponent_0(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(
     } if (("ngSubmit" === en)) {
         var pd_2 = (_co.onSubmitAction(_co.form.value) !== false);
         ad = (pd_2 && ad);
-    } return ad; }, null, null)), i1.ɵdid(2, 16384, null, 0, i10.ɵangular_packages_forms_forms_y, [], null, null), i1.ɵdid(3, 540672, null, 0, i10.FormGroupDirective, [[8, null], [8, null]], { form: [0, "form"] }, { ngSubmit: "ngSubmit" }), i1.ɵprd(2048, null, i10.ControlContainer, null, [i10.FormGroupDirective]), i1.ɵdid(5, 16384, null, 0, i10.NgControlStatusGroup, [[6, i10.ControlContainer]], null, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_1)), i1.ɵdid(7, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_9)), i1.ɵdid(9, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(10, 0, null, null, 6, "div", [["class", "text-right"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_14)), i1.ɵdid(12, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_15)), i1.ɵdid(14, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_16)), i1.ɵdid(16, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_7 = _co.form; _ck(_v, 3, 0, currVal_7); var currVal_8 = _co.settings.fields.inputImg; _ck(_v, 7, 0, currVal_8); var currVal_9 = _co.settings.fields.description; _ck(_v, 9, 0, currVal_9); var currVal_10 = (_co.settings.fields.cancelButton && !_co.settings.fields.cancelButton.hidden); _ck(_v, 12, 0, currVal_10); var currVal_11 = ((_co.settings.fields.button && !_co.settings.fields.button.hidden) && ((_co.settings.fields.button.type === "submit") || !_co.settings.fields.button.type)); _ck(_v, 14, 0, currVal_11); var currVal_12 = ((_co.settings.fields.button && !_co.settings.fields.button.hidden) && (_co.settings.fields.button.type === "button")); _ck(_v, 16, 0, currVal_12); }, function (_ck, _v) { var currVal_0 = i1.ɵnov(_v, 5).ngClassUntouched; var currVal_1 = i1.ɵnov(_v, 5).ngClassTouched; var currVal_2 = i1.ɵnov(_v, 5).ngClassPristine; var currVal_3 = i1.ɵnov(_v, 5).ngClassDirty; var currVal_4 = i1.ɵnov(_v, 5).ngClassValid; var currVal_5 = i1.ɵnov(_v, 5).ngClassInvalid; var currVal_6 = i1.ɵnov(_v, 5).ngClassPending; _ck(_v, 1, 0, currVal_0, currVal_1, currVal_2, currVal_3, currVal_4, currVal_5, currVal_6); }); }
+    } return ad; }, null, null)), i1.ɵdid(2, 16384, null, 0, i10.ɵangular_packages_forms_forms_y, [], null, null), i1.ɵdid(3, 540672, null, 0, i10.FormGroupDirective, [[8, null], [8, null]], { form: [0, "form"] }, { ngSubmit: "ngSubmit" }), i1.ɵprd(2048, null, i10.ControlContainer, null, [i10.FormGroupDirective]), i1.ɵdid(5, 16384, null, 0, i10.NgControlStatusGroup, [[6, i10.ControlContainer]], null, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_1)), i1.ɵdid(7, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_10)), i1.ɵdid(9, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵeld(10, 0, null, null, 6, "div", [["class", "text-right"]], null, null, null, null, null)), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_15)), i1.ɵdid(12, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_16)), i1.ɵdid(14, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null), (_l()(), i1.ɵand(16777216, null, null, 1, null, View_FormReviewComponent_17)), i1.ɵdid(16, 16384, null, 0, i4.NgIf, [i1.ViewContainerRef, i1.TemplateRef], { ngIf: [0, "ngIf"] }, null)], function (_ck, _v) { var _co = _v.component; var currVal_7 = _co.form; _ck(_v, 3, 0, currVal_7); var currVal_8 = _co.settings.fields.inputImg; _ck(_v, 7, 0, currVal_8); var currVal_9 = _co.settings.fields.description; _ck(_v, 9, 0, currVal_9); var currVal_10 = (_co.settings.fields.cancelButton && !_co.settings.fields.cancelButton.hidden); _ck(_v, 12, 0, currVal_10); var currVal_11 = ((_co.settings.fields.button && !_co.settings.fields.button.hidden) && ((_co.settings.fields.button.type === "submit") || !_co.settings.fields.button.type)); _ck(_v, 14, 0, currVal_11); var currVal_12 = ((_co.settings.fields.button && !_co.settings.fields.button.hidden) && (_co.settings.fields.button.type === "button")); _ck(_v, 16, 0, currVal_12); }, function (_ck, _v) { var currVal_0 = i1.ɵnov(_v, 5).ngClassUntouched; var currVal_1 = i1.ɵnov(_v, 5).ngClassTouched; var currVal_2 = i1.ɵnov(_v, 5).ngClassPristine; var currVal_3 = i1.ɵnov(_v, 5).ngClassDirty; var currVal_4 = i1.ɵnov(_v, 5).ngClassValid; var currVal_5 = i1.ɵnov(_v, 5).ngClassInvalid; var currVal_6 = i1.ɵnov(_v, 5).ngClassPending; _ck(_v, 1, 0, currVal_0, currVal_1, currVal_2, currVal_3, currVal_4, currVal_5, currVal_6); }); }
 exports.View_FormReviewComponent_0 = View_FormReviewComponent_0;
 function View_FormReviewComponent_Host_0(_l) { return i1.ɵvid(0, [(_l()(), i1.ɵeld(0, 0, null, null, 1, "app-form-review", [], null, null, null, View_FormReviewComponent_0, RenderType_FormReviewComponent)), i1.ɵdid(1, 114688, null, 0, i11.FormReviewComponent, [], null, null)], function (_ck, _v) { _ck(_v, 1, 0); }, null); }
 exports.View_FormReviewComponent_Host_0 = View_FormReviewComponent_Host_0;
@@ -299680,6 +299681,7 @@ class YearbookPdfTemplateComponent {
             '5': '5to Grado',
             '6': '6to Grado',
         };
+        const sectionStoreId = (s) => `school-section__grade-${s.sectionGrade}-section-${s.sectionLetter}`;
         const processedSectionIds = new Set();
         for (let index = 0; index < schoolSections.length; index++) {
             const section = schoolSections[index];
@@ -299687,6 +299689,11 @@ class YearbookPdfTemplateComponent {
                 continue;
             // Group Photo Filter
             if (groupPhoto && groupPhoto.groupedSections && groupPhoto.groupedSections.includes(section.sectionId)) {
+                continue;
+            }
+            // Respetar el check "Añadir al PDF" de cada sección (incluso cuando está agrupada)
+            if (!this.willPrintedSection(sectionStoreId(section))) {
+                processedSectionIds.add(section.sectionId);
                 continue;
             }
             const { sectionGrade, sectionLetter, sectionName, sectionImg, sectionStudents, teacher, } = section;
@@ -299705,6 +299712,11 @@ class YearbookPdfTemplateComponent {
                 let hasInvalidMember = false;
                 for (const pId of pairedIds) {
                     const pairedSection = schoolSections.find(s => s.sectionId === pId);
+                    if (pairedSection &&
+                        !this.willPrintedSection(sectionStoreId(pairedSection))) {
+                        // Sección desmarcada en "Añadir al PDF": se excluye del grupo sin afectar a las marcadas
+                        continue;
+                    }
                     if (!pairedSection ||
                         processedSectionIds.has(pairedSection.sectionId) ||
                         (groupPhoto && groupPhoto.groupedSections && groupPhoto.groupedSections.includes(pairedSection.sectionId)) ||
@@ -299946,7 +299958,8 @@ class YearbookPdfTemplateComponent {
         return match ? match[1] : null;
     }
     willPrintedSection(store) {
-        const disabledSection = this.printOptions.disablePages.find((disabledSection) => disabledSection === store);
+        const normalized = store ? store.toLowerCase() : '';
+        const disabledSection = this.printOptions.disablePages.find((disabledSection) => disabledSection && disabledSection.toLowerCase() === normalized);
         if (disabledSection)
             return false;
         return true;
@@ -316831,8 +316844,9 @@ const MAX_SOURCE_IMAGE_MB = 25;
 class FormReviewComponent {
     constructor() {
         // To validate the file
-        this.pattern = /image*/;
+        this.pattern = /^image\//;
         this.msgErrorFile = false;
+        this.errorTimeoutId = null;
         this.tableImages = table_images_config_js_1.default;
         this.source = new ng2_smart_table_1.LocalDataSource();
         // Image compressions started on selection and not finished yet
@@ -316857,31 +316871,36 @@ class FormReviewComponent {
             }
         };
         this.onUploadImage = (event) => {
-            // Get file
-            for (var i = 0; i < event.target.files.length; i++) {
-                const file = event.dataTransfer
-                    ? event.dataTransfer.files[i]
-                    : event.target.files[i];
-                // Instance reader
-                const reader = new FileReader();
-                if (file) {
-                    const fileSizeMb = this.toMb(file.size || 0);
-                    if (fileSizeMb > MAX_SOURCE_IMAGE_MB) {
-                        this.msgErrorFile = `La imagen pesa ${fileSizeMb} MB, excede el limite de ${MAX_SOURCE_IMAGE_MB} MB.`;
-                    }
-                    if (!this.isValidImage(file)) {
-                        this.msgErrorFile = 'El archivo no es una imagen.';
-                    }
-                    if (this.msgErrorFile) {
-                        this.showFileError(this.msgErrorFile);
-                        return false;
-                    }
-                    // Convert binary file
-                    reader.onload = (event) => this.trackCompression(this.convertLoad(event));
-                    //.bind(this);
-                    // Read the binary
-                    reader.readAsDataURL(file);
+            this.msgErrorFile = false;
+            const files = event.dataTransfer
+                ? event.dataTransfer.files
+                : event.target.files;
+            if (!files || !files.length) {
+                return false;
+            }
+            const inputImgConfig = this.settings && this.settings.fields && this.settings.fields.inputImg;
+            const isMultiple = Boolean(inputImgConfig && inputImgConfig.multiple);
+            const filesToProcess = isMultiple ? Array.from(files) : [files[0]];
+            for (const file of filesToProcess) {
+                if (!file) {
+                    continue;
                 }
+                const fileSizeMb = this.toMb(file.size || 0);
+                if (fileSizeMb > MAX_SOURCE_IMAGE_MB) {
+                    this.showFileError(`La imagen pesa ${fileSizeMb} MB, excede el limite de ${MAX_SOURCE_IMAGE_MB} MB.`);
+                    continue;
+                }
+                if (!this.isValidImage(file)) {
+                    this.showFileError('El archivo no es una imagen.');
+                    continue;
+                }
+                const reader = new FileReader();
+                reader.onload = (loadEvent) => this.trackCompression(this.convertLoad(loadEvent, file.name));
+                reader.readAsDataURL(file);
+            }
+            // Allow selecting the same file again after fixing or retrying
+            if (event.target) {
+                event.target.value = '';
             }
             return true;
         };
@@ -317168,17 +317187,32 @@ class FormReviewComponent {
             this.pendingCompressions = this.pendingCompressions.filter((t) => t !== task);
         });
     }
-    convertLoad(event) {
+    convertLoad(event, fileName) {
         return tslib_1.__awaiter(this, void 0, void 0, function* () {
             // Get target
             const reader = event.target;
-            const newImg = yield img_helper_1.ImgHelper.compressDataUrl(reader.result);
+            const rawDataUrl = reader.result;
+            const inputImgConfig = this.settings.fields.inputImg;
+            const aspectRatio = inputImgConfig && inputImgConfig.aspectRatio;
+            if (aspectRatio) {
+                const dims = yield img_helper_1.ImgHelper.getImageDimensions(rawDataUrl);
+                if (!dims) {
+                    this.showFileError('El archivo no es una imagen válida.');
+                    return;
+                }
+                if (!img_helper_1.ImgHelper.matchesAspectRatio(dims.width, dims.height, aspectRatio.width, aspectRatio.height, aspectRatio.tolerance)) {
+                    const label = fileName ? ` "${fileName}"` : '';
+                    this.showFileError(`La imagen${label} (${dims.width}×${dims.height} px) debe ser horizontal con relación de aspecto ${aspectRatio.width}:${aspectRatio.height}.`);
+                    return;
+                }
+            }
+            const newImg = yield img_helper_1.ImgHelper.compressDataUrl(rawDataUrl);
             if (!newImg) {
                 this.showFileError('El archivo no es una imagen válida.');
                 return;
             }
             // The size limit applies to the image that is uploaded, after compression
-            const maxImageSizeMb = this.settings.fields.inputImg['sizeLimitMb'] || -1;
+            const maxImageSizeMb = inputImgConfig['sizeLimitMb'] || -1;
             const imgSizeMb = this.toMb(img_helper_1.ImgHelper.dataUrlBytes(newImg));
             if (maxImageSizeMb > -1 && imgSizeMb > maxImageSizeMb) {
                 this.showFileError(`La imagen pesa ${imgSizeMb} MB después de comprimirla, excede el limite de ${maxImageSizeMb} MB.`);
@@ -317186,7 +317220,7 @@ class FormReviewComponent {
             }
             //  Set base 64
             // @ts-ignore
-            if (this.settings.fields.inputImg.multiple) {
+            if (inputImgConfig.multiple) {
                 let images = [...this.form.get('inputImg').value];
                 images = images instanceof Array ? images : [];
                 const isRepeated = images.some((theImg) => theImg === newImg);
@@ -317203,9 +317237,13 @@ class FormReviewComponent {
         });
     }
     showFileError(msg) {
+        if (this.errorTimeoutId) {
+            clearTimeout(this.errorTimeoutId);
+        }
         this.msgErrorFile = msg;
-        setTimeout(() => {
+        this.errorTimeoutId = setTimeout(() => {
             this.msgErrorFile = false;
+            this.errorTimeoutId = null;
         }, 10000);
     }
     toMb(bytes) {
@@ -353929,6 +353967,40 @@ class ImgHelper {
             }
         }
         return fewColors;
+    }
+    /**
+     * Decodes an image data URL and returns its natural pixel dimensions
+     * (with EXIF orientation already applied by the browser), or null if invalid.
+     */
+    static getImageDimensions(dataUrl) {
+        if (typeof dataUrl !== 'string' || !dataUrl.startsWith('data:image/') || typeof document === 'undefined') {
+            return Promise.resolve(null);
+        }
+        return new Promise((resolve) => {
+            const img = new Image();
+            img.onerror = () => resolve(null);
+            img.onload = () => {
+                if (!img.naturalWidth || !img.naturalHeight) {
+                    resolve(null);
+                    return;
+                }
+                resolve({ width: img.naturalWidth, height: img.naturalHeight });
+            };
+            img.src = dataUrl;
+        });
+    }
+    /**
+     * Checks whether width/height matches expectedWidth/expectedHeight within a
+     * relative tolerance (default 2%). Because it compares width/height directly,
+     * an expected horizontal ratio (e.g. 4:3) rejects vertical images (3:4).
+     */
+    static matchesAspectRatio(width, height, expectedWidth, expectedHeight, tolerance = 0.02) {
+        if (!width || !height || !expectedWidth || !expectedHeight) {
+            return false;
+        }
+        const actual = width / height;
+        const expected = expectedWidth / expectedHeight;
+        return Math.abs(actual - expected) / expected <= tolerance;
     }
     // Bytes of the binary file encoded in a base64 data URL
     static dataUrlBytes(dataUrl) {
@@ -431782,9 +431854,9 @@ class FormBlockComponent {
         const students = [];
         const summary = {};
         const sectionByCard = {};
-        parsed.forEach(({ fila, student }) => {
+        parsed.forEach(({ fila, student, invalidTipoDoc }) => {
             const studentName = `${student.nombre} ${student.apellido}`.trim();
-            const dataErrors = this.validateStudentData(fila, student);
+            const dataErrors = this.validateStudentData(fila, student, invalidTipoDoc);
             if (dataErrors.length) {
                 errors.push(...dataErrors);
                 return;
@@ -431830,7 +431902,7 @@ class FormBlockComponent {
         }));
     }
     // Datos que el backend exige: sin ellos descarta la fila en silencio o rechaza toda la carga
-    validateStudentData(fila, student) {
+    validateStudentData(fila, student, invalidTipoDoc = null) {
         const studentName = `${student.nombre} ${student.apellido}`.trim();
         const prefix = `Fila ${fila} (${studentName})`;
         const errors = [];
@@ -431838,6 +431910,12 @@ class FormBlockComponent {
             errors.push(`${prefix}: falta el nombre`);
         if (!student.apellido)
             errors.push(`${prefix}: falta el apellido`);
+        if (!student.documento_de_identidad) {
+            errors.push(`${prefix}: falta la cédula`);
+        }
+        if (invalidTipoDoc) {
+            errors.push(`${prefix}: el tipo de documento/nacionalidad "${invalidTipoDoc}" no es válido (use V, E o déjelo vacío)`);
+        }
         if (!student.fecha_de_nacimiento) {
             errors.push(`${prefix}: falta la fecha de nacimiento`);
         }
@@ -431870,9 +431948,9 @@ class FormBlockComponent {
         const sectionLabel = `${this.parseGrade(section.grade)} - Sección ${section.name}`;
         const errors = [];
         const students = [];
-        parsed.forEach(({ fila, student }) => {
+        parsed.forEach(({ fila, student, invalidTipoDoc }) => {
             const studentName = `${student.nombre} ${student.apellido}`.trim();
-            const dataErrors = this.validateStudentData(fila, student);
+            const dataErrors = this.validateStudentData(fila, student, invalidTipoDoc);
             if (dataErrors.length) {
                 errors.push(...dataErrors);
                 return;
@@ -432144,11 +432222,15 @@ class FormBlockComponent {
                 row[colDocId] !== null
                 ? row[colDocId].toString().trim()
                 : "";
-            let rawTipoDoc = colTipoDoc >= 0 &&
+            const rawTipoDocCell = colTipoDoc >= 0 &&
                 row[colTipoDoc] !== undefined &&
                 row[colTipoDoc] !== null
-                ? row[colTipoDoc].toString().trim().toUpperCase()
+                ? row[colTipoDoc].toString().trim()
                 : "";
+            let rawTipoDoc = rawTipoDocCell.toUpperCase();
+            const invalidTipoDoc = rawTipoDoc !== "" && rawTipoDoc !== "V" && rawTipoDoc !== "E"
+                ? rawTipoDocCell
+                : null;
             if (rawDoc) {
                 const prefixMatch = rawDoc.match(/^([VEve])[-–—\s]?(.*)$/);
                 if (prefixMatch) {
@@ -432159,15 +432241,7 @@ class FormBlockComponent {
                 }
             }
             const cleanDoc = rawDoc.replace(/\D/g, "");
-            let tipoDoc = "1";
-            if (rawTipoDoc === "2" ||
-                rawTipoDoc === "E" ||
-                rawTipoDoc.startsWith("EXTRANJER")) {
-                tipoDoc = "2";
-            }
-            else {
-                tipoDoc = "1";
-            }
+            const tipoDoc = rawTipoDoc === "E" ? "2" : "1";
             const rawFecha = colFechaNac >= 0 ? row[colFechaNac] : "";
             const fecha_de_nacimiento = this.parseDate(rawFecha);
             const rawGenero = colGenero >= 0 &&
@@ -432200,6 +432274,7 @@ class FormBlockComponent {
                 : "";
             parsed.push({
                 fila: r + 1,
+                invalidTipoDoc,
                 student: {
                     nombre,
                     apellido,
@@ -611902,6 +611977,7 @@ const yearbook_content_order_1 = __webpack_require__("9yDT");
 function MapperYearBookWeb(yearBookData, diagnosticGoalTableData, pdfYearbookService, permissions, store, contentOrder = {}) {
     return tslib_1.__awaiter(this, void 0, void 0, function* () {
         const inputFileSizeLimitMb = 1;
+        const inputImgAspectRatio = { width: 4, height: 3, tolerance: 0.02 };
         const pdfOptionsDefaultValues = yield pdfYearbookService.getPrintOptions(yearBookData.pecaId);
         // console.log('setOptInitValues', pdfOptionsDefaultValues);
         const yearbookPDFOptions = (store) => ({
@@ -612125,6 +612201,7 @@ function MapperYearBookWeb(yearBookData, diagnosticGoalTableData, pdfYearbookSer
                                 value: section.image,
                                 disabled: /* yearBookData.isInApproval */ false,
                                 sizeLimitMb: inputFileSizeLimitMb,
+                                aspectRatio: inputImgAspectRatio,
                             },
                             button: {
                                 text: 'Guardar cambios',
@@ -612676,6 +612753,7 @@ function MapperYearBookWeb(yearBookData, diagnosticGoalTableData, pdfYearbookSer
                                         value: images,
                                         multiple: true,
                                         sizeLimitMb: inputFileSizeLimitMb,
+                                        aspectRatio: inputImgAspectRatio,
                                     },
                                     description: {
                                         label: `Descripción de ${name}`,
@@ -612790,6 +612868,7 @@ function MapperYearBookWeb(yearBookData, diagnosticGoalTableData, pdfYearbookSer
                                                                         value: yearBookData.historicalReview.image,
                                                                         disabled: /* yearBookData.isInApproval */ false,
                                                                         sizeLimitMb: inputFileSizeLimitMb,
+                                                                        aspectRatio: inputImgAspectRatio,
                                                                     },
                                                                     description: {
                                                                         label: 'Descripción reseña histórica',
@@ -612835,6 +612914,7 @@ function MapperYearBookWeb(yearBookData, diagnosticGoalTableData, pdfYearbookSer
                                                                         value: yearBookData.sponsor.image,
                                                                         disabled: /* yearBookData.isInApproval */ false,
                                                                         sizeLimitMb: inputFileSizeLimitMb,
+                                                                        aspectRatio: inputImgAspectRatio,
                                                                     },
                                                                     description: {
                                                                         label: 'Descripción de padrino',
@@ -612880,6 +612960,7 @@ function MapperYearBookWeb(yearBookData, diagnosticGoalTableData, pdfYearbookSer
                                                                         value: yearBookData.coordinator.image,
                                                                         disabled: /* yearBookData.isInApproval */ false,
                                                                         sizeLimitMb: inputFileSizeLimitMb,
+                                                                        aspectRatio: inputImgAspectRatio,
                                                                     },
                                                                     description: {
                                                                         label: 'Descripción de coordinador',
@@ -612924,6 +613005,7 @@ function MapperYearBookWeb(yearBookData, diagnosticGoalTableData, pdfYearbookSer
                                                                         value: yearBookData.school.image,
                                                                         disabled: /* yearBookData.isInApproval */ false,
                                                                         sizeLimitMb: inputFileSizeLimitMb,
+                                                                        aspectRatio: inputImgAspectRatio,
                                                                     },
                                                                     description: {
                                                                         label: 'Descripción de escuela',
@@ -612984,6 +613066,7 @@ function MapperYearBookWeb(yearBookData, diagnosticGoalTableData, pdfYearbookSer
                                                                         value: yearBookData.groupPhoto ? yearBookData.groupPhoto.image : null,
                                                                         disabled: false,
                                                                         sizeLimitMb: inputFileSizeLimitMb,
+                                                                        aspectRatio: inputImgAspectRatio,
                                                                     },
                                                                     button: {
                                                                         text: 'Guardar cambios',
