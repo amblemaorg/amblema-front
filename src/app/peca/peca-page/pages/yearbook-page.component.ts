@@ -127,6 +127,14 @@ export class YearbookPageComponent extends PecaPageComponent
 
               if (isInApproval || yearbookHasNotApprovedRequest) {
                 const lastYearBookRequest = lastRequest.detail;
+                const hasRichText = (value: any): boolean =>
+                  !!value &&
+                  String(value)
+                    .replace(/<[^>]*>/g, '')
+                    .replace(/&nbsp;/g, ' ')
+                    .trim().length > 0;
+                const resolveText = (requested: any, fallback: any): string =>
+                  hasRichText(requested) ? requested : fallback || '';
 
                 // console.log('lastYearBookRequest', { lastRequest });
 
@@ -183,10 +191,12 @@ export class YearbookPageComponent extends PecaPageComponent
                           ({ id }) => activity.id === id,
                         );
 
-                        const descriptionReturnValue =
+                        const descriptionReturnValue = resolveText(
                           activityRequested.length > 0
                             ? activityRequested[0].description
-                            : '';
+                            : '',
+                          activity.description,
+                        );
                         const imagesReturnValue =
                           activityRequested.length > 0
                             ? activityRequested[0].images
@@ -201,17 +211,22 @@ export class YearbookPageComponent extends PecaPageComponent
                         };
                       },
                     ),
-                    logicDiagnosticAnalysis:
-                      /* (this.ybData && this.ybData.lapse1.logicDiagnosticAnalysis && this.ybData.lapse1.logicDiagnosticAnalysis.length ? this.ybData.lapse1.logicDiagnosticAnalysis : false) ||  */ lastYearBookRequest
-                        .lapse1.logicDiagnosticAnalysis,
-                    mathDiagnosticAnalysis:
-                      /* (this.ybData && this.ybData.lapse1.mathDiagnosticAnalysis && this.ybData.lapse1.mathDiagnosticAnalysis.length ? this.ybData.lapse1.mathDiagnosticAnalysis : false) ||  */ lastYearBookRequest
-                        .lapse1.mathDiagnosticAnalysis,
-                    readingDiagnosticAnalysis:
-                      /* (this.ybData && this.ybData.lapse1.readingDiagnosticAnalysis && this.ybData.lapse1.readingDiagnosticAnalysis.length ? this.ybData.lapse1.readingDiagnosticAnalysis : false) ||  */ lastYearBookRequest
-                        .lapse1.readingDiagnosticAnalysis,
-                    environmentalDiagnosticAnalysis:
-                      lastYearBookRequest.lapse1.environmentalDiagnosticAnalysis || '',
+                    logicDiagnosticAnalysis: resolveText(
+                      lastYearBookRequest.lapse1.logicDiagnosticAnalysis,
+                      currentYearBook.lapse1.logicDiagnosticAnalysis,
+                    ),
+                    mathDiagnosticAnalysis: resolveText(
+                      lastYearBookRequest.lapse1.mathDiagnosticAnalysis,
+                      currentYearBook.lapse1.mathDiagnosticAnalysis,
+                    ),
+                    readingDiagnosticAnalysis: resolveText(
+                      lastYearBookRequest.lapse1.readingDiagnosticAnalysis,
+                      currentYearBook.lapse1.readingDiagnosticAnalysis,
+                    ),
+                    environmentalDiagnosticAnalysis: resolveText(
+                      lastYearBookRequest.lapse1.environmentalDiagnosticAnalysis,
+                      currentYearBook.lapse1.environmentalDiagnosticAnalysis,
+                    ),
                   },
                   lapse2: {
                     ...currentYearBook.lapse2,
@@ -221,10 +236,12 @@ export class YearbookPageComponent extends PecaPageComponent
                           ({ id }) => activity.id === id,
                         );
 
-                        const descriptionReturnValue =
+                        const descriptionReturnValue = resolveText(
                           activityRequested.length > 0
                             ? activityRequested[0].description
-                            : '';
+                            : '',
+                          activity.description,
+                        );
                         const imagesReturnValue =
                           activityRequested.length > 0
                             ? activityRequested[0].images
@@ -239,17 +256,22 @@ export class YearbookPageComponent extends PecaPageComponent
                         };
                       },
                     ),
-                    logicDiagnosticAnalysis:
-                      /* (this.ybData && this.ybData.lapse2.logicDiagnosticAnalysis && this.ybData.lapse2.logicDiagnosticAnalysis.length ? this.ybData.lapse2.logicDiagnosticAnalysis : false) ||  */ lastYearBookRequest
-                        .lapse2.logicDiagnosticAnalysis,
-                    mathDiagnosticAnalysis:
-                      /* (this.ybData && this.ybData.lapse2.mathDiagnosticAnalysis && this.ybData.lapse2.mathDiagnosticAnalysis.length ? this.ybData.lapse2.mathDiagnosticAnalysis : false) ||  */ lastYearBookRequest
-                        .lapse2.mathDiagnosticAnalysis,
-                    readingDiagnosticAnalysis:
-                      /* (this.ybData && this.ybData.lapse2.readingDiagnosticAnalysis && this.ybData.lapse2.readingDiagnosticAnalysis.length ? this.ybData.lapse2.readingDiagnosticAnalysis : false) ||  */ lastYearBookRequest
-                        .lapse2.readingDiagnosticAnalysis,
-                    environmentalDiagnosticAnalysis:
-                      lastYearBookRequest.lapse2.environmentalDiagnosticAnalysis || '',
+                    logicDiagnosticAnalysis: resolveText(
+                      lastYearBookRequest.lapse2.logicDiagnosticAnalysis,
+                      currentYearBook.lapse2.logicDiagnosticAnalysis,
+                    ),
+                    mathDiagnosticAnalysis: resolveText(
+                      lastYearBookRequest.lapse2.mathDiagnosticAnalysis,
+                      currentYearBook.lapse2.mathDiagnosticAnalysis,
+                    ),
+                    readingDiagnosticAnalysis: resolveText(
+                      lastYearBookRequest.lapse2.readingDiagnosticAnalysis,
+                      currentYearBook.lapse2.readingDiagnosticAnalysis,
+                    ),
+                    environmentalDiagnosticAnalysis: resolveText(
+                      lastYearBookRequest.lapse2.environmentalDiagnosticAnalysis,
+                      currentYearBook.lapse2.environmentalDiagnosticAnalysis,
+                    ),
                   },
                   lapse3: {
                     ...currentYearBook.lapse3,
@@ -259,10 +281,12 @@ export class YearbookPageComponent extends PecaPageComponent
                           ({ id }) => activity.id === id,
                         );
 
-                        const descriptionReturnValue =
+                        const descriptionReturnValue = resolveText(
                           activityRequested.length > 0
                             ? activityRequested[0].description
-                            : '';
+                            : '',
+                          activity.description,
+                        );
                         const imagesReturnValue =
                           activityRequested.length > 0
                             ? activityRequested[0].images
@@ -277,17 +301,22 @@ export class YearbookPageComponent extends PecaPageComponent
                         };
                       },
                     ),
-                    logicDiagnosticAnalysis:
-                      /* (this.ybData && this.ybData.lapse3.logicDiagnosticAnalysis && this.ybData.lapse3.logicDiagnosticAnalysis.length ? this.ybData.lapse3.logicDiagnosticAnalysis : false) ||  */ lastYearBookRequest
-                        .lapse3.logicDiagnosticAnalysis,
-                    mathDiagnosticAnalysis:
-                      /* (this.ybData && this.ybData.lapse3.mathDiagnosticAnalysis && this.ybData.lapse3.mathDiagnosticAnalysis.length ? this.ybData.lapse3.mathDiagnosticAnalysis : false) ||  */ lastYearBookRequest
-                        .lapse3.mathDiagnosticAnalysis,
-                    readingDiagnosticAnalysis:
-                      /* (this.ybData && this.ybData.lapse3.readingDiagnosticAnalysis && this.ybData.lapse3.readingDiagnosticAnalysis.length ? this.ybData.lapse3.readingDiagnosticAnalysis : false) ||  */ lastYearBookRequest
-                        .lapse3.readingDiagnosticAnalysis,
-                    environmentalDiagnosticAnalysis:
-                      lastYearBookRequest.lapse3.environmentalDiagnosticAnalysis || '',
+                    logicDiagnosticAnalysis: resolveText(
+                      lastYearBookRequest.lapse3.logicDiagnosticAnalysis,
+                      currentYearBook.lapse3.logicDiagnosticAnalysis,
+                    ),
+                    mathDiagnosticAnalysis: resolveText(
+                      lastYearBookRequest.lapse3.mathDiagnosticAnalysis,
+                      currentYearBook.lapse3.mathDiagnosticAnalysis,
+                    ),
+                    readingDiagnosticAnalysis: resolveText(
+                      lastYearBookRequest.lapse3.readingDiagnosticAnalysis,
+                      currentYearBook.lapse3.readingDiagnosticAnalysis,
+                    ),
+                    environmentalDiagnosticAnalysis: resolveText(
+                      lastYearBookRequest.lapse3.environmentalDiagnosticAnalysis,
+                      currentYearBook.lapse3.environmentalDiagnosticAnalysis,
+                    ),
                   },
                   groupPhoto: lastYearBookRequest.groupPhoto || currentYearBook.groupPhoto || null,
                   sections: currentYearBook.sections.map((section) => {

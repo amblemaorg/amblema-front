@@ -610141,6 +610141,12 @@ class YearbookPageComponent extends peca_page_component_1.PecaPageComponent {
                     let newYearBook = Object.assign(Object.assign({}, currentYearBook), { status: currentStatus, comments });
                     if (isInApproval || yearbookHasNotApprovedRequest) {
                         const lastYearBookRequest = lastRequest.detail;
+                        const hasRichText = (value) => !!value &&
+                            String(value)
+                                .replace(/<[^>]*>/g, '')
+                                .replace(/&nbsp;/g, ' ')
+                                .trim().length > 0;
+                        const resolveText = (requested, fallback) => hasRichText(requested) ? requested : fallback || '';
                         // console.log('lastYearBookRequest', { lastRequest });
                         // Merge data from last yearbook in approval with updated yearbook data
                         newYearBook = {
@@ -610172,58 +610178,40 @@ class YearbookPageComponent extends peca_page_component_1.PecaPageComponent {
                                     .historicalReview.content }),
                             lapse1: Object.assign(Object.assign({}, currentYearBook.lapse1), { activities: currentYearBook.lapse1.activities.map((activity) => {
                                     const activityRequested = lastYearBookRequest.lapse1.activities.filter(({ id }) => activity.id === id);
-                                    const descriptionReturnValue = activityRequested.length > 0
+                                    const descriptionReturnValue = resolveText(activityRequested.length > 0
                                         ? activityRequested[0].description
-                                        : '';
+                                        : '', activity.description);
                                     const imagesReturnValue = activityRequested.length > 0
                                         ? activityRequested[0].images
                                         : [];
                                     return Object.assign(Object.assign({}, activity), { description: /* (this.ybData && lapse1Activities[activity.id] && lapse1Activities[activity.id].description && lapse1Activities[activity.id].description.length ? lapse1Activities[activity.id].description : false)
                                         ||  */ descriptionReturnValue, images: /* (this.ybData && lapse1Activities[activity.id] && lapse1Activities[activity.id].images && lapse1Activities[activity.id].images.length ? determineImgs(imagesReturnValue, lapse1Activities[activity.id].images) : false)
                                         ||  */ imagesReturnValue });
-                                }), logicDiagnosticAnalysis: 
-                                /* (this.ybData && this.ybData.lapse1.logicDiagnosticAnalysis && this.ybData.lapse1.logicDiagnosticAnalysis.length ? this.ybData.lapse1.logicDiagnosticAnalysis : false) ||  */ lastYearBookRequest
-                                    .lapse1.logicDiagnosticAnalysis, mathDiagnosticAnalysis: 
-                                /* (this.ybData && this.ybData.lapse1.mathDiagnosticAnalysis && this.ybData.lapse1.mathDiagnosticAnalysis.length ? this.ybData.lapse1.mathDiagnosticAnalysis : false) ||  */ lastYearBookRequest
-                                    .lapse1.mathDiagnosticAnalysis, readingDiagnosticAnalysis: 
-                                /* (this.ybData && this.ybData.lapse1.readingDiagnosticAnalysis && this.ybData.lapse1.readingDiagnosticAnalysis.length ? this.ybData.lapse1.readingDiagnosticAnalysis : false) ||  */ lastYearBookRequest
-                                    .lapse1.readingDiagnosticAnalysis, environmentalDiagnosticAnalysis: lastYearBookRequest.lapse1.environmentalDiagnosticAnalysis || '' }),
+                                }), logicDiagnosticAnalysis: resolveText(lastYearBookRequest.lapse1.logicDiagnosticAnalysis, currentYearBook.lapse1.logicDiagnosticAnalysis), mathDiagnosticAnalysis: resolveText(lastYearBookRequest.lapse1.mathDiagnosticAnalysis, currentYearBook.lapse1.mathDiagnosticAnalysis), readingDiagnosticAnalysis: resolveText(lastYearBookRequest.lapse1.readingDiagnosticAnalysis, currentYearBook.lapse1.readingDiagnosticAnalysis), environmentalDiagnosticAnalysis: resolveText(lastYearBookRequest.lapse1.environmentalDiagnosticAnalysis, currentYearBook.lapse1.environmentalDiagnosticAnalysis) }),
                             lapse2: Object.assign(Object.assign({}, currentYearBook.lapse2), { activities: currentYearBook.lapse2.activities.map((activity) => {
                                     const activityRequested = lastYearBookRequest.lapse2.activities.filter(({ id }) => activity.id === id);
-                                    const descriptionReturnValue = activityRequested.length > 0
+                                    const descriptionReturnValue = resolveText(activityRequested.length > 0
                                         ? activityRequested[0].description
-                                        : '';
+                                        : '', activity.description);
                                     const imagesReturnValue = activityRequested.length > 0
                                         ? activityRequested[0].images
                                         : [];
                                     return Object.assign(Object.assign({}, activity), { description: /* (this.ybData && lapse2Activities[activity.id] && lapse2Activities[activity.id].description && lapse2Activities[activity.id].description.length ? lapse2Activities[activity.id].description : false)
                                         ||  */ descriptionReturnValue, images: /* (this.ybData && lapse2Activities[activity.id] && lapse2Activities[activity.id].images && lapse2Activities[activity.id].images.length ? determineImgs(imagesReturnValue, lapse2Activities[activity.id].images) : false)
                                         ||  */ imagesReturnValue });
-                                }), logicDiagnosticAnalysis: 
-                                /* (this.ybData && this.ybData.lapse2.logicDiagnosticAnalysis && this.ybData.lapse2.logicDiagnosticAnalysis.length ? this.ybData.lapse2.logicDiagnosticAnalysis : false) ||  */ lastYearBookRequest
-                                    .lapse2.logicDiagnosticAnalysis, mathDiagnosticAnalysis: 
-                                /* (this.ybData && this.ybData.lapse2.mathDiagnosticAnalysis && this.ybData.lapse2.mathDiagnosticAnalysis.length ? this.ybData.lapse2.mathDiagnosticAnalysis : false) ||  */ lastYearBookRequest
-                                    .lapse2.mathDiagnosticAnalysis, readingDiagnosticAnalysis: 
-                                /* (this.ybData && this.ybData.lapse2.readingDiagnosticAnalysis && this.ybData.lapse2.readingDiagnosticAnalysis.length ? this.ybData.lapse2.readingDiagnosticAnalysis : false) ||  */ lastYearBookRequest
-                                    .lapse2.readingDiagnosticAnalysis, environmentalDiagnosticAnalysis: lastYearBookRequest.lapse2.environmentalDiagnosticAnalysis || '' }),
+                                }), logicDiagnosticAnalysis: resolveText(lastYearBookRequest.lapse2.logicDiagnosticAnalysis, currentYearBook.lapse2.logicDiagnosticAnalysis), mathDiagnosticAnalysis: resolveText(lastYearBookRequest.lapse2.mathDiagnosticAnalysis, currentYearBook.lapse2.mathDiagnosticAnalysis), readingDiagnosticAnalysis: resolveText(lastYearBookRequest.lapse2.readingDiagnosticAnalysis, currentYearBook.lapse2.readingDiagnosticAnalysis), environmentalDiagnosticAnalysis: resolveText(lastYearBookRequest.lapse2.environmentalDiagnosticAnalysis, currentYearBook.lapse2.environmentalDiagnosticAnalysis) }),
                             lapse3: Object.assign(Object.assign({}, currentYearBook.lapse3), { activities: currentYearBook.lapse3.activities.map((activity) => {
                                     const activityRequested = lastYearBookRequest.lapse3.activities.filter(({ id }) => activity.id === id);
-                                    const descriptionReturnValue = activityRequested.length > 0
+                                    const descriptionReturnValue = resolveText(activityRequested.length > 0
                                         ? activityRequested[0].description
-                                        : '';
+                                        : '', activity.description);
                                     const imagesReturnValue = activityRequested.length > 0
                                         ? activityRequested[0].images
                                         : [];
                                     return Object.assign(Object.assign({}, activity), { description: /* (this.ybData && lapse3Activities[activity.id] && lapse3Activities[activity.id].description && lapse3Activities[activity.id].description.length ? lapse3Activities[activity.id].description : false)
                                         ||  */ descriptionReturnValue, images: /* (this.ybData && lapse3Activities[activity.id] && lapse3Activities[activity.id].images && lapse3Activities[activity.id].images.length ? determineImgs(imagesReturnValue, lapse3Activities[activity.id].images) : false)
                                         ||  */ imagesReturnValue });
-                                }), logicDiagnosticAnalysis: 
-                                /* (this.ybData && this.ybData.lapse3.logicDiagnosticAnalysis && this.ybData.lapse3.logicDiagnosticAnalysis.length ? this.ybData.lapse3.logicDiagnosticAnalysis : false) ||  */ lastYearBookRequest
-                                    .lapse3.logicDiagnosticAnalysis, mathDiagnosticAnalysis: 
-                                /* (this.ybData && this.ybData.lapse3.mathDiagnosticAnalysis && this.ybData.lapse3.mathDiagnosticAnalysis.length ? this.ybData.lapse3.mathDiagnosticAnalysis : false) ||  */ lastYearBookRequest
-                                    .lapse3.mathDiagnosticAnalysis, readingDiagnosticAnalysis: 
-                                /* (this.ybData && this.ybData.lapse3.readingDiagnosticAnalysis && this.ybData.lapse3.readingDiagnosticAnalysis.length ? this.ybData.lapse3.readingDiagnosticAnalysis : false) ||  */ lastYearBookRequest
-                                    .lapse3.readingDiagnosticAnalysis, environmentalDiagnosticAnalysis: lastYearBookRequest.lapse3.environmentalDiagnosticAnalysis || '' }),
+                                }), logicDiagnosticAnalysis: resolveText(lastYearBookRequest.lapse3.logicDiagnosticAnalysis, currentYearBook.lapse3.logicDiagnosticAnalysis), mathDiagnosticAnalysis: resolveText(lastYearBookRequest.lapse3.mathDiagnosticAnalysis, currentYearBook.lapse3.mathDiagnosticAnalysis), readingDiagnosticAnalysis: resolveText(lastYearBookRequest.lapse3.readingDiagnosticAnalysis, currentYearBook.lapse3.readingDiagnosticAnalysis), environmentalDiagnosticAnalysis: resolveText(lastYearBookRequest.lapse3.environmentalDiagnosticAnalysis, currentYearBook.lapse3.environmentalDiagnosticAnalysis) }),
                             groupPhoto: lastYearBookRequest.groupPhoto || currentYearBook.groupPhoto || null,
                             sections: currentYearBook.sections.map((section) => {
                                 const sectionRequested = lastYearBookRequest.sections.filter(({ id }) => section.id === id);
