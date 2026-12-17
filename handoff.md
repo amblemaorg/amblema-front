@@ -1,6 +1,6 @@
 # handoff — amblema-front
 
-Foto del estado a 2026-12-08, al cerrar las fases 0, 0a y 0b de la subida Angular 11 a 21.
+Foto del estado a 2026-12-17: fases 0, 0a y 0b cerradas; plan 2 escrito y sin ejecutar.
 
 ## Estado de la rama
 - Rama `actualizacion-stack`, **solo local: no se ha subido nunca** (subirla requiere a Fidel).
@@ -45,13 +45,15 @@ Detalle en `e2e-playwright/README.md`, secciones «Defectos previos fijados» y 
 ## Próxima sesión
 - [ ] Fidel revisa el punto de control de las fases 0, 0a y 0b y decide si sube la rama
   (`git push`, nada se sube sin él) y qué hacer con las carpetas huérfanas del backend.
-- [ ] **Siguiente paso concreto: escribir el plan 2** (fase 1, Angular 11 a 12, y fase 2, sustitución
-  de las librerías View Engine), a partir del inventario. Sustituciones previstas:
-  `ngx-owl-carousel` por `ngx-owl-carousel-o` (declarando `jquery` y `@types/jquery` a la vez);
-  `ng2-charts` 2 y `chart.js` 2 por 3.1.2 y 3.9.1 (con `chartjs-plugin-annotation` 1.x y
-  `chartjs-plugin-datalabels` 2.x); `ng2-smart-table` por `angular2-smart-table` (y se va
-  `ng2-completer`); `ng2-datepicker` por el datepicker de `@ng-bootstrap`; `ngx-embed-video`,
-  `@ngx-share/core` y `angular2-counto` por componentes o enlaces propios.
+- [ ] **Siguiente paso concreto: Fidel revisa el plan 2** (`docs/superpowers/plans/2026-12-17-angular-21-phase-1-2.md`,
+  11 tareas: merge de `master`, deudas del oráculo y agenda, cobertura de lo que tocan las
+  sustituciones, CDK 11 + Nebular 7, salto a 12.2, una tarea por librería y punto de control) y
+  elige el método de ejecución. Los planes 3 a 6 son esqueletos (`…-phase-{3,4,5,6}.md`) que se
+  completan al cerrar el anterior.
+- [ ] Para verificar en otra máquina o con otro agente: `e2e-playwright/SETUP.md` (exige subir antes
+  la rama `actualizacion-stack` del front). Un entorno admite una sola suite a la vez.
+- [ ] `origin/master` trae 7 commits nuevos (amblemario: logo del padrino y fotos 4:3; merge de
+  coevaluación): los integra la tarea 1 del plan 2.
 - [ ] Mantener `npm run verify:dist` y `npm run verify:mutating` en verde en cada salto; regenerar
   referencias solo con la entrada anotada en el registro de cambios visuales.
 - [ ] **Notas para el plan 2** (cierre de fase 0, endurecimiento del oráculo):
