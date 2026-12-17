@@ -124,6 +124,50 @@ export class ImgHelper {
     return fewColors;
   }
 
+  /**
+   * Decodes an image data URL and returns its natural pixel dimensions
+   * (with EXIF orientation already applied by the browser), or null if invalid.
+   */
+  static getImageDimensions(
+    dataUrl: string,
+  ): Promise<{ width: number; height: number } | null> {
+    if (typeof dataUrl !== 'string' || !dataUrl.startsWith('data:image/') || typeof document === 'undefined') {
+      return Promise.resolve(null);
+    }
+    return new Promise((resolve) => {
+      const img = new Image();
+      img.onerror = () => resolve(null);
+      img.onload = () => {
+        if (!img.naturalWidth || !img.naturalHeight) {
+          resolve(null);
+          return;
+        }
+        resolve({ width: img.naturalWidth, height: img.naturalHeight });
+      };
+      img.src = dataUrl;
+    });
+  }
+
+  /**
+   * Checks whether width/height matches expectedWidth/expectedHeight within a
+   * relative tolerance (default 2%). Because it compares width/height directly,
+   * an expected horizontal ratio (e.g. 4:3) rejects vertical images (3:4).
+   */
+  static matchesAspectRatio(
+    width: number,
+    height: number,
+    expectedWidth: number,
+    expectedHeight: number,
+    tolerance = 0.02,
+  ): boolean {
+    if (!width || !height || !expectedWidth || !expectedHeight) {
+      return false;
+    }
+    const actual = width / height;
+    const expected = expectedWidth / expectedHeight;
+    return Math.abs(actual - expected) / expected <= tolerance;
+  }
+
   // Bytes of the binary file encoded in a base64 data URL
   static dataUrlBytes(dataUrl: string): number {
     const base64 = dataUrl.substring(dataUrl.indexOf(',') + 1);

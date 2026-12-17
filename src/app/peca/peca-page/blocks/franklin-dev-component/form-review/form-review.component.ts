@@ -19,8 +19,9 @@ const MAX_SOURCE_IMAGE_MB = 25;
 export class FormReviewComponent
   implements OnInit, PresentationalBlockComponent {
   // To validate the file
-  readonly pattern = /image*/;
+  readonly pattern = /^image\//;
   public msgErrorFile: string | boolean = false;
+  private errorTimeoutId: any = null;
 
   @Select(YearBookState.isMakingAction) makingActionSubs$: Observable<any>;
 
@@ -53,6 +54,11 @@ export class FormReviewComponent
         multiple?: boolean;
         disabled?: boolean;
         sizeLimitMb?: number;
+        aspectRatio?: {
+          width: number;
+          height: number;
+          tolerance?: number;
+        };
       }
       | false;
       button?:
@@ -419,41 +425,49 @@ export class FormReviewComponent
   }
 
   onUploadImage = (event: any) => {
-    // Get file
-    for (var i = 0; i < event.target.files.length; i++) {
-      const file = event.dataTransfer
-        ? event.dataTransfer.files[i]
-        : event.target.files[i];
+    this.msgErrorFile = false;
+    const files: FileList = event.dataTransfer
+      ? event.dataTransfer.files
+      : event.target.files;
 
-      // Instance reader
-      const reader: FileReader = new FileReader();
-
-      if (file) {
-        const fileSizeMb = this.toMb(file.size || 0);
-        if (fileSizeMb > MAX_SOURCE_IMAGE_MB) {
-          this.msgErrorFile = `La imagen pesa ${fileSizeMb} MB, excede el limite de ${MAX_SOURCE_IMAGE_MB} MB.`;
-        }
-
-        if (!this.isValidImage(file)) {
-          this.msgErrorFile = 'El archivo no es una imagen.';
-        }
-
-        if (this.msgErrorFile) {
-          this.showFileError(this.msgErrorFile as string);
-          return false;
-        }
-
-        // Convert binary file
-        reader.onload = (event) => this.trackCompression(this.convertLoad(event));
-        //.bind(this);
-
-        // Read the binary
-        reader.readAsDataURL(file);
-
-      }
+    if (!files || !files.length) {
+      return false;
     }
-    return true;
 
+    const inputImgConfig = this.settings && this.settings.fields && this.settings.fields.inputImg;
+    const isMultiple = Boolean(inputImgConfig && inputImgConfig.multiple);
+    const filesToProcess = isMultiple ? Array.from(files) : [files[0]];
+
+    for (const file of filesToProcess) {
+      if (!file) {
+        continue;
+      }
+
+      const fileSizeMb = this.toMb(file.size || 0);
+      if (fileSizeMb > MAX_SOURCE_IMAGE_MB) {
+        this.showFileError(
+          `La imagen pesa ${fileSizeMb} MB, excede el limite de ${MAX_SOURCE_IMAGE_MB} MB.`,
+        );
+        continue;
+      }
+
+      if (!this.isValidImage(file)) {
+        this.showFileError('El archivo no es una imagen.');
+        continue;
+      }
+
+      const reader: FileReader = new FileReader();
+      reader.onload = (loadEvent) =>
+        this.trackCompression(this.convertLoad(loadEvent, file.name));
+      reader.readAsDataURL(file);
+    }
+
+    // Allow selecting the same file again after fixing or retrying
+    if (event.target) {
+      event.target.value = '';
+    }
+
+    return true;
   };
 
   private trackCompression(task: Promise<void>) {
@@ -463,18 +477,44 @@ export class FormReviewComponent
     });
   }
 
-  async convertLoad(event) {
+  async convertLoad(event, fileName?: string) {
     // Get target
     const reader = <FileReader>event.target;
+    const rawDataUrl = reader.result as string;
 
-    const newImg = await ImgHelper.compressDataUrl(reader.result as string);
+    const inputImgConfig = this.settings.fields.inputImg;
+    const aspectRatio = inputImgConfig && inputImgConfig.aspectRatio;
+    if (aspectRatio) {
+      const dims = await ImgHelper.getImageDimensions(rawDataUrl);
+      if (!dims) {
+        this.showFileError('El archivo no es una imagen válida.');
+        return;
+      }
+      if (
+        !ImgHelper.matchesAspectRatio(
+          dims.width,
+          dims.height,
+          aspectRatio.width,
+          aspectRatio.height,
+          aspectRatio.tolerance,
+        )
+      ) {
+        const label = fileName ? ` "${fileName}"` : '';
+        this.showFileError(
+          `La imagen${label} (${dims.width}×${dims.height} px) debe ser horizontal con relación de aspecto ${aspectRatio.width}:${aspectRatio.height}.`,
+        );
+        return;
+      }
+    }
+
+    const newImg = await ImgHelper.compressDataUrl(rawDataUrl);
     if (!newImg) {
       this.showFileError('El archivo no es una imagen válida.');
       return;
     }
 
     // The size limit applies to the image that is uploaded, after compression
-    const maxImageSizeMb = this.settings.fields.inputImg['sizeLimitMb'] || -1;
+    const maxImageSizeMb = inputImgConfig['sizeLimitMb'] || -1;
     const imgSizeMb = this.toMb(ImgHelper.dataUrlBytes(newImg));
     if (maxImageSizeMb > -1 && imgSizeMb > maxImageSizeMb) {
       this.showFileError(
@@ -485,7 +525,7 @@ export class FormReviewComponent
 
     //  Set base 64
     // @ts-ignore
-    if (this.settings.fields.inputImg.multiple) {
+    if (inputImgConfig.multiple) {
       let images = [...this.form.get('inputImg').value];
       images = images instanceof Array ? images : [];
       const isRepeated = images.some((theImg) => theImg === newImg);
@@ -501,9 +541,13 @@ export class FormReviewComponent
   }
 
   private showFileError(msg: string) {
+    if (this.errorTimeoutId) {
+      clearTimeout(this.errorTimeoutId);
+    }
     this.msgErrorFile = msg;
-    setTimeout(() => {
+    this.errorTimeoutId = setTimeout(() => {
       this.msgErrorFile = false;
+      this.errorTimeoutId = null;
     }, 10000);
   }
 
