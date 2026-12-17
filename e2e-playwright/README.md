@@ -7,6 +7,9 @@ prerenderizado, PDF y flujos que escriben en la BD de QA. Es el oráculo de los 
 cada salto de versión se da con esta suite en verde (o con el diff explicado y anotado en
 `docs/superpowers/specs/2026-12-08-angular-21-visual-changes.md`).
 
+Para montar el entorno desde cero en otra máquina (BD, backend con el correo bloqueado,
+contenedor del front, Playwright, builds y verificación), ver [`SETUP.md`](SETUP.md).
+
 ## Requisitos
 
 - Backend con el override E2E (correo bloqueado, BD `amblema_qa`), en `:10505`:
