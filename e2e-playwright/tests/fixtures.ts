@@ -205,8 +205,9 @@ export async function settle(page: Page): Promise<void> {
  * `requestAnimationFrame` to run, so it must not be used with a paused fake clock.
  *
  * :param page: Page to wait on.
+ * :param minCount: Minimum number of visible canvases expected; a chart going missing fails here.
  */
-export async function waitForStableCanvases(page: Page): Promise<void> {
+export async function waitForStableCanvases(page: Page, minCount = 0): Promise<void> {
   const result = await page.evaluate(async () => {
     const canvases = [...document.querySelectorAll('canvas')].filter(
       (canvas) => canvas.width > 0 && canvas.height > 0 && canvas.getClientRects().length > 0,
@@ -223,5 +224,8 @@ export async function waitForStableCanvases(page: Page): Promise<void> {
     }
     return { canvases: canvases.length, stable: same >= 6 };
   });
+  expect(result.canvases, `${result.canvases} visible canvas(es), expected at least ${minCount}`).toBeGreaterThanOrEqual(
+    minCount,
+  );
   expect(result.stable, `${result.canvases} canvas(es) never stopped changing`).toBe(true);
 }

@@ -88,7 +88,7 @@ export async function reseedAndLogin(browser: Browser): Promise<void> {
   // The reseed takes ~25 s, too close to the default hook timeout once the login is added:
   // extend the calling hook by the reseed timeout.
   test.info().setTimeout(test.info().timeout + 120_000);
-  runSeed(['--reset', '--with-webcontent', '--with-yearbook']);
+  runSeed(['--reset', '--with-webcontent', '--with-yearbook', '--with-agenda']);
   await loginAsCoordinator(browser);
 }
 

@@ -1,5 +1,5 @@
 import { Locator, Page } from '@playwright/test';
-import { expect, test } from '../fixtures';
+import { expect, test, waitForStableCanvases } from '../fixtures';
 import { capture, closeModal, openPrivate } from '../private';
 import { reseedAndLogin } from './session';
 import { expectStatuses, expectWrites, recordWrites } from './writes';
@@ -75,6 +75,7 @@ async function shotChart(page: Page, name: string): Promise<void> {
   await page.getByRole('button', { name: 'Ver estadísticas' }).click();
   const modal = page.locator('.modal:visible');
   await expect(modal.locator('canvas').first()).toBeVisible();
+  await waitForStableCanvases(page, 1);
   await page.mouse.move(0, 0);
   await capture(page, name, { fullPage: false });
   await closeModal(page);

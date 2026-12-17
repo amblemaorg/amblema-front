@@ -7,7 +7,7 @@ trabajo en otra máquina o con otro agente. El ledger detallado
 en la máquina que ejecuta. Este fichero se actualiza en cada pausa y al cerrar cada tarea.
 
 **Actualizado:** 2026-12-17. **Ejecución:** nativa (aprobada por Fidel). **Estado:** EN CURSO;
-tarea 1 cerrada, siguiente la tarea 2.
+tareas 1 y 2 cerradas, siguiente la tarea 3.
 
 ## Tareas
 
@@ -29,7 +29,28 @@ tarea 1 cerrada, siguiente la tarea 2.
   - Flakes observados: dos pasadas fallaron en `diagnostics: reading: register` y
     `school-data: teacher: edit` por `.modal:visible` presente 10 s tras el toast de éxito; pasaron
     en otras pasadas, sin diff de payload. Quedan documentados en el ledger.
-- [ ] Tarea 2 — Deudas del oráculo y evento de agenda: sin empezar (preparación abajo).
+- [x] Tarea 2 — Deudas del oráculo y evento de agenda: cerrada el 2026-12-17.
+  - Hecho: `tree-stamp.js` incluye ahora `browserslist`, `.browserslistrc`, `proxy.conf.json` y
+    `tsconfig.spec.json`.Comprobado que tocar `browserslist` cambia el stamp y que una build vieja
+    falla con «Rebuild it»; `.dist` y `.prerender` reconstruidos.
+  - Hecho: `qa-db-counts.sh` omite colecciones vacías; `waitForStableCanvases(page, minCount = 0)`
+    con recuentos reales 1 (diagnóstico), 21 (amblemario) y 1 (mutating).
+  - Hecho: flag `--with-agenda` en el seed del worktree del backend, evento «Reunión de padrinos QA»
+    del 2026-12-10 a las 09:00 por el endpoint real; `--reset` a secas sigue dando los mismos
+    recuentos. El backend fuerza `EndTime = StartTime`, desviación del plan anotada en el registro
+    visual. Todas las resiembras de la suite pasan el flag nuevo.
+  - Hecho: `activity schedule` verifica el evento y `schedule.png` se regeneró con entrada en el
+    registro visual.
+  - Hecho: dos `verify:dist` en verde (67/67, BD sin cambios, 23 colecciones).
+  - Hecho: `verify:mutating:dist` falló primero solo en `yearbook: edit and save`: el seed con agenda
+    cambia el orden de serialización del payload (0 diferencias semánticas, reproducible). Regenerado
+    `yearbook-save-linux.json` y anotado en el registro visual.
+  - Hecho: doble `verify:dist` 67/67 con BD sin cambios (23 colecciones) y doble
+    `verify:mutating:dist` 28/28, con resiembra final en cada pasada.
+  - Desviación: no existe `amblema-backoffice/e2e-playwright` en este workspace, así que no se puede
+    ejecutar la comprobación del backoffice que pide el plan; se documenta en el ledger.
+  - Commits locales (sin push): backend `Seed an agenda event behind --with-agenda`; front
+    `Harden the stamp and the canvas wait, cover an agenda event`."
 - [ ] Tarea 3 — Cubrir lo que tocan las sustituciones: sin empezar.
 - [ ] Tareas 4 a 11: sin empezar.
 
@@ -60,14 +81,14 @@ tarea 1 cerrada, siguiente la tarea 2.
 
 ## Para retomar
 
-1. Seguir con la **tarea 2** del plan: `tree-stamp.js`, `waitForStableCanvases(minCount)`,
-   `qa-db-counts.sh`, flag `--with-agenda` en el seed del worktree del backend y en las resiembras
-   de la suite, referencia `schedule.png`.
+1. Seguir con la **tarea 3** del plan: inventario de pantallas y sustituciones, `dates.spec.ts`,
+   contadores del home, e-learning y `data.ts`/seed detrás de un flag.
 2. Entorno ya levantado: backend E2E desde `/home/fidel/public_html/amblema/amblema---backend-e2e`
    (`docker compose -f docker-compose.yml -f docker-compose.e2e.yml up -d`), `ng serve` en `:2007`,
-   `.dist` y `.prerender` construidos. Si el backend no responde, aplicar de nuevo las reglas de
-   `OUTPUT` indicadas arriba.
+   `.dist` y `.prerender` construidos con el stamp que incluye los nuevos `INPUTS`. Si el backend no
+   responde, aplicar de nuevo las reglas de `OUTPUT` indicadas arriba.
 3. Una sola suite a la vez por entorno; sin builds ni prerender con una suite en marcha. Las
-   verificaciones resiembran solo `amblema_qa`.
-4. Cambios sin commitear de la tarea 1: fixtures 4:3, `yearbook-save-linux.json`, 4 capturas
-   `mutating`, registro visual y este `handoff.md`. Nada se sube sin autorización de Fidel.
+   verificaciones resiembran solo `amblema_qa`. Tras ejecutar el proyecto `mutating` a pelo, resembrar
+   antes de cualquier `verify:*` (el guarda de `global-setup.ts` exige el anuario aprobado del seed).
+4. Sin cambios sin commitear de las tareas 1 y 2; ambos commits locales están por delante del
+   upstream. Nada se sube sin autorización de Fidel.

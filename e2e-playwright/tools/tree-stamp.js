@@ -14,8 +14,9 @@ const path = require('node:path');
 const REPO = path.resolve(__dirname, '..', '..');
 const INPUTS = [
   'src', 'angular.json', 'package.json', 'package-lock.json', 'server.ts', 'prerender-routes.txt',
-  'tsconfig.json', 'tsconfig.app.json', 'tsconfig.server.json', 'webpack.server.config.js',
-  'universal-webpack.server.config.js', 'scripts',
+  'tsconfig.json', 'tsconfig.app.json', 'tsconfig.server.json', 'tsconfig.spec.json',
+  'webpack.server.config.js', 'universal-webpack.server.config.js', 'scripts',
+  'browserslist', '.browserslistrc', 'proxy.conf.json',
 ];
 
 /**

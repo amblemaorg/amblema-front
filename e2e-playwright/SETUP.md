@@ -102,7 +102,7 @@ docker compose -f docker-compose.yml -f docker-compose.e2e.yml up -d --build
 curl -s -X POST http://localhost:10505/test-email -H 'Content-Type: application/json' \
   -d '{"to":"nobody@example.invalid"}'
 # Debe responder «SMTP credenciales no configuradas». Si no: parar, el correo no está bloqueado.
-docker exec -w /home amblema_development_back python scripts/seed_qa.py --reset --with-webcontent --with-yearbook
+docker exec -w /home amblema_development_back python scripts/seed_qa.py --reset --with-webcontent --with-yearbook --with-agenda
 ```
 
 Nunca se llama a `/cron/*`. Usuarios del seed: coordinador y demás `qa-*@example.invalid` /

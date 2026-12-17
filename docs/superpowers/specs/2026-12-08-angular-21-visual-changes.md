@@ -63,3 +63,16 @@ tomada.
 - **Captura antes / después:** `e2e-playwright/tests/mutating/yearbook.spec.ts-snapshots/{yearbook-pending,yearbook-approved-school,yearbook-approved-lapse1,yearbook-preview-updated}-linux.png` (antes) → las mismas regeneradas (después). También se regenera `yearbook-save-linux.json`: mismo payload en valor, solo se renumeran los `id` enmascarados y el placeholder de la imagen recién subida pasa de `<image>` a `<image-url>`.
 - **Causa:** el código de `master` integrado en la tarea 1 (`63ed9506`) exige imágenes horizontales 4:3 en el amblemario. Los cuatro PNG sintéticos de `e2e-playwright/tests/mutating/files/` eran 480×320 (3:2), así que el front los rechazaba y las tres fotos nuevas desaparecían del payload (`diff` real de `mutating`). Se redimensionaron a 480×360 (4:3 exacto) para recuperar la cobertura de subida; el JSON regenerado es semánticamente idéntico al anterior.
 - **Decisión:** aceptado por Fidel el 2026-12-17; se conservan las capturas regeneradas y se verifica dos veces antes del commit.
+
+### 2026-12-17 — Agenda de la PECA: evento del seed en lugar de cuadrícula vacía
+
+- **Fecha:** 2026-12-17
+- **Fase:** 1 (plan 2, tarea 2, todavía en Angular 11)
+- **Pantalla:** `/peca/agenda-page` de la PECA (vista mensual de diciembre de 2026)
+- **Captura antes / después:** `e2e-playwright/tests/private-lapse.spec.ts-snapshots/schedule-linux.png` (antes: cuadrícula vacía) → la misma regenerada (después: evento «Reunión de padrinos QA» el día 10 a las 09:00).
+- **Causa:** el seed del oráculo gana `--with-agenda`, que crea el evento por el endpoint real `POST /pecaprojects/schedule/<pecaId>`. Sin el flag la agenda estaba vacía y la captura no cubría el widget de Syncfusion con datos.
+- **Nota:** el servicio del backend fuerza `EndTime = StartTime`, así que el evento es puntual a las 09:00; el intervalo 09:00–11:00 del plan no es alcanzable por ese endpoint (se anota como desviación del plan, sin escribir en la BD directamente).
+- **Decisión:** aceptado como parte de la tarea 2; referencia regenerada con doble verificación.
+- **Referencia de writes afectada:** `tests/mutating/yearbook.spec.ts-snapshots/yearbook-save-linux.json`
+  cambia solo en el orden de las claves y en la numeración de los `<id:N>` enmascarados (0 diferencias
+  semánticas). Es efecto reproducible del seed con `--with-agenda` sobre la serialización del PECA.

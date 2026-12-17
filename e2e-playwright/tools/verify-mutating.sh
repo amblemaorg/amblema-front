@@ -22,8 +22,8 @@ if [[ "$answer" != *"SMTP credenciales no configuradas"* ]]; then
 fi
 echo "== mail guard: SMTP credentials blank"
 reseed() {
-  echo "== seed_qa.py --reset --with-webcontent --with-yearbook (cleanup)"
-  docker exec -w /home amblema_development_back python scripts/seed_qa.py --reset --with-webcontent --with-yearbook | tail -1
+  echo "== seed_qa.py --reset --with-webcontent --with-yearbook --with-agenda (cleanup)"
+  docker exec -w /home amblema_development_back python scripts/seed_qa.py --reset --with-webcontent --with-yearbook --with-agenda | tail -1
 }
 trap reseed EXIT
 echo "== mutating suite"

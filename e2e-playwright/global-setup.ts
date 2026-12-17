@@ -102,7 +102,7 @@ async function assertBackendHasQaSeed(): Promise<void> {
   if (response.status !== 200) {
     throw new Error(
       `QA coordinator login failed (${response.status}). Start the backend with ` +
-        'docker-compose.e2e.yml and run scripts/seed_qa.py --reset --with-webcontent --with-yearbook.',
+        'docker-compose.e2e.yml and run scripts/seed_qa.py --reset --with-webcontent --with-yearbook --with-agenda.',
     );
   }
 }
@@ -117,7 +117,7 @@ async function assertBackendHasWebContent(): Promise<void> {
   if (body?.homePage?.aboutUsText !== WEB_ABOUT_US_TEXT) {
     throw new Error(
       'The seed has no public web content. Run ' +
-        'scripts/seed_qa.py --reset --with-webcontent --with-yearbook in the backend.',
+        'scripts/seed_qa.py --reset --with-webcontent --with-yearbook --with-agenda in the backend.',
     );
   }
 }
@@ -129,7 +129,7 @@ async function assertBackendHasWebContent(): Promise<void> {
  */
 async function assertBackendHasApprovedYearbook(): Promise<void> {
   const hint =
-    'Run scripts/seed_qa.py --reset --with-webcontent --with-yearbook in the backend.';
+    'Run scripts/seed_qa.py --reset --with-webcontent --with-yearbook --with-agenda in the backend.';
   const login = await fetch(`${API_URL}/auth/login?site=peca`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },

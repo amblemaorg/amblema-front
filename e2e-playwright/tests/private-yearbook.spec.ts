@@ -9,7 +9,7 @@ import {
   YEARBOOK_SCHOOL_CONTENT,
   YEARBOOK_SPONSOR_CONTENT,
 } from './data';
-import { expect, test } from './fixtures';
+import { expect, test, waitForStableCanvases } from './fixtures';
 import { capture, openPrivate } from './private';
 
 // Yearbook ("AmbLeMario") of the PECA: every section of the accordion open and the print
@@ -115,6 +115,7 @@ test.describe('private area: yearbook', () => {
       await expect(body).toContainText(description);
     }
     await expect(body.locator('canvas').first()).toBeVisible();
+    await waitForStableCanvases(page, 21);
     await captureYearbook(page, 'yearbook-lapse1.png');
   });
 

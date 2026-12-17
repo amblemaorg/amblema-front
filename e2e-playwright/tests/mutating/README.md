@@ -1,6 +1,6 @@
 # Flujos que escriben en amblema_qa (proyecto `mutating`, en serie)
 
-Cada spec resiembra `amblema_qa` (con `--with-webcontent --with-yearbook`) y vuelve a iniciar
+Cada spec resiembra `amblema_qa` (con `--with-webcontent --with-yearbook --with-agenda`) y vuelve a iniciar
 sesión como coordinador QA en su `beforeAll` (`session.ts`), así que no depende del orden de los
 ficheros. Antes de resembrar, `reseedAndLogin` falla si la ejecución incluye otro proyecto
 (`run-guard.ts`) o si el backend puede enviar correo. Dentro de un spec, las pruebas se ejecutan

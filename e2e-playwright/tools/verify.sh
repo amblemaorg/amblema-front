@@ -5,8 +5,8 @@
 # Usage: tools/verify.sh [extra playwright args]
 set -euo pipefail
 cd "$(dirname "$0")/.."
-echo "== seed_qa.py --reset --with-webcontent --with-yearbook"
-docker exec -w /home amblema_development_back python scripts/seed_qa.py --reset --with-webcontent --with-yearbook | tail -1
+echo "== seed_qa.py --reset --with-webcontent --with-yearbook --with-agenda"
+docker exec -w /home amblema_development_back python scripts/seed_qa.py --reset --with-webcontent --with-yearbook --with-agenda | tail -1
 before=$(bash tools/qa-db-counts.sh)
 echo "== readonly suite"
 status=0
