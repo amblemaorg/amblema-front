@@ -45,3 +45,12 @@ tomada.
   - Sin cambios con la espera de canvas estables: ninguna referencia de gráficas cambió.
 - **Causa:** endurecimiento del oráculo antes del plan 2 (revisión final de las fases 0, 0a y 0b): el snapshot del prerender incorpora `meta[name=robots]` y `<html lang>` (antes una regresión a `noindex` en una ruta pública pasaba); se añade una captura del carrusel del héroe sin máscara; se quita la máscara de Syncfusion; la espera de gráficas deja de depender de Chart.js 2.
 - **Decisión:** aceptado como cambio del oráculo, no de la aplicación (`src/` no cambia); registrado el 2026-12-08 al cerrar la fase 0.
+
+### 2026-12-17 — Amblemario: aviso de proporción 4:3 y logo del padrino (merge de `master`)
+
+- **Fecha:** 2026-12-17
+- **Fase:** 1 (plan 2, tarea 1: integración de `master`, todavía en Angular 11)
+- **Pantalla:** editor del amblemario del área PECA (reseña histórica, padrino, coordinador, docentes, lapsos 1 a 3) y su vista previa (color y escala de grises)
+- **Captura antes / después:** `private-yearbook.spec.ts-snapshots/yearbook-*.png` y `yearbook-preview*.png` (antes) → las mismas regeneradas en `a66d6503`+ (después)
+- **Causa:** código de `master`, no de la subida: 63ed9506 añade bajo cada campo de imagen el texto de la proporción 4:3 (`form-review.component.html:71`; las páginas del editor crecen 36 px) y 845a3fac alinea el logo del padrino con la cabecera de la portada (única zona distinta en la vista previa).
+- **Decisión:** aceptado (cambio funcional ya en producción, ajeno a la subida); referencias regeneradas con doble verificación.
