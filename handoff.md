@@ -1,6 +1,6 @@
 # handoff — amblema-front
 
-Foto del estado a 2026-12-17: fases 0, 0a y 0b cerradas; plan 2 escrito y sin ejecutar.
+Foto del estado a 2026-12-17: plan 2 en ejecución (nativo), PAUSADO por Fidel dentro de la tarea 1.
 
 ## Estado de la rama
 - Rama `actualizacion-stack`, **solo local: no se ha subido nunca** (subirla requiere a Fidel).
@@ -43,17 +43,17 @@ Detalle en `e2e-playwright/README.md`, secciones «Defectos previos fijados» y 
   anuario es raster: recomendable una comparación de píxeles antes de cambiar de librería de PDF.
 
 ## Próxima sesión
-- [ ] Fidel revisa el punto de control de las fases 0, 0a y 0b y decide si sube la rama
-  (`git push`, nada se sube sin él) y qué hacer con las carpetas huérfanas del backend.
-- [ ] **Siguiente paso concreto: Fidel revisa el plan 2** (`docs/superpowers/plans/2026-12-17-angular-21-phase-1-2.md`,
-  11 tareas: merge de `master`, deudas del oráculo y agenda, cobertura de lo que tocan las
-  sustituciones, CDK 11 + Nebular 7, salto a 12.2, una tarea por librería y punto de control) y
-  elige el método de ejecución. Los planes 3 a 6 son esqueletos (`…-phase-{3,4,5,6}.md`) que se
-  completan al cerrar el anterior.
-- [ ] Para verificar en otra máquina o con otro agente: `e2e-playwright/SETUP.md` (exige subir antes
-  la rama `actualizacion-stack` del front). Un entorno admite una sola suite a la vez.
-- [ ] `origin/master` trae 7 commits nuevos (amblemario: logo del padrino y fotos 4:3; merge de
-  coevaluación): los integra la tarea 1 del plan 2.
+- [ ] **Siguiente paso concreto: cerrar la tarea 1 del plan 2.** Merge de `master` hecho (`a66d6503`) y
+  9 referencias del amblemario regeneradas (`237d1b4d`, causa en el registro visual). Falta la segunda
+  `npm run verify:dist` completa (la pausa la cortó en 50/67 en verde) y `npm run verify:mutating:dist`.
+  Después, tarea 2. Ledger con el punto exacto y lo preparado para la tarea 2:
+  `.superpowers/sdd/2026-12-17-angular-21-phase-1-2/progress.md` (local, ignorado por git).
+- [ ] Ejecución nativa aprobada por Fidel (2026-12-17); la rama `actualizacion-stack` está en `origin`
+  (subida el 2026-12-17); los dos commits de la tarea 1 están solo en local.
+- [ ] Para verificar en otra máquina o con otro agente: `e2e-playwright/SETUP.md`. Un entorno admite
+  una sola suite a la vez.
+- [ ] Recursos: con bookcore levantado, el `build:dist` en frío llevó el contenedor a 4,3 GB; mejor
+  sin bookcore durante los builds.
 - [ ] Mantener `npm run verify:dist` y `npm run verify:mutating` en verde en cada salto; regenerar
   referencias solo con la entrada anotada en el registro de cambios visuales.
 - [ ] **Notas para el plan 2** (cierre de fase 0, endurecimiento del oráculo):
