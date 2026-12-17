@@ -47,7 +47,8 @@ Detalle en `e2e-playwright/README.md`, secciones «Defectos previos fijados» y 
   9 referencias del amblemario regeneradas (`237d1b4d`, causa en el registro visual). Falta la segunda
   `npm run verify:dist` completa (la pausa la cortó en 50/67 en verde) y `npm run verify:mutating:dist`.
   Después, tarea 2. Ledger con el punto exacto y lo preparado para la tarea 2:
-  `.superpowers/sdd/2026-12-17-angular-21-phase-1-2/progress.md` (local, ignorado por git).
+  `.superpowers/sdd/2026-12-17-angular-21-phase-1-2/progress.md` (local, ignorado por git); copia
+  versionada del estado: `docs/superpowers/plans/2026-12-17-angular-21-phase-1-2-status.md`.
 - [ ] Ejecución nativa aprobada por Fidel (2026-12-17); la rama `actualizacion-stack` está en `origin`
   (subida el 2026-12-17); los dos commits de la tarea 1 están solo en local.
 - [ ] Para verificar en otra máquina o con otro agente: `e2e-playwright/SETUP.md`. Un entorno admite
