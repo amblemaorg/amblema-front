@@ -54,3 +54,12 @@ tomada.
 - **Captura antes / después:** `private-yearbook.spec.ts-snapshots/yearbook-*.png` y `yearbook-preview*.png` (antes) → las mismas regeneradas en `a66d6503`+ (después)
 - **Causa:** código de `master`, no de la subida: 63ed9506 añade bajo cada campo de imagen el texto de la proporción 4:3 (`form-review.component.html:71`; las páginas del editor crecen 36 px) y 845a3fac alinea el logo del padrino con la cabecera de la portada (única zona distinta en la vista previa).
 - **Decisión:** aceptado (cambio funcional ya en producción, ajeno a la subida); referencias regeneradas con doble verificación.
+
+### 2026-12-17 — Oráculo `mutating` del anuario: fotos 4:3 en los fixtures
+
+- **Fecha:** 2026-12-17
+- **Fase:** 1 (plan 2, tarea 1: integración de `master`, todavía en Angular 11)
+- **Pantalla:** editor del amblemario tras guardar, página aprobada y vista previa actualizada (suite `mutating`)
+- **Captura antes / después:** `e2e-playwright/tests/mutating/yearbook.spec.ts-snapshots/{yearbook-pending,yearbook-approved-school,yearbook-approved-lapse1,yearbook-preview-updated}-linux.png` (antes) → las mismas regeneradas (después). También se regenera `yearbook-save-linux.json`: mismo payload en valor, solo se renumeran los `id` enmascarados y el placeholder de la imagen recién subida pasa de `<image>` a `<image-url>`.
+- **Causa:** el código de `master` integrado en la tarea 1 (`63ed9506`) exige imágenes horizontales 4:3 en el amblemario. Los cuatro PNG sintéticos de `e2e-playwright/tests/mutating/files/` eran 480×320 (3:2), así que el front los rechazaba y las tres fotos nuevas desaparecían del payload (`diff` real de `mutating`). Se redimensionaron a 480×360 (4:3 exacto) para recuperar la cobertura de subida; el JSON regenerado es semánticamente idéntico al anterior.
+- **Decisión:** aceptado por Fidel el 2026-12-17; se conservan las capturas regeneradas y se verifica dos veces antes del commit.

@@ -3,7 +3,8 @@
 Foto del estado a 2026-12-17: plan 2 en ejecución (nativo), PAUSADO por Fidel dentro de la tarea 1.
 
 ## Estado de la rama
-- Rama `actualizacion-stack`, **solo local: no se ha subido nunca** (subirla requiere a Fidel).
+- Rama `actualizacion-stack`, **en `origin` y sincronizada** (`1a058fbb`, 0/0 con
+  `origin/actualizacion-stack` a 2026-12-17; subida con autorización de Fidel).
   Base `0657c76b` (plan de las fases 0, 0a y 0b), sobre `master` de `f095cafc`.
 - El backend (`~/Projects/ROIBACK/amblema---backend`, rama `actualizacion-stack`) sí se subió a
   GitHub el 2026-12-08.
@@ -49,8 +50,9 @@ Detalle en `e2e-playwright/README.md`, secciones «Defectos previos fijados» y 
   Después, tarea 2. Ledger con el punto exacto y lo preparado para la tarea 2:
   `.superpowers/sdd/2026-12-17-angular-21-phase-1-2/progress.md` (local, ignorado por git); copia
   versionada del estado: `docs/superpowers/plans/2026-12-17-angular-21-phase-1-2-status.md`.
-- [ ] Ejecución nativa aprobada por Fidel (2026-12-17); la rama `actualizacion-stack` está en `origin`
-  (subida el 2026-12-17); los dos commits de la tarea 1 están solo en local.
+- [x] Ejecución nativa aprobada por Fidel (2026-12-17); la rama `actualizacion-stack` está en `origin`
+  (subida el 2026-12-17) y los dos commits de la tarea 1 (`237d1b4d`, `a66d6503`) también: HEAD y
+  `origin/actualizacion-stack` apuntan a `1a058fbb`. El ledger local se recreó el 2026-12-17.
 - [ ] Para verificar en otra máquina o con otro agente: `e2e-playwright/SETUP.md`. Un entorno admite
   una sola suite a la vez.
 - [ ] Recursos: con bookcore levantado, el `build:dist` en frío llevó el contenedor a 4,3 GB; mejor

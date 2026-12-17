@@ -292,9 +292,10 @@
       },
       "sections": [
         {
+          "id": "<id:13>",
           "students": [
             {
-              "id": "<id:13>",
+              "id": "<id:14>",
               "firstName": "Luis",
               "lastName": "Pérez",
               "cardId": "30000004",
@@ -338,7 +339,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:14>",
+              "id": "<id:15>",
               "firstName": "Ana",
               "lastName": "Gómez",
               "cardId": "30000005",
@@ -382,7 +383,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:15>",
+              "id": "<id:16>",
               "firstName": "José",
               "lastName": "Díaz",
               "cardId": "30000006",
@@ -426,7 +427,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:16>",
+              "id": "<id:17>",
               "firstName": "Valentina",
               "lastName": "Rivas",
               "cardId": "30000007",
@@ -470,7 +471,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:17>",
+              "id": "<id:18>",
               "firstName": "Miguel",
               "lastName": "Castro",
               "cardId": "30000008",
@@ -514,52 +515,52 @@
               "updatedAt": "<masked>"
             }
           ],
+          "image": "<image-url>",
+          "grade": "1",
+          "teacher": {
+            "id": "<id:20>",
+            "lastName": "Escuela1",
+            "firstName": "Docente1"
+          },
           "diagnostics": {
-            "lapse2": {
-              "operationsPerMinIndex": null,
-              "wordsPerMinIndex": null,
-              "wordsPerMin": null,
-              "operationsPerMin": null,
-              "multiplicationsPerMinIndex": null,
-              "multiplicationsPerMin": null
-            },
-            "lapse3": {
-              "operationsPerMinIndex": null,
-              "wordsPerMinIndex": null,
-              "wordsPerMin": null,
-              "operationsPerMin": null,
-              "multiplicationsPerMinIndex": null,
-              "multiplicationsPerMin": null
-            },
             "lapse1": {
+              "multiplicationsPerMinIndex": 1566.67,
+              "multiplicationsPerMin": 15.67,
               "operationsPerMinIndex": 900,
-              "wordsPerMinIndex": 4566.67,
               "wordsPerMin": 45.67,
               "operationsPerMin": 9,
-              "multiplicationsPerMinIndex": 1566.67,
-              "multiplicationsPerMin": 15.67
+              "wordsPerMinIndex": 4566.67
+            },
+            "lapse2": {
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null,
+              "operationsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "wordsPerMinIndex": null
+            },
+            "lapse3": {
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null,
+              "operationsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "wordsPerMinIndex": null
             }
-          },
-          "grade": "1",
-          "name": "A",
-          "teacher": {
-            "firstName": "Docente1",
-            "id": "<id:18>",
-            "lastName": "Escuela1"
           },
           "goals": {
             "multiplicationsPerMin": 1,
             "operationsPerMin": 1,
             "wordsPerMin": 1
           },
-          "image": "<image-url>",
-          "id": "<id:20>",
+          "name": "A",
           "groupedWith": null
         },
         {
+          "id": "<id:21>",
           "students": [
             {
-              "id": "<id:21>",
+              "id": "<id:22>",
               "firstName": "Luis",
               "lastName": "Pérez",
               "cardId": "30000009",
@@ -603,7 +604,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:22>",
+              "id": "<id:23>",
               "firstName": "Ana",
               "lastName": "Gómez",
               "cardId": "30000010",
@@ -647,7 +648,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:23>",
+              "id": "<id:24>",
               "firstName": "José",
               "lastName": "Díaz",
               "cardId": "30000011",
@@ -691,7 +692,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:24>",
+              "id": "<id:25>",
               "firstName": "Valentina",
               "lastName": "Rivas",
               "cardId": "30000012",
@@ -735,7 +736,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:25>",
+              "id": "<id:26>",
               "firstName": "Miguel",
               "lastName": "Castro",
               "cardId": "30000013",
@@ -779,52 +780,52 @@
               "updatedAt": "<masked>"
             }
           ],
+          "image": "<image-url>",
+          "grade": "2",
+          "teacher": {
+            "id": "<id:28>",
+            "lastName": "Escuela1",
+            "firstName": "Docente2"
+          },
           "diagnostics": {
-            "lapse2": {
-              "operationsPerMinIndex": null,
-              "wordsPerMinIndex": null,
-              "wordsPerMin": null,
-              "operationsPerMin": null,
-              "multiplicationsPerMinIndex": null,
-              "multiplicationsPerMin": null
-            },
-            "lapse3": {
-              "operationsPerMinIndex": null,
-              "wordsPerMinIndex": null,
-              "wordsPerMin": null,
-              "operationsPerMin": null,
-              "multiplicationsPerMinIndex": null,
-              "multiplicationsPerMin": null
-            },
             "lapse1": {
+              "multiplicationsPerMinIndex": 1600,
+              "multiplicationsPerMin": 16,
               "operationsPerMinIndex": 933.33,
-              "wordsPerMinIndex": 4600,
               "wordsPerMin": 46,
               "operationsPerMin": 9.33,
-              "multiplicationsPerMinIndex": 1600,
-              "multiplicationsPerMin": 16
+              "wordsPerMinIndex": 4600
+            },
+            "lapse2": {
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null,
+              "operationsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "wordsPerMinIndex": null
+            },
+            "lapse3": {
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null,
+              "operationsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "wordsPerMinIndex": null
             }
-          },
-          "grade": "2",
-          "name": "A",
-          "teacher": {
-            "firstName": "Docente2",
-            "id": "<id:26>",
-            "lastName": "Escuela1"
           },
           "goals": {
             "multiplicationsPerMin": 1,
             "operationsPerMin": 1,
             "wordsPerMin": 1
           },
-          "image": "<image-url>",
-          "id": "<id:28>",
+          "name": "A",
           "groupedWith": null
         },
         {
+          "id": "<id:29>",
           "students": [
             {
-              "id": "<id:29>",
+              "id": "<id:30>",
               "firstName": "Luis",
               "lastName": "Pérez",
               "cardId": "30000014",
@@ -868,7 +869,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:30>",
+              "id": "<id:31>",
               "firstName": "Ana",
               "lastName": "Gómez",
               "cardId": "30000015",
@@ -912,7 +913,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:31>",
+              "id": "<id:32>",
               "firstName": "José",
               "lastName": "Díaz",
               "cardId": "30000016",
@@ -956,7 +957,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:32>",
+              "id": "<id:33>",
               "firstName": "Valentina",
               "lastName": "Rivas",
               "cardId": "30000017",
@@ -1000,7 +1001,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:33>",
+              "id": "<id:34>",
               "firstName": "Miguel",
               "lastName": "Castro",
               "cardId": "30000018",
@@ -1044,46 +1045,45 @@
               "updatedAt": "<masked>"
             }
           ],
+          "image": "<image-url>",
+          "grade": "3",
+          "teacher": {
+            "id": "<id:36>",
+            "lastName": "Escuela1",
+            "firstName": "Docente3"
+          },
           "diagnostics": {
-            "lapse2": {
+            "lapse1": {
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null,
               "operationsPerMinIndex": null,
-              "wordsPerMinIndex": null,
               "wordsPerMin": null,
               "operationsPerMin": null,
+              "wordsPerMinIndex": null
+            },
+            "lapse2": {
               "multiplicationsPerMinIndex": null,
-              "multiplicationsPerMin": null
+              "multiplicationsPerMin": null,
+              "operationsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "wordsPerMinIndex": null
             },
             "lapse3": {
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null,
               "operationsPerMinIndex": null,
-              "wordsPerMinIndex": null,
               "wordsPerMin": null,
               "operationsPerMin": null,
-              "multiplicationsPerMinIndex": null,
-              "multiplicationsPerMin": null
-            },
-            "lapse1": {
-              "operationsPerMinIndex": null,
-              "wordsPerMinIndex": null,
-              "wordsPerMin": null,
-              "operationsPerMin": null,
-              "multiplicationsPerMinIndex": null,
-              "multiplicationsPerMin": null
+              "wordsPerMinIndex": null
             }
-          },
-          "grade": "3",
-          "name": "A",
-          "teacher": {
-            "firstName": "Docente3",
-            "id": "<id:34>",
-            "lastName": "Escuela1"
           },
           "goals": {
             "multiplicationsPerMin": 1,
             "operationsPerMin": 1,
             "wordsPerMin": 1
           },
-          "image": "<image-url>",
-          "id": "<id:36>",
+          "name": "A",
           "groupedWith": null
         }
       ]
@@ -1381,9 +1381,10 @@
       },
       "sections": [
         {
+          "id": "<id:13>",
           "students": [
             {
-              "id": "<id:13>",
+              "id": "<id:14>",
               "firstName": "Luis",
               "lastName": "Pérez",
               "cardId": "30000004",
@@ -1427,7 +1428,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:14>",
+              "id": "<id:15>",
               "firstName": "Ana",
               "lastName": "Gómez",
               "cardId": "30000005",
@@ -1471,7 +1472,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:15>",
+              "id": "<id:16>",
               "firstName": "José",
               "lastName": "Díaz",
               "cardId": "30000006",
@@ -1515,7 +1516,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:16>",
+              "id": "<id:17>",
               "firstName": "Valentina",
               "lastName": "Rivas",
               "cardId": "30000007",
@@ -1559,7 +1560,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:17>",
+              "id": "<id:18>",
               "firstName": "Miguel",
               "lastName": "Castro",
               "cardId": "30000008",
@@ -1603,52 +1604,52 @@
               "updatedAt": "<masked>"
             }
           ],
+          "image": "<image>",
+          "grade": "1",
+          "teacher": {
+            "id": "<id:20>",
+            "lastName": "Escuela1",
+            "firstName": "Docente1"
+          },
           "diagnostics": {
-            "lapse2": {
-              "operationsPerMinIndex": null,
-              "wordsPerMinIndex": null,
-              "wordsPerMin": null,
-              "operationsPerMin": null,
-              "multiplicationsPerMinIndex": null,
-              "multiplicationsPerMin": null
-            },
-            "lapse3": {
-              "operationsPerMinIndex": null,
-              "wordsPerMinIndex": null,
-              "wordsPerMin": null,
-              "operationsPerMin": null,
-              "multiplicationsPerMinIndex": null,
-              "multiplicationsPerMin": null
-            },
             "lapse1": {
+              "multiplicationsPerMinIndex": 1566.67,
+              "multiplicationsPerMin": 15.67,
               "operationsPerMinIndex": 900,
-              "wordsPerMinIndex": 4566.67,
               "wordsPerMin": 45.67,
               "operationsPerMin": 9,
-              "multiplicationsPerMinIndex": 1566.67,
-              "multiplicationsPerMin": 15.67
+              "wordsPerMinIndex": 4566.67
+            },
+            "lapse2": {
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null,
+              "operationsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "wordsPerMinIndex": null
+            },
+            "lapse3": {
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null,
+              "operationsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "wordsPerMinIndex": null
             }
-          },
-          "grade": "1",
-          "name": "A",
-          "teacher": {
-            "firstName": "Docente1",
-            "id": "<id:18>",
-            "lastName": "Escuela1"
           },
           "goals": {
             "multiplicationsPerMin": 1,
             "operationsPerMin": 1,
             "wordsPerMin": 1
           },
-          "image": "<image>",
-          "id": "<id:20>",
+          "name": "A",
           "groupedWith": null
         },
         {
+          "id": "<id:21>",
           "students": [
             {
-              "id": "<id:21>",
+              "id": "<id:22>",
               "firstName": "Luis",
               "lastName": "Pérez",
               "cardId": "30000009",
@@ -1692,7 +1693,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:22>",
+              "id": "<id:23>",
               "firstName": "Ana",
               "lastName": "Gómez",
               "cardId": "30000010",
@@ -1736,7 +1737,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:23>",
+              "id": "<id:24>",
               "firstName": "José",
               "lastName": "Díaz",
               "cardId": "30000011",
@@ -1780,7 +1781,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:24>",
+              "id": "<id:25>",
               "firstName": "Valentina",
               "lastName": "Rivas",
               "cardId": "30000012",
@@ -1824,7 +1825,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:25>",
+              "id": "<id:26>",
               "firstName": "Miguel",
               "lastName": "Castro",
               "cardId": "30000013",
@@ -1868,52 +1869,52 @@
               "updatedAt": "<masked>"
             }
           ],
+          "image": "<image-url>",
+          "grade": "2",
+          "teacher": {
+            "id": "<id:28>",
+            "lastName": "Escuela1",
+            "firstName": "Docente2"
+          },
           "diagnostics": {
-            "lapse2": {
-              "operationsPerMinIndex": null,
-              "wordsPerMinIndex": null,
-              "wordsPerMin": null,
-              "operationsPerMin": null,
-              "multiplicationsPerMinIndex": null,
-              "multiplicationsPerMin": null
-            },
-            "lapse3": {
-              "operationsPerMinIndex": null,
-              "wordsPerMinIndex": null,
-              "wordsPerMin": null,
-              "operationsPerMin": null,
-              "multiplicationsPerMinIndex": null,
-              "multiplicationsPerMin": null
-            },
             "lapse1": {
+              "multiplicationsPerMinIndex": 1600,
+              "multiplicationsPerMin": 16,
               "operationsPerMinIndex": 933.33,
-              "wordsPerMinIndex": 4600,
               "wordsPerMin": 46,
               "operationsPerMin": 9.33,
-              "multiplicationsPerMinIndex": 1600,
-              "multiplicationsPerMin": 16
+              "wordsPerMinIndex": 4600
+            },
+            "lapse2": {
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null,
+              "operationsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "wordsPerMinIndex": null
+            },
+            "lapse3": {
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null,
+              "operationsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "wordsPerMinIndex": null
             }
-          },
-          "grade": "2",
-          "name": "A",
-          "teacher": {
-            "firstName": "Docente2",
-            "id": "<id:26>",
-            "lastName": "Escuela1"
           },
           "goals": {
             "multiplicationsPerMin": 1,
             "operationsPerMin": 1,
             "wordsPerMin": 1
           },
-          "image": "<image-url>",
-          "id": "<id:28>",
+          "name": "A",
           "groupedWith": null
         },
         {
+          "id": "<id:29>",
           "students": [
             {
-              "id": "<id:29>",
+              "id": "<id:30>",
               "firstName": "Luis",
               "lastName": "Pérez",
               "cardId": "30000014",
@@ -1957,7 +1958,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:30>",
+              "id": "<id:31>",
               "firstName": "Ana",
               "lastName": "Gómez",
               "cardId": "30000015",
@@ -2001,7 +2002,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:31>",
+              "id": "<id:32>",
               "firstName": "José",
               "lastName": "Díaz",
               "cardId": "30000016",
@@ -2045,7 +2046,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:32>",
+              "id": "<id:33>",
               "firstName": "Valentina",
               "lastName": "Rivas",
               "cardId": "30000017",
@@ -2089,7 +2090,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:33>",
+              "id": "<id:34>",
               "firstName": "Miguel",
               "lastName": "Castro",
               "cardId": "30000018",
@@ -2133,46 +2134,45 @@
               "updatedAt": "<masked>"
             }
           ],
+          "image": "<image-url>",
+          "grade": "3",
+          "teacher": {
+            "id": "<id:36>",
+            "lastName": "Escuela1",
+            "firstName": "Docente3"
+          },
           "diagnostics": {
-            "lapse2": {
+            "lapse1": {
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null,
               "operationsPerMinIndex": null,
-              "wordsPerMinIndex": null,
               "wordsPerMin": null,
               "operationsPerMin": null,
+              "wordsPerMinIndex": null
+            },
+            "lapse2": {
               "multiplicationsPerMinIndex": null,
-              "multiplicationsPerMin": null
+              "multiplicationsPerMin": null,
+              "operationsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "wordsPerMinIndex": null
             },
             "lapse3": {
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null,
               "operationsPerMinIndex": null,
-              "wordsPerMinIndex": null,
               "wordsPerMin": null,
               "operationsPerMin": null,
-              "multiplicationsPerMinIndex": null,
-              "multiplicationsPerMin": null
-            },
-            "lapse1": {
-              "operationsPerMinIndex": null,
-              "wordsPerMinIndex": null,
-              "wordsPerMin": null,
-              "operationsPerMin": null,
-              "multiplicationsPerMinIndex": null,
-              "multiplicationsPerMin": null
+              "wordsPerMinIndex": null
             }
-          },
-          "grade": "3",
-          "name": "A",
-          "teacher": {
-            "firstName": "Docente3",
-            "id": "<id:34>",
-            "lastName": "Escuela1"
           },
           "goals": {
             "multiplicationsPerMin": 1,
             "operationsPerMin": 1,
             "wordsPerMin": 1
           },
-          "image": "<image-url>",
-          "id": "<id:36>",
+          "name": "A",
           "groupedWith": null
         }
       ],
@@ -2472,9 +2472,10 @@
       },
       "sections": [
         {
+          "id": "<id:13>",
           "students": [
             {
-              "id": "<id:13>",
+              "id": "<id:14>",
               "firstName": "Luis",
               "lastName": "Pérez",
               "cardId": "30000004",
@@ -2518,7 +2519,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:14>",
+              "id": "<id:15>",
               "firstName": "Ana",
               "lastName": "Gómez",
               "cardId": "30000005",
@@ -2562,7 +2563,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:15>",
+              "id": "<id:16>",
               "firstName": "José",
               "lastName": "Díaz",
               "cardId": "30000006",
@@ -2606,7 +2607,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:16>",
+              "id": "<id:17>",
               "firstName": "Valentina",
               "lastName": "Rivas",
               "cardId": "30000007",
@@ -2650,7 +2651,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:17>",
+              "id": "<id:18>",
               "firstName": "Miguel",
               "lastName": "Castro",
               "cardId": "30000008",
@@ -2694,52 +2695,52 @@
               "updatedAt": "<masked>"
             }
           ],
+          "image": "<image-url>",
+          "grade": "1",
+          "teacher": {
+            "id": "<id:20>",
+            "lastName": "Escuela1",
+            "firstName": "Docente1"
+          },
           "diagnostics": {
-            "lapse2": {
-              "operationsPerMinIndex": null,
-              "wordsPerMinIndex": null,
-              "wordsPerMin": null,
-              "operationsPerMin": null,
-              "multiplicationsPerMinIndex": null,
-              "multiplicationsPerMin": null
-            },
-            "lapse3": {
-              "operationsPerMinIndex": null,
-              "wordsPerMinIndex": null,
-              "wordsPerMin": null,
-              "operationsPerMin": null,
-              "multiplicationsPerMinIndex": null,
-              "multiplicationsPerMin": null
-            },
             "lapse1": {
+              "multiplicationsPerMinIndex": 1566.67,
+              "multiplicationsPerMin": 15.67,
               "operationsPerMinIndex": 900,
-              "wordsPerMinIndex": 4566.67,
               "wordsPerMin": 45.67,
               "operationsPerMin": 9,
-              "multiplicationsPerMinIndex": 1566.67,
-              "multiplicationsPerMin": 15.67
+              "wordsPerMinIndex": 4566.67
+            },
+            "lapse2": {
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null,
+              "operationsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "wordsPerMinIndex": null
+            },
+            "lapse3": {
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null,
+              "operationsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "wordsPerMinIndex": null
             }
-          },
-          "grade": "1",
-          "name": "A",
-          "teacher": {
-            "firstName": "Docente1",
-            "id": "<id:18>",
-            "lastName": "Escuela1"
           },
           "goals": {
             "multiplicationsPerMin": 1,
             "operationsPerMin": 1,
             "wordsPerMin": 1
           },
-          "image": "<image-url>",
-          "id": "<id:20>",
+          "name": "A",
           "groupedWith": null
         },
         {
+          "id": "<id:21>",
           "students": [
             {
-              "id": "<id:21>",
+              "id": "<id:22>",
               "firstName": "Luis",
               "lastName": "Pérez",
               "cardId": "30000009",
@@ -2783,7 +2784,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:22>",
+              "id": "<id:23>",
               "firstName": "Ana",
               "lastName": "Gómez",
               "cardId": "30000010",
@@ -2827,7 +2828,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:23>",
+              "id": "<id:24>",
               "firstName": "José",
               "lastName": "Díaz",
               "cardId": "30000011",
@@ -2871,7 +2872,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:24>",
+              "id": "<id:25>",
               "firstName": "Valentina",
               "lastName": "Rivas",
               "cardId": "30000012",
@@ -2915,7 +2916,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:25>",
+              "id": "<id:26>",
               "firstName": "Miguel",
               "lastName": "Castro",
               "cardId": "30000013",
@@ -2959,52 +2960,52 @@
               "updatedAt": "<masked>"
             }
           ],
+          "image": "<image-url>",
+          "grade": "2",
+          "teacher": {
+            "id": "<id:28>",
+            "lastName": "Escuela1",
+            "firstName": "Docente2"
+          },
           "diagnostics": {
-            "lapse2": {
-              "operationsPerMinIndex": null,
-              "wordsPerMinIndex": null,
-              "wordsPerMin": null,
-              "operationsPerMin": null,
-              "multiplicationsPerMinIndex": null,
-              "multiplicationsPerMin": null
-            },
-            "lapse3": {
-              "operationsPerMinIndex": null,
-              "wordsPerMinIndex": null,
-              "wordsPerMin": null,
-              "operationsPerMin": null,
-              "multiplicationsPerMinIndex": null,
-              "multiplicationsPerMin": null
-            },
             "lapse1": {
+              "multiplicationsPerMinIndex": 1600,
+              "multiplicationsPerMin": 16,
               "operationsPerMinIndex": 933.33,
-              "wordsPerMinIndex": 4600,
               "wordsPerMin": 46,
               "operationsPerMin": 9.33,
-              "multiplicationsPerMinIndex": 1600,
-              "multiplicationsPerMin": 16
+              "wordsPerMinIndex": 4600
+            },
+            "lapse2": {
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null,
+              "operationsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "wordsPerMinIndex": null
+            },
+            "lapse3": {
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null,
+              "operationsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "wordsPerMinIndex": null
             }
-          },
-          "grade": "2",
-          "name": "A",
-          "teacher": {
-            "firstName": "Docente2",
-            "id": "<id:26>",
-            "lastName": "Escuela1"
           },
           "goals": {
             "multiplicationsPerMin": 1,
             "operationsPerMin": 1,
             "wordsPerMin": 1
           },
-          "image": "<image-url>",
-          "id": "<id:28>",
+          "name": "A",
           "groupedWith": null
         },
         {
+          "id": "<id:29>",
           "students": [
             {
-              "id": "<id:29>",
+              "id": "<id:30>",
               "firstName": "Luis",
               "lastName": "Pérez",
               "cardId": "30000014",
@@ -3048,7 +3049,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:30>",
+              "id": "<id:31>",
               "firstName": "Ana",
               "lastName": "Gómez",
               "cardId": "30000015",
@@ -3092,7 +3093,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:31>",
+              "id": "<id:32>",
               "firstName": "José",
               "lastName": "Díaz",
               "cardId": "30000016",
@@ -3136,7 +3137,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:32>",
+              "id": "<id:33>",
               "firstName": "Valentina",
               "lastName": "Rivas",
               "cardId": "30000017",
@@ -3180,7 +3181,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:33>",
+              "id": "<id:34>",
               "firstName": "Miguel",
               "lastName": "Castro",
               "cardId": "30000018",
@@ -3224,46 +3225,45 @@
               "updatedAt": "<masked>"
             }
           ],
+          "image": "<image-url>",
+          "grade": "3",
+          "teacher": {
+            "id": "<id:36>",
+            "lastName": "Escuela1",
+            "firstName": "Docente3"
+          },
           "diagnostics": {
-            "lapse2": {
+            "lapse1": {
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null,
               "operationsPerMinIndex": null,
-              "wordsPerMinIndex": null,
               "wordsPerMin": null,
               "operationsPerMin": null,
+              "wordsPerMinIndex": null
+            },
+            "lapse2": {
               "multiplicationsPerMinIndex": null,
-              "multiplicationsPerMin": null
+              "multiplicationsPerMin": null,
+              "operationsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "wordsPerMinIndex": null
             },
             "lapse3": {
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null,
               "operationsPerMinIndex": null,
-              "wordsPerMinIndex": null,
               "wordsPerMin": null,
               "operationsPerMin": null,
-              "multiplicationsPerMinIndex": null,
-              "multiplicationsPerMin": null
-            },
-            "lapse1": {
-              "operationsPerMinIndex": null,
-              "wordsPerMinIndex": null,
-              "wordsPerMin": null,
-              "operationsPerMin": null,
-              "multiplicationsPerMinIndex": null,
-              "multiplicationsPerMin": null
+              "wordsPerMinIndex": null
             }
-          },
-          "grade": "3",
-          "name": "A",
-          "teacher": {
-            "firstName": "Docente3",
-            "id": "<id:34>",
-            "lastName": "Escuela1"
           },
           "goals": {
             "multiplicationsPerMin": 1,
             "operationsPerMin": 1,
             "wordsPerMin": 1
           },
-          "image": "<image-url>",
-          "id": "<id:36>",
+          "name": "A",
           "groupedWith": null
         }
       ],
@@ -3564,9 +3564,10 @@
       },
       "sections": [
         {
+          "id": "<id:13>",
           "students": [
             {
-              "id": "<id:13>",
+              "id": "<id:14>",
               "firstName": "Luis",
               "lastName": "Pérez",
               "cardId": "30000004",
@@ -3610,7 +3611,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:14>",
+              "id": "<id:15>",
               "firstName": "Ana",
               "lastName": "Gómez",
               "cardId": "30000005",
@@ -3654,7 +3655,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:15>",
+              "id": "<id:16>",
               "firstName": "José",
               "lastName": "Díaz",
               "cardId": "30000006",
@@ -3698,7 +3699,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:16>",
+              "id": "<id:17>",
               "firstName": "Valentina",
               "lastName": "Rivas",
               "cardId": "30000007",
@@ -3742,7 +3743,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:17>",
+              "id": "<id:18>",
               "firstName": "Miguel",
               "lastName": "Castro",
               "cardId": "30000008",
@@ -3786,52 +3787,52 @@
               "updatedAt": "<masked>"
             }
           ],
+          "image": "<image-url>",
+          "grade": "1",
+          "teacher": {
+            "id": "<id:20>",
+            "lastName": "Escuela1",
+            "firstName": "Docente1"
+          },
           "diagnostics": {
-            "lapse2": {
-              "operationsPerMinIndex": null,
-              "wordsPerMinIndex": null,
-              "wordsPerMin": null,
-              "operationsPerMin": null,
-              "multiplicationsPerMinIndex": null,
-              "multiplicationsPerMin": null
-            },
-            "lapse3": {
-              "operationsPerMinIndex": null,
-              "wordsPerMinIndex": null,
-              "wordsPerMin": null,
-              "operationsPerMin": null,
-              "multiplicationsPerMinIndex": null,
-              "multiplicationsPerMin": null
-            },
             "lapse1": {
+              "multiplicationsPerMinIndex": 1566.67,
+              "multiplicationsPerMin": 15.67,
               "operationsPerMinIndex": 900,
-              "wordsPerMinIndex": 4566.67,
               "wordsPerMin": 45.67,
               "operationsPerMin": 9,
-              "multiplicationsPerMinIndex": 1566.67,
-              "multiplicationsPerMin": 15.67
+              "wordsPerMinIndex": 4566.67
+            },
+            "lapse2": {
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null,
+              "operationsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "wordsPerMinIndex": null
+            },
+            "lapse3": {
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null,
+              "operationsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "wordsPerMinIndex": null
             }
-          },
-          "grade": "1",
-          "name": "A",
-          "teacher": {
-            "firstName": "Docente1",
-            "id": "<id:18>",
-            "lastName": "Escuela1"
           },
           "goals": {
             "multiplicationsPerMin": 1,
             "operationsPerMin": 1,
             "wordsPerMin": 1
           },
-          "image": "<image-url>",
-          "id": "<id:20>",
+          "name": "A",
           "groupedWith": null
         },
         {
+          "id": "<id:21>",
           "students": [
             {
-              "id": "<id:21>",
+              "id": "<id:22>",
               "firstName": "Luis",
               "lastName": "Pérez",
               "cardId": "30000009",
@@ -3875,7 +3876,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:22>",
+              "id": "<id:23>",
               "firstName": "Ana",
               "lastName": "Gómez",
               "cardId": "30000010",
@@ -3919,7 +3920,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:23>",
+              "id": "<id:24>",
               "firstName": "José",
               "lastName": "Díaz",
               "cardId": "30000011",
@@ -3963,7 +3964,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:24>",
+              "id": "<id:25>",
               "firstName": "Valentina",
               "lastName": "Rivas",
               "cardId": "30000012",
@@ -4007,7 +4008,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:25>",
+              "id": "<id:26>",
               "firstName": "Miguel",
               "lastName": "Castro",
               "cardId": "30000013",
@@ -4051,52 +4052,52 @@
               "updatedAt": "<masked>"
             }
           ],
+          "image": "<image-url>",
+          "grade": "2",
+          "teacher": {
+            "id": "<id:28>",
+            "lastName": "Escuela1",
+            "firstName": "Docente2"
+          },
           "diagnostics": {
-            "lapse2": {
-              "operationsPerMinIndex": null,
-              "wordsPerMinIndex": null,
-              "wordsPerMin": null,
-              "operationsPerMin": null,
-              "multiplicationsPerMinIndex": null,
-              "multiplicationsPerMin": null
-            },
-            "lapse3": {
-              "operationsPerMinIndex": null,
-              "wordsPerMinIndex": null,
-              "wordsPerMin": null,
-              "operationsPerMin": null,
-              "multiplicationsPerMinIndex": null,
-              "multiplicationsPerMin": null
-            },
             "lapse1": {
+              "multiplicationsPerMinIndex": 1600,
+              "multiplicationsPerMin": 16,
               "operationsPerMinIndex": 933.33,
-              "wordsPerMinIndex": 4600,
               "wordsPerMin": 46,
               "operationsPerMin": 9.33,
-              "multiplicationsPerMinIndex": 1600,
-              "multiplicationsPerMin": 16
+              "wordsPerMinIndex": 4600
+            },
+            "lapse2": {
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null,
+              "operationsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "wordsPerMinIndex": null
+            },
+            "lapse3": {
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null,
+              "operationsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "wordsPerMinIndex": null
             }
-          },
-          "grade": "2",
-          "name": "A",
-          "teacher": {
-            "firstName": "Docente2",
-            "id": "<id:26>",
-            "lastName": "Escuela1"
           },
           "goals": {
             "multiplicationsPerMin": 1,
             "operationsPerMin": 1,
             "wordsPerMin": 1
           },
-          "image": "<image-url>",
-          "id": "<id:28>",
+          "name": "A",
           "groupedWith": null
         },
         {
+          "id": "<id:29>",
           "students": [
             {
-              "id": "<id:29>",
+              "id": "<id:30>",
               "firstName": "Luis",
               "lastName": "Pérez",
               "cardId": "30000014",
@@ -4140,7 +4141,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:30>",
+              "id": "<id:31>",
               "firstName": "Ana",
               "lastName": "Gómez",
               "cardId": "30000015",
@@ -4184,7 +4185,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:31>",
+              "id": "<id:32>",
               "firstName": "José",
               "lastName": "Díaz",
               "cardId": "30000016",
@@ -4228,7 +4229,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:32>",
+              "id": "<id:33>",
               "firstName": "Valentina",
               "lastName": "Rivas",
               "cardId": "30000017",
@@ -4272,7 +4273,7 @@
               "updatedAt": "<masked>"
             },
             {
-              "id": "<id:33>",
+              "id": "<id:34>",
               "firstName": "Miguel",
               "lastName": "Castro",
               "cardId": "30000018",
@@ -4316,46 +4317,45 @@
               "updatedAt": "<masked>"
             }
           ],
+          "image": "<image-url>",
+          "grade": "3",
+          "teacher": {
+            "id": "<id:36>",
+            "lastName": "Escuela1",
+            "firstName": "Docente3"
+          },
           "diagnostics": {
-            "lapse2": {
+            "lapse1": {
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null,
               "operationsPerMinIndex": null,
-              "wordsPerMinIndex": null,
               "wordsPerMin": null,
               "operationsPerMin": null,
+              "wordsPerMinIndex": null
+            },
+            "lapse2": {
               "multiplicationsPerMinIndex": null,
-              "multiplicationsPerMin": null
+              "multiplicationsPerMin": null,
+              "operationsPerMinIndex": null,
+              "wordsPerMin": null,
+              "operationsPerMin": null,
+              "wordsPerMinIndex": null
             },
             "lapse3": {
+              "multiplicationsPerMinIndex": null,
+              "multiplicationsPerMin": null,
               "operationsPerMinIndex": null,
-              "wordsPerMinIndex": null,
               "wordsPerMin": null,
               "operationsPerMin": null,
-              "multiplicationsPerMinIndex": null,
-              "multiplicationsPerMin": null
-            },
-            "lapse1": {
-              "operationsPerMinIndex": null,
-              "wordsPerMinIndex": null,
-              "wordsPerMin": null,
-              "operationsPerMin": null,
-              "multiplicationsPerMinIndex": null,
-              "multiplicationsPerMin": null
+              "wordsPerMinIndex": null
             }
-          },
-          "grade": "3",
-          "name": "A",
-          "teacher": {
-            "firstName": "Docente3",
-            "id": "<id:34>",
-            "lastName": "Escuela1"
           },
           "goals": {
             "multiplicationsPerMin": 1,
             "operationsPerMin": 1,
             "wordsPerMin": 1
           },
-          "image": "<image-url>",
-          "id": "<id:36>",
+          "name": "A",
           "groupedWith": null
         }
       ],
