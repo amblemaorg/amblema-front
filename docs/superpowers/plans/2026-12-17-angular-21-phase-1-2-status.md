@@ -6,8 +6,8 @@ trabajo en otra máquina o con otro agente. El ledger detallado
 (`.superpowers/sdd/2026-12-17-angular-21-phase-1-2/progress.md`) está ignorado por git y solo existe
 en la máquina que ejecuta. Este fichero se actualiza en cada pausa y al cerrar cada tarea.
 
-**Actualizado:** 2026-12-17. **Ejecución:** nativa (aprobada por Fidel). **Estado:** EN CURSO;
-tareas 1 y 2 cerradas, siguiente la tarea 3.
+**Actualizado:** 2026-12-18. **Ejecución:** nativa (aprobada por Fidel). **Estado:** EN CURSO;
+tareas 1, 2 y 3 cerradas, siguiente la tarea 4.
 
 ## Tareas
 
@@ -51,7 +51,25 @@ tareas 1 y 2 cerradas, siguiente la tarea 3.
     ejecutar la comprobación del backoffice que pide el plan; se documenta en el ledger.
   - Commits locales (sin push): backend `Seed an agenda event behind --with-agenda`; front
     `Harden the stamp and the canvas wait, cover an agenda event`."
-- [ ] Tarea 3 — Cubrir lo que tocan las sustituciones: sin empezar.
+- [x] Tarea 3 — Cubrir lo que tocan las sustituciones: cerrada el 2026-12-18.
+  - Hecho: inventario de carruseles, vídeo, datepickers, contadores y tablas en el ledger; huecos
+    aceptados: `slider-block` sin datos de seed y `form-table-previous-students` sin año anterior.
+  - Hecho: el seed gana, detrás de `--with-webcontent`, un slider de dos elementos en «Método AmbLeMa»
+    (imagen local + vídeo de YouTube). `e-learning.spec.ts` navega directo a
+    `/previous-steps/module-detail/<id>` porque `/previous-steps/modules` no lista módulos para el
+    coordinador, y fija el `src` exacto del iframe. Captura `module-detail-linux.png`.
+  - Hecho: `home indicators` lee los cinco totales de `GET webcontent?page=homePage` y comprueba los
+    contadores animados del home sin números hardcodeados.
+  - Hecho: `dates.spec.ts` guarda `meetingDate` y `elaborationDate` desde los tres campos del
+    datepicker de AmbLeMonedas, comprueba el PUT, el toast y la lectura tras recargar. Referencias
+    `dates-meeting` y `dates-elaboration` (`.json` y `.png`).
+  - Hecho: la primera `verify:mutating:dist` falló solo en `yearbook: edit and save`; el diff era de
+    orden de claves y `<id:N>` (0 diferencias semánticas tras canonizar), reproducible. Regenerado
+    `yearbook-save-linux.json`, anotado en el registro visual.
+  - Hecho: doble `verify:dist` 69/69 con BD sin cambios (23 colecciones) y doble
+    `verify:mutating:dist` 30/30, con resiembra final en cada pasada.
+  - Commits locales (sin push): backend `Seed a learning-module slider behind --with-webcontent`;
+    front `Cover the datepicker writes, the e-learning module and the home counters`.
 - [ ] Tareas 4 a 11: sin empezar.
 
 ## Decisiones tomadas en la ejecución (rulings)
@@ -67,6 +85,15 @@ tareas 1 y 2 cerradas, siguiente la tarea 3.
   en `OUTPUT`. Se insertaron ACCEPT temporales para `172.17/16`, `172.19/16` y `172.20/16` desde un
   contenedor efímero con `--cap-add NET_ADMIN`. Se pierden al reiniciar o recargar la VPN; si el
   backend no responde en `:10505`, volver a aplicarlos antes de sospechar de la suite.
+- Tarea 3: el módulo de e-learning se navega directo al detalle; `/previous-steps/modules` no sirve
+  para el coordinador (`goMods=false` y el botón «Módulos» solo para otros roles). Coste si es
+  incorrecto: la prueba dependería de un estado NGXS que la página no produce.
+- Tarea 3: las fechas de referencia son 2027 porque `disableThis()` exige una fecha posterior al
+  reloj fijado (2026-12-01), y se rellenan los campos partidos porque el input del datepicker es de
+  solo lectura. Coste si es incorrecto: «Guardar» queda deshabilitado y no se emite el PUT.
+- Tarea 3: el diff de `yearbook-save-linux.json` tras añadir el slider es de serialización (0
+  diferencias semánticas), no un cambio de payload; se regenera y se verifica dos veces. Coste si es
+  incorrecto: se escondería una pérdida real de fotos o de resultados del anuario.
 
 ## Preparado para la tarea 2
 
@@ -81,8 +108,8 @@ tareas 1 y 2 cerradas, siguiente la tarea 3.
 
 ## Para retomar
 
-1. Seguir con la **tarea 3** del plan: inventario de pantallas y sustituciones, `dates.spec.ts`,
-   contadores del home, e-learning y `data.ts`/seed detrás de un flag.
+1. Seguir con la **tarea 4** del plan (ver `2026-12-17-angular-21-phase-1-2.md`); la tarea 3 quedó
+   cerrada con el inventario, `dates.spec.ts`, los contadores del home y el slider de e-learning.
 2. Entorno ya levantado: backend E2E desde `/home/fidel/public_html/amblema/amblema---backend-e2e`
    (`docker compose -f docker-compose.yml -f docker-compose.e2e.yml up -d`), `ng serve` en `:2007`,
    `.dist` y `.prerender` construidos con el stamp que incluye los nuevos `INPUTS`. Si el backend no

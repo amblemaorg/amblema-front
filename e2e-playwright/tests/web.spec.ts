@@ -86,6 +86,28 @@ async function quill2PostId(request: Page['request']): Promise<string> {
 }
 
 /**
+ * Home counters as the backend computes them (`refresh_home_statistics` on seed). Read from the
+ * same endpoint `home.component.ts` uses, so the assertion follows the seed instead of hardcoding
+ * numbers that change whenever the actors or projects change.
+ *
+ * :param request: Playwright API request context.
+ */
+async function homeStatistics(request: Page['request']): Promise<Record<string, number>> {
+  const response = await request.get(`${API_URL}/webcontent?page=homePage`);
+  expect(response.ok()).toBe(true);
+  const { homePage } = (await response.json()) as {
+    homePage: Record<'nSchools' | 'nTeachers' | 'nStudents' | 'nSponsors' | 'nCoordinators', number>;
+  };
+  return {
+    'statistic-schools': homePage.nSchools,
+    'statistic-teachers': homePage.nTeachers,
+    'statistic-children': homePage.nStudents,
+    'statistic-sponsors': homePage.nSponsors,
+    'statistic-coordinators': homePage.nCoordinators,
+  };
+}
+
+/**
  * Slug of the school with a PECA ("U.E. Los Samanes") from `GET /schoolspage`.
  *
  * :param request: Playwright API request context.
@@ -104,6 +126,18 @@ test.describe('web desktop', () => {
     await openPage(page, '/');
     await expect(page.locator('body')).toContainText(WEB_ABOUT_US_TEXT);
     await capture(page, 'home-desktop.png');
+  });
+
+  // The counters are animated by `counto` from 0 to the value of the statistics endpoint. Assert
+  // each final value against that endpoint (auto-retry waits for the animation) so a library swap
+  // that broke the count-up, or a seed that lost the statistics, both fail here.
+  test('home indicators', async ({ page, request }) => {
+    const expected = await homeStatistics(request);
+    await openPage(page, '/');
+    for (const [cssClass, total] of Object.entries(expected)) {
+      const count = page.locator(`.statistic.${cssClass} .statistic-count`);
+      await expect(count, `${cssClass} counter`).toHaveText(String(total));
+    }
   });
 
   // The only unmasked capture of an autoplay carousel (cover of the home, 5 s per slide): every

@@ -76,3 +76,27 @@ tomada.
 - **Referencia de writes afectada:** `tests/mutating/yearbook.spec.ts-snapshots/yearbook-save-linux.json`
   cambia solo en el orden de las claves y en la numeración de los `<id:N>` enmascarados (0 diferencias
   semánticas). Es efecto reproducible del seed con `--with-agenda` sobre la serialización del PECA.
+
+### 2026-12-18 — Task 3: galería del módulo, fechas de AmbLeMonedas y contadores del home
+
+- **Fecha:** 2026-12-18
+- **Fase:** 1 (plan 2, tarea 3, todavía en Angular 11)
+- **Pantalla:** `/previous-steps/module-detail/:id` (galería con imagen local y vídeo de YouTube),
+  `/peca/lapso/1/amblemoneda-page` (dos datepickers) y la home pública (contadores)
+- **Captura antes / después:**
+  - Nueva `e2e-playwright/tests/e-learning.spec.ts-snapshots/module-detail-linux.png`: antes no existía
+    cobertura del detalle del módulo ni datos de slider en el seed; después muestra la galería con
+    `/assets/images/olimpiadas.webp` y el iframe de `QAvideo0001` (host abortado, `src` fijado).
+  - Nuevas `e2e-playwright/tests/mutating/dates.spec.ts-snapshots/dates-{meeting,elaboration}-linux.png`
+    y sus `.json`: dos PUT a `/pecaprojects/amblecoins/<peca>/1` con `meetingDate` y
+    `elaborationDate` fijos en 2027 (el reloj de la prueba está en 2026-12-01).
+  - `home indicators` no añade captura: comprueba los cinco contadores contra
+    `GET webcontent?page=homePage`, sin números hardcodeados.
+- **Causa:** el seed gana un slider de dos elementos en «Método AmbLeMa» detrás de
+  `--with-webcontent` para cubrir el carrusel y `EmbedVideoService` que sustituirá la tarea 7;
+  los datepickers y los contadores quedan fijados antes de sustituir sus librerías. El add del slider
+  reordena la serialización del PECA en el payload del anuario: `yearbook-save-linux.json` vuelve a
+  regenerarse con 0 diferencias semánticas (solo orden de claves y renumeración de `<id:N>`), de forma
+  reproducible y con doble verificación posterior.
+- **Decisión:** aceptado como cambio del oráculo, no de la aplicación (`src/` no cambia); registrado
+  al cerrar la tarea 3.

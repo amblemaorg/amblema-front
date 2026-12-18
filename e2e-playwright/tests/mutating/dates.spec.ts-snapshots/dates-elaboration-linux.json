@@ -1,0 +1,11 @@
+[
+  {
+    "method": "PUT",
+    "path": "/pecaprojects/amblecoins/<id:1>/1",
+    "status": 200,
+    "body": {
+      "elaborationDate": "2027-09-20T00:00:00.000Z",
+      "lapseNumber": "1"
+    }
+  }
+]
