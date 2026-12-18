@@ -69,7 +69,8 @@ tareas 1, 2 y 3 cerradas, siguiente la tarea 4.
   - Hecho: doble `verify:dist` 69/69 con BD sin cambios (23 colecciones) y doble
     `verify:mutating:dist` 30/30, con resiembra final en cada pasada.
   - Commits locales (sin push): backend `Seed a learning-module slider behind --with-webcontent`;
-    front `Cover the datepicker writes, the e-learning module and the home counters`.
+    front `Cover the datepicker writes, the e-learning module and the home counters`, más
+    `Update handoff after task 3`.
 - [ ] Tareas 4 a 11: sin empezar.
 
 ## Decisiones tomadas en la ejecución (rulings)

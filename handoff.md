@@ -1,6 +1,6 @@
 # handoff — amblema-front
 
-Foto del estado a 2026-12-17: plan 2 en ejecución (nativo), PAUSADO por Fidel dentro de la tarea 1.
+Foto del estado a 2026-12-18: plan 2 en ejecución (nativo); tareas 1, 2 y 3 cerradas, siguiente la tarea 4. Estado detallado y versionado: `docs/superpowers/plans/2026-12-17-angular-21-phase-1-2-status.md`.
 
 ## Estado de la rama
 - Rama `actualizacion-stack`, **en `origin` y sincronizada** (`1a058fbb`, 0/0 con
@@ -44,15 +44,14 @@ Detalle en `e2e-playwright/README.md`, secciones «Defectos previos fijados» y 
   anuario es raster: recomendable una comparación de píxeles antes de cambiar de librería de PDF.
 
 ## Próxima sesión
-- [ ] **Siguiente paso concreto: cerrar la tarea 1 del plan 2.** Merge de `master` hecho (`a66d6503`) y
-  9 referencias del amblemario regeneradas (`237d1b4d`, causa en el registro visual). Falta la segunda
-  `npm run verify:dist` completa (la pausa la cortó en 50/67 en verde) y `npm run verify:mutating:dist`.
-  Después, tarea 2. Ledger con el punto exacto y lo preparado para la tarea 2:
-  `.superpowers/sdd/2026-12-17-angular-21-phase-1-2/progress.md` (local, ignorado por git); copia
-  versionada del estado: `docs/superpowers/plans/2026-12-17-angular-21-phase-1-2-status.md`.
-- [x] Ejecución nativa aprobada por Fidel (2026-12-17); la rama `actualizacion-stack` está en `origin`
-  (subida el 2026-12-17) y los dos commits de la tarea 1 (`237d1b4d`, `a66d6503`) también: HEAD y
-  `origin/actualizacion-stack` apuntan a `1a058fbb`. El ledger local se recreó el 2026-12-17.
+- [ ] **Siguiente paso concreto: tarea 4 del plan 2.** La tarea 3 cerró con `dates.spec.ts`,
+  `e-learning.spec.ts`, `home indicators` y el slider del seed detrás de `--with-webcontent`;
+  doble `verify:dist` 69/69 y doble `verify:mutating:dist` 30/30. Ledger local con el detalle:
+  `.superpowers/sdd/2026-12-17-angular-21-phase-1-2/progress.md` (ignorado por git); copia
+  versionada: `docs/superpowers/plans/2026-12-17-angular-21-phase-1-2-status.md`.
+- [x] Ejecución nativa aprobada por Fidel (2026-12-17). Rama `actualizacion-stack`: 3 commits locales
+  por delante de `origin` (`fcf2ab27`, `9f8c0df6`, `04c0c388`), **sin push**. El backend E2E
+  (worktree `amblema---backend-e2e`) tiene 2 commits locales (`224c0db`, `3104ae0`), también sin push.
 - [ ] Para verificar en otra máquina o con otro agente: `e2e-playwright/SETUP.md`. Un entorno admite
   una sola suite a la vez.
 - [ ] Recursos: con bookcore levantado, el `build:dist` en frío llevó el contenedor a 4,3 GB; mejor
