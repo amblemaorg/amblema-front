@@ -1,6 +1,6 @@
 # handoff — amblema-front
 
-Foto del estado a 2026-12-18: plan 2 en ejecución (nativo); tareas 1, 2 y 3 cerradas, siguiente la tarea 4. Estado detallado y versionado: `docs/superpowers/plans/2026-12-17-angular-21-phase-1-2-status.md`.
+Foto del estado a 2026-12-20: plan 2 en ejecución (nativo, pausado); tareas 1, 2, 3, 4, 5, 6 y 9 (adelantada) cerradas en **Angular 12.2.17 + Nebular 8.0.0 + Ivy + Chart.js 3.9.1 + NgbDatepicker**, siguiente la **tarea 7** (`ngx-owl-carousel` → `ngx-owl-carousel-o`). Estado detallado y versionado: `docs/superpowers/plans/2026-12-17-angular-21-phase-1-2-status.md`.
 
 ## Estado de la rama
 - Rama `actualizacion-stack`, **en `origin` y sincronizada** (`1a058fbb`, 0/0 con
@@ -44,14 +44,17 @@ Detalle en `e2e-playwright/README.md`, secciones «Defectos previos fijados» y 
   anuario es raster: recomendable una comparación de píxeles antes de cambiar de librería de PDF.
 
 ## Próxima sesión
-- [ ] **Siguiente paso concreto: tarea 4 del plan 2.** La tarea 3 cerró con `dates.spec.ts`,
-  `e-learning.spec.ts`, `home indicators` y el slider del seed detrás de `--with-webcontent`;
-  doble `verify:dist` 69/69 y doble `verify:mutating:dist` 30/30. Ledger local con el detalle:
-  `.superpowers/sdd/2026-12-17-angular-21-phase-1-2/progress.md` (ignorado por git); copia
-  versionada: `docs/superpowers/plans/2026-12-17-angular-21-phase-1-2-status.md`.
-- [x] Ejecución nativa aprobada por Fidel (2026-12-17). Rama `actualizacion-stack`: 3 commits locales
-  por delante de `origin` (`fcf2ab27`, `9f8c0df6`, `04c0c388`), **sin push**. El backend E2E
-  (worktree `amblema---backend-e2e`) tiene 2 commits locales (`224c0db`, `3104ae0`), también sin push.
+- [ ] **Siguiente paso concreto: tarea 7 del plan 2 (`ngx-owl-carousel` → `ngx-owl-carousel-o`).**
+  Quedan pendientes únicamente las tareas 7, 8 (`angular2-smart-table` 2.0.8), 10 (vídeo, compartir y
+  contadores propios; nota: `social-sharing.component.ts` sí usa `shareButton` de `@ngx-share/core`
+  para Facebook/X) y 11 (punto de control de fases 1 y 2, rama `angular12`). La tarea 9
+  (`ng2-datepicker` → `NgbDatepicker`) ya quedó completada y verificada en la tarea 4.
+  Estado versionado: `docs/superpowers/plans/2026-12-17-angular-21-phase-1-2-status.md`.
+- [x] Host actual: 16 cores / 62 GiB RAM. `docker-compose.dev.yml` y `build-prerender.sh` usan
+  `NG_BUILD_MAX_WORKERS=8` y `NODE_OPTIONS=--max-old-space-size=8192`; `angular.json` (`prerender:e2e`)
+  usa `numProcesses: 5`; correr `readonly` con `E2E_WORKERS=8 npm run verify:dist` (~73 s).
+- [x] Rama `actualizacion-stack`: commits locales por delante de `origin`, **sin push**. El backend
+  E2E (worktree `amblema---backend-e2e`) tiene 2 commits locales (`224c0db`, `3104ae0`), también sin push.
 - [ ] Para verificar en otra máquina o con otro agente: `e2e-playwright/SETUP.md`. Un entorno admite
   una sola suite a la vez.
 - [ ] Recursos: con bookcore levantado, el `build:dist` en frío llevó el contenedor a 4,3 GB; mejor

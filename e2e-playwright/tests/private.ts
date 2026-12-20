@@ -35,7 +35,7 @@ export async function openPrivate(
 ): Promise<void> {
   await page.addInitScript(IGNORE_RESIZE_SCRIPT);
   if (fixedClock) {
-    await page.clock.setFixedTime(FIXED_TIME);
+    await page.clock.install({ time: new Date(FIXED_TIME) });
   }
   await page.goto(url);
   const target = typeof ready === 'string' ? page.getByText(ready, { exact: false }).first() : ready;

@@ -1,5 +1,9 @@
 module.exports = {
-  // Empty configuration. By removing externals, we force Webpack to bundle 
-  // all node_modules dependencies into the server bundle. This solves 
-  // the 'Unexpected token export' issue by transpiling all ESM code.
-}
+  // Empty externals forces Webpack to bundle all node_modules into the server bundle.
+  // Alias chart.js to its ESM build so `registerables` is exported in Node (ng2-charts 3).
+  resolve: {
+    alias: {
+      'chart.js$': require.resolve('chart.js/dist/chart.esm.js'),
+    },
+  },
+};

@@ -5,9 +5,11 @@ import {
   OnDestroy,
   Input,
 } from '@angular/core'
-import { Chart, ChartOptions, ChartType, ChartDataSets } from 'chart.js'
+import { Chart, registerables } from 'chart.js'
 import ChartDataLabels from 'chartjs-plugin-datalabels'
-import { Label } from 'ng2-charts'
+if (registerables) {
+  Chart.register(...registerables)
+}
 import {
   PageBlockComponent,
   PresentationalBlockComponent,
@@ -230,37 +232,33 @@ export class GraphicsBlockComponent
 
     return {
       maintainAspectRatio: false,
-      title: {
-        //text: "BAR CHART",
-        display: true,
-      },
       scales: {
-        yAxes: [
-          {
-            suggestedMax: 100,
-            suggestedMin: 0,
-            ticks: {
-              fontColor: this.color,
-              beginAtZero: true,
-              max: maxValue
-            },
+        y: {
+          suggestedMax: 100,
+          suggestedMin: 0,
+          beginAtZero: true,
+          max: maxValue,
+          ticks: {
+            color: this.color,
           },
-        ],
-        xAxes: [
-          {
-            ticks: {
-              fontColor: this.color,
-              beginAtZero: true,
-            },
+        },
+        x: {
+          beginAtZero: true,
+          ticks: {
+            color: this.color,
           },
-        ],
-      },
-      legend: {
-        labels: {
-          fontColor: this.color,
         },
       },
       plugins: {
+        title: {
+          //text: "BAR CHART",
+          display: true,
+        },
+        legend: {
+          labels: {
+            color: this.color,
+          },
+        },
         datalabels: {
           display: false,
         },

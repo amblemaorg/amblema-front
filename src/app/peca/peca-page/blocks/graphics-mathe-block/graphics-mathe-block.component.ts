@@ -1,6 +1,8 @@
 import { Component, OnInit, AfterViewInit } from "@angular/core";
-import { Chart, ChartOptions, ChartType, ChartDataSets } from "chart.js";
-import { Label } from "ng2-charts";
+import { Chart, registerables } from "chart.js";
+if (registerables) {
+  Chart.register(...registerables);
+}
 import {
   PageBlockComponent,
   PresentationalBlockComponent,
@@ -150,37 +152,34 @@ export class GraphicsMatheBlockComponent
               label: "Diagnóstico de matemática (%)​",
               data: this.dataChart,
               backgroundColor: this.arrayColors,
-              fill: true,
             },
           ],
         },
         options: {
-          title: {
-            //text: "BAR CHART",
-            display: true,
-          },
           scales: {
-            yAxes: [
-              {
-                ticks: {
-                  fontColor: this.color,
-                  beginAtZero: true,
-                  max: maxValue
-                },
+            y: {
+              beginAtZero: true,
+              max: maxValue,
+              ticks: {
+                color: this.color,
               },
-            ],
-            xAxes: [
-              {
-                ticks: {
-                  fontColor: this.color,
-                  beginAtZero: true,
-                },
+            },
+            x: {
+              beginAtZero: true,
+              ticks: {
+                color: this.color,
               },
-            ],
+            },
           },
-          legend: {
-            labels: {
-              fontColor: this.color,
+          plugins: {
+            title: {
+              //text: "BAR CHART",
+              display: true,
+            },
+            legend: {
+              labels: {
+                color: this.color,
+              },
             },
           },
         },

@@ -1,5 +1,8 @@
 import { Component, OnInit, AfterViewInit, OnDestroy, Input } from '@angular/core';
-import { Chart } from 'chart.js';
+import { Chart, registerables } from 'chart.js';
+if (registerables) {
+  Chart.register(...registerables);
+}
 import { PresentationalBlockComponent } from '../page-block.component';
 
 @Component({
@@ -72,7 +75,7 @@ export class GraphicsEnvironmentComponent
         this.chart.data.labels = this.dataLabel;
         this.chart.data.datasets[0].data = this.dataChart;
         if (data.title) {
-          this.chart.options.title.text = data.title;
+          this.chart.options.plugins.title.text = data.title;
           this.chart.data.datasets[0].label = data.title;
         }
         this.chart.update();
@@ -131,32 +134,32 @@ export class GraphicsEnvironmentComponent
         options: {
           responsive: true,
           maintainAspectRatio: false,
-          title: {
-            display: false,
-          },
           scales: {
-            yAxes: [
-              {
-                ticks: {
-                  beginAtZero: true,
-                  max: 7,
-                  stepSize: 1,
-                  fontColor: '#333'
+            y: {
+              beginAtZero: true,
+              max: 7,
+              ticks: {
+                stepSize: 1,
+                color: '#333'
+              }
+            },
+            x: {
+              ticks: {
+                color: '#333',
+                font: {
+                  size: 11
                 }
               }
-            ],
-            xAxes: [
-              {
-                ticks: {
-                  fontColor: '#333',
-                  fontSize: 11
-                }
-              }
-            ]
+            }
           },
-          legend: {
-            labels: {
-              fontColor: '#333'
+          plugins: {
+            title: {
+              display: false,
+            },
+            legend: {
+              labels: {
+                color: '#333'
+              }
             }
           }
         }

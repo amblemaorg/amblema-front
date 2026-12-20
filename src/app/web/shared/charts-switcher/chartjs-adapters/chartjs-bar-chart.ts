@@ -1,8 +1,11 @@
 import { Component } from '@angular/core';
-import { ChartDataSets, ChartOptions } from 'chart.js';
-import { Label, Color } from 'ng2-charts';
-import * as pluginAnnotations from 'chartjs-plugin-annotation';
+import { Chart, ChartDataset, ChartOptions, ChartType } from 'chart.js';
+import annotationPlugin from 'chartjs-plugin-annotation';
 import { BarChartComponent } from '../chart-components';
+
+if (Chart && Chart.register && annotationPlugin) {
+  Chart.register(annotationPlugin);
+}
 
 @Component({
   selector: 'bar-chart',
@@ -12,9 +15,8 @@ import { BarChartComponent } from '../chart-components';
       [datasets]="barChartData"
       [labels]="barChartLabels"
       [options]="barChartOptions"
-      [colors]="barChartColors"
       [legend]="barChartLegend"
-      [chartType]="barChartType"
+      [type]="barChartType"
       [plugins]="barChartPlugins"
       (chartClick)="onChartClick($event)"
     >
@@ -23,32 +25,27 @@ import { BarChartComponent } from '../chart-components';
   styleUrls: ['./chartjs-theme.scss'],
 })
 export class ChartJSBarChart extends BarChartComponent {
-  barChartData: ChartDataSets[];
-  barChartLabels: Label[];
-  barChartOptions: (ChartOptions & { annotation?: any }) | any;
-  barChartColors: Color[];
+  barChartData: ChartDataset<'bar'>[];
+  barChartLabels: string[];
+  barChartOptions: ChartOptions<'bar'> | any;
   barChartLegend = true;
-  barChartType: string;
-  barChartPlugins = [pluginAnnotations];
+  barChartType: ChartType = 'bar';
+  barChartPlugins = [annotationPlugin];
 
   onChartClick(e: any): void {
-    if (e && e.event && e.active && e.active.length > 0) {
-      const chartInstance = e.active[0]._chart;
-      if (chartInstance) {
-        const clickedElements = chartInstance.getElementAtEvent(e.event);
-        const targetElement = (clickedElements && clickedElements.length > 0) ? clickedElements[0] : e.active[0];
-        const datasetIndex = targetElement._datasetIndex;
-        const index = targetElement._index;
+    if (e && e.active && e.active.length > 0) {
+      const targetElement = e.active[0];
+      const datasetIndex = targetElement.datasetIndex;
+      const index = targetElement.index;
 
-        if (this.barChartData && this.barChartData[datasetIndex] && this.barChartLabels) {
-          const serie = this.barChartData[datasetIndex].label;
-          const label = this.barChartLabels[index];
-          const foundItem = (this.data || []).find(
-            (element: any) => element.serie === serie && element.label === label
-          );
-          if (foundItem && typeof window !== 'undefined' && (window as any).onEnvBarClick) {
-            (window as any).onEnvBarClick(foundItem);
-          }
+      if (this.barChartData && this.barChartData[datasetIndex] && this.barChartLabels) {
+        const serie = this.barChartData[datasetIndex].label;
+        const label = this.barChartLabels[index];
+        const foundItem = (this.data || []).find(
+          (element: any) => element.serie === serie && element.label === label
+        );
+        if (foundItem && typeof window !== 'undefined' && (window as any).onEnvBarClick) {
+          (window as any).onEnvBarClick(foundItem);
         }
       }
     }
@@ -73,24 +70,38 @@ export class ChartJSBarChart extends BarChartComponent {
     const labelsSet = new Set(labelsArray); // This remove duplicates labels
     this.barChartLabels = [...labelsSet];
 
-    this.barChartData = series.map((serie) => {
+    const defaultColors = ['#00809a', '#2e7d32', '#ef6c00'];
+    this.barChartData = series.map((serie, idx) => {
       const data = this.barChartLabels.map((label) => {
         const found = this.data.find(
           (element) => element.serie === serie && element.label === label
         );
         return (found && found.value !== undefined && found.value !== null) ? <number>found.value : null;
       });
+      const color = (this.props && this.props.colors && this.props.colors[idx])
+        ? this.props.colors[idx]
+        : defaultColors[idx % defaultColors.length];
 
       return {
         data: data,
         label: serie,
+        backgroundColor: color,
+        borderColor: color,
       };
     });
 
     if (!legend) {
       legend = {
         labels: {
-          fontColor: '#fff',
+          color: '#fff',
+        },
+      };
+    } else if (legend.labels && legend.labels.fontColor && !legend.labels.color) {
+      legend = {
+        ...legend,
+        labels: {
+          ...legend.labels,
+          color: legend.labels.fontColor,
         },
       };
     }
@@ -105,32 +116,20 @@ export class ChartJSBarChart extends BarChartComponent {
         },
         point: {},
       },
-      scales: {
-        type: 'category',
-        display: true,
+      scales: {},
+      plugins: {
+        legend,
       },
-      legend,
     };
-
-    const defaultColors = ['#00809a', '#2e7d32', '#ef6c00'];
-    this.barChartColors = series.map((_, idx) => {
-      const color = (this.props && this.props.colors && this.props.colors[idx])
-        ? this.props.colors[idx]
-        : defaultColors[idx % defaultColors.length];
-      return {
-        backgroundColor: color,
-        borderColor: color,
-      };
-    });
   }
 
   configMarkers(): void {
     this.barChartOptions.elements.point = {
       radius: this.markers.show ? 5 : 0,
     };
-    this.barChartColors = this.barChartColors.map((chartColors) => {
+    this.barChartData = this.barChartData.map((dataset) => {
       return {
-        ...chartColors,
+        ...dataset,
         pointBackgroundColor: this.markers.color,
         pointBorderColor: this.markers.color,
         pointHoverBackgroundColor: this.markers.color,
@@ -140,46 +139,43 @@ export class ChartJSBarChart extends BarChartComponent {
   }
 
   configXAxis(): void {
-    this.barChartOptions.scales.xAxes = [
-      {
+    this.barChartOptions.scales.x = {
+      display: true,
+      offset: true,
+      grid: {
         display: true,
-        offset: true,
-        gridLines: {
-          display: true,
-          drawOnChartArea: this.grid.show,
-          drawTicks: this.xaxis.ticks,
-          color: this.xaxis.color || '#FFF',
-          lineWidth: 3,
-        },
-        ticks: {
-          fontColor: this.xaxis.color || '#FFF',
-          padding: 10,
-        },
+        drawOnChartArea: this.grid.show,
+        drawTicks: this.xaxis.ticks,
+        color: this.xaxis.color || '#FFF',
+        lineWidth: 3,
       },
-    ];
+      ticks: {
+        color: this.xaxis.color || '#FFF',
+        padding: 10,
+      },
+    };
   }
 
   configYAxis(): void {
-    this.barChartOptions.scales.yAxes = [
-      {
-        position: 'left',
-        offset: true,
-        gridLines: {
-          display: true,
-          drawOnChartArea: this.grid.show || false,
-          drawTicks: this.yaxis.ticks || false,
-          color: this.yaxis.color || '#FFF',
-          lineWidth: 3,
-        },
-        ticks: {
-          display: this.yaxis.ticks || false,
-          ...this.calculateNumericAxisRange('y', this.yaxis.edgeSpace),
-          min: 0,
-          fontColor: this.yaxis.color || '#FFF',
-          padding: 20,
-        },
+    const range = this.calculateNumericAxisRange('y', this.yaxis.edgeSpace);
+    this.barChartOptions.scales.y = {
+      position: 'left',
+      offset: true,
+      min: 0,
+      ...(range && range.max !== undefined ? { max: range.max } : {}),
+      grid: {
+        display: true,
+        drawOnChartArea: this.grid.show || false,
+        drawTicks: this.yaxis.ticks || false,
+        color: this.yaxis.color || '#FFF',
+        lineWidth: 3,
       },
-    ];
+      ticks: {
+        display: this.yaxis.ticks || false,
+        color: this.yaxis.color || '#FFF',
+        padding: 20,
+      },
+    };
   }
 
   configGrid(): void {
@@ -191,8 +187,7 @@ export class ChartJSBarChart extends BarChartComponent {
       const { axis, value, color, title } = asymtote;
       return {
         type: 'line',
-        mode: axis == 'y' ? 'horizontal' : 'vertical',
-        scaleID: 'y-axis-0',
+        scaleID: axis === 'x' ? 'x' : 'y',
         value: value,
         borderColor: color || '#FFF',
         borderWidth: 2,
@@ -202,23 +197,12 @@ export class ChartJSBarChart extends BarChartComponent {
           backgroundColor: 'rgba(0,0,0,0)',
           content: title || '',
           enabled: title !== '',
-          fontColor: color || '#FFF',
-          position: 'right',
+          color: color || '#FFF',
+          position: 'end',
           yAdjust: -10,
         },
       };
     });
-    this.barChartOptions.annotation = { annotations };
-    /*
-    this.barChartOptions.scales.yAxes = this.barChartOptions.scales.yAxes.map((yaxis) => {
-      return {
-        ...yaxis,
-        ticks: {
-          ...this.calculateNumericAxisRange("y", this.yaxis.edgeSpace),
-          ...yaxis.ticks,
-        },
-      };
-    });
-    */
+    this.barChartOptions.plugins.annotation = { annotations };
   }
 }

@@ -46,29 +46,6 @@ type Fixtures = {
 /** Backend 5xx responses of each page, filled by the `page` fixture. */
 const SERVER_ERRORS = new WeakMap<Page, string[]>();
 
-/**
- * Init script, only a speed-up for Chart.js 2: sets its animation durations to 0 when the library
- * registers itself as `window.Chart`. Chart.js 3+ never assigns `window.Chart`, so this does
- * nothing there. The gate is `waitForStableCanvases` (called by `settle`), which works for any
- * chart library.
- */
-const FREEZE_CHARTS_SCRIPT = `(() => {
-  let chart;
-  Object.defineProperty(window, 'Chart', {
-    configurable: true,
-    get: () => chart,
-    set: (value) => {
-      chart = value;
-      const global = value && value.defaults && value.defaults.global;
-      if (global) {
-        global.animation = Object.assign({}, global.animation, { duration: 0 });
-        global.responsiveAnimationDuration = 0;
-        global.hover = Object.assign({}, global.hover, { animationDuration: 0 });
-      }
-    },
-  });
-})();`;
-
 /** HTTP methods that never change data. */
 const SAFE_METHODS = new Set(['GET', 'HEAD', 'OPTIONS']);
 
@@ -128,9 +105,6 @@ export const test = base.extend<Fixtures>({
         serverErrors.push(`${response.status()} ${response.request().method()} ${response.url()}`);
       }
     });
-    // Chart.js 2 draws with an animation the quiet-polls check of settle() cannot see: switch it
-    // off as soon as the library assigns `window.Chart` (before any chart is created).
-    await page.addInitScript(FREEZE_CHARTS_SCRIPT);
     // Every host outside the local stack is aborted; unknown ones are also reported above.
     await page.route(
       (url) => url.protocol.startsWith('http') && !ALLOWED_HOSTS.has(url.host),

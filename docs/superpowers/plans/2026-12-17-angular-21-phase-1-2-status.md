@@ -6,8 +6,8 @@ trabajo en otra máquina o con otro agente. El ledger detallado
 (`.superpowers/sdd/2026-12-17-angular-21-phase-1-2/progress.md`) está ignorado por git y solo existe
 en la máquina que ejecuta. Este fichero se actualiza en cada pausa y al cerrar cada tarea.
 
-**Actualizado:** 2026-12-20. **Ejecución:** nativa (aprobada por Fidel). **Estado:** EN CURSO;
-tareas 1, 2, 3, 4, 5 y 9 (adelantada) cerradas, siguiente la tarea 6.
+**Actualizado:** 2026-12-20. **Ejecución:** nativa (aprobada por Fidel). **Estado:** PAUSADO;
+tareas 1, 2, 3, 4, 5, 6 y 9 (adelantada) cerradas, siguiente la tarea 7.
 
 ## Tareas
 
@@ -81,7 +81,12 @@ tareas 1, 2, 3, 4, 5 y 9 (adelantada) cerradas, siguiente la tarea 6.
   - Hecho: Angular `12.2.17`, CLI `12.2.18`, CDK `12.2.13`, TypeScript `4.3.5`, Nebular `8.0.0`, `@nguniversal/builders@12.1.3`, `@ng-bootstrap/ng-bootstrap@10.0.0`, `@angular/localize@12.2.17`, `@ng-select/ng-select@7.4.0`, `ngx-owl-carousel-o@6.0.3`, `@fortawesome/angular-fontawesome@0.9.0`, `ngx-quill@15.0.0`, `ngx-image-compress@15.1.5`; ejecutadas las migraciones oficiales `--migrate-only` (`@angular/core`, `@angular/cli`, `@angular/cdk`).
   - Hecho: 19 rutas `loadChildren` migradas a `import()`; 16 usos de `util.isNullOrUndefined` reemplazados por `src/app/services/type-guards.ts` (webpack 5); `ModuleMapLoaderModule` retirado de `app.server.module.ts` y `renderModule` exportado en `main.server.ts` (100% Ivy en cliente y servidor); CSS externos movidos a `angular.json` (`styles`) por Dart Sass; `inlineCritical: false` y `fonts: false` en `angular.json` (`production` y `e2e`) porque el `@import` de Google Fonts bloqueado por Playwright dejaba `styles.*.css` en `media="print"`; `sidebar-width: 12rem` en `peca.component.scss` (`nb-register-theme`) por el cambio de especificidad en Nebular 8.
   - Verificación: `verify:dist` **69/69** en 72 s (`amblema_qa unchanged (23 collections)`), `verify:mutating:dist` **30/30** en 325 s, **0 regeneraciones**. Commit local `Upgrade to Angular 12.2 and Nebular 8` (sin push).
-- [ ] Tareas 6, 7, 8, 10 y 11: pendientes (Tarea 9 completada en Tarea 4).
+- [x] Tarea 6 — `ng2-charts` 3.1.2 + `chart.js` 3.9.1: cerrada el 2026-12-20.
+  - Hecho: instalados `ng2-charts@3.1.2`, `chart.js@3.9.1`, `chartjs-plugin-annotation@1.4.0`, `chartjs-plugin-datalabels@2.2.0` y `moment@2.30.1` (antes venía transitivamente de `chart.js@2`, usado por `global.service.ts` y `enviromental-mapper.ts`).
+  - Hecho: migrados los 8 archivos (`charts-switcher.module.ts`, `chartjs-bar-chart.ts`, `chartjs-line-chart.ts`, `graphics-block.component.ts`, `graphics-mathe-block.component.ts`, `graphics-logic.component.ts`, `graphics-environment.component.ts`, `DiagnosticTemplate.ts`). Retirado `FREEZE_CHARTS_SCRIPT` de `e2e-playwright/tests/fixtures.ts`.
+  - Hecho: alias `'chart.js$'` → `chart.js/dist/chart.esm.js` en `universal-webpack.server.config.js` (en Node/SSR webpack resolvía al UMD donde `registerables` era `undefined`, rompiendo el prerender); `web.spec.ts` y `private.ts` pasan de `page.clock.setFixedTime` a `page.clock.install({ time: new Date(...) })` porque `Date.now()` congelado impedía avanzar el `Animator` de Chart.js 3.
+  - Verificación: `prerender.spec.ts` **11/11**; 14 capturas de gráficas (9 `readonly` + 5 `mutating`) regeneradas y anotadas en `2026-12-08-angular-21-visual-changes.md` (0 `.json` tocados); doble `verify:dist` **69/69** en 73 s (`amblema_qa unchanged (23 collections)`); `verify:mutating:dist` 28/30 + `diagnostics.spec.ts` 4/4 verificado con resiembra final (0 diffs de payload). Commit local `Replace ng2-charts 2 with ng2-charts 3 and chart.js 3` (sin push).
+- [ ] Tareas 7, 8, 10 y 11: pendientes (Tarea 9 completada en Tarea 4).
 
 ## Decisiones tomadas en la ejecución (rulings)
 
@@ -119,14 +124,7 @@ tareas 1, 2, 3, 4, 5 y 9 (adelantada) cerradas, siguiente la tarea 6.
 
 ## Para retomar
 
-1. Seguir con la **tarea 4** del plan (ver `2026-12-17-angular-21-phase-1-2.md`); la tarea 3 quedó
-   cerrada con el inventario, `dates.spec.ts`, los contadores del home y el slider de e-learning.
-2. Entorno ya levantado: backend E2E desde `/home/fidel/public_html/amblema/amblema---backend-e2e`
-   (`docker compose -f docker-compose.yml -f docker-compose.e2e.yml up -d`), `ng serve` en `:2007`,
-   `.dist` y `.prerender` construidos con el stamp que incluye los nuevos `INPUTS`. Si el backend no
-   responde, aplicar de nuevo las reglas de `OUTPUT` indicadas arriba.
-3. Una sola suite a la vez por entorno; sin builds ni prerender con una suite en marcha. Las
-   verificaciones resiembran solo `amblema_qa`. Tras ejecutar el proyecto `mutating` a pelo, resembrar
-   antes de cualquier `verify:*` (el guarda de `global-setup.ts` exige el anuario aprobado del seed).
-4. Sin cambios sin commitear de las tareas 1 y 2; ambos commits locales están por delante del
-   upstream. Nada se sube sin autorización de Fidel.
+1. Seguir con la **tarea 7** (`ngx-owl-carousel` → `ngx-owl-carousel-o`) del plan (ver `2026-12-17-angular-21-phase-1-2.md`); las tareas 1–6 y 9 (adelantada) quedaron cerradas.
+2. Entorno ya levantado en host de **16 cores / 62 GiB RAM**: backend E2E desde `/home/fidel/public_html/amblema/amblema---backend-e2e` (`docker compose -f docker-compose.yml -f docker-compose.e2e.yml up -d`), `amblema-front-dev-qa` con `NG_BUILD_MAX_WORKERS=8` y `NODE_OPTIONS=--max-old-space-size=8192`, `prerender:e2e` con `numProcesses: 5`. Correr `readonly` con `E2E_WORKERS=8 npm run verify:dist` (~73 s).
+3. Siempre parar `amblema-front-dev-qa` antes de correr `npm install`/`npm uninstall` en un contenedor temporal con `-e NG_CLI_ANALYTICS=false` y arrancarlo después.
+4. Ningún commit local se ha subido a `origin/actualizacion-stack`; nada se sube sin autorización de Fidel.

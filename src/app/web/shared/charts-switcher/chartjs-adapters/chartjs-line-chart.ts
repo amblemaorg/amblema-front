@@ -1,8 +1,11 @@
 import { Component } from "@angular/core";
 import { LineChartComponent } from "../chart-components";
-import { ChartDataSets, ChartOptions } from "chart.js";
-import { Label, Color } from "ng2-charts";
-import * as pluginAnnotations from "chartjs-plugin-annotation";
+import { Chart, ChartDataset, ChartOptions, ChartType } from "chart.js";
+import annotationPlugin from "chartjs-plugin-annotation";
+
+if (Chart && Chart.register && annotationPlugin) {
+  Chart.register(annotationPlugin);
+}
 
 @Component({
   selector: "line-chart",
@@ -12,9 +15,8 @@ import * as pluginAnnotations from "chartjs-plugin-annotation";
       [datasets]="lineChartData"
       [labels]="lineChartLabels"
       [options]="lineChartOptions"
-      [colors]="lineChartColors"
       [legend]="lineChartLegend"
-      [chartType]="lineChartType"
+      [type]="lineChartType"
       [plugins]="lineChartPlugins"
     >
     </canvas>
@@ -22,20 +24,25 @@ import * as pluginAnnotations from "chartjs-plugin-annotation";
   styleUrls: ["./chartjs-theme.scss"],
 })
 export class ChartJSLineChart extends LineChartComponent {
-  lineChartData: ChartDataSets[];
-  lineChartLabels: Label[];
-  lineChartOptions: ChartOptions & { annotation?: any };
-  lineChartColors: Color[];
+  lineChartData: ChartDataset<"line">[];
+  lineChartLabels: string[];
+  lineChartOptions: ChartOptions<"line"> | any;
   lineChartLegend = true;
-  lineChartType: string;
-  lineChartPlugins = [pluginAnnotations];
+  lineChartType: ChartType = "line";
+  lineChartPlugins = [annotationPlugin];
 
   configChart(): void {
     this.lineChartType = "line";
+    const firstColor =
+      this.props && this.props.colors && this.props.colors[0]
+        ? this.props.colors[0]
+        : "#FFF";
     this.lineChartData = [
       {
         label: this.title,
         data: this.data.map((element) => <number>element.value),
+        backgroundColor: firstColor,
+        borderColor: firstColor,
       },
     ];
     this.lineChartLabels = this.data.map((element) => <string>element.label);
@@ -49,31 +56,24 @@ export class ChartJSLineChart extends LineChartComponent {
         },
         point: {},
       },
-      scales: {
-        type: "category",
-        display: true,
-      },
-      legend: {
-        labels: {
-          fontColor: "#FFF",
+      scales: {},
+      plugins: {
+        legend: {
+          labels: {
+            color: "#FFF",
+          },
         },
       },
     };
-    this.lineChartColors = this.props.colors.map((color) => {
-      return {
-        backgroundColor: color || "#FFF",
-        borderColor: color || "#FFF",
-      };
-    });
   }
 
   configMarkers(): void {
     this.lineChartOptions.elements.point = {
       radius: this.markers.show ? 5 : 0,
     };
-    this.lineChartColors = this.lineChartColors.map((chartColors) => {
+    this.lineChartData = this.lineChartData.map((dataset) => {
       return {
-        ...chartColors,
+        ...dataset,
         pointBackgroundColor: this.markers.color,
         pointBorderColor: this.markers.color,
         pointHoverBackgroundColor: this.markers.color,
@@ -83,46 +83,43 @@ export class ChartJSLineChart extends LineChartComponent {
   }
 
   configXAxis(): void {
-    this.lineChartOptions.scales.xAxes = [
-      {
+    this.lineChartOptions.scales.x = {
+      display: true,
+      offset: true,
+      grid: {
         display: true,
-        offset: true,
-        gridLines: {
-          display: true,
-          drawOnChartArea: this.grid.show,
-          drawTicks: this.xaxis.ticks,
-          color: this.xaxis.color || "#FFF",
-          lineWidth: 3,
-        },
-        ticks: {
-          fontColor: this.xaxis.color || "#FFF",
-          padding: 10,
-        },
+        drawOnChartArea: this.grid.show,
+        drawTicks: this.xaxis.ticks,
+        color: this.xaxis.color || "#FFF",
+        lineWidth: 3,
       },
-    ];
+      ticks: {
+        color: this.xaxis.color || "#FFF",
+        padding: 10,
+      },
+    };
   }
 
   configYAxis(): void {
-    this.lineChartOptions.scales.yAxes = [
-      {
-        position: "left",
-        offset: true,
-        gridLines: {
-          display: true,
-          drawOnChartArea: this.grid.show || false,
-          drawTicks: this.yaxis.ticks || false,
-          color: this.yaxis.color || "#FFF",
-          lineWidth: 3,
-        },
-        ticks: {
-          display: this.yaxis.ticks || false,
-          min: 0,
-          ...this.calculateNumericAxisRange("y", this.yaxis.edgeSpace),
-          fontColor: this.yaxis.color || "#FFF",
-          padding: 20,
-        },
+    const range = this.calculateNumericAxisRange("y", this.yaxis.edgeSpace);
+    this.lineChartOptions.scales.y = {
+      position: "left",
+      offset: true,
+      min: 0,
+      ...(range && range.max !== undefined ? { max: range.max } : {}),
+      grid: {
+        display: true,
+        drawOnChartArea: this.grid.show || false,
+        drawTicks: this.yaxis.ticks || false,
+        color: this.yaxis.color || "#FFF",
+        lineWidth: 3,
       },
-    ];
+      ticks: {
+        display: this.yaxis.ticks || false,
+        color: this.yaxis.color || "#FFF",
+        padding: 20,
+      },
+    };
   }
 
   configGrid(): void {
@@ -134,8 +131,7 @@ export class ChartJSLineChart extends LineChartComponent {
       const { axis, value, color, title } = asymtote;
       return {
         type: "line",
-        mode: axis == "y" ? "horizontal" : "vertical",
-        scaleID: "y-axis-0",
+        scaleID: axis === "x" ? "x" : "y",
         value: value,
         borderColor: color || "#FFF",
         borderWidth: 2,
@@ -145,23 +141,21 @@ export class ChartJSLineChart extends LineChartComponent {
           backgroundColor: "rgba(0,0,0,0)",
           content: title || "",
           enabled: title !== "",
-          fontColor: color || "#FFF",
-          position: "right",
+          color: color || "#FFF",
+          position: "end",
           yAdjust: -10,
         },
       };
     });
-    this.lineChartOptions.annotation = { annotations };
-    this.lineChartOptions.scales.yAxes = this.lineChartOptions.scales.yAxes.map(
-      (yaxis) => {
-        return {
-          ...yaxis,
-          ticks: {
-            ...yaxis.ticks,
-            ...this.calculateNumericAxisRange("y", this.yaxis.edgeSpace),
-          },
-        };
+    this.lineChartOptions.plugins.annotation = { annotations };
+    const range = this.calculateNumericAxisRange("y", this.yaxis.edgeSpace);
+    if (this.lineChartOptions.scales.y && range) {
+      if (range.min !== undefined) {
+        this.lineChartOptions.scales.y.min = range.min;
       }
-    );
+      if (range.max !== undefined) {
+        this.lineChartOptions.scales.y.max = range.max;
+      }
+    }
   }
 }

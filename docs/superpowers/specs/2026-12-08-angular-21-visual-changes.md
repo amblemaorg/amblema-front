@@ -100,3 +100,13 @@ tomada.
   reproducible y con doble verificación posterior.
 - **Decisión:** aceptado como cambio del oráculo, no de la aplicación (`src/` no cambia); registrado
   al cerrar la tarea 3.
+
+### 2026-12-20 — Task 6: migración a `ng2-charts` 3.1.2 y `chart.js` 3.9.1
+
+- **Fecha:** 2026-12-20
+- **Fase:** 2 (plan 2, tarea 6, en Angular 12.2)
+- **Pantallas:** todas las vistas con gráficas Chart.js (`home` desktop/móvil, `school-detail`, `diagnostic-reading-chart`, `yearbook` lapsos 1–3 y `yearbook-preview` color/escala de grises; más `mutating` diagnóstico/anuario si aplica).
+- **Captura antes / después:** 9 capturas `readonly` con gráficas (`home-desktop`, `home-mobile`, `school-detail`, `diagnostic-reading-chart`, `yearbook-lapse-1`, `yearbook-lapse-2`, `yearbook-lapse-3`, `yearbook-preview`, `yearbook-preview-grey`) regeneradas tras verificar visualmente los diffs.
+- **Causa:** migración de `chart.js` 2.9.4 → 3.9.1 (`ng2-charts` 2.4.3 → 3.1.2, `chartjs-plugin-annotation` 0.5.7 → 1.4.0, `chartjs-plugin-datalabels` 1.0.0 → 2.2.0). Todas las series, barras, ejes, leyendas, etiquetas de datos y la línea punteada de anotación («Meta esperada») permanecen intactas; cambian únicamente el antialiasing/grosor de líneas de eje, el padding inferior de las barras por unos píxeles y el renderizado tipográfico propios del motor de Chart.js 3.
+- **Nota de reloj:** al retirar `FREEZE_CHARTS_SCRIPT` (inerte en Chart.js 3), `web.spec.ts` y `private.ts` pasan de `page.clock.setFixedTime` (que congelaba `Date.now()` en `t = 0` e impedía avanzar el `Animator` de Chart.js 3) a `page.clock.install({ time: new Date(...) })`, fijando la misma fecha `2026-12-01` con reloj corriendo en tiempo real y validado por `waitForStableCanvases`.
+- **Decisión:** aceptado como cambio legítimo de librería según la política de diffs del plan 2; referencias regeneradas con doble verificación posterior.

@@ -81,36 +81,34 @@ export class DiagnosticTemplate extends Template {
     const fontColor = '#111';
     const options = {
       maintainAspectRatio: false,
-      title: {
-        text: chart.title,
-        display: true,
-        fontSize: 13,
-        fontStyle: 'bold',
-        fontColor: '#111111',
-      },
       scales: {
-        yAxes: [
-          {
-            ticks: {
-              fontColor,
-              beginAtZero: true,
-              max: maxValue
-            },
+        y: {
+          beginAtZero: true,
+          max: maxValue,
+          ticks: {
+            color: fontColor,
           },
-        ],
-        xAxes: [
-          {
-            ticks: {
-              fontColor,
-              beginAtZero: true,
-            },
+        },
+        x: {
+          beginAtZero: true,
+          ticks: {
+            color: fontColor,
           },
-        ],
-      },
-      legend: {
-        display: false,
+        },
       },
       plugins: {
+        title: {
+          text: chart.title,
+          display: true,
+          color: '#111111',
+          font: {
+            size: 13,
+            weight: 'bold',
+          },
+        },
+        legend: {
+          display: false,
+        },
         datalabels: {
           color: '#111111', // ← Cambiar a color oscuro para mejor visibilidad
           font: {
