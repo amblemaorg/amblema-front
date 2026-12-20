@@ -101,10 +101,10 @@ $table-border-color: 1px solid $blue;
   .nb-theme-default nb-tabset nb-tab {
     padding: 1rem 2rem !important;
   }
-  .nb-theme-default ng2-smart-table.is-multi.table-block-component {
+  .nb-theme-default angular2-smart-table.is-multi.table-block-component {
     @include isMulti("10");
   }
-  .nb-theme-default ng2-smart-table {
+  .nb-theme-default angular2-smart-table {
     &.is-empty table {
       thead tr th {
         &:nth-child(2) {
@@ -130,36 +130,36 @@ $table-border-color: 1px solid $blue;
 
   @include tableConfs;
 
-  .nb-theme-default ng2-smart-table {
+  .nb-theme-default angular2-smart-table {
     &.has-img-in-first-col tbody tr td:nth-child(2) {
       text-align: center;
     }
 
     @include tHead("thead");
     @include tBody("tbody") {
-      &.ng2-smart-actions {
-        ng2-st-tbody-edit-delete {
+      &.angular2-smart-actions {
+        angular2-st-tbody-edit-delete {
           display: none !important;
         }
 
-        ng2-st-tbody-custom {
+        angular2-st-tbody-custom {
           display: grid;
           grid-template-columns: auto auto auto;
           grid-column-gap: 0.5rem;
         }
 
-        a.ng2-smart-action {
+        a.angular2-smart-action {
           color: $blue !important;
           font-size: 1.4rem !important;
         }
       }
 
       &.evaluated-env-row {
-        .ng2-smart-actions ng2-st-tbody-custom {
+        .angular2-smart-actions angular2-st-tbody-custom {
           grid-template-columns: auto auto !important;
 
-          a.ng2-smart-action-custom-custom:has(i.icon-trash),
-          a.ng2-smart-action-custom-custom:last-child {
+          a.angular2-smart-action-custom-custom:has(i.icon-trash),
+          a.angular2-smart-action-custom-custom:last-child {
             display: none !important;
           }
         }
@@ -167,33 +167,33 @@ $table-border-color: 1px solid $blue;
     }
 
     tbody tr.evaluated-env-row {
-      .ng2-smart-actions ng2-st-tbody-custom {
+      .angular2-smart-actions angular2-st-tbody-custom {
         grid-template-columns: auto auto !important;
 
-        a.ng2-smart-action-custom-custom:has(i.icon-trash),
-        a.ng2-smart-action-custom-custom:last-child {
+        a.angular2-smart-action-custom-custom:has(i.icon-trash),
+        a.angular2-smart-action-custom-custom:last-child {
           display: none !important;
         }
       }
     }
 
     tbody tr.teacher-row {
-      .ng2-smart-actions ng2-st-tbody-custom {
+      .angular2-smart-actions angular2-st-tbody-custom {
         display: inline-flex !important;
         justify-content: center;
         align-items: center;
         gap: 0.5rem;
       }
 
-      &.no-coevaluation-link .ng2-smart-actions ng2-st-tbody-custom {
-        a.ng2-smart-action:nth-child(3) {
+      &.no-coevaluation-link .angular2-smart-actions angular2-st-tbody-custom {
+        a.angular2-smart-action:nth-child(3) {
           display: none !important;
         }
       }
     }
 
     &.hide-delete tbody tr.teacher-row.has-coevaluation-link {
-      .ng2-smart-actions ng2-st-tbody-custom a.ng2-smart-action:nth-child(3) {
+      .angular2-smart-actions angular2-st-tbody-custom a.angular2-smart-action:nth-child(3) {
         border-right: none;
       }
     }
@@ -201,7 +201,7 @@ $table-border-color: 1px solid $blue;
     &.hide-view,
     &.hide-edit,
     &.hide-delete {
-      tbody .ng2-smart-actions ng2-st-tbody-custom {
+      tbody .angular2-smart-actions angular2-st-tbody-custom {
         grid-template-columns: auto auto;
       }
     }
@@ -209,62 +209,62 @@ $table-border-color: 1px solid $blue;
     &.hide-delete.hide-edit,
     &.hide-view.hide-delete,
     &.hide-edit.hide-view {
-      tbody .ng2-smart-actions ng2-st-tbody-custom {
+      tbody .angular2-smart-actions angular2-st-tbody-custom {
         grid-template-columns: auto;
       }
     }
 
     &.hide-delete:not(.hide-view, .hide-edit) {
       tbody
-        .ng2-smart-actions
-        ng2-st-tbody-custom
-        a.ng2-smart-action:nth-child(2) {
+        .angular2-smart-actions
+        angular2-st-tbody-custom
+        a.angular2-smart-action:nth-child(2) {
         border-right: none;
       }
     }
 
     &.hide-delete.hide-edit:not(.hide-view) {
       tbody
-        .ng2-smart-actions
-        ng2-st-tbody-custom
-        a.ng2-smart-action:first-child {
+        .angular2-smart-actions
+        angular2-st-tbody-custom
+        a.angular2-smart-action:first-child {
         border-right: none;
       }
     }
 
     &.hide-delete.hide-view:not(.hide-edit) {
       tbody
-        .ng2-smart-actions
-        ng2-st-tbody-custom
-        a.ng2-smart-action:nth-child(2) {
+        .angular2-smart-actions
+        angular2-st-tbody-custom
+        a.angular2-smart-action:nth-child(2) {
         border-right: none;
       }
     }
 
     &.hide-view
       tbody
-      .ng2-smart-actions
-      ng2-st-tbody-custom
-      .ng2-smart-action:first-child,
+      .angular2-smart-actions
+      angular2-st-tbody-custom
+      .angular2-smart-action:first-child,
     &.hide-edit
       tbody
-      .ng2-smart-actions
-      ng2-st-tbody-custom
-      .ng2-smart-action:nth-child(2),
+      .angular2-smart-actions
+      angular2-st-tbody-custom
+      .angular2-smart-action:nth-child(2),
     &.hide-delete
       tbody
-      .ng2-smart-actions
-      ng2-st-tbody-custom
-      .ng2-smart-action:last-child {
+      .angular2-smart-actions
+      angular2-st-tbody-custom
+      .angular2-smart-action:last-child {
       display: none;
     }
 
     // pagination
-    @include tPagination("nav.ng2-smart-pagination-nav");
+    @include tPagination("nav.angular2-smart-pagination-nav");
   }
 
   peca-yearbook {
-    ng2-st-tbody-custom {
+    angular2-st-tbody-custom {
       display: initial !important;
     }
   }
@@ -286,7 +286,7 @@ $table-border-color: 1px solid $blue;
   }
 
   .custom-table-olympic-container {
-    ng2-smart-table.is-multi.table-block-component
+    angular2-smart-table.is-multi.table-block-component
       table
       tbody
       tr.selected
@@ -294,7 +294,7 @@ $table-border-color: 1px solid $blue;
       left: 16px !important;
     }
 
-    ng2-smart-table.is-multi.table-block-component {
+    angular2-smart-table.is-multi.table-block-component {
       &.is-checked table thead tr:first-child th:first-child::after {
         content: "";
         width: 0.8rem;

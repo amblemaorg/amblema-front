@@ -87,13 +87,13 @@ $table-border-color: 1px solid $blue;
       @include promoteButton("button");
     }
   }
-  .nb-theme-default ng2-smart-table.is-multi.form-table-component {
+  .nb-theme-default angular2-smart-table.is-multi.form-table-component {
     @include isMulti("6");
   }
   // .................................
   @include tableConfs;
 
-  .nb-theme-default ng2-smart-table {
+  .nb-theme-default angular2-smart-table {
     &.has-img-in-first-col tbody tr td:nth-child(2) {
       text-align: center;
     }
@@ -113,6 +113,6 @@ $table-border-color: 1px solid $blue;
     @include tBody("tbody");
 
     // pagination
-    @include tPagination("nav.ng2-smart-pagination-nav");
+    @include tPagination("nav.angular2-smart-pagination-nav");
   }
 }

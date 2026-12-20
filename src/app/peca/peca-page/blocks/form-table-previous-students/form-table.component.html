@@ -23,7 +23,7 @@
           <span class="spinner-grow"></span>
           <p>Actualizando tabla...</p>
         </div>
-        <ng2-smart-table
+        <angular2-smart-table
           [settings]="tableStudents"
           [source]="source"
           (userRowSelect)="onUserRowSelect($event)"
@@ -32,7 +32,7 @@
             'no-data': tableStudents.hideSubHeader,
             'is-checked': allSelected
           }"
-        ></ng2-smart-table>
+        ></angular2-smart-table>
       </div>
 
       <div

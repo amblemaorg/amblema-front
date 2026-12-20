@@ -32,7 +32,7 @@ import {
 } from '../services/ngb-date-config'
 import { NbEvaIconsModule } from '@nebular/eva-icons'
 import { PecaRoutingModule } from './peca-routing.module'
-import { Ng2SmartTableModule } from 'ng2-smart-table'
+import { Angular2SmartTableModule } from 'angular2-smart-table'
 import { NgSelectModule } from '@ng-select/ng-select'
 import { CarouselModule } from 'ngx-owl-carousel-o'
 import { QuillModule } from 'ngx-quill'
@@ -154,7 +154,7 @@ import { StoreLineOptionsBlockComponent } from './peca-page/blocks/store-line-op
     NbCardModule,
     NbAccordionModule,
     NbMenuModule.forRoot(),
-    Ng2SmartTableModule,
+    Angular2SmartTableModule,
     ReactiveFormsModule,
     FormsModule,
     NgSelectModule,

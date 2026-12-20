@@ -2,7 +2,7 @@ import { Component, OnInit, Output, EventEmitter } from '@angular/core';
 import { PresentationalBlockComponent } from '../../page-block.component';
 import { FormGroup, FormControl, AbstractControl, ValidatorFn } from '@angular/forms';
 import smartTableImageConfig from './table-images-config.js';
-import { LocalDataSource } from 'ng2-smart-table';
+import { LocalDataSource } from 'angular2-smart-table';
 import { ImgHelper } from '../../../../../helpers/img.helper';
 import { Select } from '@ngxs/store';
 import { YearBookState } from '../../../../../store/yearbook/yearbook.action';

@@ -1,4 +1,4 @@
-import { LocalDataSource } from "ng2-smart-table";
+import { LocalDataSource } from "angular2-smart-table";
 
 export const NG2_SMART_TABLE_DEFAULT_SETTINGS = {
   //columns: {},

@@ -2,7 +2,7 @@ import { Component, OnInit, AfterViewChecked } from "@angular/core";
 import { PresentationalBlockComponent } from "../page-block.component";
 import { FormGroup, FormControl, Validators } from "@angular/forms";
 import { TABLE_DEFAULT_SETTINGS as smartTableStudentsConfig } from "./table-students-config";
-import { LocalDataSource } from "ng2-smart-table";
+import { LocalDataSource } from "angular2-smart-table";
 import { MESSAGES } from "../../../../web/shared/forms/validation-messages";
 import { ToastrService } from "ngx-toastr";
 import { HttpFetcherService } from "../../../../services/peca/http-fetcher.service";
