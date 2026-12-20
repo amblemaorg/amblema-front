@@ -12,8 +12,7 @@ import {
 import { DOCUMENT } from '@angular/common';
 import { SchoolService } from 'src/app/services/web/school.service';
 import { ActivatedRoute, Router, NavigationEnd } from '@angular/router';
-import { OwlOptions } from 'ngx-owl-carousel-o';
-import { OwlCarousel } from 'ngx-owl-carousel';
+import { CarouselComponent, OwlOptions } from 'ngx-owl-carousel-o';
 import { ChartService } from 'src/app/services/web/chart.service';
 import { GlobalService } from 'src/app/services/global.service';
 import { SeoService } from "src/app/services/seo.service";
@@ -43,13 +42,13 @@ export class SchoolDetailComponent implements OnInit, AfterViewInit, OnDestroy {
   @ViewChild('symbols', { static: true }) symbols: ElementRef;
   // static: false porque la sección de actividades solo se renderiza si hay actividades.
   @ViewChild('activitiesIndexCarousel', { static: false })
-  activitiesIndexCarousel: OwlCarousel;
+  activitiesIndexCarousel: CarouselComponent;
   @ViewChild('activityImageCarousel', { static: false })
-  activityImageCarousel: OwlCarousel;
+  activityImageCarousel: CarouselComponent;
   @ViewChild('activitiesCarousel', { static: true })
-  activitiesCarousel: OwlCarousel;
+  activitiesCarousel: CarouselComponent;
   @ViewChild('otherSchoolsCarousel', { static: true })
-  otherSchoolsCarousel: OwlCarousel;
+  otherSchoolsCarousel: CarouselComponent;
   @ViewChild('charts', { static: false }) charts: ElementRef;
   @ViewChild('chartTestimonial', { static: false })
   chartTestimonial: ElementRef;
@@ -105,6 +104,7 @@ export class SchoolDetailComponent implements OnInit, AfterViewInit, OnDestroy {
   activitiesIndexOptions: OwlOptions = {
     ...this.carouselOptions,
     loop: true,
+    skip_validateItems: true,
     responsive: {
       0: {
         items: 1,
@@ -136,6 +136,7 @@ export class SchoolDetailComponent implements OnInit, AfterViewInit, OnDestroy {
   activitiesOptions: OwlOptions = {
     ...this.carouselOptions,
     loop: false,
+    skip_validateItems: true,
     responsive: {
       0: {
         items: this.landscape ? 3 : 1,
@@ -152,6 +153,7 @@ export class SchoolDetailComponent implements OnInit, AfterViewInit, OnDestroy {
   otherSchoolsOptions: OwlOptions = {
     ...this.carouselOptions,
     loop: false,
+    skip_validateItems: true,
     mouseDrag: false,
     touchDrag: false,
     nav: false,
@@ -361,7 +363,6 @@ export class SchoolDetailComponent implements OnInit, AfterViewInit, OnDestroy {
       setTimeout(() => {
         this.school.images = data.slider;
       });
-      this.reinitCarousels();
       this.chartSwitcher && this.chartSwitcher.switchChart(0);
       this.setActiveChart(0);
       const schoolImages = (data.slider || []).map((slide) => slide.image);
@@ -477,16 +478,14 @@ export class SchoolDetailComponent implements OnInit, AfterViewInit, OnDestroy {
     if (this.selectedActivitiesType !== type) {
       this.selectedActivitiesType = type;
       this.setActiveActivity(0);
-      if (this.activitiesIndexCarousel) this.activitiesIndexCarousel.reInit();
+      this.activitiesIndexOptions = { ...this.activitiesIndexOptions };
     }
   }
 
   setActiveActivity(index: number) {
     try {
       this.activeActivityIndex = index;
-      if (this.activityImageCarousel) {
-        this.activityImageCarousel.reInit();
-      }
+      this.activityImagesOptions = { ...this.activityImagesOptions };
     } catch (error) {
       console.error(error);
     }
@@ -502,33 +501,45 @@ export class SchoolDetailComponent implements OnInit, AfterViewInit, OnDestroy {
   @HostListener('window:resize', [''])
   onResize() {
     this.landscape = window.innerWidth > window.innerHeight;
-    if (this.landscape) {
-      if (this.activitiesIndexCarousel) this.activitiesIndexCarousel.options.responsive[0].items = 5;
-      if (this.activityImageCarousel) this.activityImageCarousel.options.responsive[0].items = 5;
-      if (this.activitiesCarousel) this.activitiesCarousel.options.responsive[0].items = 3;
-      if (this.otherSchoolsCarousel) this.otherSchoolsCarousel.options.responsive[0].items = 3;
-      this.refreshCarousels();
-    } else {
-      if (this.activitiesIndexCarousel) this.activitiesIndexCarousel.options.responsive[0].items = 2;
-      if (this.activityImageCarousel) this.activityImageCarousel.options.responsive[0].items = 3;
-      if (this.activitiesCarousel) this.activitiesCarousel.options.responsive[0].items = 1;
-      if (this.otherSchoolsCarousel) this.otherSchoolsCarousel.options.responsive[0].items = 1;
-      this.refreshCarousels();
-    }
+    this.activitiesIndexOptions = {
+      ...this.activitiesIndexOptions,
+      responsive: {
+        ...this.activitiesIndexOptions.responsive,
+        0: { items: this.landscape ? 5 : 2 },
+      },
+    };
+    this.activityImagesOptions = {
+      ...this.activityImagesOptions,
+      responsive: {
+        ...this.activityImagesOptions.responsive,
+        0: { items: this.landscape ? 5 : 3 },
+      },
+    };
+    this.activitiesOptions = {
+      ...this.activitiesOptions,
+      responsive: {
+        ...this.activitiesOptions.responsive,
+        0: { items: this.landscape ? 3 : 1 },
+      },
+    };
+    this.otherSchoolsOptions = {
+      ...this.otherSchoolsOptions,
+      responsive: {
+        ...this.otherSchoolsOptions.responsive,
+        0: { nav: !this.landscape, items: this.landscape ? 3 : 1 },
+      },
+    };
   }
 
   reinitCarousels() {
-    if (this.activitiesIndexCarousel) this.activitiesIndexCarousel.reInit();
-    if (this.activityImageCarousel) this.activityImageCarousel.reInit();
-    if (this.activitiesCarousel) this.activitiesCarousel.reInit();
-    if (this.otherSchoolsCarousel) this.otherSchoolsCarousel.reInit();
+    this.activitiesIndexOptions = { ...this.activitiesIndexOptions };
+    this.activityImagesOptions = { ...this.activityImagesOptions };
+    this.activitiesOptions = { ...this.activitiesOptions };
+    this.otherSchoolsOptions = { ...this.otherSchoolsOptions };
   }
 
   refreshCarousels() {
-    if (this.activitiesIndexCarousel) this.activitiesIndexCarousel.refresh();
-    if (this.activityImageCarousel) this.activityImageCarousel.refresh();
-    if (this.activitiesCarousel) this.activitiesCarousel.refresh();
-    if (this.otherSchoolsCarousel) this.otherSchoolsCarousel.refresh();
+    this.reinitCarousels();
   }
 
   setSeo(data: any) {

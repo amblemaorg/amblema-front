@@ -35,7 +35,6 @@ import { PecaRoutingModule } from './peca-routing.module'
 import { Ng2SmartTableModule } from 'ng2-smart-table'
 import { NgSelectModule } from '@ng-select/ng-select'
 import { CarouselModule } from 'ngx-owl-carousel-o'
-import { OwlModule } from 'ngx-owl-carousel'
 import { QuillModule } from 'ngx-quill'
 import { ScheduleModule } from '@syncfusion/ej2-angular-schedule'
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome'
@@ -164,7 +163,6 @@ import { StoreLineOptionsBlockComponent } from './peca-page/blocks/store-line-op
     NbStepperModule,
     NbButtonModule,
     CarouselModule,
-    OwlModule,
     NbCheckboxModule,
     ScheduleModule,
     FontAwesomeModule,

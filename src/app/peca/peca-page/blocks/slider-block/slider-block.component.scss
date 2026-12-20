@@ -221,7 +221,7 @@
 
 
 	.carousel {           
-		owl-carousel ::ng-deep .owl-carousel .owl-item {
+		owl-carousel-o ::ng-deep .owl-carousel .owl-item {
 			.owl-video-wrapper, img {  
 				@include gallery-height;    
 				object-fit: cover;          
@@ -253,7 +253,7 @@
 			@include images-redo;
 		}
 
-		owl-carousel ::ng-deep .owl-carousel .owl-stage {
+		owl-carousel-o ::ng-deep .owl-carousel .owl-stage {
 			@media screen and (orientation:landscape) and (min-width:640px) {
 				@include gallery-height;    
 			}

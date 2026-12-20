@@ -11,8 +11,7 @@ import {
 } from "@angular/core";
 import { HttpClient } from "@angular/common/http";
 import { DOCUMENT } from "@angular/common";
-import { OwlCarousel } from "ngx-owl-carousel";
-import { OwlOptions } from "ngx-owl-carousel-o";
+import { CarouselComponent, OwlOptions } from "ngx-owl-carousel-o";
 import { AboutUsPage } from "src/app/models/web/web-about-us.model";
 import { WebContentService } from "src/app/services/web/web-content.service";
 import { StaticWebContentService } from "src/app/services/web/static-web-content.service";
@@ -33,7 +32,7 @@ import { SetIsLoadingPage } from "src/app/store/actions/web/web.actions";
   styleUrls: ["./about.component.scss"],
 })
 export class AboutComponent implements OnInit, OnDestroy {
-  @ViewChild("awardsCarousel", { static: false }) awardsCarousel: OwlCarousel;
+  @ViewChild("awardsCarousel", { static: false }) awardsCarousel: CarouselComponent;
   @ViewChildren("awardModal", { read: ElementRef })
   awardModal: QueryList<ElementRef>;
 
@@ -64,10 +63,11 @@ export class AboutComponent implements OnInit, OnDestroy {
     },
   };
 
-  carouselOptions = {
+  carouselOptions: OwlOptions = {
     autoplay: false,
     items: 3,
     loop: false,
+    skip_validateItems: true,
     mouseDrag: false,
     touchDrag: false,
     pullDrag: false,
@@ -211,20 +211,20 @@ export class AboutComponent implements OnInit, OnDestroy {
   }
 
   refreshCarousels() {
-    this.awardsCarousel.refresh();
+    this.carouselOptions = { ...this.carouselOptions };
   }
 
   @HostListener("window:resize", [""])
   onResize() {
-    if (this.isMobile() && this.isPortrait()) {
-      this.awardsCarousel.options.responsive[0].items = 1;
-      this.awardsCarousel.options.responsive[767].items = 1;
-      this.awardsCarousel.refresh();
-    } else {
-      this.awardsCarousel.options.responsive[0].items = 2;
-      this.awardsCarousel.options.responsive[767].items = 2;
-      this.awardsCarousel.refresh();
-    }
+    const mobileItems = this.isMobile() && this.isPortrait() ? 1 : 2;
+    this.carouselOptions = {
+      ...this.carouselOptions,
+      responsive: {
+        ...this.carouselOptions.responsive,
+        0: { items: mobileItems },
+        767: { items: mobileItems },
+      },
+    };
   }
 
   isMobile(): boolean {

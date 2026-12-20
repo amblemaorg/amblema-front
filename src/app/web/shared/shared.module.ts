@@ -13,7 +13,6 @@ import { TestimonialCardComponent } from './testimonial-card/testimonial-card.co
 import { OffcanvasComponent } from './offcanvas/offcanvas.component';
 import { FormConfirmationComponent } from './forms/elements/form-confirmation.component';
 import { FormValidationComponent } from './forms/elements/form-validation.component';
-import { OwlModule } from 'ngx-owl-carousel';
 import { FormWizardComponent } from './forms/form-wizard/form-wizard.component';
 import { ImplementedFormsComponent } from './forms/implemented-forms.component';
 import { JwPaginationComponent } from './jw-angular-pagination/lib/jw-pagination.component';
@@ -35,7 +34,7 @@ const sharedComponents = [
 
 @NgModule({
   declarations: sharedComponents,
-  imports: [CommonModule, ReactiveFormsModule, NgSelectModule, FormsModule, OwlModule, CarouselModule, AngularSvgIconModule],
+  imports: [CommonModule, ReactiveFormsModule, NgSelectModule, FormsModule, CarouselModule, AngularSvgIconModule],
   exports: sharedComponents,
 })
 export class SharedModule {}

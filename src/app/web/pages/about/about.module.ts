@@ -5,7 +5,6 @@ import { CarouselModule } from "ngx-owl-carousel-o";
 
 import { AboutRoutingModule } from "./about-routing.module";
 import { AboutComponent } from "./about.component";
-import { OwlModule } from "ngx-owl-carousel";
 import { AngularSvgIconModule } from "angular-svg-icon";
 
 @NgModule({
@@ -14,7 +13,6 @@ import { AngularSvgIconModule } from "angular-svg-icon";
     CommonModule,
     SharedModule,
     CarouselModule,
-    OwlModule,
     AboutRoutingModule,
     AngularSvgIconModule,
   ],

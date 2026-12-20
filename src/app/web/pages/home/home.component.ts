@@ -1,9 +1,8 @@
 import { Component, OnInit, OnDestroy, HostListener, ViewChild, ElementRef, NgZone, Inject, TemplateRef } from "@angular/core";
 import { HttpClient } from "@angular/common/http";
 import { DOCUMENT } from "@angular/common";
-import { OwlOptions } from "ngx-owl-carousel-o";
+import { CarouselComponent, OwlOptions } from "ngx-owl-carousel-o";
 import { NgbModalRef } from "@ng-bootstrap/ng-bootstrap";
-import { OwlCarousel } from "ngx-owl-carousel";
 import { ChartService } from "src/app/services/web/chart.service";
 import { GlobalService } from "src/app/services/global.service";
 import { ModalService } from "src/app/services/modal.service";
@@ -26,7 +25,7 @@ import { Store } from "@ngxs/store";
   styleUrls: ["./home.component.scss"],
 })
 export class HomeComponent implements OnInit, OnDestroy {
-  @ViewChild("pillarsCarousel", { static: true }) pillarsCarousel: OwlCarousel;
+  @ViewChild("pillarsCarousel", { static: true }) pillarsCarousel: CarouselComponent;
   @ViewChild("leaf", { static: true }) leaf: ElementRef;
   @ViewChild("pillarsList", { static: true }) pillarsList: ElementRef;
   @ViewChild("statistics", { static: true }) statistics: ElementRef;
@@ -51,7 +50,7 @@ export class HomeComponent implements OnInit, OnDestroy {
     charts: [],
   };
 
-  pillarsOptions = {
+  pillarsOptions: OwlOptions = {
     autoplay: false,
     items: 1,
     loop: true,
@@ -466,8 +465,7 @@ export class HomeComponent implements OnInit, OnDestroy {
 
   @HostListener("window:resize", [""])
   onResize() {
-    if (window.innerWidth < 768 && window.innerWidth < window.innerHeight)
-      this.pillarsCarousel.refresh();
+    this.landscape = window.innerWidth > window.innerHeight;
   }
 
   injectSchema() {

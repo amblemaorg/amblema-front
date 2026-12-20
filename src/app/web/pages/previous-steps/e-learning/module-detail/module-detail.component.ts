@@ -2,7 +2,7 @@ import { Component, OnInit, ViewChild, HostListener, Inject } from '@angular/cor
 import { DOCUMENT } from "@angular/common";
 import { DomSanitizer, SafeHtml } from '@angular/platform-browser';
 import { EmbedVideoService } from 'ngx-embed-video';
-import { OwlCarousel } from 'ngx-owl-carousel';
+import { CarouselComponent, OwlOptions } from 'ngx-owl-carousel-o';
 import { faArrowLeft, faTimes, faCheck, faPlay, faExclamationTriangle } from '@fortawesome/free-solid-svg-icons';
 import { ModulesService } from '../../../../../services/steps/modules.service';
 import { GlobalService } from '../../../../../services/global.service';
@@ -19,8 +19,8 @@ import { StepsState } from '../../../../../store/states/steps/project.state';
   styleUrls: ['./module-detail.component.scss']
 })
 export class ModuleDetailComponent implements OnInit {
-  @ViewChild('owlElement', {static: false}) owlEl:OwlCarousel;
-  @ViewChild('stackElement', {static: false}) stackEl:OwlCarousel;
+  @ViewChild('owlElement', {static: false}) owlEl: CarouselComponent;
+  @ViewChild('stackElement', {static: false}) stackEl: CarouselComponent;
   @ViewChild('warningOpener', {static: false}) warningBtn:any;
 
   @Select(UserState.user_id) coorId$: Observable<string>;
@@ -59,9 +59,9 @@ export class ModuleDetailComponent implements OnInit {
   current:Image = {image:'',description:''};  
   img_strip:Image[] = [];
 
-  carouselOps = {items: 1, dots: false, mouseDrag: false, touchDrag: false, animateOut: 'fadeOut', lazyLoad: true};
-  carouselOpsImgs = {items: 4, dots: false, mouseDrag: false, touchDrag: false, lazyLoad: true};
-  stackOps:any;
+  carouselOps: OwlOptions = {items: 1, dots: false, mouseDrag: false, touchDrag: false, animateOut: 'fadeOut'};
+  carouselOpsImgs: OwlOptions = {items: 4, dots: false, mouseDrag: false, touchDrag: false};
+  stackOps: OwlOptions;
 
   videosCache: { [url: string]: SafeHtml } = {};
 
@@ -225,7 +225,7 @@ export class ModuleDetailComponent implements OnInit {
   goToImg(i: number) {
     this.pauseAllVideos();
     if (this.owlEl) {
-      this.owlEl.to([i]);
+      this.owlEl.to(`module-slide-${i}`);
     }
     this.shown = i;
   }
@@ -355,9 +355,6 @@ export class ModuleDetailComponent implements OnInit {
 
     if (this.isLandscapeCurrent != lC) {
       this.initOps();
-      if (this.stackEl) {
-        this.stackEl.reInit();
-      }
     }
   }
 

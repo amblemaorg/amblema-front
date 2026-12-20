@@ -5,18 +5,19 @@
   </div>
 
   <div class="aula-activa__gallery" *ngIf="gallery.length; else puzzleIcon">
-    <!-- En SSR solo la primera foto: el carrusel (jQuery) se monta en el navegador -->
-    <owl-carousel
+    <!-- En SSR solo la primera foto: el carrusel se monta en el navegador -->
+    <owl-carousel-o
       *ngIf="isBrowser; else firstImage"
       class="aula-activa-carousel"
       [options]="galleryOptions"
-      [carouselClasses]="['']"
     >
-      <div class="image-wrapper" *ngFor="let slide of gallery; index as i">
-        <img [src]="slide.image" [alt]="'Aula Activa AmbLeMa, foto ' + (i + 1)" loading="lazy" />
-        <p class="image-description" *ngIf="slide.description">{{ slide.description }}</p>
-      </div>
-    </owl-carousel>
+      <ng-template carouselSlide *ngFor="let slide of gallery; index as i">
+        <div class="image-wrapper">
+          <img [src]="slide.image" [alt]="'Aula Activa AmbLeMa, foto ' + (i + 1)" />
+          <p class="image-description" *ngIf="slide.description">{{ slide.description }}</p>
+        </div>
+      </ng-template>
+    </owl-carousel-o>
 
     <ng-template #firstImage>
       <div class="image-wrapper">

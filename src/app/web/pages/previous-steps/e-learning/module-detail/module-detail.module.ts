@@ -4,7 +4,7 @@ import { CommonModule } from '@angular/common';
 import { ModuleDetailRoutingModule } from './module-detail-routing.module';
 import { ModuleDetailComponent } from './module-detail.component';
 
-import { OwlModule } from 'ngx-owl-carousel';
+import { CarouselModule } from 'ngx-owl-carousel-o';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 
 import { BrowserTransferStateModule } from '@angular/platform-browser';
@@ -16,7 +16,7 @@ import { TransferHttpCacheModule } from '@nguniversal/common';
   imports: [
     CommonModule,
     ModuleDetailRoutingModule,
-    OwlModule,
+    CarouselModule,
     FontAwesomeModule,
     BrowserTransferStateModule,
     TransferHttpCacheModule,

@@ -86,7 +86,7 @@ section.about-us {
 }
 
 ::ng-deep {
-  owl-carousel {
+  owl-carousel-o {
     &.pillars-carousel {
       display: flex;
 
@@ -276,7 +276,7 @@ section.awards {
 }
 
 ::ng-deep {
-  owl-carousel {
+  owl-carousel-o {
 
     // Awards owl carousel in about us page
     &.awards-carousel {

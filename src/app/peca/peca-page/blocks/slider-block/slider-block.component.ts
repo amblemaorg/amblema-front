@@ -1,6 +1,6 @@
 import { Component, OnInit, ViewChild, Inject } from '@angular/core';
 import { PageBlockComponent, PresentationalBlockComponent } from '../page-block.component';
-import { OwlCarousel } from 'ngx-owl-carousel';
+import { CarouselComponent, OwlOptions } from 'ngx-owl-carousel-o';
 import { DOCUMENT } from "@angular/common";
 import { GlobalService } from '../../../../services/global.service';
 import { NgbDateStruct } from '@ng-bootstrap/ng-bootstrap';
@@ -13,9 +13,9 @@ import { toNgbDateStruct } from '../../../../services/ngb-date-config';
 })
 
 export class SliderBlockComponent implements PresentationalBlockComponent, OnInit {
-  @ViewChild('owlElement1', { static: false }) owlEl1: OwlCarousel;
-  @ViewChild('owlElement2', { static: false }) owlEl2: OwlCarousel;
-  @ViewChild('owlElement3', { static: false }) owlEl3: OwlCarousel;
+  @ViewChild('owlElement1', { static: false }) owlEl1: CarouselComponent;
+  @ViewChild('owlElement2', { static: false }) owlEl2: CarouselComponent;
+  @ViewChild('owlElement3', { static: false }) owlEl3: CarouselComponent;
   type: 'presentational';
   component: string;
   settings: {
@@ -43,10 +43,10 @@ export class SliderBlockComponent implements PresentationalBlockComponent, OnIni
   title = 'OwlCarousel2 in Angular7 with Custom Navigation Arrows';
 
 
-  mySlideOptions = { items: 1, dots: false, mouseDrag: false, touchDrag: false, animateOut: 'fadeOut', video: true, lazyLoad: true };
-  myCarouselOptions = { items: 5, dots: false, mouseDrag: false, touchDrag: false, video: true, lazyLoad: true };
+  mySlideOptions: OwlOptions = { items: 1, dots: false, mouseDrag: false, touchDrag: false, animateOut: 'fadeOut' };
+  myCarouselOptions: OwlOptions = { items: 5, dots: false, mouseDrag: false, touchDrag: false };
 
-  OwlOptions = {
+  OwlOptions: OwlOptions = {
     items: 1,
     loop: true,
     mouseDrag: true,
@@ -56,7 +56,6 @@ export class SliderBlockComponent implements PresentationalBlockComponent, OnIni
     navSpeed: 700,
     navText: ['', ''],
     nav: true,
-    responsiveClass: true,
   }
 
   datePickerMinDate: NgbDateStruct = toNgbDateStruct(new Date(Date.now()));
@@ -66,12 +65,14 @@ export class SliderBlockComponent implements PresentationalBlockComponent, OnIni
 
   goToImg(i) {
     if (this.sliderName) {
-      this[`owlEl${this.sliderName}`].to([i]);
-      this.document.querySelectorAll(`.images${this.sliderName} .owl-carousel .owl-stage .owl-item`).item(this.shown).setAttribute('style', 'display:block');
-      this.document.querySelectorAll(`.images${this.sliderName} .owl-carousel .owl-stage .owl-item`).item(i).setAttribute('style', 'display:none');
+      const target: CarouselComponent = this[`owlEl${this.sliderName}`];
+      if (target) {
+        target.to(`slider-${this.sliderName}-${i}`);
+      }
+      const items = this.document.querySelectorAll(`.images${this.sliderName} .owl-carousel .owl-stage .owl-item`);
+      if (items.item(this.shown)) items.item(this.shown).setAttribute('style', 'display:block');
+      if (items.item(i)) items.item(i).setAttribute('style', 'display:none');
       this.shown = i;
-      // to stop playing video
-      this[`owlEl${this.sliderName}`].reInit(); 
     }
   }
 

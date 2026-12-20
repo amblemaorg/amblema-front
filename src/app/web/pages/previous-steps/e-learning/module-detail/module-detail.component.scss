@@ -283,7 +283,7 @@
       border-radius: 8px;
       overflow: hidden;
 
-      owl-carousel ::ng-deep .owl-carousel {
+      owl-carousel-o ::ng-deep .owl-carousel {
         width: 100%;
         background: #000;
 
@@ -623,12 +623,12 @@
     margin-top: 2rem;
   }
 
-  owl-carousel ::ng-deep .owl-carousel .owl-stage {
+  owl-carousel-o ::ng-deep .owl-carousel .owl-stage {
     cursor: pointer;
     cursor: ew-resize;
   }
 
-  owl-carousel ::ng-deep .owl-carousel .owl-item img {
+  owl-carousel-o ::ng-deep .owl-carousel .owl-item img {
     min-width: 70vw;
     max-width: 70vw;
     min-height: 70vw;
@@ -653,7 +653,7 @@
     }
   }
 
-  owl-carousel ::ng-deep .owl-theme .owl-nav {
+  owl-carousel-o ::ng-deep .owl-theme .owl-nav {
     position: absolute;
     top: 50%;
     width: 100%;
@@ -695,7 +695,7 @@
     }
   }
 
-  owl-carousel ::ng-deep .owl-theme .owl-nav.disabled {
+  owl-carousel-o ::ng-deep .owl-theme .owl-nav.disabled {
     display: none;
   }
 }

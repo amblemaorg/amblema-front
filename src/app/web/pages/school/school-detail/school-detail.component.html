@@ -47,15 +47,15 @@
   </div>
 
   <div class="school-images">
-    <owl-carousel #schoolImageCarousel [options]="schoolImagesOptions" class="school-image-carousel"
-      [carouselClasses]="['']" *ngIf="school.images && school.images.length">
-      <ng-container *ngFor="let slide of school.images; index as i">
+    <owl-carousel-o #schoolImageCarousel [options]="schoolImagesOptions" class="school-image-carousel"
+      *ngIf="school.images && school.images.length">
+      <ng-template carouselSlide *ngFor="let slide of school.images; index as i">
         <div class="image-wrapper">
           <img [src]="slide.image" [alt]="school.name + ' imagen ' + i" loading="lazy" />
           <p class="image-description">{{ slide.description }}</p>
         </div>
-      </ng-container>
-    </owl-carousel>
+      </ng-template>
+    </owl-carousel-o>
   </div>
 </section>
 <div #symbols class="symbols-container slide-bottom-animation animation-init"></div>
@@ -277,15 +277,17 @@
   </div>
   <div class="activities-details-wrapper">
     <div class="activities-index-carousel">
-      <owl-carousel #activitiesIndexCarousel [options]="activitiesIndexOptions" class="activities-index-carousel"
-        [carouselClasses]="['']">
-        <div class="activity-index" [ngClass]="{ active: activeActivityIndex == i }" *ngFor="
+      <owl-carousel-o #activitiesIndexCarousel [options]="activitiesIndexOptions" class="activities-index-carousel">
+        <ng-template carouselSlide *ngFor="
             let item of school.activities[selectedActivitiesType];
             index as i
-          " (click)="activeActivityIndex !== i && setActiveActivity(i)">
-          {{ item.name }}
-        </div>
-      </owl-carousel>
+          ">
+          <div class="activity-index" [ngClass]="{ active: activeActivityIndex == i }"
+            (click)="activeActivityIndex !== i && setActiveActivity(i)">
+            {{ item.name }}
+          </div>
+        </ng-template>
+      </owl-carousel-o>
     </div>
     <div class="activity-details" *ngIf="school.activities[selectedActivitiesType].length > 0">
       <div class="activity-info">
@@ -302,12 +304,14 @@
         </p>
       </div>
       <div class="activity-images">
-        <owl-carousel #activityImageCarousel [options]="activityImagesOptions" class="activity-image-carousel"
-          [carouselClasses]="['']" *ngIf="school.activities[selectedActivitiesType].length > 0 && school.activities[selectedActivitiesType][activeActivityIndex].slider && school.activities[selectedActivitiesType][activeActivityIndex].slider.length">
-          <div class="image-wrapper" *ngFor="let image of school.activities[selectedActivitiesType][activeActivityIndex].slider; index as i">
-            <img [src]="image" [alt]="'Imagen de la actividad ' + i" loading="lazy" />
-          </div>
-        </owl-carousel>
+        <owl-carousel-o #activityImageCarousel [options]="activityImagesOptions" class="activity-image-carousel"
+          *ngIf="school.activities[selectedActivitiesType].length > 0 && school.activities[selectedActivitiesType][activeActivityIndex].slider && school.activities[selectedActivitiesType][activeActivityIndex].slider.length">
+          <ng-template carouselSlide *ngFor="let image of school.activities[selectedActivitiesType][activeActivityIndex].slider; index as i">
+            <div class="image-wrapper">
+              <img [src]="image" [alt]="'Imagen de la actividad ' + i" />
+            </div>
+          </ng-template>
+        </owl-carousel-o>
       </div>
     </div>
   </div>
@@ -334,12 +338,11 @@
     <h2>Próximas actividades</h2>
   </div>
   <div class="activities-list">
-    <owl-carousel #activitiesCarousel [options]="activitiesOptions" class="activities-carousel"
-      [carouselClasses]="['']">
-      <ng-container *ngFor="let item of school.nextActivities">
+    <owl-carousel-o #activitiesCarousel [options]="activitiesOptions" class="activities-carousel">
+      <ng-template carouselSlide *ngFor="let item of school.nextActivities">
         <ng-container *ngTemplateOutlet="activity; context: { activity: item }"></ng-container>
-      </ng-container>
-    </owl-carousel>
+      </ng-template>
+    </owl-carousel-o>
   </div>
 </section>
 
@@ -348,12 +351,11 @@
     <h2>Descubre otras escuelas</h2>
   </div>
   <div class="other-schools-list">
-    <owl-carousel #otherSchoolsCarousel [options]="otherSchoolsOptions" class="other-schools-carousel"
-      [carouselClasses]="['']">
-      <ng-container *ngFor="let item of school.otherSchools">
+    <owl-carousel-o #otherSchoolsCarousel [options]="otherSchoolsOptions" class="other-schools-carousel">
+      <ng-template carouselSlide *ngFor="let item of school.otherSchools">
         <ng-container *ngTemplateOutlet="otherSchool; context: { school: item }"></ng-container>
-      </ng-container>
-    </owl-carousel>
+      </ng-template>
+    </owl-carousel-o>
   </div>
 </section>
 

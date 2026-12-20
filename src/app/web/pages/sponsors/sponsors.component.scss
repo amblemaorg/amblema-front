@@ -166,7 +166,7 @@ owl-carousel-o {
     }
   }
 
-  owl-carousel {
+  owl-carousel-o {
     // Sponsors owl carousel in sponsors page
     &.sponsors-carousel {
       display: block;
@@ -276,6 +276,7 @@ web-bg-heading {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    width: 100%;
   }
 
   .sponsor {
@@ -296,12 +297,12 @@ web-bg-heading {
       width: 30vw;
 
       @include breakpoint(small, landscape) {
-        height: 100%;
+        height: auto;
         width: 100%;
       }
 
       @include breakpoint(medium) {
-        height: 100%;
+        height: auto;
         width: 100%;
       }
 

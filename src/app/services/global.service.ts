@@ -7,9 +7,10 @@ import {
 } from "@angular/core"; //! quitar EventEmitter y Output
 import { isPlatformBrowser, Location } from "@angular/common";
 import { Title, Meta } from "@angular/platform-browser";
-import * as $ from "jquery";
 import moment from "moment";
 import { PageBlockComponent } from "../peca/peca-page/blocks/page-block.component";
+
+declare var $: any;
 
 @Injectable({
   providedIn: "root"

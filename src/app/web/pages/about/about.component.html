@@ -15,50 +15,55 @@
 <section class="pillars">
   <h2 class="heading">Tenemos Tres Pilares Fundamentales</h2>
   <div class="hide-lg">
-    <owl-carousel
+    <owl-carousel-o
       [options]="pillarsOptions"
       class="pillars-carousel"
-      [carouselClasses]="['']"
       *ngIf="
         aboutUsPageData.environmentText ||
         aboutUsPageData.readingText ||
         aboutUsPageData.mathText
       "
     >
-      <div class="pillar">
-        <h3 class="pillar-title">
-          <span class="bold">Amb</span>iente
-          <svg-icon
-            class="amblema-icon amblema-icon--white"
-            name="environment-icon"
-            [svgStyle]="{ 'height.vw': 10, 'width.vw': 10 }"
-          ></svg-icon>
-        </h3>
-        <p class="pillar-text">{{ aboutUsPageData.environmentText }}</p>
-      </div>
-      <div class="pillar">
-        <h3 class="pillar-title">
-          <span class="bold">Le</span>ctura
-          <svg-icon
-            class="amblema-icon amblema-icon--white"
-            name="reading-icon"
-            [svgStyle]="{ 'height.vw': 10, 'width.vw': 10 }"
-          ></svg-icon>
-        </h3>
-        <p class="pillar-text">{{ aboutUsPageData.readingText }}</p>
-      </div>
-      <div class="pillar">
-        <h3 class="pillar-title">
-          <span class="bold">Ma</span>temática
-          <svg-icon
-            class="amblema-icon amblema-icon--white"
-            name="math-icon"
-            [svgStyle]="{ 'height.vw': 10, 'width.vw': 10 }"
-          ></svg-icon>
-        </h3>
-        <p class="pillar-text">{{ aboutUsPageData.mathText }}</p>
-      </div>
-    </owl-carousel>
+      <ng-template carouselSlide>
+        <div class="pillar">
+          <h3 class="pillar-title">
+            <span class="bold">Amb</span>iente
+            <svg-icon
+              class="amblema-icon amblema-icon--white"
+              name="environment-icon"
+              [svgStyle]="{ 'height.vw': 10, 'width.vw': 10 }"
+            ></svg-icon>
+          </h3>
+          <p class="pillar-text">{{ aboutUsPageData.environmentText }}</p>
+        </div>
+      </ng-template>
+      <ng-template carouselSlide>
+        <div class="pillar">
+          <h3 class="pillar-title">
+            <span class="bold">Le</span>ctura
+            <svg-icon
+              class="amblema-icon amblema-icon--white"
+              name="reading-icon"
+              [svgStyle]="{ 'height.vw': 10, 'width.vw': 10 }"
+            ></svg-icon>
+          </h3>
+          <p class="pillar-text">{{ aboutUsPageData.readingText }}</p>
+        </div>
+      </ng-template>
+      <ng-template carouselSlide>
+        <div class="pillar">
+          <h3 class="pillar-title">
+            <span class="bold">Ma</span>temática
+            <svg-icon
+              class="amblema-icon amblema-icon--white"
+              name="math-icon"
+              [svgStyle]="{ 'height.vw': 10, 'width.vw': 10 }"
+            ></svg-icon>
+          </h3>
+          <p class="pillar-text">{{ aboutUsPageData.mathText }}</p>
+        </div>
+      </ng-template>
+    </owl-carousel-o>
   </div>
   <div class="pillars-list show-lg">
     <div class="pillar-wrapper environment">
@@ -118,22 +123,23 @@
 <section class="awards">
   <h2 class="heading">Premios y Reconocimientos</h2>
   <div class="awards-list">
-    <owl-carousel
+    <owl-carousel-o
       #awardsCarousel
       [options]="carouselOptions"
       class="awards-carousel"
-      [carouselClasses]="['']"
       *ngIf="aboutUsPageData.awards.length"
     >
-      <div class="award" *ngFor="let award of aboutUsPageData.awards; index as i">
-        <div class="image-wrapper">
-          <img *ngIf="award.image" class="image" [src]="award.image" [alt]="award.name + ' logo'" loading="lazy" />
+      <ng-template carouselSlide *ngFor="let award of aboutUsPageData.awards; index as i">
+        <div class="award">
+          <div class="image-wrapper">
+            <img *ngIf="award.image" class="image" [src]="award.image" [alt]="award.name + ' logo'" />
+          </div>
+          <p *ngIf="award.title" class="title">{{ award.title }}</p>
+          <p *ngIf="award.description" class="description">{{ award.description }}</p>
+          <a class="button sm blue show-more" (click)="onAwardClick(i)">Ver más</a>
         </div>
-        <p *ngIf="award.title" class="title">{{ award.title }}</p>
-        <p *ngIf="award.description" class="description">{{ award.description }}</p>
-        <a class="button sm blue show-more" (click)="onAwardClick(i)">Ver más</a>
-      </div>
-    </owl-carousel>
+      </ng-template>
+    </owl-carousel-o>
   </div>
   <!-- Award modals -->
   <div

@@ -110,3 +110,18 @@ tomada.
 - **Causa:** migración de `chart.js` 2.9.4 → 3.9.1 (`ng2-charts` 2.4.3 → 3.1.2, `chartjs-plugin-annotation` 0.5.7 → 1.4.0, `chartjs-plugin-datalabels` 1.0.0 → 2.2.0). Todas las series, barras, ejes, leyendas, etiquetas de datos y la línea punteada de anotación («Meta esperada») permanecen intactas; cambian únicamente el antialiasing/grosor de líneas de eje, el padding inferior de las barras por unos píxeles y el renderizado tipográfico propios del motor de Chart.js 3.
 - **Nota de reloj:** al retirar `FREEZE_CHARTS_SCRIPT` (inerte en Chart.js 3), `web.spec.ts` y `private.ts` pasan de `page.clock.setFixedTime` (que congelaba `Date.now()` en `t = 0` e impedía avanzar el `Animator` de Chart.js 3) a `page.clock.install({ time: new Date(...) })`, fijando la misma fecha `2026-12-01` con reloj corriendo en tiempo real y validado por `waitForStableCanvases`.
 - **Decisión:** aceptado como cambio legítimo de librería según la política de diffs del plan 2; referencias regeneradas con doble verificación posterior.
+
+### 2026-12-20 — Task 7: sustitución de `ngx-owl-carousel` por `ngx-owl-carousel-o`
+
+- **Fecha:** 2026-12-20
+- **Fase:** 2 (plan 2, tarea 7, en Angular 12.2)
+- **Pantallas:** `home` móvil, `about` (`/nosotros`), `sponsors` (`/padrinos`), `school-detail` (`/escuelas/:slug`) y HTML prerenderizado de `/`, `/nosotros` y `/escuelas/:slug`.
+- **Captura antes / después:**
+  - Regeneradas (3 PNG): `web.spec.ts-snapshots/{about,school-detail,home-mobile}-linux.png`.
+    - `about` (373 px) y `home-mobile` (108 px): ligero desplazamiento (~2 px) en las flechas de navegación (`<div class="owl-prev/next">` de `ngx-owl-carousel-o` frente a `<button>` de `owl.carousel`).
+    - `school-detail`: misma altura total (`5609px`); la imagen única de «Taller inicial» queda centrada ~15 px más arriba en el stage de `ngx-owl-carousel-o`.
+    - `sponsors`: sin cambios (0 px de diff tras ajustar el breakpoint a `1024` y `width: 100%` en `.inner-wrap`).
+  - Regeneradas (3 JSON de prerender): `prerender.spec.ts-snapshots/{home,nosotros,escuelas-detail}-linux.json`. Sin pérdida de contenido SEO: todos los textos previos se conservan y aparecen además los slides clonados por `ngx-owl-carousel-o` con `loop: true` durante SSR (mismo comportamiento que ya tenía «Testimonio de los Fundadores»).
+  - Nuevas (2 PNG): `web.spec.ts-snapshots/{about-carousel-next,school-detail-carousel-next}-linux.png` (pruebas nuevas de navegación con `.owl-next`).
+- **Causa:** retirada definitiva de `ngx-owl-carousel` y `owl.carousel` (jQuery) en los 7 componentes, migrados a `ngx-owl-carousel-o` 6.0.3 (declarando `jquery@3.7.1` + `@types/jquery@3.5.34` para los modales de Bootstrap 4 y eliminando los 5 `import * as $ from 'jquery'` que interferían con `declare var $` y el prerender).
+- **Decisión:** aceptado como cambio legítimo de librería según la política de diffs del plan 2; referencias regeneradas con doble verificación posterior.

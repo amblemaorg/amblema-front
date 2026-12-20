@@ -12,6 +12,7 @@ import {
   ViewChild,
 } from "@angular/core";
 import { isPlatformBrowser } from "@angular/common";
+import { OwlOptions } from "ngx-owl-carousel-o";
 import { SvgIconRegistryService } from "angular-svg-icon";
 import { AulaActivaImage } from "../../../models/web/web-about-us.model";
 
@@ -39,7 +40,7 @@ export class AulaActivaComponent implements OnChanges, AfterViewInit, OnDestroy 
   readonly isBrowser: boolean;
   gallery: AulaActivaImage[] = [];
   // Se recalcula solo cuando cambian las fotos: un objeto nuevo en cada ciclo reiniciaría el carrusel
-  galleryOptions: any = {};
+  galleryOptions: OwlOptions = {};
 
   private observer: IntersectionObserver | null = null;
 

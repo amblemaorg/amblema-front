@@ -217,7 +217,7 @@ section.school-details {
 }
 
 ::ng-deep {
-  owl-carousel.school-image-carousel {
+  owl-carousel-o.school-image-carousel {
     .owl-carousel {
       .owl-stage {
         .owl-item {
@@ -773,7 +773,7 @@ section.activities {
 }
 
 ::ng-deep {
-  owl-carousel.activities-index-carousel {
+  owl-carousel-o.activities-index-carousel {
     .owl-carousel {
       .owl-nav {
         display: none;
@@ -832,7 +832,7 @@ section.activities {
     }
   }
 
-  owl-carousel.activity-image-carousel {
+  owl-carousel-o.activity-image-carousel {
     .owl-carousel {
       .owl-stage {
         display: flex;
@@ -848,6 +848,8 @@ section.activities {
         }
 
         .owl-item {
+          display: flex;
+          justify-content: center;
           height: 33vw;
 
           @include breakpoint(small, landscape) {
@@ -1131,7 +1133,7 @@ section.other-schools {
 }
 
 ::ng-deep {
-  owl-carousel {
+  owl-carousel-o {
     &.activities-carousel {
       .owl-nav {
         top: 40% !important;

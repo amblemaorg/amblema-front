@@ -57,10 +57,11 @@ test.describe.serial('dates: writes', () => {
     const save = page.getByRole('button', { name: 'Guardar' });
     await expect(save).toBeEnabled();
     await save.click();
-    // An info toast ("Guardando...") stays visible next to the success one: select the latter.
+    // An info toast ("Guardando...") stays next to the success one: select the latter.
+    // Attached, not visible: with the installed clock, ngx-toastr's flyInOut animation can report hidden.
     await expect(
       page.locator('#toast-container .ngx-toastr').filter({ hasText: 'Guardado satisfactoriamente' }),
-    ).toBeVisible();
+    ).toBeAttached();
     await expectStatuses(log, [200]);
     expectWrites(log, 'dates-meeting');
 
@@ -82,10 +83,11 @@ test.describe.serial('dates: writes', () => {
     const save = page.getByRole('button', { name: 'Guardar' });
     await expect(save).toBeEnabled();
     await save.click();
-    // An info toast ("Guardando...") stays visible next to the success one: select the latter.
+    // An info toast ("Guardando...") stays next to the success one: select the latter.
+    // Attached, not visible: with the installed clock, ngx-toastr's flyInOut animation can report hidden.
     await expect(
       page.locator('#toast-container .ngx-toastr').filter({ hasText: 'Guardado satisfactoriamente' }),
-    ).toBeVisible();
+    ).toBeAttached();
     await expectStatuses(log, [200]);
     expectWrites(log, 'dates-elaboration');
 

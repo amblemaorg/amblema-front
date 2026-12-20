@@ -23,7 +23,6 @@ import { isNullOrUndefined } from "src/app/services/type-guards";
 import { ActivatedRoute } from "@angular/router";
 import { Location } from "@angular/common";
 import { first } from "rxjs/internal/operators/first";
-import * as $ from "jquery";
 declare var $: any;
 
 @Component({

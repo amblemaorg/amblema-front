@@ -42,15 +42,14 @@
 <section class="sponsors">
   <h2 class="heading">Nuestros Padrinos</h2>
   <div class="sponsors-list">
-    <owl-carousel
+    <owl-carousel-o
       #sponsorsCarousel
       [options]="sponsorsOptions"
       class="sponsors-carousel"
-      [carouselClasses]="['']"
       *ngIf="sponsorsPageData.sponsors.length"
     >
       <ng-container *ngFor="let sponsor of sponsorsPageData.sponsors as sponsors; let i = index">
-        <ng-container *ngIf="(i + 1) % 2 === 1">
+        <ng-template carouselSlide *ngIf="(i + 1) % 2 === 1">
           <div class="inner-wrap">
             <ng-container
               *ngTemplateOutlet="sponsorTemplate; context: { sponsor: sponsor }"
@@ -62,9 +61,9 @@
               "
             ></ng-container>
           </div>
-        </ng-container>
+        </ng-template>
       </ng-container>
-    </owl-carousel>
+    </owl-carousel-o>
   </div>
 </section>
 
@@ -74,8 +73,8 @@
     <div class="image-wrapper">
       <img
         *ngIf="sponsor.image"
-        class="image owl-lazy"
-        [attr.data-src]="sponsor.image"
+        class="image"
+        [src]="sponsor.image"
         [alt]="sponsor.name + ' logo'"
       />
     </div>

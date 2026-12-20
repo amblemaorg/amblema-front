@@ -5,7 +5,6 @@ import { SchoolDetailRoutingModule } from './school-detail-routing.module';
 import { SchoolDetailComponent } from './school-detail.component';
 import { CarouselModule } from 'ngx-owl-carousel-o';
 import { SharedModule } from 'src/app/web/shared/shared.module';
-import { OwlModule } from 'ngx-owl-carousel';
 import { ChartsSwitcherModule } from 'src/app/web/shared/charts-switcher/charts-switcher.module';
 import { FontAwesomeModule } from "@fortawesome/angular-fontawesome";
 
@@ -15,7 +14,6 @@ import { FontAwesomeModule } from "@fortawesome/angular-fontawesome";
     CommonModule,
     SchoolDetailRoutingModule,
     CarouselModule,
-    OwlModule,
     SharedModule,
     ChartsSwitcherModule,
     FontAwesomeModule

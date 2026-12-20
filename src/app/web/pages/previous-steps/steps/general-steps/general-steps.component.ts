@@ -16,7 +16,6 @@ import { faChevronDown } from "@fortawesome/free-solid-svg-icons";
 import { DomSanitizer } from "@angular/platform-browser";
 import { Step } from "../../../../../models/steps/previous-steps.model";
 import { StepsService } from "../../../../../services/steps/steps.service";
-import * as $ from "jquery";
 import { GlobalService } from "../../../../../services/global.service";
 import { NgbDateStruct } from "@ng-bootstrap/ng-bootstrap";
 import { toNgbDateStruct } from "../../../../../services/ngb-date-config";

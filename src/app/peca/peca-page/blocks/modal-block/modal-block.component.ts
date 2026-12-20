@@ -15,7 +15,6 @@ import {
 } from '../page-block.component';
 import { PageBlockFactory } from '../page-block-factory';
 import { isPlatformBrowser } from '@angular/common';
-import * as $ from 'jquery';
 import { GlobalService } from '../../../../services/global.service';
 import { Subscription } from 'rxjs';
 declare var $: any;

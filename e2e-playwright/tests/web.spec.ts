@@ -179,6 +179,16 @@ test.describe('web desktop', () => {
     await capture(page, 'about.png');
   });
 
+  test('about carousel navigation', async ({ page }) => {
+    await openPage(page, '/nosotros');
+    const carousel = page.locator('web-aula-activa .aula-activa-carousel');
+    await expect(carousel.locator('.owl-item.active').first()).toContainText('Aula Activa uno');
+    await carousel.locator('.owl-next').click();
+    await expect(carousel.locator('.owl-item.active').first()).toContainText('Aula Activa dos');
+    await settle(page);
+    await expect(carousel).toHaveScreenshot('about-carousel-next.png', { stylePath: STYLE_PATH });
+  });
+
   test('sponsors', async ({ page }) => {
     await openPage(page, '/padrinos');
     await expect(page.locator('body')).toContainText('El padrino AmbLeMa, es un grupo empresarial');
@@ -204,6 +214,20 @@ test.describe('web desktop', () => {
     await expect(page.locator('.school-name').first()).toHaveText('U.E. Los Samanes');
     await expect(page.locator('.school-enrollment')).toContainText(/Matrícula estudiantil:\s*[1-9]\d*/);
     await capture(page, 'school-detail.png');
+  });
+
+  test('school detail carousel navigation', async ({ page, request }) => {
+    await openPage(page, `/escuelas/${await schoolSlug(request)}`);
+    const carousel = page.locator('owl-carousel-o.activities-index-carousel');
+    const firstActiveBefore = await carousel.locator('.owl-item.active').first().innerText();
+    // `.owl-nav` has `z-index: -1` and `top: 0; bottom: 0` in the existing SCSS, so its box height is 0
+    // while its `::before` pseudo-element is visible; dispatch click directly on `.owl-next`.
+    await carousel.locator('.owl-next').dispatchEvent('click');
+    await expect
+      .poll(() => carousel.locator('.owl-item.active').first().innerText())
+      .not.toBe(firstActiveBefore);
+    await settle(page);
+    await expect(carousel).toHaveScreenshot('school-detail-carousel-next.png', { stylePath: STYLE_PATH });
   });
 
   test('blog', async ({ page }) => {

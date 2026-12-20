@@ -1,8 +1,7 @@
 import { Component, OnInit, OnDestroy, HostListener, ViewChild, NgZone, ElementRef, Inject } from "@angular/core";
 import { HttpClient } from "@angular/common/http";
 import { DOCUMENT } from "@angular/common";
-import { OwlOptions } from "ngx-owl-carousel-o";
-import { OwlCarousel } from "ngx-owl-carousel";
+import { CarouselComponent, OwlOptions } from "ngx-owl-carousel-o";
 import { WebContentService } from "src/app/services/web/web-content.service";
 import { ApiWebContentService } from "src/app/services/web/api-web-content.service";
 import { StaticWebContentService } from "src/app/services/web/static-web-content.service";
@@ -23,7 +22,7 @@ import { Store } from "@ngxs/store";
   styleUrls: ["./sponsors.component.scss"],
 })
 export class SponsorsComponent implements OnInit, OnDestroy {
-  @ViewChild("sponsorsCarousel", { static: false }) sponsorsCarousel: OwlCarousel;
+  @ViewChild("sponsorsCarousel", { static: false }) sponsorsCarousel: CarouselComponent;
   @ViewChild("listSteps", { static: true }) listSteps: ElementRef;
   scrollSubscription: Subscription;
   landscape = window.innerWidth > window.innerHeight;
@@ -51,7 +50,7 @@ export class SponsorsComponent implements OnInit, OnDestroy {
   sponsorsOptions: OwlOptions = {
     autoplay: false,
     loop: false,
-    lazyLoad: true,
+    skip_validateItems: true,
     mouseDrag: false,
     touchDrag: false,
     pullDrag: false,
@@ -66,7 +65,7 @@ export class SponsorsComponent implements OnInit, OnDestroy {
       768: {
         items: 3,
       },
-      1280: {
+      1024: {
         items: 4,
       },
     },
@@ -189,13 +188,15 @@ export class SponsorsComponent implements OnInit, OnDestroy {
   @HostListener("window:resize", [""])
   onResize() {
     this.landscape = window.innerWidth > window.innerHeight;
-    if (this.landscape) {
-      this.sponsorsCarousel.options.responsive[0].items = 3;
-      this.sponsorsCarousel.refresh();
-    } else {
-      this.sponsorsCarousel.options.responsive[0].items = 2;
-      this.sponsorsCarousel.refresh();
-    }
+    this.sponsorsOptions = {
+      ...this.sponsorsOptions,
+      responsive: {
+        ...this.sponsorsOptions.responsive,
+        0: {
+          items: this.landscape ? 3 : 2,
+        },
+      },
+    };
   }
 
   injectSchema() {

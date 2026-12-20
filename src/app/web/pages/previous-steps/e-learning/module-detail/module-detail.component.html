@@ -37,25 +37,27 @@
       class="carousel col-sm-9 px-0 position-relative"
       [class.margin-both-auto]="imgvid && imgvid.length < 2"
     >
-      <owl-carousel
+      <owl-carousel-o
         #owlElement
         *ngIf="isBrowser && imgvid && imgvid.length > 0"
         [options]="carouselOps"
-        [carouselClasses]="['owl-theme', 'sliding', 'owl-styles']"
+        class="sliding owl-styles"
       >
-        <div *ngFor="let img of imgvid; index as i" class="slide-wrapper">
-          <img
-            *ngIf="img.type == '1'"
-            [src]="img.url"
-            [alt]="img.description"
-          />
-          <div
-            *ngIf="img.type == '2'"
-            class="video-container"
-            [innerHTML]="getVideo(img.url, i)"
-          ></div>
-        </div>
-      </owl-carousel>
+        <ng-template carouselSlide *ngFor="let img of imgvid; index as i" [id]="'module-slide-' + i">
+          <div class="slide-wrapper">
+            <img
+              *ngIf="img.type == '1'"
+              [src]="img.url"
+              [alt]="img.description"
+            />
+            <div
+              *ngIf="img.type == '2'"
+              class="video-container"
+              [innerHTML]="getVideo(img.url, i)"
+            ></div>
+          </div>
+        </ng-template>
+      </owl-carousel-o>
 
       <!-- Navigation Arrows -->
       <button
@@ -144,20 +146,21 @@
 </div>
 
 <div class="images-stack" *ngIf="isBrowser && img_strip && img_strip.length > 0 && stackOps">
-  <owl-carousel
+  <owl-carousel-o
     #stackElement
     [options]="stackOps"
-    [carouselClasses]="['owl-theme', 'sliding', 'owl-styles']"
+    class="sliding owl-styles"
   >
-    <img
-      [src]="img.image"
-      [alt]="img.description"
-      *ngFor="let img of img_strip"
-      (click)="fillImage(img)"
-      data-toggle="modal"
-      data-target="#image-modal"
-    />
-  </owl-carousel>
+    <ng-template carouselSlide *ngFor="let img of img_strip">
+      <img
+        [src]="img.image"
+        [alt]="img.description"
+        (click)="fillImage(img)"
+        data-toggle="modal"
+        data-target="#image-modal"
+      />
+    </ng-template>
+  </owl-carousel-o>
 </div>
 
 <section class="quizz mt-5" *ngIf="moduleInfo.quizzes && moduleInfo.quizzes.length > 0">

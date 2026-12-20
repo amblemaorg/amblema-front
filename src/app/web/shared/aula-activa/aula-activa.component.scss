@@ -135,15 +135,15 @@
     }
 
     // Flechas blancas sobre la foto (sobrescribe el estilo global de owl)
-    ::ng-deep .aula-activa-carousel .owl-carousel .owl-nav {
+    ::ng-deep .aula-activa-carousel .owl-theme .owl-nav {
       height: 0;
       left: 0;
       right: 0;
       top: 50%;
       width: 100%;
 
-      button.owl-prev,
-      button.owl-next {
+      .owl-prev,
+      .owl-next {
         top: 0;
         transform: translateY(-50%) scaleY(1.5);
 
@@ -153,11 +153,11 @@
         }
       }
 
-      button.owl-prev {
+      .owl-prev {
         left: 4%;
       }
 
-      button.owl-next {
+      .owl-next {
         right: 4%;
       }
     }

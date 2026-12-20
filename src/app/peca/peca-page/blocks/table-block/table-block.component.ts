@@ -26,7 +26,6 @@ import { FetchPecaContent } from "../../../../store/actions/peca/peca.actions";
 import { ToastrService } from "ngx-toastr";
 
 registerLocaleData(localeEs, "es");
-import * as $ from "jquery";
 declare var $: any;
 
 import * as ArraySort from "array-sort";
