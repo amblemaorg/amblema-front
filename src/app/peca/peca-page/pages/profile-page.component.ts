@@ -19,7 +19,7 @@ import {
   profileDataToCordinatorFormMapper,
   profileDataToSchoolFormMapper,
 } from "../mappers/profile-mappers";
-import { isNullOrUndefined } from "util";
+import { isNullOrUndefined } from "src/app/services/type-guards";
 import { ActivatedRoute } from "@angular/router";
 import { Location } from "@angular/common";
 import { first } from "rxjs/internal/operators/first";

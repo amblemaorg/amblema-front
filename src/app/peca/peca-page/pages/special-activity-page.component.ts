@@ -11,7 +11,7 @@ import { Router, NavigationEnd, Event } from '@angular/router'
 import { Observable, Subscription } from 'rxjs'
 import { Select, Store } from '@ngxs/store'
 import { PecaState } from '../../../store/states/peca/peca.state'
-import { isNullOrUndefined } from 'util'
+import { isNullOrUndefined } from "src/app/services/type-guards"
 import { distinctUntilChanged } from 'rxjs/internal/operators/distinctUntilChanged'
 import { specialActivityPermissions } from '../blocks/peca-permissology'
 

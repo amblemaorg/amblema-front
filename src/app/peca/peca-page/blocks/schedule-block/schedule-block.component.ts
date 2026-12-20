@@ -24,7 +24,7 @@ import * as timeZoneNames from "cldr-data/main/es/timeZoneNames.json";
 import { Observable, Subscription } from "rxjs";
 import { PecaState } from "../../../../store/states/peca/peca.state";
 import { Select } from "@ngxs/store";
-import { isNullOrUndefined } from "util";
+import { isNullOrUndefined } from "src/app/services/type-guards";
 import { DatePipe } from "@angular/common";
 loadCldr(
   numberingSystems["default"],

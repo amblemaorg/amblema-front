@@ -18,7 +18,7 @@ CONTAINER="${FRONT_CONTAINER:-amblema-front-dev-qa}"
 REPO_DIST="../dist"
 # Stamp of the tree before the build: an edit made while it runs makes the stamp stale.
 STAMP=$(node tools/tree-stamp.js --head)
-docker exec "$CONTAINER" sh -c 'cd /app && rm -rf /tmp/e2e-dist && ng build --configuration=e2e --aot --optimization --output-hashing=all --source-map=false --output-path=/tmp/e2e-dist' | grep -vE "CommonJS|configuring-commonjs|^$"
+docker exec "$CONTAINER" sh -c 'cd /app && rm -rf /tmp/e2e-dist && ng build --configuration=e2e --aot --output-hashing=all --source-map=false --output-path=/tmp/e2e-dist' | grep -vE "CommonJS|configuring-commonjs|^$"
 rm -rf .dist
 # Angular 11's browser builder writes straight into --output-path; the application builder
 # (Angular 17+) writes the bundle to <output-path>/browser. Support both.

@@ -3,7 +3,6 @@ import { ServerModule } from '@angular/platform-server';
 import { NoopAnimationsModule } from '@angular/platform-browser/animations';
 import { AppModule } from './app.module';
 import { AppComponent } from './app.component';
-import { ModuleMapLoaderModule } from '@nguniversal/module-map-ngfactory-loader';
 import { ToastrModule } from 'ngx-toastr';
 import { SvgLoader } from 'angular-svg-icon';
 import { Observable, of } from 'rxjs';
@@ -53,7 +52,6 @@ export function svgServerLoaderFactory(): SvgLoader {
     AppModule,
     ServerModule,
     NoopAnimationsModule,
-    ModuleMapLoaderModule,
     ToastrModule.forRoot(),
   ],
   providers: [

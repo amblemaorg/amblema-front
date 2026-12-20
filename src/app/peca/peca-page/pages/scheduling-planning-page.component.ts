@@ -12,7 +12,7 @@ import { Observable, Subscription } from "rxjs";
 import { PecaState } from "../../../store/states/peca/peca.state";
 import { Select, Store } from "@ngxs/store";
 import { GlobalService } from "../../../services/global.service";
-import { isNullOrUndefined } from "util";
+import { isNullOrUndefined } from "src/app/services/type-guards";
 import { Router, NavigationEnd, Event } from "@angular/router";
 import { distinctUntilChanged } from "rxjs/operators";
 

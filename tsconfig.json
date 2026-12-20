@@ -19,8 +19,7 @@
   },
   "angularCompilerOptions": {
     "fullTemplateTypeCheck": true,
-    "strictInjectionParameters": true,
-    "enableIvy": false
+    "strictInjectionParameters": true
   },
   "exclude": ["./src/app/web/shared/charts-switcher/apex-chart-adapters.ts"]
 }

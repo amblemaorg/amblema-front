@@ -10,7 +10,10 @@ const routes: Routes = [
     children: [
       {
         path: ':schoolSlug',
-        loadChildren: "./school-detail/school-detail.module#SchoolDetailModule"
+        loadChildren: () =>
+          import('./school-detail/school-detail.module').then(
+            (m) => m.SchoolDetailModule,
+          ),
       }
     ]
   }

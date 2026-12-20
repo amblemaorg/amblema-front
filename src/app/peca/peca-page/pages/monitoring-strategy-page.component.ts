@@ -12,7 +12,7 @@ import { MONITORING_STRATEGY_CONFIG as config } from "./monitoring-strategy-conf
 import { Observable, Subscription } from "rxjs";
 import { Select } from "@ngxs/store";
 import { PecaState } from "../../../store/states/peca/peca.state";
-import { isNullOrUndefined } from "util";
+import { isNullOrUndefined } from "src/app/services/type-guards";
 import { GlobalService } from "src/app/services/global.service";
 
 @Component({

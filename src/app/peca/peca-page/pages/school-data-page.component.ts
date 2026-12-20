@@ -28,7 +28,7 @@ import { GlobalService } from "../../../services/global.service";
 import { schoolDataToSchoolFormMapper } from "../mappers/school-mappers";
 import { teachersDataToTeachersTableMapper } from "../mappers/teacher-mappers";
 import { schoolPicturesSliderDataToSchoolPicturesTableMapper } from "../mappers/school-prictures-slider-mappers";
-import { isNullOrUndefined } from "util";
+import { isNullOrUndefined } from "src/app/services/type-guards";
 import { ActivatedRoute } from "@angular/router";
 import { Location } from "@angular/common";
 import { UserState } from "../../../store/states/e-learning/user.state";

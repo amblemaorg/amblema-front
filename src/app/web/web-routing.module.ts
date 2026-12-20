@@ -18,36 +18,52 @@ const routes: Routes = [
     children: [
       {
         path: "",
-        loadChildren: "./pages/home/home.module#HomeModule"
+        loadChildren: () =>
+          import("./pages/home/home.module").then((m) => m.HomeModule),
       },
       {
         path: "nosotros",
-        loadChildren: "./pages/about/about.module#AboutModule"
+        loadChildren: () =>
+          import("./pages/about/about.module").then((m) => m.AboutModule),
       },
       {
         path: "padrinos",
-        loadChildren: "./pages/sponsors/sponsors.module#SponsorsModule"
+        loadChildren: () =>
+          import("./pages/sponsors/sponsors.module").then(
+            (m) => m.SponsorsModule
+          ),
       },
       {
         path: "coordinadores",
-        loadChildren: "./pages/coordinators/coordinators.module#CoordinatorsModule"
+        loadChildren: () =>
+          import("./pages/coordinators/coordinators.module").then(
+            (m) => m.CoordinatorsModule
+          ),
       },
       {
         path: "escuelas",
-        loadChildren: "./pages/school/school.module#SchoolModule"
+        loadChildren: () =>
+          import("./pages/school/school.module").then((m) => m.SchoolModule),
       },
       {
         path: "blog",
-        loadChildren: "./pages/blog/blog.module#BlogModule"
+        loadChildren: () =>
+          import("./pages/blog/blog.module").then((m) => m.BlogModule),
       },
       {
         path: "evaluacion-ambiente/:token",
-        loadChildren: "./pages/environmental-evaluation/environmental-evaluation.module#EnvironmentalEvaluationModule"
+        loadChildren: () =>
+          import(
+            "./pages/environmental-evaluation/environmental-evaluation.module"
+          ).then((m) => m.EnvironmentalEvaluationModule),
       },
       {
         path: "coevaluacion/:token",
-        loadChildren: "./pages/teacher-coevaluation/teacher-coevaluation.module#TeacherCoevaluationModule"
-      }
+        loadChildren: () =>
+          import(
+            "./pages/teacher-coevaluation/teacher-coevaluation.module"
+          ).then((m) => m.TeacherCoevaluationModule),
+      },
     ]
   }
 ];

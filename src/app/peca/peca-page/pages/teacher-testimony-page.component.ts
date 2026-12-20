@@ -10,7 +10,7 @@ import { teacherTestimoniesConfigMapper } from "./teacher-testimony-config";
 import { Observable, Subscription } from "rxjs";
 import { Select } from "@ngxs/store";
 import { PecaState } from "../../../store/states/peca/peca.state";
-import { isNullOrUndefined } from "util";
+import { isNullOrUndefined } from "src/app/services/type-guards";
 import { distinctUntilChanged } from "rxjs/internal/operators/distinctUntilChanged";
 import { teacherTestimonialPermissions } from './../blocks/peca-permissology';
 

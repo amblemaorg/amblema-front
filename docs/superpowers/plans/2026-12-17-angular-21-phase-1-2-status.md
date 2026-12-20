@@ -7,7 +7,7 @@ trabajo en otra máquina o con otro agente. El ledger detallado
 en la máquina que ejecuta. Este fichero se actualiza en cada pausa y al cerrar cada tarea.
 
 **Actualizado:** 2026-12-20. **Ejecución:** nativa (aprobada por Fidel). **Estado:** EN CURSO;
-tareas 1, 2, 3, 4 y 9 (adelantada) cerradas, siguiente la tarea 5.
+tareas 1, 2, 3, 4, 5 y 9 (adelantada) cerradas, siguiente la tarea 6.
 
 ## Tareas
 
@@ -77,7 +77,11 @@ tareas 1, 2, 3, 4 y 9 (adelantada) cerradas, siguiente la tarea 5.
   - Solución: activar `enableIvy: true` en `tsconfig.app.json` (dejando `enableIvy: false` en `tsconfig.server.json` para el prerender View Engine actual). Para desbloquear Ivy sin forzar nada: (1) `jw-angular-pagination` vendoreado convertido a `.ts` nativo; (2) adelantada la **Tarea 9** (`ng2-datepicker` desinstalado → `NgbDatepicker` usando `@ng-bootstrap/ng-bootstrap@9.1.3` ya instalado, con `FlexibleNgbDateNativeAdapter` y `NgbDateDdMmYyyyParserFormatter`); (3) extraído `<web-cover-slide-content>` en `web-cover` para eliminar el bucle infinito de `slides.changes` en Angular 11 Ivy + `ngx-owl-carousel-o`.
   - Recursos: con autorización de Fidel (host de 16 cores / 62 GiB RAM), `NG_BUILD_MAX_WORKERS=8` y `NODE_OPTIONS=--max-old-space-size=8192` en `docker-compose.dev.yml` y `build-prerender.sh`; `verify:dist` con `E2E_WORKERS=8`.
   - Verificación: `verify:dist` **69/69** en 76 s (`amblema_qa unchanged (23 collections)`), `verify:mutating:dist` **30/30** en 346 s (incluyendo `dates.spec.ts` con el mismo payload exacto), **0 regeneraciones**. Commit local `05a6cb08` (sin push).
-- [ ] Tareas 5 a 8, 10 y 11: pendientes (Tarea 9 completada en Tarea 4).
+- [x] Tarea 5 — Angular 11 → 12.2 y Nebular 8: cerrada el 2026-12-20.
+  - Hecho: Angular `12.2.17`, CLI `12.2.18`, CDK `12.2.13`, TypeScript `4.3.5`, Nebular `8.0.0`, `@nguniversal/builders@12.1.3`, `@ng-bootstrap/ng-bootstrap@10.0.0`, `@angular/localize@12.2.17`, `@ng-select/ng-select@7.4.0`, `ngx-owl-carousel-o@6.0.3`, `@fortawesome/angular-fontawesome@0.9.0`, `ngx-quill@15.0.0`, `ngx-image-compress@15.1.5`; ejecutadas las migraciones oficiales `--migrate-only` (`@angular/core`, `@angular/cli`, `@angular/cdk`).
+  - Hecho: 19 rutas `loadChildren` migradas a `import()`; 16 usos de `util.isNullOrUndefined` reemplazados por `src/app/services/type-guards.ts` (webpack 5); `ModuleMapLoaderModule` retirado de `app.server.module.ts` y `renderModule` exportado en `main.server.ts` (100% Ivy en cliente y servidor); CSS externos movidos a `angular.json` (`styles`) por Dart Sass; `inlineCritical: false` y `fonts: false` en `angular.json` (`production` y `e2e`) porque el `@import` de Google Fonts bloqueado por Playwright dejaba `styles.*.css` en `media="print"`; `sidebar-width: 12rem` en `peca.component.scss` (`nb-register-theme`) por el cambio de especificidad en Nebular 8.
+  - Verificación: `verify:dist` **69/69** en 72 s (`amblema_qa unchanged (23 collections)`), `verify:mutating:dist` **30/30** en 325 s, **0 regeneraciones**. Commit local `Upgrade to Angular 12.2 and Nebular 8` (sin push).
+- [ ] Tareas 6, 7, 8, 10 y 11: pendientes (Tarea 9 completada en Tarea 4).
 
 ## Decisiones tomadas en la ejecución (rulings)
 

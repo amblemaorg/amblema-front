@@ -17,7 +17,7 @@ import { INITIAL_DIAGNOSTIC_CONFIG as config } from "./initial-diagnostic-config
 import { Subscription, Observable } from "rxjs";
 import { PecaState } from "src/app/store/states/peca/peca.state";
 import { Select } from "@ngxs/store";
-import { isNullOrUndefined } from "util";
+import { isNullOrUndefined } from "src/app/services/type-guards";
 import { GlobalService } from "src/app/services/global.service";
 import {
   diagnosticDataToReadingFormMapper,

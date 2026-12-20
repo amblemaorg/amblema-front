@@ -13,7 +13,7 @@ import { Observable, Subscription } from "rxjs";
 import { GlobalService } from "src/app/services/global.service";
 import { Select, Store } from "@ngxs/store";
 import { PecaState } from "../../../store/states/peca/peca.state";
-import { isNullOrUndefined } from "util";
+import { isNullOrUndefined } from "src/app/services/type-guards";
 import { ClearInitialWorkshopRequestData } from "src/app/store/actions/peca/peca.actions";
 import { distinctUntilChanged } from "rxjs/internal/operators/distinctUntilChanged";
 @Component({

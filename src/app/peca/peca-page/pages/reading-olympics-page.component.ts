@@ -12,7 +12,7 @@ import { readingOlympicsConfigMapper } from "./reading-olympics-config";
 import { Observable, Subscription } from "rxjs";
 import { PecaState } from "../../../store/states/peca/peca.state";
 import { Select, Store } from "@ngxs/store";
-import { isNullOrUndefined } from "util";
+import { isNullOrUndefined } from "src/app/services/type-guards";
 import { Router, NavigationEnd, Event } from "@angular/router";
 import { distinctUntilChanged } from "rxjs/internal/operators/distinctUntilChanged";
 import { scan } from "rxjs/internal/operators/scan";

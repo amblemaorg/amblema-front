@@ -11,17 +11,24 @@ const routes: Routes = [
       // Steps view
       {
         path: '',
-        loadChildren: "./steps/steps.module#StepsModule",
+        loadChildren: () =>
+          import('./steps/steps.module').then((m) => m.StepsModule),
       },
       // modules list view
       {
         path: 'modules',
-        loadChildren: "./e-learning/modules-list/modules-list.module#ModulesListModule",
+        loadChildren: () =>
+          import('./e-learning/modules-list/modules-list.module').then(
+            (m) => m.ModulesListModule,
+          ),
       },
       // module detail view
       {
         path: 'module-detail/:id',
-        loadChildren: "./e-learning/module-detail/module-detail.module#ModuleDetailModule",
+        loadChildren: () =>
+          import('./e-learning/module-detail/module-detail.module').then(
+            (m) => m.ModuleDetailModule,
+          ),
       }
     ]
   }
