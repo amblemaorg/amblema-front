@@ -6,8 +6,8 @@ trabajo en otra máquina o con otro agente. El ledger detallado
 (`.superpowers/sdd/2026-12-17-angular-21-phase-1-2/progress.md`) está ignorado por git y solo existe
 en la máquina que ejecuta. Este fichero se actualiza en cada pausa y al cerrar cada tarea.
 
-**Actualizado:** 2026-12-18. **Ejecución:** nativa (aprobada por Fidel). **Estado:** EN CURSO;
-tareas 1, 2 y 3 cerradas, siguiente la tarea 4.
+**Actualizado:** 2026-12-20. **Ejecución:** nativa (aprobada por Fidel). **Estado:** EN CURSO;
+tareas 1, 2, 3, 4 y 9 (adelantada) cerradas, siguiente la tarea 5.
 
 ## Tareas
 
@@ -71,7 +71,13 @@ tareas 1, 2 y 3 cerradas, siguiente la tarea 4.
   - Commits locales (sin push): backend `Seed a learning-module slider behind --with-webcontent`;
     front `Cover the datepicker writes, the e-learning module and the home counters`, más
     `Update handoff after task 3`.
-- [ ] Tareas 4 a 11: sin empezar.
+- [x] Tarea 4 — CDK 11 y Nebular 7 (en Angular 11) + Tarea 9 adelantada (`NgbDatepicker`): cerrada el 2026-12-20.
+  - Hecho: `ng update @angular/cdk@11 @nebular/theme@7 @nebular/auth@7 @nebular/eva-icons@7` con `NG_DISABLE_VERSION_CHECK=1` (sin `--force` ni `--legacy-peer-deps`).
+  - Hallazgo crítico: `NbIconComponent` en Nebular 7 añadió `@HostBinding('class') get additionalClasses()`, que en View Engine (`enableIvy: false`) pisa el atributo `class` completo del host y rompía 34 capturas (PECA sin íconos de sidebar y `/escuelas` con pin gigante).
+  - Solución: activar `enableIvy: true` en `tsconfig.app.json` (dejando `enableIvy: false` en `tsconfig.server.json` para el prerender View Engine actual). Para desbloquear Ivy sin forzar nada: (1) `jw-angular-pagination` vendoreado convertido a `.ts` nativo; (2) adelantada la **Tarea 9** (`ng2-datepicker` desinstalado → `NgbDatepicker` usando `@ng-bootstrap/ng-bootstrap@9.1.3` ya instalado, con `FlexibleNgbDateNativeAdapter` y `NgbDateDdMmYyyyParserFormatter`); (3) extraído `<web-cover-slide-content>` en `web-cover` para eliminar el bucle infinito de `slides.changes` en Angular 11 Ivy + `ngx-owl-carousel-o`.
+  - Recursos: con autorización de Fidel (host de 16 cores / 62 GiB RAM), `NG_BUILD_MAX_WORKERS=8` y `NODE_OPTIONS=--max-old-space-size=8192` en `docker-compose.dev.yml` y `build-prerender.sh`; `verify:dist` con `E2E_WORKERS=8`.
+  - Verificación: `verify:dist` **69/69** en 76 s (`amblema_qa unchanged (23 collections)`), `verify:mutating:dist` **30/30** en 346 s (incluyendo `dates.spec.ts` con el mismo payload exacto), **0 regeneraciones**. Commit local `05a6cb08` (sin push).
+- [ ] Tareas 5 a 8, 10 y 11: pendientes (Tarea 9 completada en Tarea 4).
 
 ## Decisiones tomadas en la ejecución (rulings)
 
