@@ -10,5 +10,8 @@
     "src/test.ts",
     "src/**/*.spec.ts",
     "./src/app/web/shared/charts-switcher/apex-chart-adapters.ts"
-  ]
+  ],
+  "angularCompilerOptions": {
+    "enableIvy": true
+  }
 }

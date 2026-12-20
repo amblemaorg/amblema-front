@@ -12,7 +12,15 @@ import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 
 import { BrowserTransferStateModule } from '@angular/platform-browser';
 import { TransferHttpCacheModule } from '@nguniversal/common';
-import { NgDatepickerModule } from 'ng2-datepicker';
+import {
+  NgbDateAdapter,
+  NgbDateParserFormatter,
+  NgbDatepickerModule,
+} from '@ng-bootstrap/ng-bootstrap';
+import {
+  FlexibleNgbDateNativeAdapter,
+  NgbDateDdMmYyyyParserFormatter,
+} from '../../../../services/ngb-date-config';
 
 @NgModule({
   declarations: [
@@ -30,7 +38,11 @@ import { NgDatepickerModule } from 'ng2-datepicker';
     NgSelectModule,
     BrowserTransferStateModule,
     TransferHttpCacheModule,
-    NgDatepickerModule
-  ]
+    NgbDatepickerModule,
+  ],
+  providers: [
+    { provide: NgbDateAdapter, useClass: FlexibleNgbDateNativeAdapter },
+    { provide: NgbDateParserFormatter, useClass: NgbDateDdMmYyyyParserFormatter },
+  ],
 })
 export class StepsModule { }

@@ -37,12 +37,20 @@
       *ngFor="let image of settings.sliderImage; index as i" [class.hidden]="i!=shown">
       <h6 class="mb-4 image-desc">{{image.text}}</h6>
       <span *ngIf="image.fields">
-        <ng-datepicker
-          #inputDate
-          [options]="datePickerOptions"
+        <input
+          #inputDate="ngbDatepicker"
+          ngbDatepicker
+          id="inputDate"
+          type="text"
+          autocomplete="off"
+          placeholder="Seleccione una fecha"
+          class="form-control"
+          [minDate]="datePickerMinDate"
+          [maxDate]="datePickerMaxDate"
+          [firstDayOfWeek]="7"
+          (click)="inputDate.toggle()"
           (ngModelChange)="glbls.validateDate($event,'greater', true, true)"
-        >
-        </ng-datepicker>
+        />
         <!--
         <input
           #inputDate
@@ -73,12 +81,20 @@
       <div class="item" *ngFor="let image of settings.sliderImage;index as i">
         <h6 class="mb-4 image-desc h6-responsive">{{image.text}}</h6>
         <span *ngIf="image.fields">
-          <ng-datepicker
-            #inputDate
-            [options]="datePickerOptions"
+          <input
+            #inputDateMobile="ngbDatepicker"
+            ngbDatepicker
+            id="inputDate"
+            type="text"
+            autocomplete="off"
+            placeholder="Seleccione una fecha"
+            class="form-control"
+            [minDate]="datePickerMinDate"
+            [maxDate]="datePickerMaxDate"
+            [firstDayOfWeek]="7"
+            (click)="inputDateMobile.toggle()"
             (ngModelChange)="glbls.validateDate($event,'greater', true, true)"
-          >
-          </ng-datepicker>
+          />
           <!--
           <input #inputDate
             type="date"

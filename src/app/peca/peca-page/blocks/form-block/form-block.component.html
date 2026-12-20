@@ -263,16 +263,21 @@
                     </div>
                   </ng-template>
                 </div>
-                <ng-datepicker
-                  #inputDate
-                  [headless]="
-                    settings.formsContent[field].readonly || isReadOnly()
-                  "
-                  position="bottom-left"
+                <input
+                  #inputDate="ngbDatepicker"
+                  ngbDatepicker
+                  type="text"
+                  autocomplete="off"
+                  placeholder="Seleccione una fecha"
+                  placement="bottom-left"
                   [id]="getId('datepicker-' + field)"
-                  class="datepicker-control"
+                  class="form-control date-picker-custom datepicker-control"
                   [formControlName]="field"
-                  [options]="settings.formsContent[field].pickerOptions"
+                  [minDate]="settings.formsContent[field].pickerOptions?.minDate"
+                  [maxDate]="settings.formsContent[field].pickerOptions?.maxDate"
+                  [firstDayOfWeek]="7"
+                  [readonly]="settings.formsContent[field].readonly || isReadOnly()"
+                  (click)="!(settings.formsContent[field].readonly || isReadOnly()) && inputDate.toggle()"
                   [class.date-not-valid]="
                     checkDateOk(
                       componentForm.get(field).value,
@@ -281,8 +286,7 @@
                       true
                     )
                   "
-                >
-                </ng-datepicker>
+                />
                 <!--
                   <input
                     #inputDate

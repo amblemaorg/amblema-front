@@ -18,7 +18,8 @@ import { Step } from "../../../../../models/steps/previous-steps.model";
 import { StepsService } from "../../../../../services/steps/steps.service";
 import * as $ from "jquery";
 import { GlobalService } from "../../../../../services/global.service";
-import { DatepickerOptions } from "ng2-datepicker";
+import { NgbDateStruct } from "@ng-bootstrap/ng-bootstrap";
+import { toNgbDateStruct } from "../../../../../services/ngb-date-config";
 import { StepsFormsComponent } from "../steps-forms/steps-forms.component";
 import { ConvenioPdfService } from "../convenio-pdf.service";
 declare var $: any;
@@ -55,22 +56,8 @@ export class GeneralStepsComponent implements OnInit {
   showThisVideo: boolean;
   timesVideoSourceCalled: number = 0;
   video_: object = {};
-  datePickerOptions: DatepickerOptions = {
-    minYear: 1900,
-    maxYear: 2050,
-    displayFormat: "DD/MM/YYYY",
-    barTitleFormat: "MMMM YYYY",
-    dayNamesFormat: "dd",
-    firstCalendarDay: 0, // 0 - Sunday, 1 - Monday
-    minDate: new Date(Date.now()),
-    // maxDate: new Date(Date.now()),
-    barTitleIfEmpty: "Haga click para seleccionar una fecha",
-    placeholder: "Seleccione una fecha",
-    addClass: "form-control", // Optional, value to pass on to [ngClass] on the input field
-    addStyle: {}, // Optional, value to pass to [ngStyle] on the input field
-    fieldId: "inputDate", // ID to assign to the input field. Defaults to datepicker-<counter>
-    useEmptyBarTitle: false, // Defaults to true. If set to false then barTitleIfEmpty will be disregarded and a date will always be shown
-  };
+  datePickerMinDate: NgbDateStruct = toNgbDateStruct(new Date(Date.now()));
+  datePickerMaxDate: NgbDateStruct = { year: 2050, month: 12, day: 31 };
 
   constructor(
     @Inject(PLATFORM_ID) private platformId,

@@ -28,7 +28,8 @@ import {
   SetUser,
 } from "../../../../store/actions/peca/peca.actions";
 import { PecaState } from "../../../../store/states/peca/peca.state";
-import { NgDatepickerComponent, DatepickerOptions } from "ng2-datepicker";
+import { NgbDateStruct } from "@ng-bootstrap/ng-bootstrap";
+import { toNgbDateStruct } from "../../../../services/ngb-date-config";
 import { StepsService } from "../../../../services/steps/steps.service";
 import XLSX from "xlsx";
 import { saveAs } from "file-saver";
@@ -147,22 +148,9 @@ export class FormBlockComponent
   sendNull: boolean = true; // to avoid send form data null when uploading images
   someImgAdded: boolean; // to avoid send form null when images are saved in table
   imageUrl: string; //to can upload the image in profile component
-  @ViewChild("inputDate", { static: false }) inputDate: NgDatepickerComponent;
-  datePickerOptions: DatepickerOptions = {
-    minYear: 1950,
-    maxYear: 2050,
-    displayFormat: "DD/MM/YYYY",
-    barTitleFormat: "MMMM YYYY",
-    dayNamesFormat: "dd",
-    firstCalendarDay: 0, // 0 - Sunday, 1 - Monday
-    minDate: new Date(Date.now()),
-    maxDate: new Date(Date.now()),
-    barTitleIfEmpty: "Haga click para seleccionar una fecha",
-    placeholder: "Seleccione una fecha",
-    addClass: "form-control date-picker-custom", // Optional, value to pass on to [ngClass] on the input field
-    addStyle: {}, // Optional, value to pass to [ngStyle] on the input field
-    fieldId: "inputDate", // ID to assign to the input field. Defaults to datepicker-<counter>
-    useEmptyBarTitle: false, // Defaults to true. If set to false then barTitleIfEmpty will be disregarded and a date will always be shown
+  datePickerOptions: { minDate?: NgbDateStruct; maxDate?: NgbDateStruct } = {
+    minDate: toNgbDateStruct(new Date(Date.now())),
+    maxDate: toNgbDateStruct(new Date(Date.now())),
   };
   // currentGrade: string; // for grades selector only
   sectionsArr: any[] = [];
@@ -1716,11 +1704,13 @@ export class FormBlockComponent
     return Object.keys(formsContent).reduce((prevObj, field) => {
       const fieldConfig = formsContent[field];
       if (fieldConfig.type === "date") {
-        const pickerOptions = { ...this.datePickerOptions };
+        const pickerOptions: { minDate?: NgbDateStruct; maxDate?: NgbDateStruct } = {
+          ...this.datePickerOptions,
+        };
         if (fieldConfig.lower) {
-          delete pickerOptions.minDate;
+          pickerOptions.minDate = { year: 1950, month: 1, day: 1 };
         } else {
-          delete pickerOptions.maxDate;
+          pickerOptions.maxDate = { year: 2050, month: 12, day: 31 };
         }
         return {
           ...prevObj,

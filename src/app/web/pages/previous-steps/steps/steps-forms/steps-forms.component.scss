@@ -299,17 +299,16 @@ form {
 }
 
 ::ng-deep {
-  // ng-datepicker
-  .form-group .ngx-datepicker-container .ngx-datepicker-input {
+  .form-group .form-date-picker {
     width: 100% !important;
     background-color: transparent;
   }
 
-  ng-datepicker.not-enabled .ngx-datepicker-container .ngx-datepicker-input {
+  .form-group .form-date-picker.not-enabled {
     background-color: #e9ecef;
   }
 
-  .form-group .ngx-datepicker-container .ngx-datepicker-calendar-container {
+  .form-group ngb-datepicker {
     z-index: 1000;
   }
 }

@@ -34,7 +34,7 @@ import { PipesModule } from "../pipes/pipes.module";
     CarouselModule,
     RecaptchaV3Module,
     FontAwesomeModule,
-    NbThemeModule,
+    NbThemeModule.forRoot({ name: 'default' }),
     NbInputModule,
     NbIconModule,
     PipesModule,

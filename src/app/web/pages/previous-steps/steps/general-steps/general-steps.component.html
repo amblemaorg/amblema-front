@@ -46,22 +46,27 @@
           <div *ngIf="step.hasDate" class="form-group">
             <label for="datefill"> Fecha: </label>
             <div class="date-container">
-              <ng-datepicker
+              <input
+                #stepDatePicker="ngbDatepicker"
+                ngbDatepicker
+                id="inputDate"
+                type="text"
+                autocomplete="off"
+                placeholder="Seleccione una fecha"
                 name="datefill"
-                [options]="datePickerOptions"
+                [minDate]="datePickerMinDate"
+                [maxDate]="datePickerMaxDate"
+                [firstDayOfWeek]="7"
+                [readonly]="(!isAdmin() && (compareMode() || step.status == '3')) || !enableActions"
+                (click)="!((!isAdmin() && (compareMode() || step.status == '3')) || !enableActions) && stepDatePicker.toggle()"
                 [class.not-enabled]="
                   (!isAdmin() && (compareMode() || step.status == '3')) ||
                   !enableActions
                 "
-                class="calendar-date-icon date-in-step"
+                class="form-control calendar-date-icon date-in-step"
                 [(ngModel)]="step.date"
                 (ngModelChange)="controlDate($event, step)"
-              >
-                <!--
-                    [value]="getDateFrmt(step)"
-                    [disabled]="(!isAdmin() && (compareMode() || step.status=='3') ) || !enableActions"
-                  -->
-              </ng-datepicker>
+              />
               <!--
                   <input
                     type="date"

@@ -97,14 +97,17 @@
                 </div>
               </ng-template>
             </div>
-            <ng-datepicker #inputDate [headless]="activity_uneditable || !userCanEdit" position="bottom-left"
-              class="datepicker-control" *ngIf="
+            <input #inputDate="ngbDatepicker" ngbDatepicker id="inputDate" type="text" autocomplete="off"
+              placeholder="Seleccione una fecha" placement="bottom-left"
+              class="form-control date-picker-custom datepicker-control" *ngIf="
                 settings.dateOrtext &&
                 settings.dateOrtext.fields[0] &&
                 !reloadDate
-              " [(ngModel)]="settings.dateOrtext.fields[0].value" [options]="datePickerOptions"
-              [disabled]="activity_uneditable || !userCanEdit">
-            </ng-datepicker>
+              " [(ngModel)]="settings.dateOrtext.fields[0].value" (ngModelChange)="onDatePickerChange($event)"
+              [minDate]="datePickerMinDate" [maxDate]="datePickerMaxDate" [firstDayOfWeek]="7"
+              [readonly]="activity_uneditable || !userCanEdit"
+              (click)="!(activity_uneditable || !userCanEdit) && inputDate.toggle()"
+              [disabled]="activity_uneditable || !userCanEdit" />
             <!--
             <input
               #inputDate

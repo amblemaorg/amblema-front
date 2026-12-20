@@ -18,7 +18,8 @@ import { StepsService } from "../../../../../services/steps/steps.service";
 import { isNullOrUndefined } from "util";
 import { Subscription } from "rxjs";
 import { GoogleMapsLoaderService } from "src/app/services/web/google-maps-loader.service";
-import { DatepickerOptions } from "ng2-datepicker";
+import { NgbDateStruct } from "@ng-bootstrap/ng-bootstrap";
+import { toNgbDateStruct } from "../../../../../services/ngb-date-config";
 
 export const EMAIL_PTTRN = /^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,6}$/;
 export const LETTERS_PTTRN = /^[a-z A-Zá-úÁ-Ú]*$/;
@@ -70,22 +71,8 @@ export class StepsFormsComponent implements OnInit, OnDestroy {
   sendingForm: boolean;
   disableOther: boolean = true;
 
-  datePickerOptions: DatepickerOptions = {
-    minYear: 1950,
-    maxYear: 2050,
-    displayFormat: "DD/MM/YYYY",
-    barTitleFormat: "MMMM YYYY",
-    dayNamesFormat: "dd",
-    firstCalendarDay: 0, // 0 - Sunday, 1 - Monday
-    //minDate: new Date(Date.now()),
-    maxDate: new Date(Date.now()),
-    barTitleIfEmpty: "Haga click para seleccionar una fecha",
-    placeholder: "Seleccione una fecha",
-    addClass: "form-control", // Optional, value to pass on to [ngClass] on the input field
-    addStyle: {}, // Optional, value to pass to [ngStyle] on the input field
-    fieldId: "inputDate", // ID to assign to the input field. Defaults to datepicker-<counter>
-    useEmptyBarTitle: false, // Defaults to true. If set to false then barTitleIfEmpty will be disregarded and a date will always be shown
-  };
+  datePickerMaxDate: NgbDateStruct = toNgbDateStruct(new Date(Date.now()));
+  datePickerMinDate: NgbDateStruct = { year: 1950, month: 1, day: 1 };
 
   doc_type = [
     { id: "1", name: "J" },

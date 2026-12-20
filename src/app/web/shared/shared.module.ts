@@ -8,6 +8,7 @@ import { AngularSvgIconModule } from 'angular-svg-icon';
 // Components
 import { BgHeadingComponent } from './bg-heading/bg-heading.component';
 import { CoverComponent } from './cover/cover.component';
+import { CoverSlideContentComponent } from './cover/cover-slide-content.component';
 import { TestimonialCardComponent } from './testimonial-card/testimonial-card.component';
 import { OffcanvasComponent } from './offcanvas/offcanvas.component';
 import { FormConfirmationComponent } from './forms/elements/form-confirmation.component';
@@ -21,6 +22,7 @@ import { AulaActivaComponent } from './aula-activa/aula-activa.component';
 const sharedComponents = [
   BgHeadingComponent,
   CoverComponent,
+  CoverSlideContentComponent,
   TestimonialCardComponent,
   OffcanvasComponent,
   FormConfirmationComponent,

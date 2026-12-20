@@ -63,7 +63,7 @@
     }
   }
 
-  &__stripe {
+  ::ng-deep .web-cover__stripe {
     position: absolute;
     left: 0;
     right: 0;
@@ -88,8 +88,8 @@
     }
   }
 
-  &__stripe--sponsor-page,
-  &__stripe--coordinator-page {
+  ::ng-deep .web-cover__stripe--sponsor-page,
+  ::ng-deep .web-cover__stripe--coordinator-page {
     @include breakpoint(small, landscape) {
       min-height: 28%;
       padding-left: 42%;
@@ -106,7 +106,7 @@
     }
   }
 
-  &__content-wrapper {
+  ::ng-deep .web-cover__content-wrapper {
     position: static;
     width: 100%;
     z-index: 15;
@@ -122,7 +122,7 @@
     }
   }
 
-  &__content-title {
+  ::ng-deep .web-cover__content-title {
     color: white;
     font-size: 7vw;
     font-weight: normal;
@@ -145,8 +145,8 @@
     }
   }
 
-  &__content-wrapper--sponsor-page,
-  &__content-wrapper--coordinator-page {
+  ::ng-deep .web-cover__content-wrapper--sponsor-page,
+  ::ng-deep .web-cover__content-wrapper--coordinator-page {
     #{ $self }__content-title {
       font-size: 6.5vw;
       text-align: left;
@@ -171,7 +171,7 @@
     }
   }
 
-  &__content-description {
+  ::ng-deep .web-cover__content-description {
     color: white;
     font-size: 4.5vw;
     line-height: 1.2;
@@ -229,7 +229,7 @@
     }
   }
 
-  .web-cover__content-wrapper {
+  ::ng-deep .web-cover__content-wrapper {
     @include breakpoint(small, landscape) {
       width: 40vw;
       margin-left: auto;

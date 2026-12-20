@@ -11,23 +11,26 @@
     *ngIf="slides.length > 1"
     [options]="customOptions"
   >
-    <ng-template carouselSlide *ngFor="let slide of slides">
-      <div class="web-cover__mobile-image-extended-wrapper">
-        <picture class="web-cover__image">
-          <source [srcset]="slide.image" media="(min-width: 1024px) and (orientation: landscape)" />
-          <source [srcset]="slide.image" media="(min-width: 767px) and (orientation: portrait)" />
-          <source [srcset]="slide.image" media="(min-width: 320px) and (orientation: landscape)" />
-          <img [src]="slide.image" [alt]="slide.title || 'AmbLeMa'" />
-        </picture>
-      </div>
-      <ng-container
-        *ngTemplateOutlet="
-          contentTemplate;
-          context: { title: slide.title, description: slide.description }
-        "
-      >
-      </ng-container>
-    </ng-template>
+    <ng-container *ngFor="let slide of slides; let i = index">
+      <ng-template carouselSlide [id]="'cover-slide-' + i">
+        <div class="web-cover__mobile-image-extended-wrapper">
+          <picture class="web-cover__image">
+            <source [srcset]="slide.image" media="(min-width: 1024px) and (orientation: landscape)" />
+            <source [srcset]="slide.image" media="(min-width: 767px) and (orientation: portrait)" />
+            <source [srcset]="slide.image" media="(min-width: 320px) and (orientation: landscape)" />
+            <img [src]="slide.image" [alt]="slide.title || 'AmbLeMa'" />
+          </picture>
+        </div>
+        <web-cover-slide-content
+          [title]="slide.title"
+          [description]="slide.description"
+          [titleAsHeading]="titleAsHeading"
+          [titleBold]="titleBold"
+          [sponsorPage]="sponsorPage"
+          [coordinatorPage]="coordinatorPage"
+        ></web-cover-slide-content>
+      </ng-template>
+    </ng-container>
   </owl-carousel-o>
   <!-- Image element if only 1 slide -->
   <div *ngIf="slides.length == 1">

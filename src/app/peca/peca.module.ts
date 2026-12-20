@@ -21,7 +21,15 @@ import {
   NbCheckboxModule,
   NbAlertModule,
 } from '@nebular/theme'
-import { NgDatepickerModule } from 'ng2-datepicker'
+import {
+  NgbDateAdapter,
+  NgbDateParserFormatter,
+  NgbDatepickerModule,
+} from '@ng-bootstrap/ng-bootstrap'
+import {
+  FlexibleNgbDateNativeAdapter,
+  NgbDateDdMmYyyyParserFormatter,
+} from '../services/ngb-date-config'
 import { NbEvaIconsModule } from '@nebular/eva-icons'
 import { PecaRoutingModule } from './peca-routing.module'
 import { Ng2SmartTableModule } from 'ng2-smart-table'
@@ -160,7 +168,7 @@ import { StoreLineOptionsBlockComponent } from './peca-page/blocks/store-line-op
     NbCheckboxModule,
     ScheduleModule,
     FontAwesomeModule,
-    NgDatepickerModule,
+    NgbDatepickerModule,
     PipesModule,
     QuillModule.forRoot({
       modules: {
@@ -201,6 +209,8 @@ import { StoreLineOptionsBlockComponent } from './peca-page/blocks/store-line-op
   exports: [GraphicsBlockComponent],
   providers: [
     { provide: NbTokenStorage, useClass: NbTokenLocalStorage },
+    { provide: NgbDateAdapter, useClass: FlexibleNgbDateNativeAdapter },
+    { provide: NgbDateParserFormatter, useClass: NgbDateDdMmYyyyParserFormatter },
     NgxImageCompressService,
   ],
 })

@@ -331,17 +331,25 @@
     <div class="form-group">
       <label>Fecha de nacimiento</label>
       <div class="date-container">
-        <ng-datepicker
-          #inputBirthDate
-          [options]="datePickerOptions"
-          class="form-date-picker calendar-date-icon"
+        <input
+          #inputBirthDate="ngbDatepicker"
+          ngbDatepicker
+          id="inputDate"
+          type="text"
+          autocomplete="off"
+          placeholder="Seleccione una fecha"
+          class="form-control form-date-picker calendar-date-icon"
+          [minDate]="datePickerMinDate"
+          [maxDate]="datePickerMaxDate"
+          [firstDayOfWeek]="7"
+          [readonly]="disableThis()"
+          (click)="!disableThis() && inputBirthDate.toggle()"
           [class.not-enabled]="disableThis()"
           [class.not-valid]="validate('birthdate')"
           [class.not-empty]="isEmpty('birthdate')"
           [class.date-not-valid]="isNotValidDate(coordinatorForm.get('birthdate').value)"
           formControlName="birthdate"
-        >
-        </ng-datepicker>
+        />
         <!--
         <input
           #inputBirthDate
