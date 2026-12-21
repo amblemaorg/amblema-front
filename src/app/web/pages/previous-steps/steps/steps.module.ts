@@ -13,6 +13,7 @@ import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { BrowserTransferStateModule } from '@angular/platform-browser';
 import { TransferHttpCacheModule } from '@nguniversal/common';
 import { NgDatepickerModule } from 'ng2-datepicker';
+import { EmbedVideo } from 'ngx-embed-video';
 
 @NgModule({
   declarations: [
@@ -30,7 +31,8 @@ import { NgDatepickerModule } from 'ng2-datepicker';
     NgSelectModule,
     BrowserTransferStateModule,
     TransferHttpCacheModule,
-    NgDatepickerModule
+    NgDatepickerModule,
+    EmbedVideo.forRoot()
   ]
 })
 export class StepsModule { }

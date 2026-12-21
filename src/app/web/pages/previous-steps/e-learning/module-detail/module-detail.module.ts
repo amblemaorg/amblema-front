@@ -9,6 +9,7 @@ import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 
 import { BrowserTransferStateModule } from '@angular/platform-browser';
 import { TransferHttpCacheModule } from '@nguniversal/common';
+import { EmbedVideo } from 'ngx-embed-video';
 
 
 @NgModule({
@@ -20,6 +21,7 @@ import { TransferHttpCacheModule } from '@nguniversal/common';
     FontAwesomeModule,
     BrowserTransferStateModule,
     TransferHttpCacheModule,
+    EmbedVideo.forRoot(),
   ]
 })
 export class ModuleDetailModule { }
