@@ -12,7 +12,7 @@ import { SPONSOR_CONTENT } from "./sponsor-static-content";
 import { Subscription, fromEvent } from "rxjs";
 import { GlobalService } from "src/app/services/global.service";
 import { METADATA, toSeoPage } from "../../web-pages-metadata";
-import { SeoService } from "src/app/services/seo.service";
+import { SeoService, ORGANIZATION_SCHEMA, SITE_URL } from "src/app/services/seo.service";
 import { SetIsLoadingPage } from "src/app/store/actions/web/web.actions";
 import { Store } from "@ngxs/store";
 
@@ -202,33 +202,47 @@ export class SponsorsComponent implements OnInit, OnDestroy {
   injectSchema() {
     const schema = {
       "@context": "https://schema.org",
-      "@type": "WebPage",
-      "name": "Padrinos | AmbLeMa",
-      "description": "El padrino es una empresa, finca o familia que patrocina AmbLeMa en una escuela pública de su comunidad.",
-      "publisher": {
-        "@type": "EducationalOrganization",
-        "name": "AmbLeMa",
-        "url": "https://amblema.org"
-      }
+      "@graph": [
+        {
+          "@type": "WebPage",
+          url: `${SITE_URL}/padrinos`,
+          inLanguage: "es-VE",
+          name: "Padrinos | AmbLeMa",
+          description:
+            "Apadrina una escuela pública en Venezuela con AmbLeMa. Empresas, fincas y familias generan inversión social medible en su comunidad.",
+          publisher: ORGANIZATION_SCHEMA,
+        },
+        {
+          "@type": "FAQPage",
+          mainEntity: [
+            {
+              "@type": "Question",
+              name: "¿Qué es un padrino AmbLeMa?",
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: "Un padrino AmbLeMa es una empresa, finca o familia que patrocina la implementación de la herramienta socio-educativa AmbLeMa en una escuela pública de su comunidad en Venezuela.",
+              },
+            },
+            {
+              "@type": "Question",
+              name: "¿Cómo se apadrina una escuela con AmbLeMa?",
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: "Los interesados se postulan a través del portal amblema.org/padrinos, acuerdan con Fundación AmbLeMa la escuela pública a patrocinar y realizan un seguimiento medible de los indicadores de Ambiente, Lectura y Matemática durante el año escolar.",
+              },
+            },
+          ],
+        },
+      ],
     };
 
-    let script = this.document.getElementById('json-ld-sponsors-schema');
-    if (!script) {
-      script = this.document.createElement('script');
-      script.type = 'application/ld+json';
-      script.id = 'json-ld-sponsors-schema';
-      script.text = JSON.stringify(schema);
-      this.document.head.appendChild(script);
-    }
+    this.seo.setJsonLd("json-ld-sponsors-schema", schema);
   }
 
   ngOnDestroy() {
     if (this.scrollSubscription) {
       this.scrollSubscription.unsubscribe();
     }
-    const script = this.document.getElementById('json-ld-sponsors-schema');
-    if (script) {
-      script.remove();
-    }
+    this.seo.setJsonLd("json-ld-sponsors-schema", null);
   }
 }

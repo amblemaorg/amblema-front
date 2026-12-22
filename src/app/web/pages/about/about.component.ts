@@ -23,7 +23,7 @@ import { ModalService } from "src/app/services/modal.service";
 import { SvgIconRegistryService } from "angular-svg-icon";
 import { GlobalService } from "src/app/services/global.service";
 import { METADATA, toSeoPage } from "../../web-pages-metadata";
-import { SeoService } from "src/app/services/seo.service";
+import { SeoService, ORGANIZATION_SCHEMA, SITE_URL } from "src/app/services/seo.service";
 import { Store } from "@ngxs/store";
 import { SetIsLoadingPage } from "src/app/store/actions/web/web.actions";
 
@@ -254,33 +254,19 @@ export class AboutComponent implements OnInit, OnDestroy {
     const schema = {
       "@context": "https://schema.org",
       "@type": "AboutPage",
-      "mainEntity": {
-        "@type": "EducationalOrganization",
-        "name": "AmbLeMa",
-        "url": "https://amblema.org"
-      },
-      "description": "Damos herramientas eficaces que motivan a los docentes de calidad para mejorar los indicadores clave de gestión docente.",
-      "publisher": {
-        "@type": "EducationalOrganization",
-        "name": "AmbLeMa",
-        "url": "https://amblema.org"
-      }
+      url: `${SITE_URL}/nosotros`,
+      inLanguage: "es-VE",
+      name: "Nosotros | AmbLeMa",
+      mainEntity: ORGANIZATION_SCHEMA,
+      description:
+        "Conoce la misión y el método de Fundación AmbLeMa: herramientas prácticas que impulsan la gestión docente y el aprendizaje en escuelas de Venezuela.",
+      publisher: ORGANIZATION_SCHEMA,
     };
 
-    let script = this.document.getElementById('json-ld-about-schema');
-    if (!script) {
-      script = this.document.createElement('script');
-      script.type = 'application/ld+json';
-      script.id = 'json-ld-about-schema';
-      script.text = JSON.stringify(schema);
-      this.document.head.appendChild(script);
-    }
+    this.seo.setJsonLd("json-ld-about-schema", schema);
   }
 
   ngOnDestroy() {
-    const script = this.document.getElementById('json-ld-about-schema');
-    if (script) {
-      script.remove();
-    }
+    this.seo.setJsonLd("json-ld-about-schema", null);
   }
 }

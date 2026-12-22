@@ -18,7 +18,7 @@ import { COORDINATOR_CONTENT } from "./coordinators-static-content";
 import { environment } from "src/environments/environment";
 import { Subscription, fromEvent } from "rxjs";
 import { METADATA, toSeoPage } from "../../web-pages-metadata";
-import { SeoService } from "src/app/services/seo.service";
+import { SeoService, ORGANIZATION_SCHEMA, SITE_URL } from "src/app/services/seo.service";
 import { GlobalService } from "src/app/services/global.service";
 import { Store } from "@ngxs/store";
 import { SetIsLoadingPage } from "src/app/store/actions/web/web.actions";
@@ -171,33 +171,39 @@ export class CoordinatorsComponent implements OnInit, OnDestroy {
   injectSchema() {
     const schema = {
       "@context": "https://schema.org",
-      "@type": "WebPage",
-      "name": "Coordinadores | AmbLeMa",
-      "description": "El coordinador AmbLeMa es una persona de la comunidad donde se encuentra la escuela y desea colaborar con el método AmbLeMa.",
-      "publisher": {
-        "@type": "EducationalOrganization",
-        "name": "AmbLeMa",
-        "url": "https://amblema.org"
-      }
+      "@graph": [
+        {
+          "@type": "WebPage",
+          url: `${SITE_URL}/coordinadores`,
+          inLanguage: "es-VE",
+          name: "Coordinadores | AmbLeMa",
+          description:
+            "Sé coordinador AmbLeMa en tu comunidad y acompaña la implementación de Ambiente, Lectura y Matemática en una escuela pública de Venezuela.",
+          publisher: ORGANIZATION_SCHEMA,
+        },
+        {
+          "@type": "FAQPage",
+          mainEntity: [
+            {
+              "@type": "Question",
+              name: "¿Qué hace un coordinador AmbLeMa?",
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: "El coordinador AmbLeMa es una persona de la comunidad donde se encuentra la escuela que acompaña a docentes y directivos durante el año escolar para aplicar la metodología de Ambiente, Lectura y Matemática y registrar sus avances.",
+              },
+            },
+          ],
+        },
+      ],
     };
 
-    let script = this.document.getElementById('json-ld-coordinators-schema');
-    if (!script) {
-      script = this.document.createElement('script');
-      script.type = 'application/ld+json';
-      script.id = 'json-ld-coordinators-schema';
-      script.text = JSON.stringify(schema);
-      this.document.head.appendChild(script);
-    }
+    this.seo.setJsonLd("json-ld-coordinators-schema", schema);
   }
 
   ngOnDestroy() {
     if (this.scrollSubscription) {
       this.scrollSubscription.unsubscribe();
     }
-    const script = this.document.getElementById('json-ld-coordinators-schema');
-    if (script) {
-      script.remove();
-    }
+    this.seo.setJsonLd("json-ld-coordinators-schema", null);
   }
 }

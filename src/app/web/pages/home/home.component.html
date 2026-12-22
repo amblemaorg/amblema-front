@@ -1,3 +1,4 @@
+<h1 class="sr-only">AmbLeMa: Ambiente, Lectura y Matemática en escuelas de Venezuela</h1>
 <web-cover
   [overlayImage]="coverData.overlayImage"
   [slides]="coverData.slider"
@@ -6,7 +7,7 @@
 </web-cover>
 <section class="about-us">
   <div #leaf class="background-leaf growth-animation animation-init"></div>
-  <h1 class="heading">Acerca de nosotros</h1>
+  <h2 class="heading">Acerca de nosotros</h2>
   <div class="text">
     <p *ngIf="homePageData.aboutUsText">{{ homePageData.aboutUsText }}</p>
   </div>
@@ -71,7 +72,7 @@
           name="environment-icon"
           [svgStyle]="{ 'height.vw': 50, 'width.vw': 50 }"
         ></svg-icon>
-        <h3><span class="bold">Amb</span>iente</h3>
+        <p class="pillar-title"><span class="bold">Amb</span>iente</p>
       </div>
       <div class="pillar lectura" (click)="openModal('reading', pillarModal)">
         <svg-icon
@@ -79,7 +80,7 @@
           name="reading-icon"
           [svgStyle]="{ 'height.vw': 50, 'width.vw': 50 }"
         ></svg-icon>
-        <h3><span class="bold">Le</span>ctura</h3>
+        <p class="pillar-title"><span class="bold">Le</span>ctura</p>
       </div>
       <div class="pillar matematica" (click)="openModal('math', pillarModal)">
         <svg-icon
@@ -87,7 +88,7 @@
           name="math-icon"
           [svgStyle]="{ 'height.vw': 50, 'width.vw': 50 }"
         ></svg-icon>
-        <h3><span class="bold">Ma</span>temática</h3>
+        <p class="pillar-title"><span class="bold">Ma</span>temática</p>
       </div>
     </owl-carousel>
   </div>
@@ -185,7 +186,7 @@
 </section><section class="math-olympics">
   <h2 class="sr-only">Olimpíadas Recreativas de AmbLeMa</h2>
   <div class="olimpiadas-main-logo">
-    <img src="./assets/images/olimpiadas.webp" alt="Olimpíadas" loading="lazy">
+    <img src="./assets/images/olimpiadas.webp" alt="Olimpíadas" width="1035" height="278" loading="lazy">
   </div>
   <div class="olympics-history-text">
     <p>Histórico de la participación de las escuelas que aplican la Herramienta Educativa AmbLeMa <br> 
@@ -193,7 +194,7 @@
   </div>
 
   <div class="activities-tabs-container">
-    <img src="./assets/images/orm.webp" class="tab-side-img left" alt="ORM" loading="lazy">
+    <img src="./assets/images/orm.webp" class="tab-side-img left" alt="Olimpíadas Recreativas de Matemática" width="955" height="701" loading="lazy">
     <div class="activities-tabs-wrapper" style="margin-bottom: 30px;">
       <div
         class="activities-tab"
@@ -210,29 +211,29 @@
         Olimpíadas de Lengua
       </div>
     </div>
-    <img src="./assets/images/orl.webp" class="tab-side-img right" alt="ORL" loading="lazy">
+    <img src="./assets/images/orl.webp" class="tab-side-img right" alt="Olimpíadas Recreativas de Lengua" width="901" height="703" loading="lazy">
   </div>
 
   <ng-container *ngIf="selectedOlympics === OLYMPICS.MATH">
     <h3 class="math-olympics-subtitle">Fase Regional</h3>
     <div class="result-summary">
       <div class="result classified">
-        <img class="result-icon" alt="" src="./assets/images/icon-classified-students.png" loading="lazy" />
+        <img class="result-icon" alt="" src="./assets/images/icon-classified-students.png" width="156" height="132" loading="lazy" />
         <span class="result-count">{{ homePageData.olympicsHistory.mathOlympics.regionalClassified }}</span>
         <span class="result-label">Estudiantes clasificados</span>
       </div>
       <div class="result gold">
-        <img class="result-icon" alt="" src="./assets/images/icon-gold-medal.webp" loading="lazy" />
+        <img class="result-icon" alt="" src="./assets/images/icon-gold-medal.webp" width="106" height="133" loading="lazy" />
         <span class="result-count">{{ homePageData.olympicsHistory.mathOlympics.regionalGold }}</span>
         <span class="result-label">Medallas de Oro obtenidas</span>
       </div>
       <div class="result silver">
-        <img class="result-icon" alt="" src="./assets/images/icon-silver-medal.webp" loading="lazy" />
+        <img class="result-icon" alt="" src="./assets/images/icon-silver-medal.webp" width="106" height="133" loading="lazy" />
         <span class="result-count">{{ homePageData.olympicsHistory.mathOlympics.regionalSilver }}</span>
         <span class="result-label">Medallas de Plata obtenidas</span>
       </div>
       <div class="result bronze">
-        <img class="result-icon" alt="" src="./assets/images/icon-bronze-medal.webp" loading="lazy" />
+        <img class="result-icon" alt="" src="./assets/images/icon-bronze-medal.webp" width="106" height="133" loading="lazy" />
         <span class="result-count">{{ homePageData.olympicsHistory.mathOlympics.regionalBronze }}</span>
         <span class="result-label">Medallas de Bronce obtenidas</span>
       </div>
@@ -242,17 +243,17 @@
     <div class="result-summary">
 
       <div class="result gold">
-        <img class="result-icon" alt="" src="./assets/images/icon-gold-medal.webp" loading="lazy" />
+        <img class="result-icon" alt="" src="./assets/images/icon-gold-medal.webp" width="106" height="133" loading="lazy" />
         <span class="result-count">{{ homePageData.olympicsHistory.mathOlympics.nationalGold }}</span>
         <span class="result-label">Medallas de Oro obtenidas</span>
       </div>
       <div class="result silver">
-        <img class="result-icon" alt="" src="./assets/images/icon-silver-medal.webp" loading="lazy" />
+        <img class="result-icon" alt="" src="./assets/images/icon-silver-medal.webp" width="106" height="133" loading="lazy" />
         <span class="result-count">{{ homePageData.olympicsHistory.mathOlympics.nationalSilver }}</span>
         <span class="result-label">Medallas de Plata obtenidas</span>
       </div>
       <div class="result bronze">
-        <img class="result-icon" alt="" src="./assets/images/icon-bronze-medal.webp" loading="lazy" />
+        <img class="result-icon" alt="" src="./assets/images/icon-bronze-medal.webp" width="106" height="133" loading="lazy" />
         <span class="result-count">{{ homePageData.olympicsHistory.mathOlympics.nationalBronze }}</span>
         <span class="result-label">Medallas de Bronce obtenidas</span>
       </div>
@@ -263,22 +264,22 @@
     <h3 class="math-olympics-subtitle">Fase Regional</h3>
     <div class="result-summary">
       <div class="result classified">
-        <img class="result-icon" alt="" src="./assets/images/icon-classified-students.png" loading="lazy" />
+        <img class="result-icon" alt="" src="./assets/images/icon-classified-students.png" width="156" height="132" loading="lazy" />
         <span class="result-count">{{ homePageData.olympicsHistory.readingOlympics.regionalClassified }}</span>
         <span class="result-label">Estudiantes clasificados</span>
       </div>
       <div class="result gold">
-        <img class="result-icon" alt="" src="./assets/images/icon-gold-medal.webp" loading="lazy" />
+        <img class="result-icon" alt="" src="./assets/images/icon-gold-medal.webp" width="106" height="133" loading="lazy" />
         <span class="result-count">{{ homePageData.olympicsHistory.readingOlympics.regionalGold }}</span>
         <span class="result-label">Medallas de Oro obtenidas</span>
       </div>
       <div class="result silver">
-        <img class="result-icon" alt="" src="./assets/images/icon-silver-medal.webp" loading="lazy" />
+        <img class="result-icon" alt="" src="./assets/images/icon-silver-medal.webp" width="106" height="133" loading="lazy" />
         <span class="result-count">{{ homePageData.olympicsHistory.readingOlympics.regionalSilver }}</span>
         <span class="result-label">Medallas de Plata obtenidas</span>
       </div>
       <div class="result bronze">
-        <img class="result-icon" alt="" src="./assets/images/icon-bronze-medal.webp" loading="lazy" />
+        <img class="result-icon" alt="" src="./assets/images/icon-bronze-medal.webp" width="106" height="133" loading="lazy" />
         <span class="result-count">{{ homePageData.olympicsHistory.readingOlympics.regionalBronze }}</span>
         <span class="result-label">Medallas de Bronce obtenidas</span>
       </div>
@@ -288,17 +289,17 @@
     <div class="result-summary">
 
       <div class="result gold">
-        <img class="result-icon" alt="" src="./assets/images/icon-gold-medal.webp" loading="lazy" />
+        <img class="result-icon" alt="" src="./assets/images/icon-gold-medal.webp" width="106" height="133" loading="lazy" />
         <span class="result-count">{{ homePageData.olympicsHistory.readingOlympics.nationalGold }}</span>
         <span class="result-label">Medallas de Oro obtenidas</span>
       </div>
       <div class="result silver">
-        <img class="result-icon" alt="" src="./assets/images/icon-silver-medal.webp" loading="lazy" />
+        <img class="result-icon" alt="" src="./assets/images/icon-silver-medal.webp" width="106" height="133" loading="lazy" />
         <span class="result-count">{{ homePageData.olympicsHistory.readingOlympics.nationalSilver }}</span>
         <span class="result-label">Medallas de Plata obtenidas</span>
       </div>
       <div class="result bronze">
-        <img class="result-icon" alt="" src="./assets/images/icon-bronze-medal.webp" loading="lazy" />
+        <img class="result-icon" alt="" src="./assets/images/icon-bronze-medal.webp" width="106" height="133" loading="lazy" />
         <span class="result-count">{{ homePageData.olympicsHistory.readingOlympics.nationalBronze }}</span>
         <span class="result-label">Medallas de Bronce obtenidas</span>
       </div>
