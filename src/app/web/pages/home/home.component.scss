@@ -615,6 +615,7 @@ section.math-olympics {
 
       .result-icon {
         height: 25vw;
+        width: auto;
 
         @include breakpoint(small, landscape) {
           height: 10vw;
