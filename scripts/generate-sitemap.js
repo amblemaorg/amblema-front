@@ -22,6 +22,24 @@ function getJSON(url) {
   });
 }
 
+function toLastMod(isoDate) {
+  if (!isoDate) {
+    return new Date().toISOString().slice(0, 10);
+  }
+  const parsed = new Date(isoDate);
+  return isNaN(parsed.getTime())
+    ? new Date().toISOString().slice(0, 10)
+    : parsed.toISOString().slice(0, 10);
+}
+
+function encodePathSegment(segment) {
+  try {
+    return encodeURI(decodeURI(segment));
+  } catch (e) {
+    return encodeURI(segment);
+  }
+}
+
 async function run() {
   console.log('Generating dynamic sitemap.xml and prerender-routes.txt...');
   try {
@@ -31,37 +49,44 @@ async function run() {
     // Fetch blog posts (page 1 with size 1000 to cover all posts)
     const blogData = await getJSON(baseUrl + 'webcontent/posts/page/1?page_size=1000');
     const posts = blogData.records || [];
+    const today = toLastMod();
     
     // 1. Generate sitemap.xml content
     let xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://amblema.org/</loc>
+    <lastmod>${today}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://amblema.org/nosotros</loc>
-    <changefreq>weekly</changefreq>
+    <lastmod>${today}</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://amblema.org/padrinos</loc>
-    <changefreq>weekly</changefreq>
+    <lastmod>${today}</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://amblema.org/coordinadores</loc>
-    <changefreq>weekly</changefreq>
+    <lastmod>${today}</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://amblema.org/escuelas</loc>
+    <lastmod>${today}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://amblema.org/blog</loc>
+    <lastmod>${today}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>`;
@@ -69,9 +94,11 @@ async function run() {
     // Append school detail pages
     schools.forEach((school) => {
       if (school.slug) {
+        const encodedSlug = encodePathSegment(school.slug);
         xml += `
   <url>
-    <loc>https://amblema.org/escuelas/${school.slug}</loc>
+    <loc>https://amblema.org/escuelas/${encodedSlug}</loc>
+    <lastmod>${today}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>`;
@@ -81,10 +108,12 @@ async function run() {
     // Append blog detail pages
     posts.forEach((post) => {
       if (post.id) {
+        const lastmod = toLastMod(post.updatedAt || post.createdAt);
         xml += `
   <url>
     <loc>https://amblema.org/blog/post/${post.id}</loc>
-    <changefreq>weekly</changefreq>
+    <lastmod>${lastmod}</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>`;
       }

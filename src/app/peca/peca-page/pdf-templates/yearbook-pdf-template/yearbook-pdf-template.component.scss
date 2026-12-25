@@ -350,13 +350,13 @@ $text_indent: 18px;
 
       .partner-img {
         width: 180px;
-        height: 180px;
+        height: 68px;
         position: absolute;
         top: 0;
-        right: 48px;
+        right: 40px;
         display: flex;
         align-items: center;
-        justify-content: center;
+        justify-content: flex-end;
 
         img {
           max-width: 100%;

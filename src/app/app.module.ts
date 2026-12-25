@@ -18,7 +18,6 @@ import { ResidenceInfoState } from './store/states/steps/residence-info.state'
 import { WebState } from './store/states/web/web.state'
 import { PecaState } from './store/states/peca/peca.state'
 
-import { EmbedVideo } from 'ngx-embed-video'
 import { NbAuthModule } from '@nebular/auth'
 import { NgbModalModule } from '@ng-bootstrap/ng-bootstrap'
 import { AllowAuthenticatedGuard } from './guards/allow-authenticated.guard'
@@ -63,7 +62,6 @@ import { YearBookState } from './store/yearbook/yearbook.action'
         YearBookState,
       ],
     }),
-    EmbedVideo.forRoot(),
   ],
   providers: [
     AllowAuthenticatedGuard,
