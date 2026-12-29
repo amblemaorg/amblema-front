@@ -132,3 +132,7 @@
     }
   }
 }
+
+:host ::ng-deep angular2-smart-table > div {
+  overflow-x: visible !important;
+}

@@ -501,34 +501,53 @@ export class SchoolDetailComponent implements OnInit, AfterViewInit, OnDestroy {
   @HostListener('window:resize', [''])
   onResize() {
     this.landscape = window.innerWidth > window.innerHeight;
-    this.activitiesIndexOptions = {
-      ...this.activitiesIndexOptions,
-      responsive: {
-        ...this.activitiesIndexOptions.responsive,
-        0: { items: this.landscape ? 5 : 2 },
-      },
-    };
-    this.activityImagesOptions = {
-      ...this.activityImagesOptions,
-      responsive: {
-        ...this.activityImagesOptions.responsive,
-        0: { items: this.landscape ? 5 : 3 },
-      },
-    };
-    this.activitiesOptions = {
-      ...this.activitiesOptions,
-      responsive: {
-        ...this.activitiesOptions.responsive,
-        0: { items: this.landscape ? 3 : 1 },
-      },
-    };
-    this.otherSchoolsOptions = {
-      ...this.otherSchoolsOptions,
-      responsive: {
-        ...this.otherSchoolsOptions.responsive,
-        0: { nav: !this.landscape, items: this.landscape ? 3 : 1 },
-      },
-    };
+    if (window.innerWidth >= 768) {
+      return;
+    }
+    const activitiesIndexItems = this.landscape ? 5 : 2;
+    if (this.activitiesIndexOptions.responsive[0].items !== activitiesIndexItems) {
+      this.activitiesIndexOptions = {
+        ...this.activitiesIndexOptions,
+        responsive: {
+          ...this.activitiesIndexOptions.responsive,
+          0: { items: activitiesIndexItems },
+        },
+      };
+    }
+    const activityImagesItems = this.landscape ? 5 : 3;
+    if (this.activityImagesOptions.responsive[0].items !== activityImagesItems) {
+      this.activityImagesOptions = {
+        ...this.activityImagesOptions,
+        responsive: {
+          ...this.activityImagesOptions.responsive,
+          0: { items: activityImagesItems },
+        },
+      };
+    }
+    const activitiesItems = this.landscape ? 3 : 1;
+    if (this.activitiesOptions.responsive[0].items !== activitiesItems) {
+      this.activitiesOptions = {
+        ...this.activitiesOptions,
+        responsive: {
+          ...this.activitiesOptions.responsive,
+          0: { items: activitiesItems },
+        },
+      };
+    }
+    const otherSchoolsItems = this.landscape ? 3 : 1;
+    const otherSchoolsNav = !this.landscape;
+    if (
+      this.otherSchoolsOptions.responsive[0].items !== otherSchoolsItems ||
+      this.otherSchoolsOptions.responsive[0].nav !== otherSchoolsNav
+    ) {
+      this.otherSchoolsOptions = {
+        ...this.otherSchoolsOptions,
+        responsive: {
+          ...this.otherSchoolsOptions.responsive,
+          0: { nav: otherSchoolsNav, items: otherSchoolsItems },
+        },
+      };
+    }
   }
 
   reinitCarousels() {

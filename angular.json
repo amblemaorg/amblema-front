@@ -229,7 +229,7 @@
               "browserTarget": "amblema-web:build:e2e",
               "serverTarget": "amblema-web:server:e2e",
               "routesFile": "e2e-playwright/.prerender-routes.txt",
-              "numProcesses": 5
+              "numProcesses": 8
             }
           }
         }

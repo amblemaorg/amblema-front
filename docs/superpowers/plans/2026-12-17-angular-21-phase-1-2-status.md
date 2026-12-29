@@ -6,8 +6,8 @@ trabajo en otra máquina o con otro agente. El ledger detallado
 (`.superpowers/sdd/2026-12-17-angular-21-phase-1-2/progress.md`) está ignorado por git y solo existe
 en la máquina que ejecuta. Este fichero se actualiza en cada pausa y al cerrar cada tarea.
 
-**Actualizado:** 2026-12-20. **Ejecución:** nativa (aprobada por Fidel). **Estado:** PAUSADO;
-tareas 1, 2, 3, 4, 5, 6, 7 y 9 (adelantada) cerradas; **tarea 8 en progreso (WIP guardado, pendiente de reconstruir y verificar)**.
+**Actualizado:** 2026-12-29. **Ejecución:** nativa (aprobada por Fidel). **Estado:** EN CURSO;
+tareas 1, 2, 3, 4, 5, 6, 7, 8 y 9 (adelantada) cerradas; pendientes tareas 10 y 11.
 
 ## Tareas
 
@@ -90,14 +90,15 @@ tareas 1, 2, 3, 4, 5, 6, 7 y 9 (adelantada) cerradas; **tarea 8 en progreso (WIP
   - Hecho: sustituidos los 7 usos de `ngx-owl-carousel` (`home`, `about`, `sponsors`, `school-detail`, `module-detail`, `aula-activa`, `slider-block`) por `ngx-owl-carousel-o@6.0.3`; declarados `jquery@3.7.1` y `@types/jquery@3.5.34` para los modales de Bootstrap 4; retirados `ngx-owl-carousel`, `owl.carousel` (y sus scripts/CSS en `angular.json`) y los 5 `import * as $ from 'jquery'` que interferían con SSR/prerender.
   - Hecho: añadidas pruebas de navegación `.owl-next` en `web.spec.ts` (`about-carousel-next`, `school-detail-carousel-next`); 3 PNG (`about`, `school-detail`, `home-mobile`) y 3 JSON de prerender (`home`, `nosotros`, `escuelas-detail`) regenerados y anotados en `2026-12-08-angular-21-visual-changes.md` sin pérdida de contenido SEO.
   - Commit local `4e7ad50f` (`Replace ngx-owl-carousel with ngx-owl-carousel-o`, sin push).
-- [ ] **Tarea 8 — `ng2-smart-table` → `angular2-smart-table` 2.0.8: EN PROGRESO (WIP guardado el 2026-12-20, pendiente de verificar).**
-  - Hecho (guardado en commit WIP): desinstalado `ng2-smart-table`, instalados `angular2-smart-table@2.0.8`, `angular2-multiselect-dropdown@5.0.4` y `lodash-es@4.17.21`; migrados `peca.module.ts`, `table-block/*`, `form-review/*`, `form-table-previous-students/*`, `_sharedpromote.scss` y `styles.scss`; creado el tema portado `src/assets/scss/_angular2-smart-table.scss`.
-  - Pendiente para cerrar la tarea 8:
-    1. Levantar backend E2E (`amblema---backend-e2e`) y `amblema-front-dev-qa`; correr `docker exec amblema-front-dev-qa npm ci && docker restart amblema-front-dev-qa`.
-    2. Reconstruir `e2e-playwright/.dist` y `e2e-playwright/.prerender` (`npm run build:dist && npm run build:prerender`; el rebuild anterior quedó interrumpido con archivos en 0 bytes).
-    3. Correr `E2E_WORKERS=8 npm run verify:dist` para validar el último ajuste de `src/assets/scss/_angular2-smart-table.scss` (la corrida previa al ajuste había dejado 17 fallos visuales en tablas de `private-lapse`, `private-school-data` y `private-yearbook`). Si quedan diffs visuales, ajustar el tema o anotar en `2026-12-08-angular-21-visual-changes.md` solo los cambios propios del fork.
-    4. Correr `npm run verify:mutating:dist` (validar edición en tablas de `school-data.spec.ts` con 0 diffs de payload).
-    5. Confirmar doble pasada en verde y cerrar la tarea 8.
+- [x] **Tarea 8 — `ng2-smart-table` → `angular2-smart-table` 2.0.8:** cerrada el 2026-12-29.
+  - Hecho: desinstalado `ng2-smart-table`, instalados `angular2-smart-table@2.0.8`, `angular2-multiselect-dropdown@5.0.4` y `lodash-es@4.17.21`; migrados `peca.module.ts`, `table-block/*`, `form-review/*`, `form-table-previous-students/*`, `_sharedpromote.scss` y `styles.scss`; creado el tema portado `src/assets/scss/_angular2-smart-table.scss`.
+  - Hecho (fixes de paridad visual, **0 PNG regenerados**):
+    - `form-review.component.scss`: `:host ::ng-deep angular2-smart-table > div { overflow-x: visible !important; }` (evita que el wrapper `overflow-x: auto` del fork bloquee el *margin collapsing* de `table`, que sumaba +15/+16 px por tabla en `yearbook-lapse1/2/3`).
+    - `_angular2-smart-table.scss`: `.nb-theme-default angular2-smart-table angular2-smart-table-tags-list { display: none; }` (oculta los chips de columnas con `hide: true` que el fork muestra en `yearbook-lapse1`).
+  - Hecho (fix de `onResize()` en `ngx-owl-carousel-o`): `sponsors`, `about` y `school-detail` ya no reemplazan la referencia `*Options` en escritorios `>= 768 px` (evita que `fullPage: true` destruya y recree los `<img>` del carrusel).
+  - Hecho (recursos de build aprobados por Fidel): `NG_BUILD_MAX_WORKERS=12` y `NODE_OPTIONS=--max-old-space-size=12288` en `docker-compose.dev.yml` y `e2e-playwright/tools/build-prerender.sh`; `prerender.configurations.e2e.numProcesses: 8` en `angular.json`.
+  - Oráculo: `yearbook-save-linux.json` regenerado tras confirmar 0 diferencias semánticas (orden de serialización Python tras recrear el contenedor backend); anotado en `2026-12-08-angular-21-visual-changes.md`.
+  - Verificación: `build:dist && build:prerender` OK; doble `E2E_WORKERS=8 npm run verify:dist` **71/71 × 2** (76 s cada una, `amblema_qa unchanged (23 collections)`); doble `npm run verify:mutating:dist` **30/30 × 2** (5.6 min cada una).
 - [ ] Tareas 10 y 11: pendientes (Tarea 9 completada en Tarea 4).
 
 ## Decisiones tomadas en la ejecución (rulings)
@@ -136,7 +137,7 @@ tareas 1, 2, 3, 4, 5, 6, 7 y 9 (adelantada) cerradas; **tarea 8 en progreso (WIP
 
 ## Para retomar
 
-1. **Retomar y cerrar la tarea 8** (`ng2-smart-table` → `angular2-smart-table` 2.0.8, guardada en commit WIP): levantar contenedores, correr `npm ci` + `docker restart amblema-front-dev-qa`, reconstruir `build:dist` y `build:prerender` (el último `.dist` quedó cortado en 0 bytes) y ejecutar `E2E_WORKERS=8 npm run verify:dist` + `npm run verify:mutating:dist` para validar el ajuste de `src/assets/scss/_angular2-smart-table.scss` sobre los 17 fallos previos en tablas. Luego seguir con tareas 10 y 11 del plan (`2026-12-17-angular-21-phase-1-2.md`).
-2. Entorno ya levantado en host de **16 cores / 62 GiB RAM**: backend E2E desde `/home/fidel/public_html/amblema/amblema---backend-e2e` (`docker compose -f docker-compose.yml -f docker-compose.e2e.yml up -d`), `amblema-front-dev-qa` con `NG_BUILD_MAX_WORKERS=8` y `NODE_OPTIONS=--max-old-space-size=8192`, `prerender:e2e` con `numProcesses: 5`. Correr `readonly` con `E2E_WORKERS=8 npm run verify:dist` (~73 s).
+1. **Ejecutar tarea 10** (vídeo, compartir y contadores propios) y luego **tarea 11** (integrar `origin/master` y cerrar fases 1 y 2) del plan `2026-12-17-angular-21-phase-1-2.md`.
+2. Entorno ya levantado en host de **16 cores / 62 GiB RAM**: backend E2E desde `/home/fidel/public_html/amblema/amblema---backend-e2e` (`docker compose -f docker-compose.yml -f docker-compose.e2e.yml up -d`), `amblema-front-dev-qa` con `NG_BUILD_MAX_WORKERS=12` y `NODE_OPTIONS=--max-old-space-size=12288`, `prerender:e2e` con `numProcesses: 8`. Correr `readonly` con `E2E_WORKERS=8 npm run verify:dist` (~76 s).
 3. Siempre parar `amblema-front-dev-qa` antes de correr `npm install`/`npm uninstall` en un contenedor temporal con `-e NG_CLI_ANALYTICS=false` y arrancarlo después.
 4. Ningún commit local se ha subido a `origin/actualizacion-stack`; nada se sube sin autorización de Fidel.

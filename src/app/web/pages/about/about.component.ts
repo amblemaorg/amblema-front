@@ -217,14 +217,19 @@ export class AboutComponent implements OnInit, OnDestroy {
   @HostListener("window:resize", [""])
   onResize() {
     const mobileItems = this.isMobile() && this.isPortrait() ? 1 : 2;
-    this.carouselOptions = {
-      ...this.carouselOptions,
-      responsive: {
-        ...this.carouselOptions.responsive,
-        0: { items: mobileItems },
-        767: { items: mobileItems },
-      },
-    };
+    if (
+      this.carouselOptions.responsive[0].items !== mobileItems ||
+      this.carouselOptions.responsive[767].items !== mobileItems
+    ) {
+      this.carouselOptions = {
+        ...this.carouselOptions,
+        responsive: {
+          ...this.carouselOptions.responsive,
+          0: { items: mobileItems },
+          767: { items: mobileItems },
+        },
+      };
+    }
   }
 
   isMobile(): boolean {

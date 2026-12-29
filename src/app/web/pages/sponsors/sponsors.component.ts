@@ -188,15 +188,20 @@ export class SponsorsComponent implements OnInit, OnDestroy {
   @HostListener("window:resize", [""])
   onResize() {
     this.landscape = window.innerWidth > window.innerHeight;
-    this.sponsorsOptions = {
-      ...this.sponsorsOptions,
-      responsive: {
-        ...this.sponsorsOptions.responsive,
-        0: {
-          items: this.landscape ? 3 : 2,
-        },
-      },
-    };
+    if (window.innerWidth < 768) {
+      const nextItems = this.landscape ? 3 : 2;
+      if (this.sponsorsOptions.responsive[0].items !== nextItems) {
+        this.sponsorsOptions = {
+          ...this.sponsorsOptions,
+          responsive: {
+            ...this.sponsorsOptions.responsive,
+            0: {
+              items: nextItems,
+            },
+          },
+        };
+      }
+    }
   }
 
   injectSchema() {

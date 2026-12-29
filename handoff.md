@@ -1,6 +1,6 @@
 # handoff — amblema-front
 
-Foto del estado a 2026-12-20: plan 2 en ejecución (nativo, pausado); tareas 1, 2, 3, 4, 5, 6, 7 y 9 (adelantada) cerradas en **Angular 12.2.17 + Nebular 8.0.0 + Ivy + Chart.js 3.9.1 + NgbDatepicker + ngx-owl-carousel-o 6.0.3**; **tarea 8 (`angular2-smart-table` 2.0.8) en progreso (WIP guardado, pendiente de reconstruir y verificar)**. Estado detallado y versionado: `docs/superpowers/plans/2026-12-17-angular-21-phase-1-2-status.md`.
+Foto del estado a 2026-12-29: plan 2 en ejecución; tareas 1, 2, 3, 4, 5, 6, 7, 8 y 9 (adelantada) cerradas en **Angular 12.2.17 + Nebular 8.0.0 + Ivy + Chart.js 3.9.1 + NgbDatepicker + ngx-owl-carousel-o 6.0.3 + angular2-smart-table 2.0.8**; pendientes únicamente tareas 10 y 11. Estado detallado y versionado: `docs/superpowers/plans/2026-12-17-angular-21-phase-1-2-status.md`.
 
 ## Estado de la rama
 - Rama `actualizacion-stack`, **en `origin` y sincronizada** (`1a058fbb`, 0/0 con
@@ -44,16 +44,11 @@ Detalle en `e2e-playwright/README.md`, secciones «Defectos previos fijados» y 
   anuario es raster: recomendable una comparación de píxeles antes de cambiar de librería de PDF.
 
 ## Próxima sesión
-- [ ] **Siguiente paso concreto: completar y verificar la tarea 8 del plan 2 (`ng2-smart-table` → `angular2-smart-table` 2.0.8).**
-  El código y el tema `_angular2-smart-table.scss` están guardados en commit WIP; falta:
-  1. Levantar backend E2E y `amblema-front-dev-qa`, correr `npm ci` y reiniciar el contenedor.
-  2. Reconstruir `build:dist` y `build:prerender` (el último `.dist` quedó interrumpido con archivos en 0 bytes).
-  3. Validar con `E2E_WORKERS=8 npm run verify:dist` (tras el último ajuste de `_angular2-smart-table.scss` sobre los 17 fallos previos en tablas) y `npm run verify:mutating:dist`.
-  Después quedan pendientes únicamente las tareas 10 (vídeo, compartir y contadores propios; nota: `social-sharing.component.ts` sí usa `shareButton` de `@ngx-share/core` para Facebook/X) y 11 (punto de control de fases 1 y 2, rama `angular12`). La tarea 9 (`ng2-datepicker` → `NgbDatepicker`) ya quedó completada y verificada en la tarea 4.
+- [ ] **Siguiente paso concreto: tarea 10 del plan 2** (vídeo, compartir y contadores propios: `ngx-embed-video`, `@ngx-share/core` y `angular2-counto`), y luego tarea 11 (punto de control de fases 1 y 2, rama `angular12`). La tarea 8 (`angular2-smart-table` 2.0.8) ya quedó cerrada con doble pasada verde (`71/71 × 2` y `30/30 × 2`), incluyendo el fix de `onResize()` en `ngx-owl-carousel-o` (`sponsors`, `about`, `school-detail`). La tarea 9 (`ng2-datepicker` → `NgbDatepicker`) ya quedó completada y verificada en la tarea 4.
   Estado versionado: `docs/superpowers/plans/2026-12-17-angular-21-phase-1-2-status.md`.
 - [x] Host actual: 16 cores / 62 GiB RAM. `docker-compose.dev.yml` y `build-prerender.sh` usan
-  `NG_BUILD_MAX_WORKERS=8` y `NODE_OPTIONS=--max-old-space-size=8192`; `angular.json` (`prerender:e2e`)
-  usa `numProcesses: 5`; correr `readonly` con `E2E_WORKERS=8 npm run verify:dist` (~73 s).
+  `NG_BUILD_MAX_WORKERS=12` y `NODE_OPTIONS=--max-old-space-size=12288`; `angular.json` (`prerender:e2e`)
+  usa `numProcesses: 8`; correr `readonly` con `E2E_WORKERS=8 npm run verify:dist` (~76 s).
 - [x] Rama `actualizacion-stack`: commits locales por delante de `origin`, **sin push**. El backend
   E2E (worktree `amblema---backend-e2e`) tiene 2 commits locales (`224c0db`, `3104ae0`), también sin push.
 - [ ] Para verificar en otra máquina o con otro agente: `e2e-playwright/SETUP.md`. Un entorno admite

@@ -125,3 +125,16 @@ tomada.
   - Nuevas (2 PNG): `web.spec.ts-snapshots/{about-carousel-next,school-detail-carousel-next}-linux.png` (pruebas nuevas de navegación con `.owl-next`).
 - **Causa:** retirada definitiva de `ngx-owl-carousel` y `owl.carousel` (jQuery) en los 7 componentes, migrados a `ngx-owl-carousel-o` 6.0.3 (declarando `jquery@3.7.1` + `@types/jquery@3.5.34` para los modales de Bootstrap 4 y eliminando los 5 `import * as $ from 'jquery'` que interferían con `declare var $` y el prerender).
 - **Decisión:** aceptado como cambio legítimo de librería según la política de diffs del plan 2; referencias regeneradas con doble verificación posterior.
+
+### 2026-12-29 — Task 8: migración a `angular2-smart-table` 2.0.8
+
+- **Fecha:** 2026-12-29
+- **Fase:** 2 (plan 2, tarea 8, en Angular 12.2)
+- **Pantallas:** tablas de `table-block` (`private-lapse`, `private-school-data`), `form-review` (`private-yearbook`), `form-table-previous-students` y flujo `mutating` del anuario.
+- **Captura antes / después:**
+  - **0 PNG regenerados** tras dos ajustes CSS para igualar exactamente a `ng2-smart-table`:
+    - `form-review.component.scss`: `:host ::ng-deep angular2-smart-table > div { overflow-x: visible !important; }` (el wrapper `overflow-x: auto` del fork impedía el *margin collapsing* de `table`, agregando +15/+16 px por tabla).
+    - `_angular2-smart-table.scss`: `.nb-theme-default angular2-smart-table angular2-smart-table-tags-list { display: none; }` (oculta los chips de columnas con `hide: true` que el fork renderiza en `yearbook-lapse1`).
+  - **Regenerado (1 JSON):** `e2e-playwright/tests/mutating/yearbook.spec.ts-snapshots/yearbook-save-linux.json`. Comparado semánticamente (claves ordenadas y `<id:N>` normalizados): **0 diferencias reales**, únicamente orden de claves de serialización Python (`PYTHONHASHSEED`) tras recrear el contenedor `amblema_development_back` (mismo fenómeno documentado en tareas 2 y 3).
+- **Causa:** migración de `ng2-smart-table` → `angular2-smart-table@2.0.8` y recreación del contenedor backend E2E.
+- **Decisión:** aceptado (sin diffs visuales y 0 diffs semánticos en payloads).
