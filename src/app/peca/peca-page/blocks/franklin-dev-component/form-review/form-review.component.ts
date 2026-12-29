@@ -2,6 +2,7 @@ import { Component, OnInit, Output, EventEmitter } from '@angular/core';
 import { PresentationalBlockComponent } from '../../page-block.component';
 import { UntypedFormGroup, UntypedFormControl, AbstractControl, ValidatorFn } from '@angular/forms';
 import smartTableImageConfig from './table-images-config.js';
+import { quillHtmlValueGetter } from 'src/app/helpers/quill-value.helper';
 import { LocalDataSource } from 'angular2-smart-table';
 import { ImgHelper } from '../../../../../helpers/img.helper';
 import { Select } from '@ngxs/store';
@@ -93,6 +94,7 @@ export class FormReviewComponent
 
   isSaving: boolean = false;
   quillEditor: any;
+  readonly quillValueGetter = quillHtmlValueGetter;
   private isLimitGuardAttached: boolean = false;
 
   quillModules = {

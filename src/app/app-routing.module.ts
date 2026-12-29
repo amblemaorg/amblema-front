@@ -159,7 +159,7 @@ export class AppRoutingModule {
           this.store.dispatch(new UpdateStepsSelectedProject(projectId))
           this.store.dispatch(new UpdateStates())
           this.store.dispatch(new UpdateMunicipalities())
-          const state = await this.store
+          const state: any = await this.store
             .dispatch(new FetchProject({ projectId, schoolYearId }))
             .toPromise()
 

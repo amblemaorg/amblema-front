@@ -97,6 +97,7 @@
         formControlName="description"
         [placeholder]="settings.fields.description.placeholder"
         [modules]="quillModules"
+        [valueGetter]="quillValueGetter"
         [styles]="{ 'min-height': '180px' }"
         [readOnly]="settings.fields.description.disabled"
         (onEditorCreated)="onEditorCreated($event)"

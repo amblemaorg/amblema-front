@@ -1,7 +1,7 @@
 import { NgModule } from "@angular/core";
 import { CommonModule } from "@angular/common";
 import { AuthRoutingModule } from "./auth-routing.module";
-import { HttpClientModule } from "@angular/common/http";
+import { provideHttpClient, withInterceptorsFromDi } from "@angular/common/http";
 import { FormsModule, ReactiveFormsModule } from "@angular/forms";
 import { NbEvaIconsModule } from "@nebular/eva-icons";
 import {
@@ -89,36 +89,29 @@ const authForms = {
   },
 };
 
-@NgModule({
-  declarations: [
-    AuthComponent,
-    LoginComponent,
-    LogoutComponent,
-    ResetPasswordComponent,
-    RequestPasswordComponent,
-  ],
-  imports: [
-    CommonModule,
-    AuthRoutingModule,
-    HttpClientModule,
-    NbAlertModule,
-    FormsModule,
-    ReactiveFormsModule,
-    NbCheckboxModule,
-    NbInputModule,
-    NbButtonModule,
-    NbCheckboxModule,
-    NbThemeModule.forRoot({ name: "default" }),
-    NbLayoutModule,
-    NbCardModule,
-    HttpClientModule,
-    NbEvaIconsModule,
-    NbIconModule,
-    NbMenuModule.forRoot(),
-    NbAuthModule.forRoot({
-      strategies: authStrategies,
-      forms: authForms,
-    }),
-  ],
-})
+@NgModule({ declarations: [
+        AuthComponent,
+        LoginComponent,
+        LogoutComponent,
+        ResetPasswordComponent,
+        RequestPasswordComponent,
+    ], imports: [CommonModule,
+        AuthRoutingModule,
+        NbAlertModule,
+        FormsModule,
+        ReactiveFormsModule,
+        NbCheckboxModule,
+        NbInputModule,
+        NbButtonModule,
+        NbCheckboxModule,
+        NbThemeModule.forRoot({ name: "default" }),
+        NbLayoutModule,
+        NbCardModule,
+        NbEvaIconsModule,
+        NbIconModule,
+        NbMenuModule.forRoot(),
+        NbAuthModule.forRoot({
+            strategies: authStrategies,
+            forms: authForms,
+        })], providers: [provideHttpClient(withInterceptorsFromDi())] })
 export class AuthModule {}

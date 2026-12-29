@@ -2,7 +2,7 @@ import { ComponentFixture, TestBed, waitForAsync } from "@angular/core/testing";
 import { BrowserAnimationsModule } from "@angular/platform-browser/animations";
 import { SharedModule } from "../../../shared/shared.module";
 import { BlogArchiveComponent } from "./blog-archive.component";
-import { HttpClientModule, HttpClient } from "@angular/common/http";
+import { HttpClient, provideHttpClient, withInterceptorsFromDi } from "@angular/common/http";
 import { PostCardComponent } from "../post-card/post-card.component";
 import { RouterModule, ActivatedRoute, Router } from "@angular/router";
 import { RouterTestingModule } from "@angular/router/testing";
@@ -97,26 +97,24 @@ describe("BlogArchiveComponent", () => {
     blogService.setResourcePath("webcontent/posts/page/");
 
     TestBed.configureTestingModule({
-      declarations: [BlogArchiveComponent, PostCardComponent, SearcherComponent],
-      imports: [
-        RouterTestingModule.withRoutes([]),
-        HttpClientModule,
+    declarations: [BlogArchiveComponent, PostCardComponent, SearcherComponent],
+    imports: [RouterTestingModule.withRoutes([]),
         BrowserAnimationsModule,
         SharedModule,
         RouterModule,
         FontAwesomeModule,
         ReactiveFormsModule,
         FormsModule,
-        NgxsModule.forRoot([WebState]),
-      ],
-      providers: [
+        NgxsModule.forRoot([WebState])],
+    providers: [
         { provide: ApiWebContentService, useValue: blogService },
         { provide: HttpClient, useValue: httpSpy },
         { provide: Title, useClass: Title },
         { provide: Meta, useClass: Meta },
         { provide: Store, useClass: Store },
-      ],
-    }).compileComponents();
+        provideHttpClient(withInterceptorsFromDi()),
+    ]
+}).compileComponents();
   }));
 
   beforeEach(() => {

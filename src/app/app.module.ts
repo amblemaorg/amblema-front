@@ -1,6 +1,6 @@
 import { BrowserModule, REMOVE_STYLES_ON_COMPONENT_DESTROY } from '@angular/platform-browser'
 import { NgModule } from '@angular/core'
-import { HttpClientModule, HTTP_INTERCEPTORS } from '@angular/common/http'
+import { HTTP_INTERCEPTORS, provideHttpClient, withInterceptorsFromDi } from '@angular/common/http'
 import { AngularSvgIconModule } from 'angular-svg-icon'
 
 import { AppRoutingModule } from './app-routing.module'
@@ -25,54 +25,49 @@ import { DenyAuthenticatedGuard } from './guards/deny-authenticated.guard'
 import { JwtInterceptor } from './interceptors/auth-jwt-interceptor'
 import { YearBookState } from './store/yearbook/yearbook.action'
 
-@NgModule({
-  declarations: [AppComponent],
-  imports: [
-    BrowserModule.withServerTransition({ appId: 'serverApp' }),
-    AppRoutingModule,
-    HttpClientModule,
-    AngularSvgIconModule.forRoot(),
-    NgbModalModule,
-    NbAuthModule.forRoot(),
-    // -- NGXS --
-    NgxsModule.forRoot(
-      [
-        ModulesState,
-        UserState,
-        StepsState,
-        ResidenceInfoState,
-        WebState,
-        PecaState,
-        YearBookState,
-      ],
-      {
-        compatibility: {
-          strictContentSecurityPolicy: true,
+@NgModule({ declarations: [AppComponent],
+    bootstrap: [AppComponent], imports: [BrowserModule.withServerTransition({ appId: 'serverApp' }),
+        AppRoutingModule,
+        AngularSvgIconModule.forRoot(),
+        NgbModalModule,
+        NbAuthModule.forRoot(),
+        // -- NGXS --
+        NgxsModule.forRoot([
+            ModulesState,
+            UserState,
+            StepsState,
+            ResidenceInfoState,
+            WebState,
+            PecaState,
+            YearBookState,
+        ], {
+            compatibility: {
+                strictContentSecurityPolicy: true,
+            },
+            selectorOptions: {
+                injectContainerState: true,
+                suppressErrors: true,
+            },
+            developmentMode: !environment.production,
+        }),
+        NgxsStoragePluginModule.forRoot({
+            keys: [
+                UserState,
+                ModulesState,
+                StepsState,
+                ResidenceInfoState,
+                PecaState,
+                YearBookState,
+            ],
+        })], providers: [
+        { provide: REMOVE_STYLES_ON_COMPONENT_DESTROY, useValue: false },
+        AllowAuthenticatedGuard,
+        DenyAuthenticatedGuard,
+        {
+            provide: HTTP_INTERCEPTORS,
+            useClass: JwtInterceptor,
+            multi: true,
         },
-        developmentMode: !environment.production,
-      },
-    ),
-    NgxsStoragePluginModule.forRoot({
-      key: [
-        UserState,
-        ModulesState,
-        StepsState,
-        ResidenceInfoState,
-        PecaState,
-        YearBookState,
-      ],
-    }),
-  ],
-  providers: [
-    { provide: REMOVE_STYLES_ON_COMPONENT_DESTROY, useValue: false },
-    AllowAuthenticatedGuard,
-    DenyAuthenticatedGuard,
-    {
-      provide: HTTP_INTERCEPTORS,
-      useClass: JwtInterceptor,
-      multi: true,
-    },
-  ],
-  bootstrap: [AppComponent],
-})
+        provideHttpClient(withInterceptorsFromDi()),
+    ] })
 export class AppModule {}

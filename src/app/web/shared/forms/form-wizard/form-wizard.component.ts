@@ -20,7 +20,7 @@ import {
 import { isNullOrUndefined } from "src/app/services/type-guards";
 import { ToastrService } from "ngx-toastr";
 import cloneDeep from "lodash/cloneDeep";
-import { ReCaptchaV3Service } from "ng-recaptcha";
+import { ReCaptchaV3Service } from "ng-recaptcha-2";
 import { Subscription } from "rxjs";
 import { GoogleMapsLoaderService } from "src/app/services/web/google-maps-loader.service";
 declare var $: any;

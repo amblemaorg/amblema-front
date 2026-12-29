@@ -11,7 +11,7 @@ import {
   RECAPTCHA_V3_SITE_KEY,
   RecaptchaV3Module,
   RECAPTCHA_NONCE,
-} from "ng-recaptcha";
+} from "ng-recaptcha-2";
 // Components
 import { WebComponent } from "./web.component";
 import { HeaderComponent } from "./layout/header/header.component";
