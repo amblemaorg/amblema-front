@@ -25,7 +25,7 @@
   - `chart.js`: `ChartsSwitcherModule` ya migró a `BaseChartDirective` + `provideCharts(withDefaultRegisterables())` en Fase 4; `chartjs-line-chart.ts` y `chartjs-bar-chart.ts` usan `chartjs-plugin-annotation` (revisar `label.enabled` → `label.display` en v3.1.0); 4 bloques PECA usan `Chart` directo (`graphics-block` con `chartjs-plugin-datalabels@2.2.0`).
   - Syncfusion: ya retirado en Fase 4 (calendario propio).
   - Imagen local `node:22`: ya descargada (`v22.23.4`, npm `10.9.9`, Debian 12 bookworm).
-- [ ] **Decisión pendiente del Ing. Fidel antes de la Tarea 3:** autorizar la actualización del archivo protegido `docker-compose.dev.yml` de `node:18.20.8-bookworm` → `node:22.23.4-bookworm` (respaldando antes `node:18.20.8-bookworm` como `amblema-front-node18` y etiquetando la imagen local `node:22` `v22.23.4` como `node:22.23.4-bookworm`).
+- [x] **Decisión aprobada por el Ing. Fidel (2026-12-29):** autorizada la actualización del archivo protegido `docker-compose.dev.yml` de `node:18.20.8-bookworm` → `node:22.23.4-bookworm` en la Tarea 3 (respaldando antes `node:18.20.8-bookworm` como `amblema-front-node18` y etiquetando la imagen local `node:22` `v22.23.4` como `node:22.23.4-bookworm`).
 
 ## Global Constraints
 

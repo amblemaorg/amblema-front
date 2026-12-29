@@ -23,6 +23,7 @@ recargada, y se captura la tabla (`*-linux.png`, `maxDiffPixels: 50`).
 | `diagnostics.spec.ts` | `/peca/lapso/1/diagnostico-inicial`, en serie, sobre un estudiante de 3er grado sin diagnósticos: lectura (alta, edición, borrado) y matemática (multiplicación y lógica); tabla y gráfico tras cada paso | `reading-register`, `math-register`, `reading-edit`, `reading-delete` (`.json`, `*-table.png`, `*-chart.png`) |
 | `olympics.spec.ts` | Olimpíadas de lectura y de matemática (`/peca/lapso/2/olimpiadas-lectura` y `/peca/lapso/1/olimpiadas-matematicas`): inscribir el 3er grado, editar resultado y estatus, quitar al estudiante | `reading-*` y `math-*` con `enroll`, `edit`, `remove` (`.json` y `.png`) |
 | `dates.spec.ts` | `/peca/lapso/1/amblemoneda-page`: guardar la fecha de la reunión de docentes y la de elaboración de la alcancía con los tres campos del datepicker; cada fecha se vuelve a leer tras recargar | `dates-meeting` y `dates-elaboration` (`.json` y `.png`) |
+| `quill-editor.spec.ts` | `/peca/anuario-page` (`form-review`): fija el HTML formateado (negrita, cursiva, subrayado, doble espacio, línea vacía, listas con viñetas y numeradas) y el contador de caracteres en vivo antes de subir a Quill 2 | `quill-formatted.json` |
 
 Soporte: `session.ts` (`reseedAndLogin`, `approveYearbook`), `run-guard.ts`, `writes.ts`,
 `files/*.xlsx` (se regeneran con `node tools/make-student-fixtures.js`) y `files/yearbook-*.png` (imágenes
