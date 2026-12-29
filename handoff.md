@@ -1,12 +1,11 @@
 # handoff — amblema-front
 
-Foto del estado a 2026-12-29: **plan 2 (fases 1 y 2) CERRADO** (11/11 tareas, rama local `angular12`) en **Angular 12.2.17 + Nebular 8.0.0 + Ivy + Chart.js 3.9.1 + NgbDatepicker + ngx-owl-carousel-o 6.0.3 + angular2-smart-table 2.0.8** (sin `ngx-embed-video`, `@ngx-share/core` ni `angular2-counto`; `origin/master` integrado en `c5c03818`). Verificación final: `verify:dist` **71/71 × 2** y `verify:mutating:dist` **30/30 × 2**, `dist/` intacto. Estado detallado: `docs/superpowers/plans/2026-12-17-angular-21-phase-1-2-status.md`.
+Foto del estado a 2026-12-29: **plan 3 (fase 3) EN CURSO — Tareas 1 y 2 cerradas** (`angular13` en `3bb73d63`, ESLint en `ff09f93e`): **Angular 13.4.0 + Nebular 9.0.3 + `@nguniversal/*` 13.1.1 (sin `module-map-ngfactory-loader`) + ESLint 13.5.0** (recuento inicial sin corregir: **284 problemas — 264 errores, 20 warnings, 43 autofixables**; aún en Node 14 y `node-sass`). Verificación tras cada tarea: Tarea 1 `verify:dist` **71/71** (75 s, 0 regeneraciones) y `verify:mutating:dist` **30/30** (345 s, 0 diffs de payload); Tarea 2 `verify:dist` **71/71** (77 s, 0 regeneraciones); `dist/` intacto. Estado detallado: `docs/superpowers/plans/2026-12-17-angular-21-phase-3-status.md`. Plan 2 (fases 1 y 2) cerrado previamente en rama local `angular12` (`07e1e714`).
 
 ## Estado de la rama
-- Rama `actualizacion-stack`, **con commits locales pendientes de push a `origin`** (cierre del
-  plan 2 en `07e1e714` + commit de cierre de sesión; el push del 2026-12-29 falló por
+- Rama `actualizacion-stack`, **con commits locales pendientes de push a `origin`** (Tareas 1 y 2 de fase 3 en `ec1e6400`, `3bb73d63` y `ff09f93e` + commit de cierre de sesión; el push del 2026-12-29 falló por
   `ssh: connect to host github.com port 22: Connection timed out`).
-  Rama local `angular12` en `07e1e714`, también pendiente de push a `origin`.
+  Ramas locales `angular12` (`07e1e714`) y `angular13` (`3bb73d63`), también pendientes de push a `origin`.
   Base `0657c76b` (plan de las fases 0, 0a y 0b), con `origin/master` integrado hasta `fe724a6b` (`c5c03818`).
 - El backend (`~/Projects/ROIBACK/amblema---backend`, rama `actualizacion-stack`) sí se subió a
   GitHub el 2026-12-08.
@@ -46,12 +45,13 @@ Detalle en `e2e-playwright/README.md`, secciones «Defectos previos fijados» y 
   anuario es raster: recomendable una comparación de píxeles antes de cambiar de librería de PDF.
 
 ## Próxima sesión
-- [ ] **Siguiente paso concreto: completar y ejecutar el Plan 3 (`docs/superpowers/plans/2026-12-17-angular-21-phase-3.md`)** — Angular `12.2 → 15.2`, Node 16, TSLint → ESLint, `node-sass` → `sass`, RxJS 7, NGXS 3.8 y `ngx-quill` 20. Plan 2 (fases 1 y 2) cerrado al 100 % en la rama local `angular12` (sin push).
-  Estado versionado: `docs/superpowers/plans/2026-12-17-angular-21-phase-1-2-status.md`.
+- [ ] **Siguiente paso concreto: ejecutar Tarea 3 del Plan 3 (`docs/superpowers/plans/2026-12-17-angular-21-phase-3.md`)** — Node `16.20.2-bullseye` y `node-sass` → `sass`, y continuar Tareas 4–6 (Angular `13.4 → 14.3 → 15.2`, RxJS 7, NGXS 3.8, `ngx-quill` 20, Nebular 11).
+  - **Decisiones ya aprobadas por el Ing. Fidel (2026-12-29):** (1) modificar `docker-compose.dev.yml` de `node:14.21.3-bullseye` → `node:16.20.2-bullseye` (etiquetando antes la imagen actual como `amblema-front-node14`); (2) **Opción B** para `pdfmake-wrapper@2.1.3` con npm 8 (`overrides` en `package.json`, y resolver peers legacy de `karma-jasmine-html-reporter` / `webpack-cli@3` si npm 8 los rechaza, sin `--legacy-peer-deps` ni `--force`).
+  - Estado versionado: `docs/superpowers/plans/2026-12-17-angular-21-phase-3-status.md`.
 - [x] Host actual: 16 cores / 62 GiB RAM. `docker-compose.dev.yml` y `build-prerender.sh` usan
   `NG_BUILD_MAX_WORKERS=12` y `NODE_OPTIONS=--max-old-space-size=12288`; `angular.json` (`prerender:e2e`)
-  usa `numProcesses: 8`; correr `readonly` con `E2E_WORKERS=8 npm run verify:dist` (~76 s).
-- [ ] Ramas `actualizacion-stack` y `angular12`: locales, **pendientes de push a `origin`** (el
+  usa `numProcesses: 8`; correr `readonly` con `E2E_WORKERS=8 npm run verify:dist` (~75 s).
+- [ ] Ramas `actualizacion-stack`, `angular12` (`07e1e714`) y `angular13` (`3bb73d63`): locales, **pendientes de push a `origin`** (el
   push del 2026-12-29 falló por `ssh: connect to host github.com port 22: Connection timed out`).
   El backend E2E (worktree `amblema---backend-e2e`) conserva 2 commits locales (`224c0db`,
   `3104ae0`) sin push.
