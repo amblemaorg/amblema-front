@@ -21,7 +21,7 @@
 .nb-theme-default angular2-smart-table th.angular2-smart-actions-title-add a:active{background-color:#274bdb;border-color:#274bdb}
 .nb-theme-default angular2-smart-table td.angular2-smart-actions{padding:0;height:1px}
 .nb-theme-default angular2-smart-table td.angular2-smart-action-multiple-select input[type="checkbox"]{display:block;width:100%}
-.nb-theme-default angular2-smart-table .angular2-smart-actions angular2-st-tbody-edit-delete,.nb-theme-default angular2-smart-table .angular2-smart-actions angular2-st-tbody-create-cancel,.nb-theme-default angular2-smart-table .angular2-smart-actions angular2-st-actions{display:flex;height:100%}
+.nb-theme-default angular2-smart-table .angular2-smart-actions angular2-st-tbody-edit-delete,.nb-theme-default angular2-smart-table .angular2-smart-actions angular2-st-tbody-save-cancel,.nb-theme-default angular2-smart-table .angular2-smart-actions angular2-st-thead-create-cancel{display:flex;height:100%}
 .nb-theme-default angular2-smart-table .angular2-smart-actions a.angular2-smart-action{display:flex;align-items:center;justify-content:center;height:100%;width:100%;font-size:2rem !important;color:#222b45}
 .nb-theme-default angular2-smart-table .angular2-smart-actions a.angular2-smart-action:not(:last-child){border-right:1px solid #edf1f7}
 .nb-theme-default angular2-smart-table .angular2-smart-actions a.angular2-smart-action:hover{text-decoration:none}

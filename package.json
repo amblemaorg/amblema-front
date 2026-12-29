@@ -41,7 +41,7 @@
     "@popperjs/core": "2.11.8",
     "@types/google.maps": "^3.50.5",
     "angular-svg-icon": "18.0.3",
-    "angular2-smart-table": "3.8.0",
+    "angular2-smart-table": "4.1.1",
     "array-sort": "^1.0.0",
     "body-scroll-lock": "^3.1.5",
     "bootstrap": "^4.6.2",

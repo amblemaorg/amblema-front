@@ -3,7 +3,7 @@
 Copia versionada del estado de ejecución del plan
 [`2026-12-17-angular-21-phase-5.md`](2026-12-17-angular-21-phase-5.md).
 
-**Actualizado:** 2026-12-29. **Estado:** **EN CURSO** — Tareas 1–4 cerradas (`ng2-charts@7.0.0`, `chart.js@4.6.4`, `chartjs-plugin-annotation@3.1.0` en verde); ejecutando Tarea 5 (`angular2-smart-table@4.1.1` y rama local `angular18`).
+**Actualizado:** 2026-12-29. **Estado:** **EN CURSO** — Tareas 1–5 cerradas (rama local `angular18` con Angular 18.2, Node 22.23.4, NGXS 18, Quill 2, `chart.js@4`, `angular2-smart-table@4.1.1`, `ng-recaptcha-2`); ejecutando Tarea 6 (Angular `18.2 → 19.2`).
 
 ## Tareas
 
@@ -19,8 +19,10 @@ Copia versionada del estado de ejecución del plan
 - [x] **Tarea 4 — `ng2-charts@7.0.0`, `chart.js@4.6.4` y `chartjs-plugin-annotation@3.1.0`:** cerrada el 2026-12-29.
   - Hecho: actualización a `ng2-charts@7.0.0`, `chart.js@4.6.4` y `chartjs-plugin-annotation@3.1.0` (`label.enabled` → `label.display` en `chartjs-bar-chart.ts` y `chartjs-line-chart.ts`).
   - Verificación: `npm ls --depth=0` limpio; `build:dist` y `build:prerender` OK (`dist/` intacto); todas las gráficas PECA y PDF pasaron con 0 diffs; 3 capturas públicas (`home-desktop`, `home-mobile`, `school-detail`) mostraron ajuste legítimo de 1–2 px en el eje inferior y anotación de Chart.js 4, anotado en `docs/superpowers/specs/2026-12-08-angular-21-visual-changes.md` y regeneradas con doble verificación: `verify:dist` **71/71 × 2** (`amblema_qa unchanged (23 collections)`), `verify:mutating:dist` **31/31** (446 s, **0 diffs de payload**).
-- [ ] **Tarea 5 — `angular2-smart-table@4.1.1` y rama local `angular18`:** en curso.
-- [ ] **Tarea 6 — Angular `18.2 → 19.2`, Nebular 15, NGXS 19 y rama local `angular19`:** pendiente.
+- [x] **Tarea 5 — `angular2-smart-table@4.1.1` y rama local `angular18`:** cerrada el 2026-12-29 (rama local `angular18`).
+  - Hecho: actualización a `angular2-smart-table@4.1.1` (`4.2.0` reservada para Angular 21) y adaptación de los dos selectores renombrados en `_angular2-smart-table.scss` (`angular2-st-tbody-save-cancel`, `angular2-st-thead-create-cancel`).
+  - Verificación: `npm ls --depth=0` limpio; `build:dist` y `build:prerender` OK (`dist/` intacto); `verify:dist` **71/71** (`amblema_qa unchanged (23 collections)`, **0 regeneraciones**); `verify:mutating:dist` **31/31** (436 s, **0 diffs de payload**).
+- [ ] **Tarea 6 — Angular `18.2 → 19.2`, Nebular 15, NGXS 19 y rama local `angular19`:** en curso.
 - [ ] **Tarea 7 — Angular `19.2 → 20.3`, Nebular 16, NGXS 20 y rama local `angular20`:** pendiente.
 - [ ] **Tarea 8 — Angular `20.3 → 21.2`, Nebular 17, NGXS 21 y `angular2-smart-table@4.2.0`:** pendiente.
 - [ ] **Tarea 9 — Punto de control de la fase 5 y rama local `angular21`:** pendiente.
