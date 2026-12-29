@@ -15,9 +15,12 @@ import { defineConfig, devices } from '@playwright/test';
  *   aborts if the bundle references the production API.
  */
 export const FRONTEND = process.env.E2E_FRONTEND === 'dist' ? 'dist' : 'serve';
+const SMOKE_PROD = process.env.SMOKE_PROD === '1';
 const DIST_PORT = 2008;
-export const BASE_URL =
-  process.env.E2E_BASE_URL ?? (FRONTEND === 'dist' ? `http://localhost:${DIST_PORT}` : 'http://localhost:2007');
+const SMOKE_PORT = Number(process.env.SMOKE_PORT ?? 2108);
+export const BASE_URL = SMOKE_PROD
+  ? `http://127.0.0.1:${SMOKE_PORT}`
+  : (process.env.E2E_BASE_URL ?? (FRONTEND === 'dist' ? `http://localhost:${DIST_PORT}` : 'http://localhost:2007'));
 export const API_URL = process.env.E2E_API_URL ?? 'http://localhost:10505';
 /** Storage state of the QA coordinator, written by tests/auth.setup.ts. */
 export const COORDINATOR_STATE = '.auth/coordinator.json';
@@ -52,8 +55,8 @@ export default defineConfig({
   retries: 0,
   // The run guard prints nothing; it must stay registered (see tests/mutating/run-guard.ts).
   reporter: [['list'], ['html', { open: 'never' }], ['./tests/mutating/run-guard.ts']],
-  globalSetup: './global-setup.ts',
-  webServer: FRONTEND === 'dist'
+  globalSetup: SMOKE_PROD ? undefined : './global-setup.ts',
+  webServer: !SMOKE_PROD && FRONTEND === 'dist'
     ? {
         command: `node tools/serve-dist.js .dist ${DIST_PORT}`,
         url: `http://localhost:${DIST_PORT}`,
@@ -86,8 +89,26 @@ export default defineConfig({
       fullyParallel: true,
       use: browser,
       dependencies: ['setup'],
-      testIgnore: [/auth\.setup\.ts/, /mutating\//],
+      testIgnore: [/auth\.setup\.ts/, /mutating\//, /smoke\//],
     },
+    ...(SMOKE_PROD
+      ? [
+          {
+            name: 'smoke',
+            fullyParallel: false,
+            workers: 1,
+            use: {
+              ...devices['Desktop Chrome'],
+              viewport: { width: 1366, height: 800 },
+              storageState: { cookies: [], origins: [] },
+              launchOptions: {
+                args: [...DETERMINISTIC_TEXT, '--host-resolver-rules=MAP amblema.org 0.0.0.0, MAP *.amblema.org 0.0.0.0'],
+              },
+            },
+            testMatch: /smoke\/.*\.spec\.ts/,
+          },
+        ]
+      : []),
     {
       // Flows that write to amblema_qa: serial, after a fresh seed. Each spec calls reseedAndLogin()
       // in beforeAll, which writes MUTATING_STATE: the reseed invalidates the "setup" session, so the

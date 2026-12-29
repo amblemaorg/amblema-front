@@ -13,6 +13,7 @@
     "build:prerender": "bash tools/build-prerender.sh",
     "verify": "bash tools/verify.sh",
     "verify:dist": "E2E_FRONTEND=dist bash tools/verify.sh",
+    "smoke:prod": "bash tools/smoke-prod.sh",
     "report": "playwright show-report"
   },
   "devDependencies": {
