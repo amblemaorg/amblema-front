@@ -161,18 +161,18 @@ ya funciona allí con 21.2). Acciones: **salto N** = actualizar en el salto a An
 | `angular-svg-icon` | ^12.0.0 | 10 (2) | 13 (13), … una por major hasta 19.1.1 (peer `>=19`: sirve en 19-21); versiones intermedias con peer `^N` | 19.1.1 |
 | `ng-recaptcha` | ^8.0.1 | 2 (1) (`form-wizard`, `web.module.ts`) | `ng-recaptcha` 9-13.2.1 hasta Angular 17 (peer `^17` la última); desde la 18 pasa a **`ng-recaptcha-2`** (15.x para 19, 16.x para 20, 21.0.1 para 21). Salto 17 → 18: cambiar de paquete | `ng-recaptcha-2` 21.0.1 |
 | `ngx-toastr` | ^13.2.1 | 22 (6) | 14 (12), 15-16 (13-15), 17-19.1 (peer `>=16`) hasta 20; 20.0.5 en 21 (peer `^21`) | 20.0.5 |
-| `ngx-owl-carousel-o` | ^5.1.1 | 14 (6); estilos prebuilt en `angular.json` | 6.0.3 (12), 7.0.5 (13), 14.0.2 (14), 15.0.2 (15), 16.0.1 (16), 17.0.1 (17), 18.0.1, 19.0.2, 20.1.1, 21.0.3 (backoffice). Llega a 21, no se sustituye | 21.0.3 |
-| `ngx-owl-carousel` | ^2.0.7 | 13 (6) (jQuery + `owl.carousel`) | **sustituir en fase 2** por `ngx-owl-carousel-o`; ver hallazgo 2 (declarar `jquery`) | — (sin peers; View Engine) |
-| `ngx-quill` + `quill` | ^13.2.0 / ^1.3.7 | 1 (`peca.module.ts`); `quill` 1 (SCSS) | 15.0.0 (12), 17.0.0 (13), 20.0.1 (14), 21.0.2 (15), 23.0.3 (16); desde la 25 exige Quill 2 (Angular 17): 25.3.3 (17), 26.0.10 (18), 27.1.2, 28.0.2, 30.1.3 (21). El front pinta el HTML guardado: con la suite de contenido Quill 2 delante | 30.1.3 + Quill 2.0.3 |
-| `ng2-charts` + `chart.js` | ^2.4.3 / ^2.9.4 | 6 (1) / 6; `chart.js` 3 ficheros directos | **fase 2:** `ng2-charts` 3.1.2 + `chart.js` 3.9.1 (opciones nuevas: `scales.x/y`, `plugins.legend`); luego 4.1.1 (14), 5.0.4 (16), 6.0.1 (17), 7.0.0 + chart.js 4.6.3 (18), 8.0.0, 9.0.0, 10.0.0 (21). Como el backoffice | 10.0.0 + chart.js 4.6.3 |
-| `chartjs-plugin-annotation` | ^0.5.7 | 2; `allowedCommonJsDependencies` en `angular.json` | con `chart.js` 3 → 1.x; con `chart.js` 4 → 3.1.0 (peer `chart.js >=4`). Cambia la API de opciones | 3.1.0 |
-| `chartjs-plugin-datalabels` | ^1.0.0 | 1 (`graphics-block`) | con `chart.js` 3-4 → 2.2.0 (peer `>=3`) | 2.2.0 |
-| `ng2-smart-table` | ^1.7.2 | 5 (2) | **fase 2:** `angular2-smart-table` 2.0.8 (View Engine), luego 2.4.0 (13), 2.10.1 (14-15), 3.8.0 (16-17), 4.1.1 (18-20), 4.2.0 (21). Importa `ng2-completer` (hallazgo 3); el tema de Nebular se porta a SCSS propio (como el backoffice) | 4.2.0 |
-| `ng2-completer` | ^9.0.1 | 0 en `src/`; la importa `ng2-smart-table` | se va con `ng2-smart-table` en fase 2 (el diseño la sustituía por `ng-select`, pero no tiene usos propios) | — |
-| `ng2-datepicker` | ^3.1.1 | 7 (6) | **fase 2:** sustituir por el datepicker de `@ng-bootstrap/ng-bootstrap` (ya en el proyecto). Propuesta alternativa para el plan 2: `ng2-datepicker` 12.0.0 tiene peer `>=11` (abierto): comprobar su `minVersion` Ivy antes de descartarlo; sigue vivo, pero el de ng-bootstrap evita una dependencia más | 12.0.0 (peer abierto) / ng-bootstrap 20.0.0 |
-| `ngx-embed-video` | ^1.0.4 | 4 (3) (`app.module.ts`, `texts-buttons-set-block`, `module-detail`) | **fase 2:** sustituir. Propuesta para el plan 2: componente propio con `DomSanitizer` (iframe de YouTube/Vimeo; el servicio solo construye la URL del embed), o `@angular/youtube-player` 21.2.14 (peer `^21 \|\| ^22`) si solo hay YouTube. `ngx-embed-video` 1.0.4 no se publica desde 2022 (peer `^6`) | — |
-| `@ngx-share/core` | ^7.1.4 | 1 (1) (`blog.module.ts`, `ShareModule`) | **fase 2:** sustituir. Propuesta para el plan 2: `ngx-sharebuttons` 17.0.0 (peer `>=19`, sucesor; solo sirve desde Angular 19) o enlaces de compartir propios (más simples y sin versión). `@ngx-share/core` 7.1.4 tiene peers abiertos (`>=7`), pero está abandonada | — |
-| `angular2-counto` | ^1.2.5 | 1 (1) (`home.module.ts`) | **fase 2:** directiva propia de contador (el paquete no se publica desde 2022 y no declara peers) | — |
+| `ngx-owl-carousel-o` | **6.0.3** (instalada) | 14 (6); estilos prebuilt en `angular.json` | 6.0.3 (12), 7.0.5 (13), 14.0.2 (14), 15.0.2 (15), 16.0.1 (16), 17.0.1 (17), 18.0.1, 19.0.2, 20.1.1, 21.0.3 (backoffice). Llega a 21, no se sustituye. `onResize()` acotado a `<768px` (tarea 8) | 21.0.3 |
+| `ngx-owl-carousel` | **retirada (fase 2, tarea 7)** | — | sustituida por `ngx-owl-carousel-o@6.0.3`; declarados `jquery@3.7.1` y `@types/jquery@3.5.34` | — |
+| `ngx-quill` + `quill` | **15.0.0** / ^1.3.7 | 1 (`peca.module.ts`); `quill` 1 (SCSS) | 15.0.0 (12), 17.0.0 (13), 20.0.1 (14), 21.0.2 (15), 23.0.3 (16); desde la 25 exige Quill 2 (Angular 17): 25.3.3 (17), 26.0.10 (18), 27.1.2, 28.0.2, 30.1.3 (21). El front pinta el HTML guardado: con la suite de contenido Quill 2 delante | 30.1.3 + Quill 2.0.3 |
+| `ng2-charts` + `chart.js` | **3.1.2 / 3.9.1** (fase 2, tarea 6) | 6 (1) / 6; `chart.js` 3 ficheros directos | migrada (`scales.x/y`, `plugins.legend`, alias ESM en webpack SSR); luego 4.1.1 (14), 5.0.4 (16), 6.0.1 (17), 7.0.0 + chart.js 4.6.3 (18), 8.0.0, 9.0.0, 10.0.0 (21) | 10.0.0 + chart.js 4.6.3 |
+| `chartjs-plugin-annotation` | **1.4.0** | 2; `allowedCommonJsDependencies` en `angular.json` | con `chart.js` 3 → 1.4.0; con `chart.js` 4 → 3.1.0 (peer `chart.js >=4`) | 3.1.0 |
+| `chartjs-plugin-datalabels` | **2.2.0** | 1 (`graphics-block`) | con `chart.js` 3-4 → 2.2.0 (peer `>=3`) | 2.2.0 |
+| `ng2-smart-table` → `angular2-smart-table` | **2.0.8** (fase 2, tarea 8) | 5 (2) | sustituida por `angular2-smart-table@2.0.8` (+ `angular2-multiselect-dropdown@5.0.4`, `lodash-es@4.17.21`); tema Nebular portado en `_angular2-smart-table.scss`. **Sigue usando `ngcc` (View Engine) hasta fase 4** (`angular2-smart-table` 3.8.0) | 4.2.0 |
+| `ng2-completer` | ^9.0.1 | 0 en `src/`; peer/import de `angular2-smart-table@2.0.8` | **sigue en View Engine (`ngcc`) hasta fase 4** (se retira al subir `angular2-smart-table` a 3.x) | — |
+| `ng2-datepicker` | **retirada (fase 2, tarea 4/9)** | — | sustituida por `NgbDatepicker` (`@ng-bootstrap/ng-bootstrap@10.0.0`, con `FlexibleNgbDateNativeAdapter` y `NgbDateDdMmYyyyParserFormatter`) | `ng-bootstrap` 20.0.0 |
+| `ngx-embed-video` | **retirada (fase 2, tarea 10)** | — | sustituida por `src/app/services/video-embed.service.ts` (YouTube/Vimeo con regex estricta y `DomSanitizer`) | — |
+| `@ngx-share/core` | **retirada (fase 2, tarea 10)** | — | sustituida por `window.open` nativo (`noopener,noreferrer`) en `social-sharing.component.ts` | — |
+| `angular2-counto` | **retirada (fase 2, tarea 10)** | — | sustituida por `src/app/web/shared/count-up/count-up.directive.ts` (`[counto]`, con `OnDestroy`) | — |
 | `@syncfusion/ej2-angular-schedule` | ^19.4.55 | 3 (1) + `@import` en `src/styles.scss` | cada salto: la versión que declare compatible su `peerDependencies`/docs; no declara peer de Angular. 35.2.17 es la última (depende de `ej2-base` ~35.2.15). Comprobar con la agenda de la suite | 35.2.17 (por validar) |
 | `ngx-image-compress` | ^11.0.3 | 1 (`peca.module.ts`) | peer `x.x.x`: manda el `minVersion` Ivy. 15.1.5 (12-13), 18.1.7 (14-21) como el backoffice | 18.1.7 |
 | `@nguniversal/*`, `@angular/platform-server` | ver tabla del prerender | | retirar en fase 4 (`@angular/ssr` 21) | — |
@@ -194,6 +194,12 @@ ya funciona allí con 21.2). Acciones: **salto N** = actualizar en el salto a An
 | `lodash-es` | ^4.17.21 | 1 (`implemented-forms.component.ts`) | se queda (4.18.1 en el backoffice) |
 | `domino`, `localstorage-polyfill`, `sessionstorage`, `express`, `webpack-node-externals` | | solo servidor | retirar en fase 4 |
 | `@types/google.maps` | ^3.50.5 | 0 imports; tipos globales `google.maps.*` en `steps-forms.component.ts` | se queda (hallazgo 4); 3.67.1 en el backoffice |
+
+## Estado tras cierre de fases 1 y 2 (Angular 12.2.17, 2026-12-29)
+
+- **Versiones base actuales:** `@angular/*` `12.2.17`, CLI / build-angular `12.2.18`, `@angular/cdk` `12.2.13`, `typescript` `4.3.5`, `@nebular/*` `8.0.0`, `@ng-bootstrap/ng-bootstrap` `10.0.0`, `@ng-select/ng-select` `7.4.0`, `@fortawesome/angular-fontawesome` `0.9.0`, `@nguniversal/builders` `12.1.3`, `ngx-image-compress` `15.1.5`, `moment` `2.30.1`, `jquery` `3.7.1`, `@types/jquery` `3.5.34`, `zone.js` `0.11.8`.
+- **View Engine / `ngcc` restante hasta fase 4:** `angular2-smart-table@2.0.8` y `ng2-completer@9.0.1` siguen requiriendo `ngcc` hasta subir a Angular 16 (`angular2-smart-table@3.8.0`).
+- **Avisos de peers legacy esperados en `npm ls --depth=0`:** `@nguniversal/{common,express-engine,module-map-ngfactory-loader}@8/9` (retirados en fase 4), `codelyzer@5.2.2` (fase 3), `webpack-cli@3.3.12` (fase 4), `karma-jasmine-html-reporter@1.7.0` (plan 6), `pdfmake-wrapper@2.1.3` (`pdfmake` 0.2), `@fortawesome/angular-fontawesome@0.9.0` (`svg-core` 6.x).
 
 ## Entradas globales de `angular.json`
 

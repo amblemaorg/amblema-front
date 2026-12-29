@@ -1,6 +1,6 @@
 # handoff — amblema-front
 
-Foto del estado a 2026-12-29: plan 2 en ejecución; tareas 1, 2, 3, 4, 5, 6, 7, 8, 9 (adelantada) y 10 cerradas en **Angular 12.2.17 + Nebular 8.0.0 + Ivy + Chart.js 3.9.1 + NgbDatepicker + ngx-owl-carousel-o 6.0.3 + angular2-smart-table 2.0.8** (sin `ngx-embed-video`, `@ngx-share/core` ni `angular2-counto`); pendiente únicamente tarea 11 (punto de control). Estado detallado y versionado: `docs/superpowers/plans/2026-12-17-angular-21-phase-1-2-status.md`.
+Foto del estado a 2026-12-29: **plan 2 (fases 1 y 2) CERRADO** (11/11 tareas, rama local `angular12`) en **Angular 12.2.17 + Nebular 8.0.0 + Ivy + Chart.js 3.9.1 + NgbDatepicker + ngx-owl-carousel-o 6.0.3 + angular2-smart-table 2.0.8** (sin `ngx-embed-video`, `@ngx-share/core` ni `angular2-counto`; `origin/master` integrado en `c5c03818`). Verificación final: `verify:dist` **71/71 × 2** y `verify:mutating:dist` **30/30 × 2**, `dist/` intacto. Estado detallado: `docs/superpowers/plans/2026-12-17-angular-21-phase-1-2-status.md`.
 
 ## Estado de la rama
 - Rama `actualizacion-stack`, **en `origin` y sincronizada** (`1a058fbb`, 0/0 con
@@ -44,7 +44,7 @@ Detalle en `e2e-playwright/README.md`, secciones «Defectos previos fijados» y 
   anuario es raster: recomendable una comparación de píxeles antes de cambiar de librería de PDF.
 
 ## Próxima sesión
-- [ ] **Siguiente paso concreto: tarea 11 del plan 2** (integrar `origin/master`, verificación doble y cierre de fases 1 y 2 en rama `angular12`). Las tareas 8 (`angular2-smart-table` 2.0.8), 9 (`NgbDatepicker`) y 10 (vídeo, compartir y contadores propios) ya quedaron cerradas.
+- [ ] **Siguiente paso concreto: completar y ejecutar el Plan 3 (`docs/superpowers/plans/2026-12-17-angular-21-phase-3.md`)** — Angular `12.2 → 15.2`, Node 16, TSLint → ESLint, `node-sass` → `sass`, RxJS 7, NGXS 3.8 y `ngx-quill` 20. Plan 2 (fases 1 y 2) cerrado al 100 % en la rama local `angular12` (sin push).
   Estado versionado: `docs/superpowers/plans/2026-12-17-angular-21-phase-1-2-status.md`.
 - [x] Host actual: 16 cores / 62 GiB RAM. `docker-compose.dev.yml` y `build-prerender.sh` usan
   `NG_BUILD_MAX_WORKERS=12` y `NODE_OPTIONS=--max-old-space-size=12288`; `angular.json` (`prerender:e2e`)

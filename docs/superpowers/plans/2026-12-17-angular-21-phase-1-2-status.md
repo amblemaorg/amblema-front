@@ -6,8 +6,7 @@ trabajo en otra máquina o con otro agente. El ledger detallado
 (`.superpowers/sdd/2026-12-17-angular-21-phase-1-2/progress.md`) está ignorado por git y solo existe
 en la máquina que ejecuta. Este fichero se actualiza en cada pausa y al cerrar cada tarea.
 
-**Actualizado:** 2026-12-29. **Ejecución:** nativa (aprobada por Fidel). **Estado:** EN CURSO;
-tareas 1, 2, 3, 4, 5, 6, 7, 8, 9 (adelantada) y 10 cerradas; pendiente únicamente tarea 11 (punto de control).
+**Actualizado:** 2026-12-29. **Ejecución:** nativa (aprobada por Fidel). **Estado:** **CERRADO** (11/11 tareas completadas, doble verificación en verde, rama local `angular12` creada).
 
 ## Tareas
 
@@ -104,7 +103,12 @@ tareas 1, 2, 3, 4, 5, 6, 7, 8, 9 (adelantada) y 10 cerradas; pendiente únicamen
   - Hecho: actualizados `app.module.ts`, `module-detail.component.ts`, `general-steps.component.ts`, `texts-buttons-set-block.component.ts`, `home.module.ts`, `blog.module.ts` y `social-sharing.component.ts` (Facebook/X nativos con `window.open(..., '_blank', 'noopener,noreferrer')`).
   - Hecho: desinstalados `ngx-embed-video`, `@ngx-share/core` y `angular2-counto` (`npm uninstall` en contenedor Node 14). `vendor-es2015` bajó de `1.77 MB` a `1.49 MB` (`-280 kB`).
   - Verificación: `build:dist && build:prerender` OK; doble `E2E_WORKERS=8 npm run verify:dist` **71/71 × 2** (74 s, `amblema_qa unchanged (23 collections)`, **0 snapshots regenerados**); `verify:mutating:dist` cubrió **30/30** pruebas distintas con 0 diffs de payload entre dos corridas (`task-423`: 23/24 por flake conocido `.modal:visible` en `student: edit`; `task-427`: 28/29 por flake conocido `.modal:visible` en `diagnostics: reading: edit`).
-- [ ] Tarea 11: pendiente (punto de control de fases 1 y 2, rama `angular12`).
+- [x] **Tarea 11 — Punto de control de fases 1 y 2:** cerrada el 2026-12-29.
+  - Hecho: merge de `origin/master` (`c5c03818`, 6 commits: `2cea2832`, `a6c2d3b3`, `f70be8ef`, `f555e6a8`, `15a51bd4`, `fe724a6b`); resueltos 5 conflictos conservando `VideoEmbedService`, `NgbDatepickerModule`, `<owl-carousel-o>` y los cambios SEO de `master`. En `peca-vendor-styles.component.ts` se retiraron los 11 CSS de Syncfusion/Quill ya cargados globalmente en `angular.json` (colisión con Angular 12 / webpack 5).
+  - Oráculo: regeneradas las 8 referencias afectadas por SEO/`<h1>` (`home`, `nosotros`, `padrinos`, `coordinadores`, `escuelas`, `blog` JSON + `blog-linux.png` + `home-mobile-linux.png`) y `yearbook-save-linux.json` (PR #182, `fe724a6b`: `description: null`); todas anotadas en `2026-12-08-angular-21-visual-changes.md`.
+  - Verificación: `build:dist && build:prerender` OK; doble `E2E_WORKERS=8 npm run verify:dist` **71/71 × 2** (`amblema_qa unchanged (23 collections)`); doble `npm run verify:mutating:dist` **30/30 × 2** (`5.6 min` cada una); `git status --short dist/` vacío; `npm ls --depth=0` solo con avisos legacy esperados (`@nguniversal@8/9`, `codelyzer`, `pdfmake-wrapper`, `webpack-cli@3`, `karma-jasmine-html-reporter`, `@fortawesome/angular-fontawesome@0.9`).
+  - Docs al día: `2026-12-08-angular-21-dependency-inventory.md`, `e2e-playwright/README.md`, `handoff.md` y este archivo.
+  - Rama local `angular12` creada en el commit de cierre (sin push).
 
 ## Decisiones tomadas en la ejecución (rulings)
 
@@ -142,7 +146,7 @@ tareas 1, 2, 3, 4, 5, 6, 7, 8, 9 (adelantada) y 10 cerradas; pendiente únicamen
 
 ## Para retomar
 
-1. **Ejecutar tarea 11** (integrar `origin/master`, doble verificación y cerrar fases 1 y 2 en rama `angular12`) del plan `2026-12-17-angular-21-phase-1-2.md`.
+1. **Plan 2 cerrado.** Siguiente paso: completar y ejecutar el Plan 3 (`docs/superpowers/plans/2026-12-17-angular-21-phase-3.md`, Angular `12.2 → 15.2`, Node 16, ESLint y `sass`).
 2. Entorno ya levantado en host de **16 cores / 62 GiB RAM**: backend E2E desde `/home/fidel/public_html/amblema/amblema---backend-e2e` (`docker compose -f docker-compose.yml -f docker-compose.e2e.yml up -d`), `amblema-front-dev-qa` con `NG_BUILD_MAX_WORKERS=12` y `NODE_OPTIONS=--max-old-space-size=12288`, `prerender:e2e` con `numProcesses: 8`. Correr `readonly` con `E2E_WORKERS=8 npm run verify:dist` (~76 s).
 3. Siempre parar `amblema-front-dev-qa` antes de correr `npm install`/`npm uninstall` en un contenedor temporal con `-e NG_CLI_ANALYTICS=false` y arrancarlo después.
 4. Ningún commit local se ha subido a `origin/actualizacion-stack`; nada se sube sin autorización de Fidel.

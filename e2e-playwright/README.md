@@ -87,19 +87,15 @@ contenedor del front, Playwright, builds y verificación), ver [`SETUP.md`](SETU
 
 ## Duración de una verificación completa
 
-Medido el 2026-12-08 en la máquina de desarrollo (7,8 GB de RAM, Angular 11, Node 14):
+Medido el 2026-12-29 en el host de 16 cores / 62 GiB RAM (Angular 12.2.17, Node 14, `NG_BUILD_MAX_WORKERS=12`, `NODE_OPTIONS=--max-old-space-size=12288`, `prerender:e2e.numProcesses=8`, `E2E_WORKERS=8`):
 
 | Paso | Duración (reloj) | Resultado |
 | --- | --- | --- |
-| `npm run build:dist` | 2 min 47 s (caché de Angular caliente) | `.dist/` listo, `dist/` intacto |
-| `npm run build:prerender` | 5 min 14 s | `.prerender/` con las 8 rutas, `dist/` intacto |
-| `npm run verify:dist` (1.ª) | 5 min 44 s (suite 313 s) | 66 pruebas en verde, `amblema_qa` sin cambios |
-| `npm run verify:dist` (2.ª) | 6 min 05 s (suite 334 s) | 66 pruebas en verde, `amblema_qa` sin cambios |
-| `npm run verify:mutating` (1.ª) | 16 min 41 s (suite 946 s, más la resiembra final) | 28 pruebas en verde |
-| `npm run verify:mutating` (2.ª) | 16 min 17 s (suite 967 s) | 28 pruebas en verde |
+| `npm run build:dist` + `npm run build:prerender` | ~4 min 30 s – 6 min | `.dist/` y `.prerender/` (8 rutas), `dist/` intacto |
+| `E2E_WORKERS=8 npm run verify:dist` | ~1 min 16 s | 71 pruebas en verde, `amblema_qa` sin cambios |
+| `npm run verify:mutating:dist` | ~5 min 35 s | 30 pruebas en verde |
 
-Una verificación de solo lectura (`verify:dist`) ronda los 6 minutos y una de `mutating`, los 16.
-Una build en frío (sin caché de Angular) tarda bastante más (unos 9 minutos la de `build:dist`).
+Referencia histórica (2026-12-08, máquina de 7,8 GB de RAM, Angular 11, 4 workers): `build:dist` 2 min 47 s, `build:prerender` 5 min 14 s, `verify:dist` ~6 min (66 pruebas), `verify:mutating` ~16 min (28 pruebas).
 
 ## Qué cubre y qué no
 

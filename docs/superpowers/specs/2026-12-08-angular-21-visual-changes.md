@@ -138,3 +138,17 @@ tomada.
   - **Regenerado (1 JSON):** `e2e-playwright/tests/mutating/yearbook.spec.ts-snapshots/yearbook-save-linux.json`. Comparado semánticamente (claves ordenadas y `<id:N>` normalizados): **0 diferencias reales**, únicamente orden de claves de serialización Python (`PYTHONHASHSEED`) tras recrear el contenedor `amblema_development_back` (mismo fenómeno documentado en tareas 2 y 3).
 - **Causa:** migración de `ng2-smart-table` → `angular2-smart-table@2.0.8` y recreación del contenedor backend E2E.
 - **Decisión:** aceptado (sin diffs visuales y 0 diffs semánticos en payloads).
+
+### 2026-12-29 — Task 11: integración de `origin/master` (SEO, WOFF2, `<h1>` y `.result-icon`)
+
+- **Fecha:** 2026-12-29
+- **Fase:** 2 (plan 2, tarea 11: punto de control en Angular 12.2, merge `c5c03818`)
+- **Pantallas:** HTML prerenderizado de 6 rutas públicas (`/`, `/nosotros`, `/padrinos`, `/coordinadores`, `/escuelas`, `/blog`), `blog` escritorio y `home` móvil.
+- **Captura antes / después:**
+  - Regenerados (6 JSON): `e2e-playwright/tests/prerender.spec.ts-snapshots/{home,nosotros,padrinos,coordinadores,escuelas,blog}-linux.json` (actualizaciones de `description`, `og:description`, `twitter:description` desde `web-pages-metadata.ts`, `<h1 class="sr-only">` en `home.json` y `<h1>Blog de AmbLeMa</h1>` + `<p>` en `blog.json`).
+  - Regenerados (2 PNG):
+    - `web.spec.ts-snapshots/blog-linux.png`: +134 px (`2412 → 2546`) por el nuevo `<h1>Blog de AmbLeMa</h1>` + `<p>` en `blog.component.html`.
+    - `web.spec.ts-snapshots/home-mobile-linux.png`: 2373 px en la palabra «Ambiente» por el cambio `<h3>` → `<p class="pillar-title">` en `home.component.html`.
+  - Regenerado (1 JSON de `mutating`): `e2e-playwright/tests/mutating/yearbook.spec.ts-snapshots/yearbook-save-linux.json` (`fe724a6b`, PR #182: preserva `activities[].description: null` al fusionar solicitudes pendientes, incluye `updatedAt` y `logic/math/readingDiagnosticAnalysis: ""` en lapsos 2–3, y omite `groupedSectionsContent` y `environmentalDiagnosticAnalysis` vacíos).
+- **Causa:** 6 commits de `origin/master` (`2cea2832`, `a6c2d3b3`, `f70be8ef`, `f555e6a8`, `15a51bd4`, `fe724a6b`) integrados en el punto de control de fases 1 y 2. Además, se retiraron de `peca-vendor-styles.component.ts` los 11 CSS de Syncfusion/Quill ya incluidos globalmente en `angular.json` para evitar conflicto con Angular 12 / webpack 5.
+- **Decisión:** aceptado (cambios funcionales/SEO ya en `master`, ajenos a la subida); referencias regeneradas con doble verificación posterior.
