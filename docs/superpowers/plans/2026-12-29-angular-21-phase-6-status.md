@@ -3,13 +3,15 @@
 Copia versionada del estado de ejecución del plan
 [`2026-12-29-angular-21-phase-6.md`](2026-12-29-angular-21-phase-6.md).
 
-**Actualizado:** 2026-12-29. **Estado:** **EN CURSO** — Tarea 1 cerrada; iniciando Tarea 2 (migración de los 2 specs de Karma y retiro de Karma/Jasmine).
+**Actualizado:** 2026-12-29. **Estado:** **EN CURSO** — Tareas 1–2 cerradas; iniciando Tarea 3 (limpieza de archivos heredados y `README.md`).
 
 ## Tareas
 
 - [x] **Tarea 1 — Plan y archivo de estado de la Fase 6:** cerrada el 2026-12-29.
-- [ ] **Tarea 2 — Migrar los 2 specs de Karma y retirar Karma/Jasmine:** en curso.
-- [ ] **Tarea 3 — Limpieza de ficheros heredados de despliegue, basura en `src/` y `README.md`:** pendiente.
+- [x] **Tarea 2 — Migrar los 2 specs de Karma y retirar Karma/Jasmine:** cerrada el 2026-12-29.
+  - Hecho: migradas las validaciones de `form-wizard` a `e2e-playwright/tests/form-wizard-validation.spec.ts` (`readonly`, sin envíos); extraído `updatePostsIndex` a `src/app/web/pages/blog/blog-archive/posts-index.helper.ts` con prueba unitaria Node (`tests/posts-index.test.mjs`, `npm test`); retirados `karma.conf.js`, `src/test.ts`, `tsconfig.spec.json`, `src/assets/tests/`, los 2 `.spec.ts`, target `test` de `angular.json`, script `test-coverage` y los 8 paquetes de Karma/Jasmine (`-40` paquetes en `node_modules`).
+  - Verificación: `npm ls --depth=0` limpio; `npm test` **3/3** (`162 ms`); `build:dist`, `build:prerender` y `E2E_WORKERS=4 npm run verify:dist` **73/73** (`117 s`, `amblema_qa unchanged (23 collections)`).
+- [ ] **Tarea 3 — Limpieza de ficheros heredados de despliegue, basura en `src/` y `README.md`:** en curso.
 - [ ] **Tarea 4 — Smoke test con Nginx de producción, transición de caché y rollback:** pendiente.
 - [ ] **Tarea 5 — Punto de control final de la Fase 6:** pendiente.
 

@@ -16,6 +16,7 @@ import { SeoService, ORGANIZATION_SCHEMA, SITE_URL } from "src/app/services/seo.
 import { GlobalService } from "src/app/services/global.service";
 import { Store } from "@ngxs/store";
 import { SetIsLoadingPage } from "src/app/store/actions/web/web.actions";
+import { updatePostsIndex } from "./posts-index.helper";
 @Component({
     selector: "app-blog-archive",
     templateUrl: "./blog-archive.component.html",
@@ -141,23 +142,7 @@ export class BlogArchiveComponent implements OnInit, OnDestroy {
   }
 
   updatePostsIndex(totalNewPosts: number) {
-    const totalCurrentPosts = this.postsIndex.length;
-    if (totalCurrentPosts != totalNewPosts) {
-      const postDiff = totalNewPosts - totalCurrentPosts;
-      const factor = postDiff / Math.abs(postDiff);
-      // If factor is positive add posts indexes, if it's negative remove posts indexes
-      for (
-        let i = totalCurrentPosts * factor;
-        i < totalNewPosts * factor;
-        i++
-      ) {
-        if (factor > 0) {
-          this.postsIndex.push(i + 1);
-        } else {
-          this.postsIndex.splice(i * factor - 1, 1);
-        }
-      }
-    }
+    updatePostsIndex(this.postsIndex, totalNewPosts);
   }
 
   navigateToArchive(params: string) {
