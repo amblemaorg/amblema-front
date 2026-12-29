@@ -3,9 +3,11 @@
 Foto del estado a 2026-12-29: **plan 2 (fases 1 y 2) CERRADO** (11/11 tareas, rama local `angular12`) en **Angular 12.2.17 + Nebular 8.0.0 + Ivy + Chart.js 3.9.1 + NgbDatepicker + ngx-owl-carousel-o 6.0.3 + angular2-smart-table 2.0.8** (sin `ngx-embed-video`, `@ngx-share/core` ni `angular2-counto`; `origin/master` integrado en `c5c03818`). Verificación final: `verify:dist` **71/71 × 2** y `verify:mutating:dist` **30/30 × 2**, `dist/` intacto. Estado detallado: `docs/superpowers/plans/2026-12-17-angular-21-phase-1-2-status.md`.
 
 ## Estado de la rama
-- Rama `actualizacion-stack`, **en `origin` y sincronizada** (`1a058fbb`, 0/0 con
-  `origin/actualizacion-stack` a 2026-12-17; subida con autorización de Fidel).
-  Base `0657c76b` (plan de las fases 0, 0a y 0b), sobre `master` de `f095cafc`.
+- Rama `actualizacion-stack`, **con commits locales pendientes de push a `origin`** (cierre del
+  plan 2 en `07e1e714` + commit de cierre de sesión; el push del 2026-12-29 falló por
+  `ssh: connect to host github.com port 22: Connection timed out`).
+  Rama local `angular12` en `07e1e714`, también pendiente de push a `origin`.
+  Base `0657c76b` (plan de las fases 0, 0a y 0b), con `origin/master` integrado hasta `fe724a6b` (`c5c03818`).
 - El backend (`~/Projects/ROIBACK/amblema---backend`, rama `actualizacion-stack`) sí se subió a
   GitHub el 2026-12-08.
 - Árbol de trabajo limpio salvo lo de este cierre; sin stash.
@@ -49,8 +51,10 @@ Detalle en `e2e-playwright/README.md`, secciones «Defectos previos fijados» y 
 - [x] Host actual: 16 cores / 62 GiB RAM. `docker-compose.dev.yml` y `build-prerender.sh` usan
   `NG_BUILD_MAX_WORKERS=12` y `NODE_OPTIONS=--max-old-space-size=12288`; `angular.json` (`prerender:e2e`)
   usa `numProcesses: 8`; correr `readonly` con `E2E_WORKERS=8 npm run verify:dist` (~76 s).
-- [x] Rama `actualizacion-stack`: commits locales por delante de `origin`, **sin push**. El backend
-  E2E (worktree `amblema---backend-e2e`) tiene 2 commits locales (`224c0db`, `3104ae0`), también sin push.
+- [ ] Ramas `actualizacion-stack` y `angular12`: locales, **pendientes de push a `origin`** (el
+  push del 2026-12-29 falló por `ssh: connect to host github.com port 22: Connection timed out`).
+  El backend E2E (worktree `amblema---backend-e2e`) conserva 2 commits locales (`224c0db`,
+  `3104ae0`) sin push.
 - [ ] Para verificar en otra máquina o con otro agente: `e2e-playwright/SETUP.md`. Un entorno admite
   una sola suite a la vez.
 - [ ] Recursos: con bookcore levantado, el `build:dist` en frío llevó el contenedor a 4,3 GB; mejor
