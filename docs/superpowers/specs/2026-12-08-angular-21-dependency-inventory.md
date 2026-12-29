@@ -223,6 +223,14 @@ ya funciona allí con 21.2). Acciones: **salto N** = actualizar en el salto a An
 - **Higiene npm:** `npm ls --depth=0` limpio sin `--legacy-peer-deps` ni `--force` (se mantiene `"overrides": { "pdfmake-wrapper": { "pdfmake": "$pdfmake" } }` con `pdfmake@0.2.7`).
 - **Pendiente para fase 6 (cierre, despliegue y limpieza):** `prod.Dockerfile` / `vhost-template.conf` (decisión sobre `/index.original.html` con builder `application`), smoke test con Nginx, transición de caché, migración/retiro de Karma y los 2 specs restantes (`form-wizard.component.spec.ts`, `blog-archive.component.spec.ts`), revisión de `xlsx` y build final de producción.
 
+## Estado tras cierre de fase 6 (cierre del stack y smoke test de producción, 2026-12-29)
+
+- **Retirado en fase 6:**
+  - Karma/Jasmine completo (`karma`, `karma-chrome-launcher`, `karma-coverage-istanbul-reporter`, `karma-jasmine`, `karma-jasmine-html-reporter`, `karma-spec-reporter`, `jasmine-core`, `@types/jasmine`; `-40` paquetes en `node_modules`), `karma.conf.js`, `src/test.ts`, `tsconfig.spec.json`, `src/assets/tests/`, target `test` de `angular.json` y script `test-coverage`. La cobertura útil migró a `e2e-playwright/tests/form-wizard-validation.spec.ts` (`readonly`, 2 pruebas / 8 casos) y `tests/posts-index.test.mjs` (`npm test` con Node 22 `node:test`, 3 pruebas sobre `posts-index.helper.ts`).
+  - Ficheros heredados sin uso: `prod.Dockerfile`, `nginx-site.template.conf`, `src/index.template.html` y los 6 bundles compilados viejos en `src/` (`src/{main,runtime,9}-es{5,2015}.*.js`, ~19,7 MB).
+- **Smoke test de producción (`e2e-playwright/tools/smoke-prod.sh` + `tests/smoke/prod-nginx.spec.ts`):** probado `3/3 × 2` con `--configuration=production,prerender` detrás de `devbinaural/nginx-angular:latest` y `vhost-template.conf` intacto (HTML prerenderizado + SEO + Content-Types + 404 real, hidratación SPA + login `/auth/login → /peca`, transición de caché Angular `11 → 21` y rollback `21 → 11` en el mismo origen con 0 errores locales y 0 chunks 404).
+- **Pendiente opcional / despliegue:** build final de producción en `dist/browser` (y retiro de `dist/server`) previa autorización del Ing. Fidel; posible fase 6b futura para limpieza de ESLint (`1489` problemas con `@angular-eslint@21.4.0`, principalmente `prefer-standalone` y `prefer-inject`) y revisión de `xlsx@0.17.5`.
+
 ## Entradas globales de `angular.json`
 
 - `scripts` (`build` y `test`): `jquery.min.js`, `popper.min.js`, `bootstrap.min.js`, `owl.carousel.min.js`.

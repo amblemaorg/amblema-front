@@ -3,7 +3,7 @@
 Copia versionada del estado de ejecución del plan
 [`2026-12-29-angular-21-phase-6.md`](2026-12-29-angular-21-phase-6.md).
 
-**Actualizado:** 2026-12-29. **Estado:** **EN CURSO** — Tareas 1–4 cerradas; ejecutando Tarea 5 (punto de control final de la Fase 6).
+**Actualizado:** 2026-12-29. **Estado:** **CERRADO** — Tareas 1–5 cerradas (actualización a Angular `21.2.28` lista para autorización de build de producción en `dist/browser`).
 
 ## Tareas
 
@@ -17,7 +17,9 @@ Copia versionada del estado de ejecución del plan
 - [x] **Tarea 4 — Smoke test con Nginx de producción, transición de caché y rollback:** cerrada el 2026-12-29.
   - Hecho: añadidos `e2e-playwright/tools/smoke-prod.sh`, `e2e-playwright/tests/smoke/prod-nginx.spec.ts`, proyecto `smoke` condicional (`SMOKE_PROD=1`) en `e2e-playwright/playwright.config.ts` (con `--host-resolver-rules` bloqueando `amblema.org` y excluido de `readonly`/`mutating`) y script `"smoke:prod"` en `e2e-playwright/package.json`. Compila `--configuration=production,prerender` en `/tmp/smoke` con la API local (`localhost:10505`), extrae `HEAD:dist/browser` (Angular 11) y levanta `devbinaural/nginx-angular:latest` con `vhost-template.conf` intacto en `:2108`.
   - Verificación: `npm run smoke:prod` **3/3 × 2** (HTML prerenderizado + SEO + Content-Types + 404 real, hidratación SPA + login `/auth/login → /peca`, transición de caché Angular `11 → 21` y rollback `21 → 11` en el mismo origen con **0 chunks 404, 0 errores locales y 0 fugas a `amblema.org`**). Confirmado que `vhost-template.conf` no requiere modificaciones.
-- [ ] **Tarea 5 — Punto de control final de la Fase 6:** en curso.
+- [x] **Tarea 5 — Punto de control final de la Fase 6:** cerrada el 2026-12-29.
+  - Verificación en limpio (`ng cache clean`): `npm ls --depth=0` limpio (`-40` paquetes tras retirar Karma/Jasmine); `npm test` (Node `node:test`) **3/3** (`209 ms`); `ng lint` **1489 problemas** (`1469` errores, `20` warnings; intacto); `build:dist` `28.9 s` (`23M`), `build:prerender` `39.8 s` (`51M`, 8 rutas); `E2E_WORKERS=4 npm run verify:dist` **73/73 × 2** (`117 s`, `115 s`, `amblema_qa unchanged (23 collections)`); `npm run verify:mutating:dist` **31/31 × 2** (`489 s`, `484 s`, **0 diffs de payload**); `npm run smoke:prod` **3/3 × 2** (`11.1 s`, `11.2 s`, builds `production,prerender` `39.6 s` y `40.8 s`); `dist/` y `vhost-template.conf` intactos.
+  - Documentación actualizada: `docs/superpowers/specs/2026-12-08-angular-21-dependency-inventory.md`, `e2e-playwright/README.md`, `handoff.md` y este archivo.
 
 ## Decisiones aprobadas (2026-12-29)
 

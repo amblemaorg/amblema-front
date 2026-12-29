@@ -36,6 +36,7 @@ contenedor del front, Playwright, builds y verificación), ver [`SETUP.md`](SETU
 | `npm run test:mutating` | Flujos que escriben en `amblema_qa` (proyecto `mutating`, en serie y siempre solo). |
 | `npm run verify:mutating` | Igual, con la guarda de correo y una resiembra completa al terminar (`:2007`). |
 | `npm run verify:mutating:dist` | Igual, contra la build compilada (`:2008`). |
+| `npm run smoke:prod` | Build `--configuration=production,prerender` en `/tmp/smoke` con API local detrás de `devbinaural/nginx-angular:latest` + `vhost-template.conf` (prerender, estáticos, 404, login SPA, transición `11 → 21` y rollback `21 → 11`). |
 | `npm run report` | Abre el informe HTML. |
 
 `E2E_WORKERS` (4 por defecto), `E2E_BASE_URL` y `E2E_API_URL` ajustan la ejecución.
@@ -63,8 +64,9 @@ contenedor del front, Playwright, builds y verificación), ver [`SETUP.md`](SETU
 | Proyecto | Qué hace | Ficheros |
 | --- | --- | --- |
 | `setup` | Login del coordinador QA (`.auth/coordinator.json`). | `tests/auth.setup.ts` |
-| `readonly` | Solo navegación, en paralelo (4 workers). Capturas de la web pública, HTML prerenderizado, área PECA y estructura de los PDF. | `tests/web.spec.ts`, `prerender.spec.ts`, `private-lapse.spec.ts`, `private-school-data.spec.ts`, `private-yearbook.spec.ts`, `pdf.spec.ts`, `smoke-setup.spec.ts` |
+| `readonly` | Solo navegación, en paralelo (4 workers). Capturas de la web pública, validaciones cliente de formularios públicos, HTML prerenderizado, área PECA y estructura de los PDF. | `tests/web.spec.ts`, `form-wizard-validation.spec.ts`, `prerender.spec.ts`, `private-lapse.spec.ts`, `private-school-data.spec.ts`, `private-yearbook.spec.ts`, `pdf.spec.ts`, `smoke-setup.spec.ts` |
 | `mutating` | Flujos con escrituras reales en `amblema_qa`, en serie, con oráculo de escrituras y capturas. | `tests/mutating/` (ver su README) |
+| `smoke` *(solo `SMOKE_PROD=1`)* | Producción con prerender detrás de `devbinaural/nginx-angular:latest` + `vhost-template.conf`, transición de caché Angular `11 → 21` y rollback `21 → 11` (excluye `amblema.org` vía `--host-resolver-rules`). | `tests/smoke/prod-nginx.spec.ts` (`tools/smoke-prod.sh`) |
 
 ## Uso
 
@@ -91,9 +93,10 @@ Medido el 2026-12-29 en el host de 16 cores / 62 GiB RAM (Angular 21.2.28, build
 
 | Paso | Duración (reloj) | Resultado |
 | --- | --- | --- |
-| `npm run build:dist` + `npm run build:prerender` (caché limpio) | ~44 s + ~55 s (~1 min 39 s total) | `.dist/` (23M) y `.prerender/` (51M, 8 rutas), `dist/` intacto |
-| `E2E_WORKERS=4 npm run verify:dist` | ~2 min 17 s – 2 min 27 s | 71 pruebas en verde, `amblema_qa` sin cambios |
-| `npm run verify:mutating:dist` | ~7 min 57 s – 8 min 05 s | 31 pruebas en verde (incluida `quill-editor.spec.ts`) |
+| `npm run build:dist` + `npm run build:prerender` (caché limpio) | ~29 s + ~40 s (~1 min 09 s total) | `.dist/` (23M) y `.prerender/` (51M, 8 rutas), `dist/` intacto |
+| `E2E_WORKERS=4 npm run verify:dist` | ~1 min 55 s – 1 min 57 s | 73 pruebas en verde, `amblema_qa` sin cambios |
+| `npm run verify:mutating:dist` | ~8 min 04 s – 8 min 09 s | 31 pruebas en verde (incluida `quill-editor.spec.ts`) |
+| `npm run smoke:prod` | ~1 min 12 s (~40 s build + ~11 s suite) | 3 pruebas en verde detrás de Nginx real, `dist/` intacto |
 
 Referencia histórica: Angular 17.3.12 / Node 18 (`build:dist + build:prerender` ~33 s + ~45 s, `.dist/` 23M, `.prerender/` 52M, `verify:dist` ~1 min 33 s – 1 min 45 s con 71 pruebas, `verify:mutating:dist` ~6 min 19 s – 6 min 22 s con 30 pruebas); Angular 15.2.10 / Node 16 (`build:dist + build:prerender` ~2 min 26 s caliente / ~5 min frío, `.dist/` 28M, `.prerender/` 63M, `verify:dist` ~1 min 17 s, `verify:mutating:dist` ~5 min 47 s); Angular 12.2.17 / Node 14 (`build:dist + build:prerender` ~4 min 30 s – 6 min, `verify:dist` ~1 min 16 s, `verify:mutating:dist` ~5 min 35 s); Angular 11 en máquina de 7,8 GB de RAM / 4 workers (2026-12-08: `build:dist` 2 min 47 s, `build:prerender` 5 min 14 s, `verify:dist` ~6 min con 66 pruebas, `verify:mutating` ~16 min con 28 pruebas).
 
