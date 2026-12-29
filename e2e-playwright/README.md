@@ -87,15 +87,15 @@ contenedor del front, Playwright, builds y verificación), ver [`SETUP.md`](SETU
 
 ## Duración de una verificación completa
 
-Medido el 2026-12-29 en el host de 16 cores / 62 GiB RAM (Angular 15.2.10, Node 16.20.2, Dart Sass `1.69.7`, `NG_BUILD_MAX_WORKERS=12`, `NODE_OPTIONS=--max-old-space-size=12288`, `prerender:e2e.numProcesses=8`, `E2E_WORKERS=8`):
+Medido el 2026-12-29 en el host de 16 cores / 62 GiB RAM (Angular 17.3.12, builder `application` / esbuild, `@angular/ssr@17.3.17`, Node 18.20.8, Dart Sass `1.69.7`, `NG_BUILD_MAX_WORKERS=12`, `NODE_OPTIONS=--max-old-space-size=12288`, `E2E_WORKERS=8`):
 
 | Paso | Duración (reloj) | Resultado |
 | --- | --- | --- |
-| `npm run build:dist` + `npm run build:prerender` (caché caliente / frío) | ~2 min 26 s / ~5 min | `.dist/` (28M) y `.prerender/` (63M, 8 rutas), `dist/` intacto |
-| `E2E_WORKERS=8 npm run verify:dist` | ~1 min 17 s | 71 pruebas en verde, `amblema_qa` sin cambios |
-| `npm run verify:mutating:dist` | ~5 min 47 s | 30 pruebas en verde |
+| `npm run build:dist` + `npm run build:prerender` (caché limpio) | ~33 s + ~45 s (~1 min 18 s total) | `.dist/` (23M) y `.prerender/` (52M, 8 rutas), `dist/` intacto |
+| `E2E_WORKERS=8 npm run verify:dist` | ~1 min 33 s – 1 min 45 s | 71 pruebas en verde, `amblema_qa` sin cambios |
+| `npm run verify:mutating:dist` | ~6 min 19 s – 6 min 22 s | 30 pruebas en verde |
 
-Referencia histórica: Angular 12.2.17 / Node 14 en el mismo host (`build:dist + build:prerender` ~4 min 30 s – 6 min, `verify:dist` ~1 min 16 s, `verify:mutating:dist` ~5 min 35 s); Angular 11 en máquina de 7,8 GB de RAM / 4 workers (2026-12-08: `build:dist` 2 min 47 s, `build:prerender` 5 min 14 s, `verify:dist` ~6 min con 66 pruebas, `verify:mutating` ~16 min con 28 pruebas).
+Referencia histórica: Angular 15.2.10 / Node 16 (`build:dist + build:prerender` ~2 min 26 s caliente / ~5 min frío, `.dist/` 28M, `.prerender/` 63M, `verify:dist` ~1 min 17 s, `verify:mutating:dist` ~5 min 47 s); Angular 12.2.17 / Node 14 (`build:dist + build:prerender` ~4 min 30 s – 6 min, `verify:dist` ~1 min 16 s, `verify:mutating:dist` ~5 min 35 s); Angular 11 en máquina de 7,8 GB de RAM / 4 workers (2026-12-08: `build:dist` 2 min 47 s, `build:prerender` 5 min 14 s, `verify:dist` ~6 min con 66 pruebas, `verify:mutating` ~16 min con 28 pruebas).
 
 ## Qué cubre y qué no
 
@@ -202,14 +202,11 @@ aborta y hace fallar la prueba: hay que añadirlo a `ABORTED_HOSTS` si es legít
   script detecta ambos casos. Con Angular 11 (webpack AOT) tarda unos 3 minutos con la caché caliente y hasta unos 9 en frío.
 - `build-prerender.sh` escribe `.prerender-routes.txt` (rutas públicas; el slug de la escuela
   y el id del post Quill 2 se consultan en `localhost:10505`, así que el backend debe estar
-  levantado con la semilla `--with-webcontent`), ejecuta `ng run amblema-web:prerender:e2e`
-  en el contenedor (configuraciones `e2e` de `angular.json`: AOT, salida en
-  `/tmp/e2e-prerender`, 2 procesos) y copia el resultado a `.prerender/`. Regenerarlo cuando
-  cambie `src/` o la semilla. Pasa `NG_BUILD_MAX_WORKERS=2` y `--max-old-space-size=3072` (un
-  primer build AOT murió por OOM) y `NODE_PATH=/app/node_modules` (el bundle del servidor
-  está en `/tmp` y necesita `domino`). Nunca con la suite en marcha (7,8 GB de RAM). Aplica
-  las mismas guardas que `build-dist.sh` y además falla si cambia `dist/`,
-  `src/sitemap.xml` o `prerender-routes.txt`.
+  levantado con la semilla `--with-webcontent`), ejecuta `ng build --configuration=e2e,e2e-prerender --output-path=/tmp/e2e-prerender`
+  en el contenedor (builder `application` con `@angular/ssr`, AOT, sin `fileReplacements`, rutas desde
+  `e2e-playwright/.prerender-routes.txt`, `discoverRoutes: false`, `ssr: false`) y copia `/tmp/e2e-prerender/browser`
+  a `.prerender/`. Regenerarlo cuando cambie `src/` o la semilla. Aplica las mismas guardas que `build-dist.sh`
+  y además falla si cambia `dist/`, `src/sitemap.xml` o `prerender-routes.txt`.
 - `serve-dist.js <dir> <puerto>` sirve el fichero, o `<ruta>/index.html` si existe, o el
   `index.html` raíz (como el `try_files` de producción), para poder servir también el
   prerender.
