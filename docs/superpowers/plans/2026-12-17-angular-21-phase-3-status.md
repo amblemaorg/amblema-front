@@ -3,7 +3,7 @@
 Copia versionada del estado de ejecución del plan
 [`2026-12-17-angular-21-phase-3.md`](2026-12-17-angular-21-phase-3.md).
 
-**Actualizado:** 2026-12-29. **Estado:** **EN CURSO — Tareas 1–4 cerradas** (`angular13` en `3bb73d63`, ESLint en `ff09f93e`, Node 16 + `sass` en `20212bd0`, `angular14` en el commit actual); lista para iniciar Tarea 5 (Angular `14.3 → 15.2`).
+**Actualizado:** 2026-12-29. **Estado:** **EN CURSO — Tareas 1–5 cerradas** (`angular13` en `3bb73d63`, ESLint en `ff09f93e`, Node 16 + `sass` en `20212bd0`, `angular14` en `c0682b67`, Angular 15.2 en el commit actual); lista para Tarea 6 (punto de control de la fase 3).
 
 ## Tareas
 
@@ -33,7 +33,12 @@ Copia versionada del estado de ejecución del plan
   - Hecho (NGXS 3.8): `NgxsModule.forRoot` verificado en `AppModule`; comportamiento idéntico en toda la suite sin requerir cambios de `selectorOptions`.
   - Verificación: `build:dist && build:prerender` OK (8 rutas, 65M, `dist/` intacto); `E2E_WORKERS=8 npm run verify:dist` **71/71** en 76 s (`amblema_qa unchanged (23 collections)`, **0 regeneraciones**); `npm run verify:mutating:dist` **30/30** en 345 s (**0 diffs de payload**, **0 regeneraciones**).
   - Rama local `angular14` creada en el commit de cierre (sin push).
-- [ ] **Tarea 5 — Angular 14.3 → 15.2:** pendiente.
+- [x] **Tarea 5 — Angular 14.3 → 15.2:** cerrada el 2026-12-29.
+  - Hecho: `@angular/*` `15.2.10`, CLI / build-angular `15.2.11`, `@angular/cdk` `15.2.9`, `typescript` `4.9.5`, `@nebular/{theme,auth,eva-icons}` `11.0.1`, `@ng-bootstrap/ng-bootstrap` `14.2.0`, `@ng-select/ng-select` `10.0.4`, `ngx-owl-carousel-o` `15.0.2`, `ngx-quill` `21.0.2`, `@fortawesome/angular-fontawesome` `0.12.1`, `angular-svg-icon` `15.0.0`, `ng-recaptcha` `11.0.0`, `ngx-toastr` `16.2.0`, `@nguniversal/{builders,express-engine,common}` `15.2.1`, `@angular-builders/custom-webpack` `15.0.0`, `@angular-eslint/*` `15.2.1` (`@typescript-eslint/*@^5.43.0`, `eslint@^8.28.0`). Sin `--force` ni `--legacy-peer-deps`; versiones congeladas ajenas intactas.
+  - Hecho: migraciones `--migrate-only` de `@angular/core` (retirado `relativeLinkResolution` en `app-routing.module.ts`), `@angular/cli` (retirado `renderModule` de `src/main.server.ts`, actualizado `src/test.ts`, `tsconfig.json` `target: ES2022` y `useDefineForClassFields: false`), `@angular/cdk` y `@angular-eslint/schematics`. Retirada la opción obsoleta `bundleDependencies` del target `server` en `angular.json`.
+  - Hecho (Sass sin `~`): retirado prefijo `~` en `@import` de `src/assets/scss/_responsive.scss` y `src/styles.scss`.
+  - Hecho (`@angular/router@15`): en navegación directa `ngOnInit()` se ejecuta antes de `NavigationEnd`, dejando `UrlLapse = ""` y provocando `TypeError` en las páginas de lapso que no inicializaban `UrlLapse` desde `this.router.url`. Inicializado `this.UrlLapse = this.router.url.substr(12, 1)` en `ngOnInit()` en las 8 páginas afectadas (`math-olympics`, `reading-olympics`, `amblemoneda`, `annual-convention`, `initial-workshop`, `scheduling-planning`, `annual-convention-preparation`, `special-activity`), igual que `initial-diagnostic-page`.
+  - Verificación: `build:dist && build:prerender` OK (8 rutas, 63M, `dist/` intacto); `E2E_WORKERS=8 npm run verify:dist` **71/71** en 76 s (`amblema_qa unchanged (23 collections)`, **0 regeneraciones**); `npm run verify:mutating:dist` **30/30** en 347 s (**0 diffs de payload**, **0 regeneraciones**).
 - [ ] **Tarea 6 — Punto de control de la fase 3:** pendiente.
 
 ## Para retomar

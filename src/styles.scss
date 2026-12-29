@@ -3,8 +3,8 @@
 @import './assets/scss/scrollBar';
 @import './assets/scss/angular2-smart-table';
 
-@import '~ngx-toastr/toastr',
-  '~bootstrap/scss/print', '~bootstrap/scss/reboot', '~bootstrap/scss/type';
+@import 'ngx-toastr/toastr',
+  'bootstrap/scss/print', 'bootstrap/scss/reboot', 'bootstrap/scss/type';
 @import './assets/scss/fonts';
 
 @media (max-width: 575px) {

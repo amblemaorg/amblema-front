@@ -79,9 +79,8 @@ const routes: Routes = [
   declarations: [RedirectionComponent],
   imports: [
     RouterModule.forRoot(routes, {
-      scrollPositionRestoration: 'enabled',
-      relativeLinkResolution: 'legacy',
-    }),
+    scrollPositionRestoration: 'enabled'
+}),
   ],
   exports: [RouterModule],
 })

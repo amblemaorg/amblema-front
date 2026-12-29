@@ -57,6 +57,7 @@ export class MathOlympicsPageComponent
   }
 
   ngOnInit() {
+    this.UrlLapse = this.router.url.substr(12, 1);
     this.getInfo();
   }
 

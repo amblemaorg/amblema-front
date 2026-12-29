@@ -170,7 +170,6 @@
             "outputPath": "dist/server",
             "main": "src/main.server.ts",
             "tsConfig": "tsconfig.server.json",
-            "bundleDependencies": "all",
             "customWebpackConfig": {
               "path": "universal-webpack.server.config.js",
               "mergeStrategies": {
@@ -238,5 +237,13 @@
     "schematicCollections": [
       "@angular-eslint/schematics"
     ]
+  },
+  "schematics": {
+    "@angular-eslint/schematics:application": {
+      "setParserOptionsProject": true
+    },
+    "@angular-eslint/schematics:library": {
+      "setParserOptionsProject": true
+    }
   }
 }
