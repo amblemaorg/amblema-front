@@ -1,9 +1,9 @@
-import { FormGroup } from "@angular/forms";
+import { UntypedFormGroup } from "@angular/forms";
 
 export function structureData(
   formType: string,
   formsContent,
-  cf: FormGroup,
+  cf: UntypedFormGroup,
   extraData?
 ) {
   const data = {

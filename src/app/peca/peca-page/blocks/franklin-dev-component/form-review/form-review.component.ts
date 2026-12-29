@@ -1,6 +1,6 @@
 import { Component, OnInit, Output, EventEmitter } from '@angular/core';
 import { PresentationalBlockComponent } from '../../page-block.component';
-import { FormGroup, FormControl, AbstractControl, ValidatorFn } from '@angular/forms';
+import { UntypedFormGroup, UntypedFormControl, AbstractControl, ValidatorFn } from '@angular/forms';
 import smartTableImageConfig from './table-images-config.js';
 import { LocalDataSource } from 'angular2-smart-table';
 import { ImgHelper } from '../../../../../helpers/img.helper';
@@ -83,7 +83,7 @@ export class FormReviewComponent
       | false;
     };
   };
-  form: FormGroup;
+  form: UntypedFormGroup;
   tableImages: any = smartTableImageConfig;
   source: LocalDataSource = new LocalDataSource();
 
@@ -361,9 +361,9 @@ export class FormReviewComponent
       }
     }
 
-    this.form = new FormGroup({
-      description: new FormControl(descriptionValue, validators),
-      inputImg: new FormControl(inputImgValue),
+    this.form = new UntypedFormGroup({
+      description: new UntypedFormControl(descriptionValue, validators),
+      inputImg: new UntypedFormControl(inputImgValue),
     });
 
     if (fields.description && fields.description.disabled) {

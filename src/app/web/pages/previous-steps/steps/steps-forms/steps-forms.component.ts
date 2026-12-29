@@ -8,7 +8,7 @@ import {
   ElementRef,
   OnDestroy,
 } from "@angular/core";
-import { FormBuilder, Validators } from "@angular/forms";
+import { UntypedFormBuilder, Validators } from "@angular/forms";
 import {
   StateInfo,
   MunicipalityInfo,
@@ -241,7 +241,7 @@ export class StepsFormsComponent implements OnInit, OnDestroy {
   makingRequest = false;
   glbls: any;
   constructor(
-    private fb: FormBuilder,
+    private fb: UntypedFormBuilder,
     private stepsService: StepsService,
     private globals: GlobalService,
     private mapsLoader: GoogleMapsLoaderService

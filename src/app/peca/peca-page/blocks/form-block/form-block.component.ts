@@ -5,10 +5,10 @@ import { DomSanitizer } from "@angular/platform-browser";
 import { PresentationalBlockComponent } from "../page-block.component";
 import {
   AbstractControl,
-  FormArray,
-  FormBuilder,
+  UntypedFormArray,
+  UntypedFormBuilder,
   FormControl,
-  FormGroup,
+  UntypedFormGroup,
   Validators,
   ValidatorFn,
 } from "@angular/forms";
@@ -123,7 +123,7 @@ export class FormBlockComponent
 
   private subscription: Subscription = new Subscription();
 
-  componentForm: FormGroup;
+  componentForm: UntypedFormGroup;
   goals: any;
   fields: string[];
   doubleFields = {};
@@ -170,7 +170,7 @@ export class FormBlockComponent
 
   constructor(
     private store: Store,
-    private fb: FormBuilder,
+    private fb: UntypedFormBuilder,
     private toastr: ToastrService,
     private globals: GlobalService,
     private fetcher: HttpFetcherService,
@@ -1842,12 +1842,12 @@ export class FormBlockComponent
       );
   }
 
-  private buildFormGroup(formContent: any): FormGroup {
+  private buildFormGroup(formContent: any): UntypedFormGroup {
     const formControls = this.getFormGroupControls(formContent);
     return this.fb.group(formControls);
   }
 
-  private buildGroupControl(item_grouped): FormGroup {
+  private buildGroupControl(item_grouped): UntypedFormGroup {
     // for building formgroup for add image container
     const formControls = this.getFormControlProperty(item_grouped);
     return this.fb.group(formControls);
@@ -2086,7 +2086,7 @@ export class FormBlockComponent
   }
 
   // submitting forms
-  onSubmitForm(cf: FormGroup) {
+  onSubmitForm(cf: UntypedFormGroup) {
     //cf: component form
     const showErrorPassword =
       this.settings.formType === "actualizarPadrino" ||
@@ -3230,9 +3230,9 @@ export class FormBlockComponent
   }
 
   onCheckboxChange(e, formControlName: string) {
-    let checkArray: FormArray = this.componentForm.get(
+    let checkArray: UntypedFormArray = this.componentForm.get(
       formControlName
-    ) as FormArray;
+    ) as UntypedFormArray;
 
     if (e.target.id === "markAll") {
       if (e.target.checked) {
@@ -3390,7 +3390,7 @@ class MathOlympicFormBlock extends FormBlock implements FormBlockAbstract {
     options: FormBlockOptions,
     public dep?: {
       fetcher: HttpFetcherService;
-      formBuilder: FormBuilder;
+      formBuilder: UntypedFormBuilder;
       toastr: ToastrService;
       globals: GlobalService;
       store: Store;
@@ -3447,7 +3447,7 @@ class MathOlympicFormBlock extends FormBlock implements FormBlockAbstract {
 
   // Think if add to father class
 
-  async onSubmit(cf: FormGroup, toDelete = false) {
+  async onSubmit(cf: UntypedFormGroup, toDelete = false) {
     if (!toDelete) {
       this.addStudentsByLots(cf);
     }
@@ -3457,7 +3457,7 @@ class MathOlympicFormBlock extends FormBlock implements FormBlockAbstract {
     }
   }
 
-  private async deleteStudentsByLots(cf: FormGroup) {
+  private async deleteStudentsByLots(cf: UntypedFormGroup) {
     const extraData = this.custom.settings.extraData;
     const { lapseNumber, students, pecaId } = extraData;
     const olympicsType = extraData.olympicsType || 'math';
@@ -3486,7 +3486,7 @@ class MathOlympicFormBlock extends FormBlock implements FormBlockAbstract {
     this.isLoading = false;
   }
 
-  private async addStudentsByLots(cf: FormGroup) {
+  private async addStudentsByLots(cf: UntypedFormGroup) {
     const extraData = this.custom.settings.extraData;
     const { lapseNumber, pecaId } = extraData;
     const olympicsType = extraData.olympicsType || 'math';

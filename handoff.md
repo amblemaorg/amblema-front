@@ -1,11 +1,11 @@
 # handoff — amblema-front
 
-Foto del estado a 2026-12-29: **plan 3 (fase 3) EN CURSO — Tareas 1, 2 y 3 cerradas** (`angular13` en `3bb73d63`, ESLint en `ff09f93e`, Node 16 + `sass` en el último commit): **Angular 13.4.0 + Nebular 9.0.3 + `@nguniversal/*` 13.1.1 (sin `module-map-ngfactory-loader`) + ESLint 13.5.0 + Node 16.20.2 (npm 8.19.4, lockfile v2) + Dart Sass (`sass@1.69.7`)** (recuento inicial ESLint sin corregir: **284 problemas — 264 errores, 20 warnings, 43 autofixables**; imagen Node 14 respaldada como `amblema-front-node14`). Verificación tras cada tarea: Tarea 1 `verify:dist` **71/71** (75 s, 0 regeneraciones) y `verify:mutating:dist` **30/30** (345 s, 0 diffs de payload); Tarea 2 `verify:dist` **71/71** (77 s, 0 regeneraciones); Tarea 3 `verify:dist` **71/71** (75 s, 0 regeneraciones) y `verify:mutating:dist` **30/30** (346 s, 0 diffs de payload); `dist/` intacto. Estado detallado: `docs/superpowers/plans/2026-12-17-angular-21-phase-3-status.md`. Plan 2 (fases 1 y 2) cerrado previamente en rama local `angular12` (`07e1e714`).
+Foto del estado a 2026-12-29: **plan 3 (fase 3) EN CURSO — Tareas 1–4 cerradas** (`angular13` en `3bb73d63`, ESLint en `ff09f93e`, Node 16 + `sass` en `20212bd0`, `angular14` en el último commit): **Angular 14.3.0 + Nebular 10.0.0 + `@nguniversal/*` 14.2.1 + RxJS 7.8.1 + NGXS 3.8.2 + `ngx-quill` 20.0.1 + `@ng-bootstrap/ng-bootstrap` 13.1.1 + `ng2-charts` 4.1.1 + ESLint 14.4.0 + Node 16.20.2 + Dart Sass (`sass@1.69.7`)**. Verificación Tarea 4: `verify:dist` **71/71** (76 s, 0 regeneraciones) y `verify:mutating:dist` **30/30** (345 s, 0 diffs de payload); `dist/` intacto. Estado detallado: `docs/superpowers/plans/2026-12-17-angular-21-phase-3-status.md`. Plan 2 (fases 1 y 2) cerrado previamente en rama local `angular12` (`07e1e714`).
 
 ## Estado de la rama
-- Rama `actualizacion-stack`, **con commits locales pendientes de push a `origin`** (Tareas 1–3 de fase 3 en `ec1e6400`, `3bb73d63`, `ff09f93e` y el commit de Node 16 + `sass`; el push del 2026-12-29 falló por
+- Rama `actualizacion-stack`, **con commits locales pendientes de push a `origin`** (Tareas 1–4 de fase 3 en `ec1e6400`, `3bb73d63`, `ff09f93e`, `20212bd0` y el commit de `angular14`; el push del 2026-12-29 falló por
   `ssh: connect to host github.com port 22: Connection timed out`).
-  Ramas locales `angular12` (`07e1e714`) y `angular13` (`3bb73d63`), también pendientes de push a `origin`.
+  Ramas locales `angular12` (`07e1e714`), `angular13` (`3bb73d63`) y `angular14`, también pendientes de push a `origin`.
   Base `0657c76b` (plan de las fases 0, 0a y 0b), con `origin/master` integrado hasta `fe724a6b` (`c5c03818`).
 - El backend (`~/Projects/ROIBACK/amblema---backend`, rama `actualizacion-stack`) sí se subió a
   GitHub el 2026-12-08.
@@ -45,7 +45,7 @@ Detalle en `e2e-playwright/README.md`, secciones «Defectos previos fijados» y 
   anuario es raster: recomendable una comparación de píxeles antes de cambiar de librería de PDF.
 
 ## Próxima sesión
-- [ ] **Siguiente paso concreto: ejecutar Tarea 4 del Plan 3 (`docs/superpowers/plans/2026-12-17-angular-21-phase-3.md`)** — Angular `13.4 → 14.3`, RxJS 7, NGXS 3.8, `ngx-quill` 20, `@ng-bootstrap/ng-bootstrap` 13 (+ `@popperjs/core`), `ng2-charts` 4 y `ngx-image-compress` 18, y continuar Tareas 5–6 (Angular `14.3 → 15.2`, Nebular 11, punto de control fase 3).
+- [ ] **Siguiente paso concreto: ejecutar Tarea 5 del Plan 3 (`docs/superpowers/plans/2026-12-17-angular-21-phase-3.md`)** — Angular `14.3 → 15.2`, Nebular 11 (revisar imports Sass sin `~`), `ngx-owl-carousel-o@15.0.2`, `@nguniversal/*@15.2.1`, y luego Tarea 6 (punto de control fase 3).
   - Estado versionado: `docs/superpowers/plans/2026-12-17-angular-21-phase-3-status.md`.
 - [x] Host actual: 16 cores / 62 GiB RAM. `docker-compose.dev.yml` y `build-prerender.sh` usan
   `NG_BUILD_MAX_WORKERS=12` y `NODE_OPTIONS=--max-old-space-size=12288`; `angular.json` (`prerender:e2e`)

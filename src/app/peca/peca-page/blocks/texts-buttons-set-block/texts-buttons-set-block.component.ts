@@ -11,7 +11,7 @@ import { PecaState } from "../../../../store/states/peca/peca.state";
 import { textsAndButtonsAdaptBody } from "./tb-body-adapter";
 import { VideoEmbedService } from "src/app/services/video-embed.service";
 import { DomSanitizer } from "@angular/platform-browser";
-import { FormBuilder } from "@angular/forms";
+import { UntypedFormBuilder } from "@angular/forms";
 import { NgbDateStruct } from "@ng-bootstrap/ng-bootstrap";
 import { toNgbDateStruct } from "../../../../services/ngb-date-config";
 import { saveAs } from "file-saver";
@@ -217,7 +217,7 @@ export class TextsButtonsSetBlockComponent
     private toastr: ToastrService,
     private embedService: VideoEmbedService,
     private sanitizer: DomSanitizer,
-    private fb: FormBuilder,
+    private fb: UntypedFormBuilder,
     private location: Location
   ) {
     this.type = "presentational";

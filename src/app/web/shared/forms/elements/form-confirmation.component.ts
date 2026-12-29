@@ -1,5 +1,5 @@
 import { Component, OnInit, Input, Output, EventEmitter } from '@angular/core';
-import { FormControl, FormGroup } from '@angular/forms';
+import { FormControl, UntypedFormGroup } from '@angular/forms';
 
 @Component({
   selector: 'web-form-confirmation',
@@ -49,7 +49,7 @@ export class FormConfirmationComponent implements OnInit {
   @Input() label: string;
   @Input() name: string;
   @Input() options: { positive: any, negative: any };
-  @Input() formGroup: FormGroup;
+  @Input() formGroup: UntypedFormGroup;
   //@Output() change: EventEmitter<boolean> = new EventEmitter<boolean>();
   constructor() { }
 

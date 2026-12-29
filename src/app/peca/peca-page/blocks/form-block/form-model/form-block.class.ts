@@ -1,9 +1,9 @@
 import { ElementRef } from "@angular/core";
 import {
   AbstractControl,
-  FormArray,
-  FormControl,
-  FormGroup,
+  UntypedFormArray,
+  UntypedFormControl,
+  UntypedFormGroup,
 } from "@angular/forms";
 
 export interface FormBlockField {
@@ -81,24 +81,24 @@ export class FormBlock {
   protected onCheckboxChange(
     target: any | NodeList,
     formControlName: string,
-    formGroup: FormGroup
+    formGroup: UntypedFormGroup
   ) {
-    const checkArray: FormArray = formGroup.get(formControlName) as FormArray;
+    const checkArray: UntypedFormArray = formGroup.get(formControlName) as UntypedFormArray;
 
     if (NodeList.prototype.isPrototypeOf(target)) {
       checkArray.clear();
       target.forEach((targetEach) => {
-        checkArray.push(new FormControl(targetEach.value));
+        checkArray.push(new UntypedFormControl(targetEach.value));
       });
 
       return checkArray;
     }
 
     if (target.checked) {
-      checkArray.push(new FormControl(target.value));
+      checkArray.push(new UntypedFormControl(target.value));
     } else {
       let i: number = 0;
-      checkArray.controls.forEach((item: FormControl) => {
+      checkArray.controls.forEach((item: UntypedFormControl) => {
         if (item.value == target.value) {
           checkArray.removeAt(i);
           return;
@@ -146,5 +146,5 @@ export class FormBlock {
     return this.fields[key];
   }
 
-  onSubmit(cf: FormGroup) {}
+  onSubmit(cf: UntypedFormGroup) {}
 }

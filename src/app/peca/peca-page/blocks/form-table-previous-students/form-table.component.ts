@@ -1,6 +1,6 @@
 import { Component, OnInit, AfterViewChecked } from "@angular/core";
 import { PresentationalBlockComponent } from "../page-block.component";
-import { FormGroup, FormControl, Validators } from "@angular/forms";
+import { UntypedFormGroup, UntypedFormControl, Validators } from "@angular/forms";
 import { TABLE_DEFAULT_SETTINGS as smartTableStudentsConfig } from "./table-students-config";
 import { LocalDataSource } from "angular2-smart-table";
 import { MESSAGES } from "../../../../web/shared/forms/validation-messages";
@@ -81,8 +81,8 @@ export class FormTableComponent
   showTable: boolean = true;
   allSelected: boolean;
 
-  form1: FormGroup;
-  form2: FormGroup;
+  form1: UntypedFormGroup;
+  form2: UntypedFormGroup;
   fields1: string[];
   fields2: string[];
 
@@ -148,9 +148,9 @@ export class FormTableComponent
     this.fillTable();
 
     ["1", "2"].forEach((num) => {
-      this[`form${num}`] = new FormGroup(
+      this[`form${num}`] = new UntypedFormGroup(
         this[`fields${num}`].reduce((fields, field) => {
-          fields[field] = new FormControl("", [Validators.required]);
+          fields[field] = new UntypedFormControl("", [Validators.required]);
           return fields;
         }, {})
       );
@@ -338,7 +338,7 @@ export class FormTableComponent
       this.fillSections(this.settings.fields.sectionKey, event.id, type);
   }
 
-  hasErrors(form: FormGroup, field: string): string | null {
+  hasErrors(form: UntypedFormGroup, field: string): string | null {
     const errors: any = form.get(field).errors;
     if (errors) {
       return errors.required ? MESSAGES.REQUIRED_MESSAGE : null;

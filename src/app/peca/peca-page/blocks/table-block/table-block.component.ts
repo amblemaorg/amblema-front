@@ -15,7 +15,7 @@ import { NG2_SMART_TABLE_DEFAULT_SETTINGS as defaultSettings } from "./ng2-smart
 import { LocalDataSource } from "angular2-smart-table";
 import { GlobalService } from "../../../../services/global.service";
 import { Subscription } from "rxjs";
-import { FormGroup, FormControl, Validators } from "@angular/forms";
+import { UntypedFormGroup, UntypedFormControl, Validators } from "@angular/forms";
 import cloneDeep from "lodash/cloneDeep";
 import localeEs from "@angular/common/locales/es-VE";
 import { registerLocaleData } from "@angular/common";
@@ -114,7 +114,7 @@ export class TableBlockComponent
   // permisos (data.hiddenColumns) sin mutar el objeto de configuración compartido.
   private baseColumns: { [key: string]: any } | null = null;
 
-  promoteForm: FormGroup;
+  promoteForm: UntypedFormGroup;
   promoteFields: string[] = [];
   showSelectGrades0: boolean = true;
   showSelectSections0: boolean = true;
@@ -470,9 +470,9 @@ export class TableBlockComponent
     if (data) {
       this.promoteFields = Object.keys(data.promoteData);
 
-      this.promoteForm = new FormGroup(
+      this.promoteForm = new UntypedFormGroup(
         this.promoteFields.reduce((fields, prField) => {
-          fields[prField] = new FormControl("", [Validators.required]);
+          fields[prField] = new UntypedFormControl("", [Validators.required]);
           return fields;
         }, {})
       );
@@ -748,7 +748,7 @@ export class TableBlockComponent
     this.fetchActions(false, requestData, body);
   }
 
-  hasErrors(form: FormGroup, field: string): string | null {
+  hasErrors(form: UntypedFormGroup, field: string): string | null {
     const errors: any = form.get(field).errors;
     if (errors) {
       return errors.required ? MESSAGES.REQUIRED_MESSAGE : null;

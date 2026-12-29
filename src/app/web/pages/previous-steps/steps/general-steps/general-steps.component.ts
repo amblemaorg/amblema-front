@@ -11,7 +11,7 @@ import {
 } from "@angular/core";
 import { isPlatformBrowser } from "@angular/common";
 import { VideoEmbedService } from "src/app/services/video-embed.service";
-import { FormBuilder } from "@angular/forms";
+import { UntypedFormBuilder } from "@angular/forms";
 import { faChevronDown } from "@fortawesome/free-solid-svg-icons";
 import { DomSanitizer } from "@angular/platform-browser";
 import { Step } from "../../../../../models/steps/previous-steps.model";
@@ -596,7 +596,7 @@ export class StatusSelectorComponent implements OnInit {
     status: [""],
   });
 
-  constructor(private fb: FormBuilder) {}
+  constructor(private fb: UntypedFormBuilder) {}
 
   ngOnInit() {
     this.formFiller();

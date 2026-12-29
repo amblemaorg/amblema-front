@@ -10,7 +10,7 @@ import {
 }
 from '../custom-validators';
 import { MESSAGES } from '../validation-messages';
-import { ReactiveFormsModule, FormsModule, FormBuilder } from '@angular/forms';
+import { ReactiveFormsModule, FormsModule, UntypedFormBuilder } from '@angular/forms';
 import { NgSelectModule } from '@ng-select/ng-select';
 import { FormConfirmationComponent } from '../elements/form-confirmation.component';
 import { FormValidationComponent } from '../elements/form-validation.component';
@@ -127,7 +127,7 @@ describe('FormWizardComponent', () => {
         RecaptchaV3Module
       ],
       providers: [
-        FormBuilder,
+        UntypedFormBuilder,
         ReCaptchaV3Service,
         { provide: RECAPTCHA_V3_SITE_KEY, useValue: environment.recaptchaKey },
         { provide: RECAPTCHA_NONCE, useValue: environment.recaptchaNonce },

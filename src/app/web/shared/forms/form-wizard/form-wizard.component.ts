@@ -12,10 +12,10 @@ import {
 } from "@angular/core";
 import { isPlatformBrowser } from "@angular/common";
 import {
-  FormBuilder,
-  FormGroup,
+  UntypedFormBuilder,
+  UntypedFormGroup,
   Validators,
-  FormControl,
+  UntypedFormControl,
 } from "@angular/forms";
 import { isNullOrUndefined } from "src/app/services/type-guards";
 import { ToastrService } from "ngx-toastr";
@@ -49,7 +49,7 @@ export class FormWizardComponent implements OnInit, OnDestroy {
   stepsContent: Array<any>;
   dataToSubmit: any = null;
   fields: Array<Array<string>>;
-  formWizard: Array<FormGroup>;
+  formWizard: Array<UntypedFormGroup>;
   isSubmitting: boolean = false;
   recaptchaSubscription: Subscription;
   isBrowser;
@@ -67,7 +67,7 @@ export class FormWizardComponent implements OnInit, OnDestroy {
   // END-MAPA--------------------------------------------------
 
   constructor(
-    private fb: FormBuilder,
+    private fb: UntypedFormBuilder,
     private toastr: ToastrService,
     private recaptchaService: ReCaptchaV3Service,
     @Inject(PLATFORM_ID) private platformId, // private fetcher: HttpFetcherService,
@@ -467,7 +467,7 @@ export class FormWizardComponent implements OnInit, OnDestroy {
     return isTypeof;
   }
 
-  private buildFormGroupStep(stepContent: any): FormGroup {
+  private buildFormGroupStep(stepContent: any): UntypedFormGroup {
     const formControls = this.getFormGroupControls(stepContent);
     return this.fb.group(formControls);
   }
@@ -547,7 +547,7 @@ export class FormWizardComponent implements OnInit, OnDestroy {
 
   public updateDataToSubmit(): void {
     this.dataToSubmit = this.formWizard.reduce(
-      (dataGathered, currentForm: FormGroup, i) => {
+      (dataGathered, currentForm: UntypedFormGroup, i) => {
         let currentFormValues = {};
         if (this.isStepWriteable(i)) {
           currentFormValues = { ...this.getFormGroupValues(currentForm) };
@@ -596,7 +596,7 @@ export class FormWizardComponent implements OnInit, OnDestroy {
     }
   }
 
-  private getFormGroupValues(form: FormGroup): object {
+  private getFormGroupValues(form: UntypedFormGroup): object {
     const formDataValues = {};
     Object.entries(form.value).map((field) => {
       // Destructuring array into variables with names
@@ -631,7 +631,7 @@ export class FormWizardComponent implements OnInit, OnDestroy {
 
   public isValid(): boolean {
     return this.formWizard.reduce(
-      (validFlag: boolean, formStep: FormGroup, i) => {
+      (validFlag: boolean, formStep: UntypedFormGroup, i) => {
         if (this.isStepWriteable(i)) {
           return validFlag && formStep.valid;
         }
@@ -676,7 +676,7 @@ export class FormWizardComponent implements OnInit, OnDestroy {
     });
   }
 
-  private resetDependentControlValue(fieldConfig: any, control: FormControl) {
+  private resetDependentControlValue(fieldConfig: any, control: UntypedFormControl) {
     if (!control) return;
     if (fieldConfig.type === "confirmation") {
       control.setValue(false, { emitEvent: true });
@@ -721,7 +721,7 @@ export class FormWizardComponent implements OnInit, OnDestroy {
     }, object);
   }
 
-  private getFormControlInFormWizard(name: string): FormControl {
+  private getFormControlInFormWizard(name: string): UntypedFormControl {
     let formControl = null;
     this.formWizard.map((formStep) => {
       if (formStep.controls[name]) formControl = formStep.controls[name];
@@ -825,7 +825,7 @@ export class FormWizardComponent implements OnInit, OnDestroy {
         }, 2000);
       }
     }
-    this.formWizard.map((wizardFormStep: FormGroup) => {
+    this.formWizard.map((wizardFormStep: UntypedFormGroup) => {
       wizardFormStep.reset(this.getFormControlsWithDefaultValue());
     });
     this.activeStepIndex = 0;

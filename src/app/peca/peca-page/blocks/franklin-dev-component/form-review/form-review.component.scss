@@ -87,7 +87,7 @@
   }
 }
 
-::ng-deep .quill-editor--review {
+:host ::ng-deep quill-editor.quill-editor--review {
   display: block;
 
   .ql-toolbar.ql-snow {

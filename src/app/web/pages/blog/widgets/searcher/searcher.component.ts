@@ -1,6 +1,6 @@
 import { Component, OnInit, Output, EventEmitter } from "@angular/core";
 import { faSearch } from "@fortawesome/free-solid-svg-icons";
-import { FormControl } from "@angular/forms";
+import { UntypedFormControl } from "@angular/forms";
 
 @Component({
   selector: "searcher",
@@ -22,7 +22,7 @@ import { FormControl } from "@angular/forms";
 })
 export class SearcherComponent implements OnInit {
   @Output() search = new EventEmitter<string>();
-  searchInput = new FormControl("");
+  searchInput = new UntypedFormControl("");
   searchIcon = faSearch;
 
   constructor() {}
