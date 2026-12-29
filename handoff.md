@@ -1,11 +1,11 @@
 # handoff — amblema-front
 
-Foto del estado a 2026-12-29: **plan 3 (fase 3) EN CURSO — Tareas 1–4 cerradas** (`angular13` en `3bb73d63`, ESLint en `ff09f93e`, Node 16 + `sass` en `20212bd0`, `angular14` en el último commit): **Angular 14.3.0 + Nebular 10.0.0 + `@nguniversal/*` 14.2.1 + RxJS 7.8.1 + NGXS 3.8.2 + `ngx-quill` 20.0.1 + `@ng-bootstrap/ng-bootstrap` 13.1.1 + `ng2-charts` 4.1.1 + ESLint 14.4.0 + Node 16.20.2 + Dart Sass (`sass@1.69.7`)**. Verificación Tarea 4: `verify:dist` **71/71** (76 s, 0 regeneraciones) y `verify:mutating:dist` **30/30** (345 s, 0 diffs de payload); `dist/` intacto. Estado detallado: `docs/superpowers/plans/2026-12-17-angular-21-phase-3-status.md`. Plan 2 (fases 1 y 2) cerrado previamente en rama local `angular12` (`07e1e714`).
+Foto del estado a 2026-12-29: **plan 3 (fase 3) CERRADO** (rama local `angular15`): **Angular 15.2.10 + Nebular 11.0.1 + `@nguniversal/*` 15.2.1 + RxJS 7.8.1 + NGXS 3.8.2 + `ngx-quill` 21.0.2 + `@ng-bootstrap/ng-bootstrap` 14.2.0 + `ngx-owl-carousel-o` 15.0.2 + `ng2-charts` 4.1.1 + ESLint 15.2.1 (284 problemas base intactos) + Node 16.20.2 (npm 8.19.4, lockfile v2) + Dart Sass (`sass@1.69.7`)**. Punto de control final (caché limpio): `verify:dist` **71/71 × 2** (`77 s`, `79 s`) y `verify:mutating:dist` **30/30 × 2** (`347 s`, `347 s`), **0 regeneraciones** y **0 diffs de payload** en toda la fase 3; `dist/` intacto. Estado detallado: `docs/superpowers/plans/2026-12-17-angular-21-phase-3-status.md`. Ramas locales de control: `angular12` (`07e1e714`), `angular13` (`3bb73d63`), `angular14` (`c0682b67`) y `angular15`.
 
 ## Estado de la rama
-- Rama `actualizacion-stack`, **con commits locales pendientes de push a `origin`** (Tareas 1–4 de fase 3 en `ec1e6400`, `3bb73d63`, `ff09f93e`, `20212bd0` y el commit de `angular14`; el push del 2026-12-29 falló por
+- Rama `actualizacion-stack`, **con commits locales pendientes de push a `origin`** (Plan 3 completo en `ec1e6400`, `3bb73d63`, `ff09f93e`, `20212bd0`, `c0682b67`, `d9072d9a` y el commit de cierre de fase 3; el push del 2026-12-29 falló por
   `ssh: connect to host github.com port 22: Connection timed out`).
-  Ramas locales `angular12` (`07e1e714`), `angular13` (`3bb73d63`) y `angular14`, también pendientes de push a `origin`.
+  Ramas locales `angular12` (`07e1e714`), `angular13` (`3bb73d63`), `angular14` (`c0682b67`) y `angular15`, también pendientes de push a `origin`.
   Base `0657c76b` (plan de las fases 0, 0a y 0b), con `origin/master` integrado hasta `fe724a6b` (`c5c03818`).
 - El backend (`~/Projects/ROIBACK/amblema---backend`, rama `actualizacion-stack`) sí se subió a
   GitHub el 2026-12-08.
@@ -45,12 +45,12 @@ Detalle en `e2e-playwright/README.md`, secciones «Defectos previos fijados» y 
   anuario es raster: recomendable una comparación de píxeles antes de cambiar de librería de PDF.
 
 ## Próxima sesión
-- [ ] **Siguiente paso concreto: ejecutar Tarea 5 del Plan 3 (`docs/superpowers/plans/2026-12-17-angular-21-phase-3.md`)** — Angular `14.3 → 15.2`, Nebular 11 (revisar imports Sass sin `~`), `ngx-owl-carousel-o@15.0.2`, `@nguniversal/*@15.2.1`, y luego Tarea 6 (punto de control fase 3).
-  - Estado versionado: `docs/superpowers/plans/2026-12-17-angular-21-phase-3-status.md`.
+- [ ] **Siguiente paso concreto: completar «Antes de ejecutar» y arrancar Plan 4 (Fase 4, `docs/superpowers/plans/2026-12-17-angular-21-phase-4.md`)** — Angular `15.2 → 17.3`, Node 18 (pedir confirmación antes de editar `docker-compose.dev.yml`), fin de `ngcc` (`angular2-smart-table@3.x`, retiro de `ng2-completer`, `angular2-multiselect-dropdown`, `@syncfusion/ej2-angular-schedule`), builder `application` y prerender con `@angular/ssr`.
+  - Estado de fase 3 cerrada: `docs/superpowers/plans/2026-12-17-angular-21-phase-3-status.md`.
 - [x] Host actual: 16 cores / 62 GiB RAM. `docker-compose.dev.yml` y `build-prerender.sh` usan
   `NG_BUILD_MAX_WORKERS=12` y `NODE_OPTIONS=--max-old-space-size=12288`; `angular.json` (`prerender:e2e`)
-  usa `numProcesses: 8`; correr `readonly` con `E2E_WORKERS=8 npm run verify:dist` (~75 s).
-- [ ] Ramas `actualizacion-stack`, `angular12` (`07e1e714`) y `angular13` (`3bb73d63`): locales, **pendientes de push a `origin`** (el
+  usa `numProcesses: 8`; correr `readonly` con `E2E_WORKERS=8 npm run verify:dist` (~77 s). En shell no interactivo usar `PATH="/home/fidel/.nvm/versions/node/v22.23.4/bin:$PATH"` para Playwright (`pdfjs-dist` exige Node 22+).
+- [ ] Ramas `actualizacion-stack`, `angular12` (`07e1e714`), `angular13` (`3bb73d63`), `angular14` (`c0682b67`) y `angular15`: locales, **pendientes de push a `origin`** (el
   push del 2026-12-29 falló por `ssh: connect to host github.com port 22: Connection timed out`).
   El backend E2E (worktree `amblema---backend-e2e`) conserva 2 commits locales (`224c0db`,
   `3104ae0`) sin push.

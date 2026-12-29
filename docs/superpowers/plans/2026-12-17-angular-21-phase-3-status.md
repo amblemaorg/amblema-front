@@ -3,7 +3,7 @@
 Copia versionada del estado de ejecución del plan
 [`2026-12-17-angular-21-phase-3.md`](2026-12-17-angular-21-phase-3.md).
 
-**Actualizado:** 2026-12-29. **Estado:** **EN CURSO — Tareas 1–5 cerradas** (`angular13` en `3bb73d63`, ESLint en `ff09f93e`, Node 16 + `sass` en `20212bd0`, `angular14` en `c0682b67`, Angular 15.2 en el commit actual); lista para Tarea 6 (punto de control de la fase 3).
+**Actualizado:** 2026-12-29. **Estado:** **CERRADO — Tareas 1–6 completadas** (`angular13` en `3bb73d63`, ESLint en `ff09f93e`, Node 16 + `sass` en `20212bd0`, `angular14` en `c0682b67`, Angular 15.2 en `d9072d9a`, punto de control + `angular15` en el commit de cierre). **0 regeneraciones de capturas, prerender o payloads en toda la fase 3.**
 
 ## Tareas
 
@@ -39,12 +39,20 @@ Copia versionada del estado de ejecución del plan
   - Hecho (Sass sin `~`): retirado prefijo `~` en `@import` de `src/assets/scss/_responsive.scss` y `src/styles.scss`.
   - Hecho (`@angular/router@15`): en navegación directa `ngOnInit()` se ejecuta antes de `NavigationEnd`, dejando `UrlLapse = ""` y provocando `TypeError` en las páginas de lapso que no inicializaban `UrlLapse` desde `this.router.url`. Inicializado `this.UrlLapse = this.router.url.substr(12, 1)` en `ngOnInit()` en las 8 páginas afectadas (`math-olympics`, `reading-olympics`, `amblemoneda`, `annual-convention`, `initial-workshop`, `scheduling-planning`, `annual-convention-preparation`, `special-activity`), igual que `initial-diagnostic-page`.
   - Verificación: `build:dist && build:prerender` OK (8 rutas, 63M, `dist/` intacto); `E2E_WORKERS=8 npm run verify:dist` **71/71** en 76 s (`amblema_qa unchanged (23 collections)`, **0 regeneraciones**); `npm run verify:mutating:dist` **30/30** en 347 s (**0 diffs de payload**, **0 regeneraciones**).
-- [ ] **Tarea 6 — Punto de control de la fase 3:** pendiente.
+- [x] **Tarea 6 — Punto de control de la fase 3:** cerrada el 2026-12-29.
+  - Build limpio (`ng cache clean`) + `build:dist` (28M) + `build:prerender` (63M, 8 rutas, solo API local `localhost:10505`, `dist/` intacto).
+  - `npm ls --depth=0`: 0 peers rotos / 0 errores (`__ngcc_entry_points__.json` extraneous esperado de `ngcc`).
+  - `npm run lint`: **284 problemas (264 errores, 20 warnings, 43 autofixables)** — idéntico al recuento base de la Tarea 2.
+  - `E2E_WORKERS=8 npm run verify:dist` × 2: **71/71** (`77 s`) y **71/71** (`79 s`), `amblema_qa unchanged (23 collections)`, **0 regeneraciones**.
+  - `npm run verify:mutating:dist` × 2: **30/30** (`347 s`) y **30/30** (`347 s`), **0 diffs de payload**, **0 regeneraciones** (en una corrida intermedia `teacher: edit` sufrió el race conocido de Bootstrap 4 `_isTransitioning` al responder el API local en <300 ms; la siguiente corrida completa cerró 30/30).
+  - Actualizados inventario de dependencias, `e2e-playwright/README.md`, `handoff.md` y estado del plan; rama local `angular15` creada en el commit de cierre (sin push).
+  - Registro visual (`docs/superpowers/specs/2026-12-08-angular-21-visual-changes.md`): **0 entradas nuevas necesarias en la fase 3** (las dos regresiones detectadas — `ngx-quill@20` `:host { display: inline-block }` y `@angular/router@15` `UrlLapse` en `ngOnInit` — se corrigieron en código fuente).
 
 ## Para retomar
 
-- Arrancar directo en **Tarea 5** (Angular `14.3 → 15.2`, Nebular `11.0.1`, `ngx-owl-carousel-o@15.0.2`, `@nguniversal/*@15.2.1`, `@ng-bootstrap/ng-bootstrap@14.2.0`, `ngx-quill@21.0.2`, `@angular-eslint/*@15.2.1`; revisar imports Sass sin `~`).
-- Entorno en Node `16.20.2-bullseye` (npm `8.19.4`, lockfile v2) y Dart Sass `1.69.7`; respaldo local de imagen Node 14 etiquetado como `amblema-front-node14`.
-- Nota CLI 14+: pasar `NG_DISABLE_VERSION_CHECK=1` al ejecutar `ng update --migrate-only` en Node 16 para evitar que descargue el último Angular CLI.
-- Nota de shell no interactivo para Playwright en el host: usar Node 22 de nvm (`PATH="/home/fidel/.nvm/versions/node/v22.23.4/bin:$PATH"`) porque `/usr/bin/node` (v18) no tiene `Promise.withResolvers` para `pdfjs-dist`.
-- Host: 16 cores / 62 GiB RAM, `NG_BUILD_MAX_WORKERS=12`, `NODE_OPTIONS=--max-old-space-size=12288`, `E2E_WORKERS=8`.
+- **Siguiente fase:** completar la lista «Antes de ejecutar» y ejecutar el Plan 4 (`docs/superpowers/plans/2026-12-17-angular-21-phase-4.md`: Angular `15 → 17`, Node 18, fin de `ngcc` — `angular2-smart-table@3.x` / `ng2-completer` / `angular2-multiselect-dropdown` / `@syncfusion/ej2-angular-schedule` —, builder `application` y prerender con `@angular/ssr`).
+- **Nota importante antes de subir Syncfusion en Plan 4:** sembrar al menos un evento de agenda ya está hecho (`--with-agenda`), y vigilar el banner de licencia / estilos de Syncfusion en `schedule-linux.png`.
+- **Entorno actual:** Node `16.20.2-bullseye` (npm `8.19.4`, lockfile v2), Dart Sass `1.69.7`, Angular `15.2.10`, Nebular `11.0.1`; respaldo local de imagen Node 14 etiquetado como `amblema-front-node14`.
+- **Nota CLI 14+:** pasar `NG_DISABLE_VERSION_CHECK=1` al ejecutar `ng update --migrate-only` para evitar que descargue el último Angular CLI.
+- **Nota Playwright en shell no interactivo:** usar Node 22 de nvm (`PATH="/home/fidel/.nvm/versions/node/v22.23.4/bin:$PATH"`) porque `/usr/bin/node` (v18) no tiene `Promise.withResolvers` para `pdfjs-dist`.
+- **Host:** 16 cores / 62 GiB RAM, `NG_BUILD_MAX_WORKERS=12`, `NODE_OPTIONS=--max-old-space-size=12288`, `E2E_WORKERS=8`.

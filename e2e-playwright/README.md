@@ -87,15 +87,15 @@ contenedor del front, Playwright, builds y verificación), ver [`SETUP.md`](SETU
 
 ## Duración de una verificación completa
 
-Medido el 2026-12-29 en el host de 16 cores / 62 GiB RAM (Angular 12.2.17, Node 14, `NG_BUILD_MAX_WORKERS=12`, `NODE_OPTIONS=--max-old-space-size=12288`, `prerender:e2e.numProcesses=8`, `E2E_WORKERS=8`):
+Medido el 2026-12-29 en el host de 16 cores / 62 GiB RAM (Angular 15.2.10, Node 16.20.2, Dart Sass `1.69.7`, `NG_BUILD_MAX_WORKERS=12`, `NODE_OPTIONS=--max-old-space-size=12288`, `prerender:e2e.numProcesses=8`, `E2E_WORKERS=8`):
 
 | Paso | Duración (reloj) | Resultado |
 | --- | --- | --- |
-| `npm run build:dist` + `npm run build:prerender` | ~4 min 30 s – 6 min | `.dist/` y `.prerender/` (8 rutas), `dist/` intacto |
-| `E2E_WORKERS=8 npm run verify:dist` | ~1 min 16 s | 71 pruebas en verde, `amblema_qa` sin cambios |
-| `npm run verify:mutating:dist` | ~5 min 35 s | 30 pruebas en verde |
+| `npm run build:dist` + `npm run build:prerender` (caché caliente / frío) | ~2 min 26 s / ~5 min | `.dist/` (28M) y `.prerender/` (63M, 8 rutas), `dist/` intacto |
+| `E2E_WORKERS=8 npm run verify:dist` | ~1 min 17 s | 71 pruebas en verde, `amblema_qa` sin cambios |
+| `npm run verify:mutating:dist` | ~5 min 47 s | 30 pruebas en verde |
 
-Referencia histórica (2026-12-08, máquina de 7,8 GB de RAM, Angular 11, 4 workers): `build:dist` 2 min 47 s, `build:prerender` 5 min 14 s, `verify:dist` ~6 min (66 pruebas), `verify:mutating` ~16 min (28 pruebas).
+Referencia histórica: Angular 12.2.17 / Node 14 en el mismo host (`build:dist + build:prerender` ~4 min 30 s – 6 min, `verify:dist` ~1 min 16 s, `verify:mutating:dist` ~5 min 35 s); Angular 11 en máquina de 7,8 GB de RAM / 4 workers (2026-12-08: `build:dist` 2 min 47 s, `build:prerender` 5 min 14 s, `verify:dist` ~6 min con 66 pruebas, `verify:mutating` ~16 min con 28 pruebas).
 
 ## Qué cubre y qué no
 

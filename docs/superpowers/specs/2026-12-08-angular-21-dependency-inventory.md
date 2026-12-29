@@ -201,6 +201,13 @@ ya funciona allí con 21.2). Acciones: **salto N** = actualizar en el salto a An
 - **View Engine / `ngcc` restante hasta fase 4:** `angular2-smart-table@2.0.8` y `ng2-completer@9.0.1` siguen requiriendo `ngcc` hasta subir a Angular 16 (`angular2-smart-table@3.8.0`).
 - **Avisos de peers legacy esperados en `npm ls --depth=0`:** `@nguniversal/{common,express-engine,module-map-ngfactory-loader}@8/9` (retirados en fase 4), `codelyzer@5.2.2` (fase 3), `webpack-cli@3.3.12` (fase 4), `karma-jasmine-html-reporter@1.7.0` (plan 6), `pdfmake-wrapper@2.1.3` (`pdfmake` 0.2), `@fortawesome/angular-fontawesome@0.9.0` (`svg-core` 6.x).
 
+## Estado tras cierre de fase 3 (Angular 15.2.10, 2026-12-29)
+
+- **Versiones base actuales:** `@angular/*` `15.2.10`, CLI / build-angular `15.2.11`, `@angular/cdk` `15.2.9`, `typescript` `4.9.5`, `rxjs` `7.8.1`, `@ngxs/{store,storage-plugin}` `3.8.2`, `@nebular/{theme,auth,eva-icons}` `11.0.1`, `@ng-bootstrap/ng-bootstrap` `14.2.0` (+ `@popperjs/core@2.11.8`), `@ng-select/ng-select` `10.0.4`, `ngx-owl-carousel-o` `15.0.2`, `angular2-smart-table` `2.10.1`, `ngx-quill` `21.0.2` (Quill `1.3.7`), `@fortawesome/angular-fontawesome` `0.12.1`, `angular-svg-icon` `15.0.0`, `ng-recaptcha` `11.0.0`, `ngx-toastr` `16.2.0`, `ng2-charts` `4.1.1` (`chart.js@3.9.1`), `ngx-image-compress` `18.1.7`, `@nguniversal/{builders,express-engine,common}` `15.2.1`, `@angular-builders/custom-webpack` `15.0.0`, `@angular-eslint/*` `15.2.1`, `sass` `1.69.7`, `karma` `6.4.4`, `jasmine-core` `3.10.1`, `webpack-cli` `4.10.0`, Node `16.20.2-bullseye` (npm `8.19.4`, `lockfileVersion: 2`).
+- **Retirado en fase 3:** `@nguniversal/module-map-ngfactory-loader`, `tslint`, `codelyzer`, `tslint.json`, `node-sass` (purgado también como peer opcional del lockfile).
+- **Overrides en `package.json`:** `"pdfmake-wrapper": { "pdfmake": "$pdfmake" }` (Opción B aprobada por el Ing. Fidel; `pdfmake` sigue congelado en `0.2.7`). `npm ls --depth=0` sin errores de peers (0 `invalid`/`missing`/`unmet`, sin `--legacy-peer-deps` ni `--force`).
+- **View Engine / `ngcc` a retirar antes de Angular 16 (fase 4):** `angular2-smart-table@2.10.1`, `ng2-completer@9.0.1`, `angular2-multiselect-dropdown@5.0.4` y `@syncfusion/ej2-angular-schedule@19.4.55` (Angular 16 retira `ngcc`).
+
 ## Entradas globales de `angular.json`
 
 - `scripts` (`build` y `test`): `jquery.min.js`, `popper.min.js`, `bootstrap.min.js`, `owl.carousel.min.js`.
