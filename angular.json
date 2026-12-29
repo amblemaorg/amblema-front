@@ -220,12 +220,22 @@
               "numProcesses": 8
             }
           }
+        },
+        "lint": {
+          "builder": "@angular-eslint/builder:lint",
+          "options": {
+            "lintFilePatterns": [
+              "src/**/*.ts",
+              "src/**/*.html"
+            ]
+          }
         }
       }
     }
   },
   "defaultProject": "amblema-web",
   "cli": {
-    "analytics": "7974f2b6-ea96-4025-8cc6-76ceaa58614d"
+    "analytics": "7974f2b6-ea96-4025-8cc6-76ceaa58614d",
+    "defaultCollection": "@angular-eslint/schematics"
   }
 }

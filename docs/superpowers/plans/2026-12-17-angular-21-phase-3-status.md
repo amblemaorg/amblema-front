@@ -3,7 +3,7 @@
 Copia versionada del estado de ejecución del plan
 [`2026-12-17-angular-21-phase-3.md`](2026-12-17-angular-21-phase-3.md).
 
-**Actualizado:** 2026-12-29. **Estado:** **EN CURSO** (Tarea 1 cerrada en rama local `angular13`; Tarea 2 en progreso; Tareas 3–6 pendientes de confirmación para Node 16 / `pdfmake-wrapper`).
+**Actualizado:** 2026-12-29. **Estado:** **EN PAUSA (puerta de parada tras Tarea 2)** — Tareas 1 y 2 cerradas (`angular13` en `3bb73d63`); Tareas 3–6 pendientes de confirmación para Node 16 / `pdfmake-wrapper`.
 
 ## Tareas
 
@@ -15,7 +15,11 @@ Copia versionada del estado de ejecución del plan
   - Oráculo: en Nebular 9 `NbTabComponent` proyecta `<ng-content>` de inmediato en todas las pestañas (ocultando inactivas con `display: none`); ajustados `studentRow` (`nb-tab.content-active tr` en `private-lapse.spec.ts`) y `pickOption` (`ng-select:visible` en `private.ts`).
   - Verificación: `build:dist && build:prerender` OK (8 rutas, 60M, `dist/` intacto); `E2E_WORKERS=8 npm run verify:dist` **71/71** en 75 s (`amblema_qa unchanged (23 collections)`, **0 regeneraciones**); `npm run verify:mutating:dist` **30/30** en 345 s (**0 diffs de payload**).
   - Rama local `angular13` creada en el commit de cierre (sin push).
-- [ ] **Tarea 2 — TSLint → ESLint (Node 14):** en progreso.
+- [x] **Tarea 2 — TSLint → ESLint (Node 14):** cerrada el 2026-12-29.
+  - Hecho: instalado `@angular-eslint/schematics@13.5.0` con `ng add --skip-confirmation` (generó `.eslintrc.json`, añadió el target `lint` con `@angular-eslint/builder:lint` en `angular.json` y fijó `defaultCollection: "@angular-eslint/schematics"`).
+  - Hecho: desinstalados `tslint` y `codelyzer`; eliminado `tslint.json`.
+  - Recuento inicial de ESLint (`npm run lint`, sin corregir errores según el plan): **284 problemas (264 errores, 20 warnings; 43 errores autofixables con `--fix`)**.
+  - Verificación: `build:dist && build:prerender` OK; `E2E_WORKERS=8 npm run verify:dist` **71/71** en 77 s (`amblema_qa unchanged (23 collections)`, **0 regeneraciones**).
 - [ ] **Tarea 3 — Node 16 y `node-sass` → `sass`:** bloqueada por confirmación de `docker-compose.dev.yml` y decisión sobre `pdfmake-wrapper`.
 - [ ] **Tarea 4 — Angular 13.4 → 14.3, RxJS 7, NGXS 3.8 y `ngx-quill` 20:** pendiente.
 - [ ] **Tarea 5 — Angular 14.3 → 15.2:** pendiente.
