@@ -196,7 +196,7 @@ export class ChartJSBarChart extends BarChartComponent {
         label: {
           backgroundColor: 'rgba(0,0,0,0)',
           content: title || '',
-          enabled: title !== '',
+          display: title !== '',
           color: color || '#FFF',
           position: 'end',
           yAdjust: -10,

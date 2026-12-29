@@ -140,7 +140,7 @@ export class ChartJSLineChart extends LineChartComponent {
         label: {
           backgroundColor: "rgba(0,0,0,0)",
           content: title || "",
-          enabled: title !== "",
+          display: title !== "",
           color: color || "#FFF",
           position: "end",
           yAdjust: -10,

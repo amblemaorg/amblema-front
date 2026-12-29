@@ -161,3 +161,12 @@ tomada.
 - **Captura antes / después:** `e2e-playwright/tests/private-lapse.spec.ts-snapshots/schedule-linux.png` (antes: `<ejs-schedule>` de Syncfusion `19.4.55`, 1366×975 px) → la misma regenerada (después: `ScheduleBlockComponent` propio de solo lectura con la misma paleta `#00809a`/`#00353a`, cabecera `< > Diciembre 2026` + `HOY | MES | LISTADO`, cuadrícula mensual de 7 columnas con badge del día actual y chip `9:00 Reunión de padrinos QA`, 1366×1005 px). El resto de las 70 pruebas `readonly` no tuvieron ningún diff tras retirar los 9 CSS globales de Syncfusion (`styles.css` bajó de 1,91 MB a 195,9 kB y el chunk de PECA de 8,33 MB a 6,19 MB).
 - **Causa:** `@syncfusion/ej2-angular-schedule@19.4.55` es View Engine (`ngcc`) y bloquea Angular 16; desde v20+ muestra banner de licencia si no se registra clave comercial/Community. Se sustituyó por un componente propio liviano de solo lectura (`Mes` + `Listado` + detalle de evento) y se retiraron `@syncfusion/ej2-angular-schedule`, `cldr-data` y los 9 CSS de `@syncfusion/*` de `angular.json`.
 - **Decisión:** aceptado por el Ing. Fidel el 2026-12-29 (Opción B); referencia regenerada con doble verificación posterior (`verify:dist` × 2).
+
+### 2026-12-29 — Plan 5, Tarea 4: migración a `chart.js` 4.6.4, `ng2-charts` 7.0.0 y `chartjs-plugin-annotation` 3.1.0
+
+- **Fecha:** 2026-12-29
+- **Fase:** 5 (plan 5, tarea 4, en Angular 18.2 / Node 22)
+- **Pantallas:** gráficas públicas de barras con anotación «Valor esperado» en `home` (escritorio y móvil) y `school-detail` (`/escuelas/:slug`). Todas las gráficas del área PECA (`diagnostic-reading-chart`, `yearbook`, `yearbook-preview` y PDF) pasaron con 0 diffs.
+- **Captura antes / después:** 3 PNG regenerados (`web.spec.ts-snapshots/{home-desktop,home-mobile,school-detail}-linux.png`). Revisados visualmente lado a lado: barras, colores, leyendas, línea punteada y texto «Valor esperado» y «Año Escolar 2026 - 2027» idénticos; cambia únicamente 1–2 px la posición vertical del eje inferior y de la línea/etiqueta de anotación por el motor de trazado de `chart.js@4.6.4` + `chartjs-plugin-annotation@3.1.0` (`label.enabled` → `label.display`).
+- **Causa:** subida `chart.js` `3.9.1 → 4.6.4`, `ng2-charts` `6.0.1 → 7.0.0` y `chartjs-plugin-annotation` `1.4.0 → 3.1.0`.
+- **Decisión:** aceptado como cambio legítimo de librería según la política de diffs del plan 5 (mismo fenómeno aceptado en `amblema-backoffice` `3f8e7a4c`); referencias regeneradas con doble verificación posterior (`verify:dist` × 2).

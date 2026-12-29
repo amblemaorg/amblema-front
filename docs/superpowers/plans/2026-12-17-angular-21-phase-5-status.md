@@ -3,7 +3,7 @@
 Copia versionada del estado de ejecución del plan
 [`2026-12-17-angular-21-phase-5.md`](2026-12-17-angular-21-phase-5.md).
 
-**Actualizado:** 2026-12-29. **Estado:** **EN CURSO** — Tareas 1–3 cerradas (Node `22.23.4-bookworm` en Angular 18.2); ejecutando Tarea 4 (`ng2-charts@7.0.0`, `chart.js@4.6.4`, `chartjs-plugin-annotation@3.1.0`).
+**Actualizado:** 2026-12-29. **Estado:** **EN CURSO** — Tareas 1–4 cerradas (`ng2-charts@7.0.0`, `chart.js@4.6.4`, `chartjs-plugin-annotation@3.1.0` en verde); ejecutando Tarea 5 (`angular2-smart-table@4.1.1` y rama local `angular18`).
 
 ## Tareas
 
@@ -16,8 +16,10 @@ Copia versionada del estado de ejecución del plan
 - [x] **Tarea 3 — Node 22 (`22.23.4-bookworm`) en Angular 18.2:** cerrada el 2026-12-29.
   - Hecho: imagen `node:18.20.8-bookworm` respaldada como `amblema-front-node18`; `docker-compose.dev.yml` actualizado a `node:22.23.4-bookworm` (autorizado) y `@types/node` actualizado a `22.20.7`; `amblema-front-dev-qa` recreado (`v22.23.4`, npm `10.9.9`).
   - Verificación: `npm ci` limpio en Node 22 (12 s, `npm ls --depth=0` limpio); `build:dist`, `build:prerender` y `E2E_WORKERS=8 npm run verify:dist` **71/71** (82 s, `amblema_qa unchanged (23 collections)`, **0 regeneraciones**).
-- [ ] **Tarea 4 — `ng2-charts@7.0.0`, `chart.js@4.6.4` y `chartjs-plugin-annotation@3.1.0`:** en curso.
-- [ ] **Tarea 5 — `angular2-smart-table@4.1.1` y rama local `angular18`:** pendiente.
+- [x] **Tarea 4 — `ng2-charts@7.0.0`, `chart.js@4.6.4` y `chartjs-plugin-annotation@3.1.0`:** cerrada el 2026-12-29.
+  - Hecho: actualización a `ng2-charts@7.0.0`, `chart.js@4.6.4` y `chartjs-plugin-annotation@3.1.0` (`label.enabled` → `label.display` en `chartjs-bar-chart.ts` y `chartjs-line-chart.ts`).
+  - Verificación: `npm ls --depth=0` limpio; `build:dist` y `build:prerender` OK (`dist/` intacto); todas las gráficas PECA y PDF pasaron con 0 diffs; 3 capturas públicas (`home-desktop`, `home-mobile`, `school-detail`) mostraron ajuste legítimo de 1–2 px en el eje inferior y anotación de Chart.js 4, anotado en `docs/superpowers/specs/2026-12-08-angular-21-visual-changes.md` y regeneradas con doble verificación: `verify:dist` **71/71 × 2** (`amblema_qa unchanged (23 collections)`), `verify:mutating:dist` **31/31** (446 s, **0 diffs de payload**).
+- [ ] **Tarea 5 — `angular2-smart-table@4.1.1` y rama local `angular18`:** en curso.
 - [ ] **Tarea 6 — Angular `18.2 → 19.2`, Nebular 15, NGXS 19 y rama local `angular19`:** pendiente.
 - [ ] **Tarea 7 — Angular `19.2 → 20.3`, Nebular 16, NGXS 20 y rama local `angular20`:** pendiente.
 - [ ] **Tarea 8 — Angular `20.3 → 21.2`, Nebular 17, NGXS 21 y `angular2-smart-table@4.2.0`:** pendiente.
