@@ -7,7 +7,6 @@ import { ModulesListComponent } from "./modules-list.component";
 import { FontAwesomeModule } from "@fortawesome/angular-fontawesome";
 import { JwPaginationComponent } from "../../../../shared/jw-angular-pagination"; //! SOLVENTANDO PROBLEMA DE COMPILADO AOT
 
-import { BrowserTransferStateModule } from "@angular/platform-browser";
 import { TransferHttpCacheModule } from "@nguniversal/common";
 import { SharedModule } from "../../../../shared/shared.module";
 
@@ -17,7 +16,6 @@ import { SharedModule } from "../../../../shared/shared.module";
     CommonModule,
     ModulesListRoutingModule,
     FontAwesomeModule,
-    BrowserTransferStateModule,
     TransferHttpCacheModule,
     SharedModule,
   ],

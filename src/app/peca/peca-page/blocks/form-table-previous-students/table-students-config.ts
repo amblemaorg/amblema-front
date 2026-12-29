@@ -80,6 +80,9 @@ export const TABLE_DEFAULT_SETTINGS = {
   noDataMessage: "No hay datos para mostrar",
   mode: "external",
   hideSubHeader: true,
+  filter: {
+    inputClass: "form-control",
+  },
   actions: {
     columnTitle: "Acciones",
     add: false,

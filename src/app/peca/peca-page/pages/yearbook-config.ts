@@ -334,7 +334,7 @@ export async function MapperYearBookWeb(
           settings: {
             actions: false,
             columns: {
-              name: { title: 'Estudiante', filter: false },
+              name: { title: 'Estudiante', isFilterable: false },
             },
             tableCode: `grade${grade}-section${name}-table`,
             [`grade${grade}-section${name}-table`]: section.students.map(

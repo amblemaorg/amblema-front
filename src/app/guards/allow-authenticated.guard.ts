@@ -1,18 +1,12 @@
 import { Injectable } from "@angular/core";
-import {
-  ActivatedRouteSnapshot,
-  CanActivateChild,
-  Router,
-  RouterStateSnapshot,
-  CanActivate,
-} from "@angular/router";
+import { ActivatedRouteSnapshot, Router, RouterStateSnapshot } from "@angular/router";
 import { NbAuthService } from "@nebular/auth";
 import { tap } from "rxjs/operators";
 
 @Injectable({
   providedIn: "root",
 })
-export class AllowAuthenticatedGuard implements CanActivate, CanActivateChild {
+export class AllowAuthenticatedGuard  {
   constructor(private authService: NbAuthService, private router: Router) {}
 
   canActivate(route: ActivatedRouteSnapshot, state: RouterStateSnapshot) {

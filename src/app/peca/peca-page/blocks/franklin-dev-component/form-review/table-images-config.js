@@ -2,7 +2,7 @@ export default {
   columns: {
     image: {
       title: "Imagen",
-      filter: false,
+      isFilterable: false,
       type: "html",
       valuePrepareFunction: (img) => {
         return `<img src="${img}" width="50" height="50" />`;
@@ -11,6 +11,9 @@ export default {
   },
   noDataMessage: "No hay registros",
   mode: "external",
+  filter: {
+    inputClass: "form-control",
+  },
   actions: {
     columnTitle: "Acciones",
     add: false,

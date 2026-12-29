@@ -853,6 +853,9 @@ class tableStudentsMathOlympic {
         perPage: 30,
       },
       noDataMessage: "No hay registros",
+      filter: {
+        inputClass: "form-control",
+      },
       actions: {
         columnTitle: "Acciones",
         add: false,

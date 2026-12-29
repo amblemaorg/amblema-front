@@ -7,6 +7,9 @@ export const NG2_SMART_TABLE_DEFAULT_SETTINGS = {
   noDataMessage: "No hay registros",
   mode: "external",
   hideSubHeader: true,
+  filter: {
+    inputClass: "form-control",
+  },
   actions: {
     columnTitle: "Acciones",
     add: false,

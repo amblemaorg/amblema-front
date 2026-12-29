@@ -190,7 +190,8 @@ export function specialActivityConfigMapper(
         },
         subtotal: {
           title: "Subtotal",
-          valuePrepareFunction: (cell: any, row: any) => {
+          valuePrepareFunction: (_value: any, cell: any) => {
+            const row = cell && typeof cell.getRow === "function" ? cell.getRow().getData() : cell;
             const subtotal = calculateSubtotal(row);
             return subtotal.toLocaleString("es-VE");
             //return (+row.price * +row.cantidad) * (1 + (+row.impuesto / 100));

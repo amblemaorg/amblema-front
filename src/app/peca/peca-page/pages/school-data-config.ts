@@ -209,8 +209,12 @@ const tablaDocente = {
         title: "Coevaluación",
         type: "custom",
         renderComponent: CoevaluationCellComponent,
-        filter: false,
-        sort: false,
+        componentInitFunction: (instance: CoevaluationCellComponent, cell: any) => {
+          instance.value = cell.getRawValue();
+          instance.rowData = cell.getRow().getData();
+        },
+        isFilterable: false,
+        isSortable: false,
       },
     },
     modalCode: "schoolDataConfigTablaDocente",
@@ -357,13 +361,14 @@ const tablaGradosSecciones = {
       },
       docente: {
         title: "Docente",
-        valuePrepareFunction: (row: any, rowData?: any) => {
+        valuePrepareFunction: (row: any, cell?: any) => {
           if (!row) return "";
           const teacher = formGradosSecciones.docente.options.find((d) => {
             return d.id === row;
           });
           // Docente eliminado de la escuela: usar el nombre guardado en la sección
           if (teacher) return teacher.name;
+          const rowData = cell && typeof cell.getRow === "function" ? cell.getRow().getData() : cell;
           return rowData && rowData.docenteName ? rowData.docenteName : "";
         },
         filterFunction: (cell?: any, search?: string) => {

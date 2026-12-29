@@ -408,7 +408,7 @@ export function initialWorkshopConfigMapper(
       columns: {
         image: {
           title: "Imagen",
-          filter: false,
+          isFilterable: false,
           type: "html",
           valuePrepareFunction: (img) => {
             return `<img src="${img}" width="50" height="50" />`;

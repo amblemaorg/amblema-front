@@ -6,7 +6,7 @@
 .nb-theme-default angular2-smart-table table tr.angular2-smart-titles th{padding:0.875rem 1.25rem;padding-right:1.75rem}
 .nb-theme-default angular2-smart-table table tr.angular2-smart-titles th a:hover,.nb-theme-default angular2-smart-table table tr.angular2-smart-titles th a:active,.nb-theme-default angular2-smart-table table tr.angular2-smart-titles th a:visited{color:#222b45;text-decoration:none}
 .nb-theme-default angular2-smart-table table tr.angular2-smart-titles th a.sort.asc,.nb-theme-default angular2-smart-table table tr.angular2-smart-titles th a.sort.desc{font-weight:400}
-.nb-theme-default angular2-smart-table table tr.angular2-smart-titles th a.sort.asc::after,.nb-theme-default angular2-smart-table table tr.angular2-smart-titles th a.sort.desc::after{border-bottom-color:#222b45;border-width:0.375rem;position:absolute;margin:0;top:50%;transform:translate(0, -50%)}
+.nb-theme-default angular2-smart-table table tr.angular2-smart-titles th a.sort.asc::after,.nb-theme-default angular2-smart-table table tr.angular2-smart-titles th a.sort.desc::after{content:"";display:inline-block;width:0;height:0;border-top:0.375rem solid transparent;border-left:0.375rem solid transparent;border-right:0.375rem solid transparent;border-bottom:0.375rem solid #222b45;position:absolute;margin:0;top:50%;transform:translate(0, -50%)}
 [dir=ltr] .nb-theme-default angular2-smart-table table tr.angular2-smart-titles th a.sort.asc::after,[dir=ltr] .nb-theme-default angular2-smart-table table tr.angular2-smart-titles th a.sort.desc::after{right:.75rem}
 [dir=rtl] .nb-theme-default angular2-smart-table table tr.angular2-smart-titles th a.sort.asc::after,[dir=rtl] .nb-theme-default angular2-smart-table table tr.angular2-smart-titles th a.sort.desc::after{left:.75rem}
 .nb-theme-default angular2-smart-table table tr.angular2-smart-titles th a.sort.asc.desc::after,.nb-theme-default angular2-smart-table table tr.angular2-smart-titles th a.sort.desc.desc::after{transform:translate(0, -50%) rotate(180deg)}
@@ -20,6 +20,7 @@
 .nb-theme-default angular2-smart-table th.angular2-smart-actions-title-add a:hover{text-decoration:none;background-color:#598bff;border-color:#598bff}
 .nb-theme-default angular2-smart-table th.angular2-smart-actions-title-add a:active{background-color:#274bdb;border-color:#274bdb}
 .nb-theme-default angular2-smart-table td.angular2-smart-actions{padding:0;height:1px}
+.nb-theme-default angular2-smart-table td.angular2-smart-action-multiple-select input[type="checkbox"]{display:block;width:100%}
 .nb-theme-default angular2-smart-table .angular2-smart-actions angular2-st-tbody-edit-delete,.nb-theme-default angular2-smart-table .angular2-smart-actions angular2-st-tbody-create-cancel,.nb-theme-default angular2-smart-table .angular2-smart-actions angular2-st-actions{display:flex;height:100%}
 .nb-theme-default angular2-smart-table .angular2-smart-actions a.angular2-smart-action{display:flex;align-items:center;justify-content:center;height:100%;width:100%;font-size:2rem !important;color:#222b45}
 .nb-theme-default angular2-smart-table .angular2-smart-actions a.angular2-smart-action:not(:last-child){border-right:1px solid #edf1f7}

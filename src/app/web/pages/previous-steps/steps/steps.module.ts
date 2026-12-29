@@ -10,7 +10,6 @@ import { StepsFormsComponent } from './steps-forms/steps-forms.component';
 import { NgSelectModule } from '@ng-select/ng-select';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 
-import { BrowserTransferStateModule } from '@angular/platform-browser';
 import { TransferHttpCacheModule } from '@nguniversal/common';
 import {
   NgbDateAdapter,
@@ -36,7 +35,6 @@ import {
     FormsModule,
     ReactiveFormsModule,
     NgSelectModule,
-    BrowserTransferStateModule,
     TransferHttpCacheModule,
     NgbDatepickerModule,
   ],
