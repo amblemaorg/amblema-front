@@ -3,7 +3,7 @@
 Copia versionada del estado de ejecución del plan
 [`2026-12-17-angular-21-phase-5.md`](2026-12-17-angular-21-phase-5.md).
 
-**Actualizado:** 2026-12-29. **Estado:** **EN CURSO** — Tareas 1–5 cerradas (rama local `angular18` con Angular 18.2, Node 22.23.4, NGXS 18, Quill 2, `chart.js@4`, `angular2-smart-table@4.1.1`, `ng-recaptcha-2`); ejecutando Tarea 6 (Angular `18.2 → 19.2`).
+**Actualizado:** 2026-12-29. **Estado:** **EN CURSO** — Tareas 1–6 cerradas (rama local `angular19`); ejecutando Tarea 7 (Angular `19.2 → 20.3`).
 
 ## Tareas
 
@@ -22,8 +22,10 @@ Copia versionada del estado de ejecución del plan
 - [x] **Tarea 5 — `angular2-smart-table@4.1.1` y rama local `angular18`:** cerrada el 2026-12-29 (rama local `angular18`).
   - Hecho: actualización a `angular2-smart-table@4.1.1` (`4.2.0` reservada para Angular 21) y adaptación de los dos selectores renombrados en `_angular2-smart-table.scss` (`angular2-st-tbody-save-cancel`, `angular2-st-thead-create-cancel`).
   - Verificación: `npm ls --depth=0` limpio; `build:dist` y `build:prerender` OK (`dist/` intacto); `verify:dist` **71/71** (`amblema_qa unchanged (23 collections)`, **0 regeneraciones**); `verify:mutating:dist` **31/31** (436 s, **0 diffs de payload**).
-- [ ] **Tarea 6 — Angular `18.2 → 19.2`, Nebular 15, NGXS 19 y rama local `angular19`:** en curso.
-- [ ] **Tarea 7 — Angular `19.2 → 20.3`, Nebular 16, NGXS 20 y rama local `angular20`:** pendiente.
+- [x] **Tarea 6 — Angular `18.2 → 19.2`, Nebular 15, NGXS 19 y rama local `angular19`:** cerrada el 2026-12-29 (rama local `angular19`).
+  - Hecho: actualización exacta a Angular `19.2.25`, CLI/`build-angular`/`@angular/ssr` `19.2.27`, CDK `19.2.19`, Nebular `15.0.0`, `@ngxs/{store,storage-plugin}@19.0.0`, `ngx-quill@27.1.2`, `ng2-charts@8.0.0`, `ng-recaptcha-2@15.0.3`, `@ng-bootstrap/ng-bootstrap@18.0.0`, `@ng-select/ng-select@14.9.0`, `ngx-owl-carousel-o@19.0.2`, `@fortawesome/angular-fontawesome@1.0.0`, `angular-svg-icon@19.1.1`, `@angular-eslint/*@19.8.1`, `typescript@5.8.3`, `zone.js@0.15.1` + migraciones `--migrate-only` (`standalone: false`); sustituido `BrowserModule.withServerTransition` por `APP_ID` y fijado `ngSelectConfig.fixedPlaceholder = true` en `app.module.ts` para conservar los placeholders de `@ng-select` ≤ 13 en controles inicializados con `""`.
+  - Verificación: `npm ls --depth=0` limpio; `build:dist` (23M) y `build:prerender` (52M, 8 rutas) OK (`dist/` intacto); `verify:dist` **71/71** (`amblema_qa unchanged (23 collections)`, **0 regeneraciones**, 10/10 prerender SEO exacto); `verify:mutating:dist` **31/31** (438 s, **0 diffs de payload**).
+- [ ] **Tarea 7 — Angular `19.2 → 20.3`, Nebular 16, NGXS 20 y rama local `angular20`:** en curso.
 - [ ] **Tarea 8 — Angular `20.3 → 21.2`, Nebular 17, NGXS 21 y `angular2-smart-table@4.2.0`:** pendiente.
 - [ ] **Tarea 9 — Punto de control de la fase 5 y rama local `angular21`:** pendiente.
 

@@ -17,9 +17,10 @@ import { GlobalService } from "src/app/services/global.service";
 import { Store } from "@ngxs/store";
 import { SetIsLoadingPage } from "src/app/store/actions/web/web.actions";
 @Component({
-  selector: "app-blog-archive",
-  templateUrl: "./blog-archive.component.html",
-  styleUrls: ["./blog-archive.component.scss"],
+    selector: "app-blog-archive",
+    templateUrl: "./blog-archive.component.html",
+    styleUrls: ["./blog-archive.component.scss"],
+    standalone: false
 })
 export class BlogArchiveComponent implements OnInit, OnDestroy {
   @ViewChild("pagination", { static: false }) pagination: JwPaginationComponent;

@@ -15,8 +15,9 @@ import { distinctUntilChanged } from 'rxjs/operators';
 import { annualConventionPermissions } from './../blocks/peca-permissology';
 
 @Component({
-  selector: "peca-annual-convention",
-  templateUrl: "../peca-page.component.html",
+    selector: "peca-annual-convention",
+    templateUrl: "../peca-page.component.html",
+    standalone: false
 })
 export class AnnualConventionPageComponent
   extends PecaPageComponent

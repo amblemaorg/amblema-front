@@ -45,9 +45,10 @@ import {
 declare var $: any; // jQuery global (Bootstrap modals)
 
 @Component({
-  selector: "form-block",
-  templateUrl: "./form-block.component.html",
-  styleUrls: ["./form-block.component.scss"],
+    selector: "form-block",
+    templateUrl: "./form-block.component.html",
+    styleUrls: ["./form-block.component.scss"],
+    standalone: false
 })
 export class FormBlockComponent
   implements PresentationalBlockComponent, OnInit, OnDestroy {

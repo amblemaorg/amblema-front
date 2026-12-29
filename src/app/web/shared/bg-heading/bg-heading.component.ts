@@ -9,9 +9,10 @@ import {
 import { fromEvent, Observable, Subscription } from "rxjs";
 
 @Component({
-  selector: "web-bg-heading",
-  templateUrl: "./bg-heading.component.html",
-  styleUrls: ["./bg-heading.component.scss"],
+    selector: "web-bg-heading",
+    templateUrl: "./bg-heading.component.html",
+    styleUrls: ["./bg-heading.component.scss"],
+    standalone: false
 })
 export class BgHeadingComponent implements OnInit {
   @ViewChild("bgHeading", { static: true }) bgHeading: ElementRef;

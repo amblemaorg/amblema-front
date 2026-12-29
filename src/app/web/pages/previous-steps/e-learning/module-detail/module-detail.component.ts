@@ -14,9 +14,10 @@ import { Observable } from 'rxjs';
 import { StepsState } from '../../../../../store/states/steps/project.state';
 
 @Component({
-  selector: 'app-module-detail',
-  templateUrl: './module-detail.component.html',
-  styleUrls: ['./module-detail.component.scss']
+    selector: 'app-module-detail',
+    templateUrl: './module-detail.component.html',
+    styleUrls: ['./module-detail.component.scss'],
+    standalone: false
 })
 export class ModuleDetailComponent implements OnInit {
   @ViewChild('owlElement', {static: false}) owlEl: CarouselComponent;

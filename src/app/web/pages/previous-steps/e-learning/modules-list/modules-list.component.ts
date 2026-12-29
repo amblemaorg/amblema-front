@@ -12,9 +12,10 @@ import { UserState } from '../../../../../store/states/e-learning/user.state';
 import { StepsState } from '../../../../../store/states/steps/project.state';
 
 @Component({
-  selector: 'app-modules-list',
-  templateUrl: './modules-list.component.html',
-  styleUrls: ['./modules-list.component.scss']
+    selector: 'app-modules-list',
+    templateUrl: './modules-list.component.html',
+    styleUrls: ['./modules-list.component.scss'],
+    standalone: false
 })
 export class ModulesListComponent implements OnInit, DoCheck {
   faAngleLeft = faAngleLeft;

@@ -8,8 +8,8 @@ if (Chart && Chart.register && annotationPlugin) {
 }
 
 @Component({
-  selector: 'bar-chart',
-  template: `
+    selector: 'bar-chart',
+    template: `
     <canvas
       baseChart
       [datasets]="barChartData"
@@ -22,7 +22,8 @@ if (Chart && Chart.register && annotationPlugin) {
     >
     </canvas>
   `,
-  styleUrls: ['./chartjs-theme.scss'],
+    styleUrls: ['./chartjs-theme.scss'],
+    standalone: false
 })
 export class ChartJSBarChart extends BarChartComponent {
   barChartData: ChartDataset<'bar'>[];

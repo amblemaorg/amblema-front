@@ -59,9 +59,10 @@ import {
 import { UpdateStates } from '../store/actions/steps/residence-info.actions'
 
 @Component({
-  selector: 'app-peca',
-  templateUrl: './peca.component.html',
-  styleUrls: ['./peca.component.scss'],
+    selector: 'app-peca',
+    templateUrl: './peca.component.html',
+    styleUrls: ['./peca.component.scss'],
+    standalone: false
 })
 export class PecaComponent implements OnInit, OnDestroy {
   @ViewChild('noPecaModalLauncher', { static: true })

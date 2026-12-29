@@ -13,9 +13,10 @@ import { Observable } from 'rxjs';
 const MAX_SOURCE_IMAGE_MB = 25;
 
 @Component({
-  selector: 'app-form-review',
-  templateUrl: './form-review.component.html',
-  styleUrls: ['./form-review.component.scss'],
+    selector: 'app-form-review',
+    templateUrl: './form-review.component.html',
+    styleUrls: ['./form-review.component.scss'],
+    standalone: false
 })
 export class FormReviewComponent
   implements OnInit, PresentationalBlockComponent {

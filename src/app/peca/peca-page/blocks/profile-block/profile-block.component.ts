@@ -20,9 +20,10 @@ import { ImgHelper } from "src/app/helpers/img.helper";
 import { faUserAlt } from '@fortawesome/free-solid-svg-icons';
 
 @Component({
-  selector: "peca-profile-block",
-  templateUrl: "./profile-block.component.html",
-  styleUrls: ["./profile-block.component.scss"]
+    selector: "peca-profile-block",
+    templateUrl: "./profile-block.component.html",
+    styleUrls: ["./profile-block.component.scss"],
+    standalone: false
 })
 export class ProfileBlockComponent
   implements StructuralBlockComponent, OnInit, AfterViewInit {

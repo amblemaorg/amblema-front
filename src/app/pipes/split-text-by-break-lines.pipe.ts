@@ -6,7 +6,10 @@ const HAS_BLOCK_TAGS_RE = /<(?:p|div|h[1-6]|ul|ol|blockquote)(?:\s[^>]*)?>/i;
 const PARAGRAPH_TAGS_RE = /<\/?(?:p|div)(?:\s[^>]*)?>/gi;
 const EMPTY_PARAGRAPH_RE = /^(?:\s|&nbsp;|<br\s*\/?>)*$/i;
 
-@Pipe({ name: 'strBreakSplit' })
+@Pipe({
+    name: 'strBreakSplit',
+    standalone: false
+})
 export class StrBreakSplit {
   transform(value: string): string[] {
     if (value == undefined) {

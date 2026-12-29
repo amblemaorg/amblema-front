@@ -16,9 +16,10 @@ import { SetIsLoadingPage } from "src/app/store/actions/web/web.actions";
 registerLocaleData(localeEs, "es");
 
 @Component({
-  selector: "app-blog-post",
-  templateUrl: "./blog-post.component.html",
-  styleUrls: ["./blog-post.component.scss"],
+    selector: "app-blog-post",
+    templateUrl: "./blog-post.component.html",
+    styleUrls: ["./blog-post.component.scss"],
+    standalone: false
 })
 export class BlogPostComponent implements OnInit, OnDestroy {
   post = {

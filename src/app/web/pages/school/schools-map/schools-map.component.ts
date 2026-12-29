@@ -23,9 +23,10 @@ const DISMISS = "0";
 const ACCEPT = "1";
 
 @Component({
-  selector: "web-schools-map",
-  templateUrl: "./schools-map.component.html",
-  styleUrls: ["./schools-map.component.scss"],
+    selector: "web-schools-map",
+    templateUrl: "./schools-map.component.html",
+    styleUrls: ["./schools-map.component.scss"],
+    standalone: false
 })
 export class SchoolsMapComponent implements AfterViewInit, OnInit {
   @ViewChild("content", { read: TemplateRef, static: false })

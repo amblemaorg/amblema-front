@@ -9,8 +9,9 @@ import { ClearModulesTotal } from '../../store/actions/e-learning/learning-modul
 import { ClearYearBook } from '../../store/yearbook/yearbook.action';
 
 @Component({
-  selector: "app-logout",
-  templateUrl: "./logout.component.html",
+    selector: "app-logout",
+    templateUrl: "./logout.component.html",
+    standalone: false
 })
 export class LogoutComponent extends NbLogoutComponent implements OnInit {
   constructor(

@@ -16,8 +16,9 @@ import { isNullOrUndefined } from "src/app/services/type-guards";
 import { GlobalService } from "src/app/services/global.service";
 
 @Component({
-  selector: "peca-initial-diagnostic",
-  templateUrl: "../peca-page.component.html",
+    selector: "peca-initial-diagnostic",
+    templateUrl: "../peca-page.component.html",
+    standalone: false
 })
 export class MonitoringStrategyPageComponent
   extends PecaPageComponent

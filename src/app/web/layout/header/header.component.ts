@@ -22,9 +22,10 @@ import { MenuComponent } from '../menu/menu.component';
 const MOBILE_MAX_WIDTH = 768;
 
 @Component({
-  selector: 'web-header',
-  templateUrl: './header.component.html',
-  styleUrls: ['./header.component.scss'],
+    selector: 'web-header',
+    templateUrl: './header.component.html',
+    styleUrls: ['./header.component.scss'],
+    standalone: false
 })
 export class HeaderComponent implements OnDestroy {
   @Output() openForm = new EventEmitter<JoinFormId>();

@@ -2,8 +2,8 @@ import { Component, OnInit, Input, Output, EventEmitter } from '@angular/core';
 import { FormControl, UntypedFormGroup } from '@angular/forms';
 
 @Component({
-  selector: 'web-form-confirmation',
-  template: `
+    selector: 'web-form-confirmation',
+    template: `
     <div class="form-element" [formGroup]="formGroup">
       <label class="form-label" [for]="name">{{ label }}</label>
       <div class="form-options">
@@ -42,7 +42,8 @@ import { FormControl, UntypedFormGroup } from '@angular/forms';
       </div>
     </div>
   `,
-  styleUrls: ['./form-confirmation.component.scss'],
+    styleUrls: ['./form-confirmation.component.scss'],
+    standalone: false
 })
 export class FormConfirmationComponent implements OnInit {
 

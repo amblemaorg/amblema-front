@@ -19,9 +19,10 @@ import XLSX from "xlsx";
 import { Location } from '@angular/common';
 
 @Component({
-  selector: "buttons-set-block",
-  templateUrl: "./texts-buttons-set-block.component.html",
-  styleUrls: ["./texts-buttons-set-block.component.scss"],
+    selector: "buttons-set-block",
+    templateUrl: "./texts-buttons-set-block.component.html",
+    styleUrls: ["./texts-buttons-set-block.component.scss"],
+    standalone: false
 })
 export class TextsButtonsSetBlockComponent
   implements PresentationalBlockComponent, OnInit, OnDestroy {

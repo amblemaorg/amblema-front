@@ -3,10 +3,11 @@ import { Router, NavigationEnd } from '@angular/router';
 declare let gtag: Function;
 
 @Component({
-  selector: 'app-root',
-  template: ` <router-outlet></router-outlet> `,
-  styleUrls: ['./app.component.scss'],
-  encapsulation: ViewEncapsulation.None,
+    selector: 'app-root',
+    template: ` <router-outlet></router-outlet> `,
+    styleUrls: ['./app.component.scss'],
+    encapsulation: ViewEncapsulation.None,
+    standalone: false
 })
 export class AppComponent {
   title = 'amblema-web';

@@ -23,8 +23,9 @@ import { distinctUntilChanged } from 'rxjs/internal/operators/distinctUntilChang
 // import { SetFalseMakingAction } from "../../../store/yearbook/yearbook.action";
 
 @Component({
-  selector: 'peca-yearbook',
-  templateUrl: '../peca-page.component.html',
+    selector: 'peca-yearbook',
+    templateUrl: '../peca-page.component.html',
+    standalone: false
 })
 // @ts-ignore
 export class YearbookPageComponent extends PecaPageComponent

@@ -1,5 +1,5 @@
 import { BrowserModule, REMOVE_STYLES_ON_COMPONENT_DESTROY } from '@angular/platform-browser'
-import { NgModule } from '@angular/core'
+import { APP_ID, NgModule } from '@angular/core'
 import { HTTP_INTERCEPTORS, provideHttpClient, withInterceptorsFromDi } from '@angular/common/http'
 import { AngularSvgIconModule } from 'angular-svg-icon'
 
@@ -20,13 +20,14 @@ import { PecaState } from './store/states/peca/peca.state'
 
 import { NbAuthModule } from '@nebular/auth'
 import { NgbModalModule } from '@ng-bootstrap/ng-bootstrap'
+import { NgSelectConfig } from '@ng-select/ng-select'
 import { AllowAuthenticatedGuard } from './guards/allow-authenticated.guard'
 import { DenyAuthenticatedGuard } from './guards/deny-authenticated.guard'
 import { JwtInterceptor } from './interceptors/auth-jwt-interceptor'
 import { YearBookState } from './store/yearbook/yearbook.action'
 
 @NgModule({ declarations: [AppComponent],
-    bootstrap: [AppComponent], imports: [BrowserModule.withServerTransition({ appId: 'serverApp' }),
+    bootstrap: [AppComponent], imports: [BrowserModule,
         AppRoutingModule,
         AngularSvgIconModule.forRoot(),
         NgbModalModule,
@@ -60,6 +61,7 @@ import { YearBookState } from './store/yearbook/yearbook.action'
                 YearBookState,
             ],
         })], providers: [
+        { provide: APP_ID, useValue: 'serverApp' },
         { provide: REMOVE_STYLES_ON_COMPONENT_DESTROY, useValue: false },
         AllowAuthenticatedGuard,
         DenyAuthenticatedGuard,
@@ -70,4 +72,10 @@ import { YearBookState } from './store/yearbook/yearbook.action'
         },
         provideHttpClient(withInterceptorsFromDi()),
     ] })
-export class AppModule {}
+export class AppModule {
+  constructor(ngSelectConfig: NgSelectConfig) {
+    // @ng-select 14 hides .ng-placeholder via @if unless fixedPlaceholder is true; keep <=13 DOM
+    // so existing CSS rules in _sharedpromote.scss still show placeholders on empty "" controls.
+    ngSelectConfig.fixedPlaceholder = true
+  }
+}

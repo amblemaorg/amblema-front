@@ -2,9 +2,10 @@ import { Component, OnInit } from '@angular/core';
 import { PresentationalBlockComponent } from '../page-block.component';
 
 @Component({
-  selector: 'app-store-line-options-block',
-  templateUrl: './store-line-options-block.component.html',
-  styleUrls: ['./store-line-options-block.component.scss'],
+    selector: 'app-store-line-options-block',
+    templateUrl: './store-line-options-block.component.html',
+    styleUrls: ['./store-line-options-block.component.scss'],
+    standalone: false
 })
 export class StoreLineOptionsBlockComponent
   implements OnInit, PresentationalBlockComponent {

@@ -16,8 +16,9 @@ import { distinctUntilChanged } from 'rxjs/internal/operators/distinctUntilChang
 import { specialActivityPermissions } from '../blocks/peca-permissology'
 
 @Component({
-  selector: 'peca-special-activity',
-  templateUrl: '../peca-page.component.html',
+    selector: 'peca-special-activity',
+    templateUrl: '../peca-page.component.html',
+    standalone: false
 })
 export class SpecialActivityPageComponent extends PecaPageComponent
   implements OnDestroy {

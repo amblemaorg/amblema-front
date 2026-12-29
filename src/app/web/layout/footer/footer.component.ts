@@ -22,9 +22,10 @@ const xTwitterIcon: IconDefinition = {
 };
 
 @Component({
-  selector: "web-footer",
-  templateUrl: "./footer.component.html",
-  styleUrls: ["./footer.component.scss"],
+    selector: "web-footer",
+    templateUrl: "./footer.component.html",
+    styleUrls: ["./footer.component.scss"],
+    standalone: false
 })
 export class FooterComponent implements OnInit {
   @Output() openModal = new EventEmitter<JoinFormId>();

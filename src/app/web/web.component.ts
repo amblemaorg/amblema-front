@@ -18,9 +18,10 @@ import { SetIsLoadingPage } from '../store/actions/web/web.actions';
 import { OffcanvasComponent } from './shared/offcanvas/offcanvas.component';
 
 @Component({
-  selector: 'app-web',
-  templateUrl: './web.component.html',
-  styleUrls: ['./web.component.scss'],
+    selector: 'app-web',
+    templateUrl: './web.component.html',
+    styleUrls: ['./web.component.scss'],
+    standalone: false
 })
 export class WebComponent implements OnInit {
   @ViewChild('footer', { read: ElementRef, static: true }) footer: ElementRef;

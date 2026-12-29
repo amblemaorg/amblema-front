@@ -26,8 +26,8 @@ const ACTION_LABELS: Record<CoevaluationStatus, string> = {
 // Celda custom de ng2-smart-table (recibe value y rowData). No implementa ViewCell
 // porque su value está tipado como string | number.
 @Component({
-  selector: 'peca-coevaluation-cell',
-  template: `
+    selector: 'peca-coevaluation-cell',
+    template: `
     <div class="coevaluation-cell" *ngIf="value">
       <span class="coevaluation-status" [ngClass]="'is-' + value.status">
         <span class="status-dot" aria-hidden="true"></span>
@@ -65,8 +65,8 @@ const ACTION_LABELS: Record<CoevaluationStatus, string> = {
       </button>
     </div>
   `,
-  styles: [
-    `
+    styles: [
+        `
       .coevaluation-cell {
         display: flex;
         flex-direction: column;
@@ -150,7 +150,8 @@ const ACTION_LABELS: Record<CoevaluationStatus, string> = {
         flex-shrink: 0;
       }
     `,
-  ],
+    ],
+    standalone: false
 })
 export class CoevaluationCellComponent {
   @Input() value: CoevaluationCellValue;

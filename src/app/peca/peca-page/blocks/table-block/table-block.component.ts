@@ -31,9 +31,10 @@ declare var $: any;
 import ArraySort from "array-sort";
 
 @Component({
-  selector: "table-block",
-  templateUrl: "./ng2-smart-table-template.html",
-  styleUrls: ["./table-block.component.scss"],
+    selector: "table-block",
+    templateUrl: "./ng2-smart-table-template.html",
+    styleUrls: ["./table-block.component.scss"],
+    standalone: false
 })
 export class TableBlockComponent
   implements

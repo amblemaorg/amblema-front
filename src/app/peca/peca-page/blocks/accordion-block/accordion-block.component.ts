@@ -15,9 +15,10 @@ import {
 import { PageBlockFactory } from "../page-block-factory";
 
 @Component({
-  selector: "peca-accordion-block",
-  templateUrl: "./accordion-block.component.html",
-  styleUrls: ["./accordion-block.component.scss"],
+    selector: "peca-accordion-block",
+    templateUrl: "./accordion-block.component.html",
+    styleUrls: ["./accordion-block.component.scss"],
+    standalone: false
 })
 export class AccordionBlockComponent
   implements StructuralBlockComponent, OnInit, AfterViewInit

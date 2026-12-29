@@ -16,8 +16,8 @@ const faXTwitter: IconDefinition = {
 };
 
 @Component({
-  selector: "social-sharing",
-  template: `
+    selector: "social-sharing",
+    template: `
     <div class="social-sharing">
       <span>Compartir</span>
       <span class="social-buttons">
@@ -38,7 +38,8 @@ const faXTwitter: IconDefinition = {
       </span>
     </div>
   `,
-  styleUrls: ["./social-sharing.component.scss"],
+    styleUrls: ["./social-sharing.component.scss"],
+    standalone: false
 })
 export class SocialSharingComponent implements OnInit {
   copyIcon = faLink;

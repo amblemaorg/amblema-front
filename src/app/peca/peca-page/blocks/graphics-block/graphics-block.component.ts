@@ -21,9 +21,10 @@ import { Select } from '@ngxs/store'
 import { PdfYearbookService } from '../../../../services/peca/pdf-yearbook.service'
 
 @Component({
-  selector: 'app-graphics-block',
-  templateUrl: './graphics-block.component.html',
-  styleUrls: ['./graphics-block.component.scss'],
+    selector: 'app-graphics-block',
+    templateUrl: './graphics-block.component.html',
+    styleUrls: ['./graphics-block.component.scss'],
+    standalone: false
 })
 export class GraphicsBlockComponent
   implements PresentationalBlockComponent, OnInit, AfterViewInit, OnDestroy {

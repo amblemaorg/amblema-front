@@ -22,7 +22,8 @@ const TRAILING_BLOCK_CLOSE_RE = /\s*(<\/(?:p|div|li|h[1-6]|blockquote)>(?:<\/(?:
  * @implements {PipeTransform}
  */
 @Pipe({
-  name: 'excerpt',
+    name: 'excerpt',
+    standalone: false
 })
 export class Excerpt implements PipeTransform {
   transform(value: string, long: number, end: string = '...'): string {

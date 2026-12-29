@@ -2,15 +2,16 @@ import { Component, OnChanges, Input } from '@angular/core';
 import { MESSAGES } from '../validation-messages';
 
 @Component({
-  selector: 'web-form-validation',
-  template: `
+    selector: 'web-form-validation',
+    template: `
     <ng-container *ngIf="errorMessage">
       <div class="error-message">
         <strong>{{errorMessage}}</strong>
       </div>
     </ng-container>
   `,
-  styleUrls: ['./form-validation.component.scss']
+    styleUrls: ['./form-validation.component.scss'],
+    standalone: false
 })
 export class FormValidationComponent implements OnChanges {
 

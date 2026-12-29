@@ -9,9 +9,10 @@ interface Slide {
   description: string;
 }
 @Component({
-  selector: 'web-cover',
-  templateUrl: './cover.component.html',
-  styleUrls: ['./cover.component.scss'],
+    selector: 'web-cover',
+    templateUrl: './cover.component.html',
+    styleUrls: ['./cover.component.scss'],
+    standalone: false
 })
 export class CoverComponent implements OnInit, OnChanges {
   @Input() overlayImage;

@@ -33,9 +33,10 @@ import { ConvenioPdfService } from "./convenio-pdf.service";
 import { environment } from "src/environments/environment";
 
 @Component({
-  selector: "app-steps",
-  templateUrl: "./steps.component.html",
-  styleUrls: ["./steps.component.scss"],
+    selector: "app-steps",
+    templateUrl: "./steps.component.html",
+    styleUrls: ["./steps.component.scss"],
+    standalone: false
 })
 export class StepsComponent implements OnInit, OnDestroy {
   @ViewChildren("generalStep", { read: GeneralStepsComponent })

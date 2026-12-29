@@ -2,8 +2,8 @@ import { Component, OnInit, Output, EventEmitter } from "@angular/core";
 import { BLOG_CATEGORIES } from "../../categories";
 
 @Component({
-  selector: "blog-categories-list",
-  template: `
+    selector: "blog-categories-list",
+    template: `
     <div class="categories">
       <p class="categories-title">Categorías</p>
       <ul class="categories-list">
@@ -20,7 +20,8 @@ import { BLOG_CATEGORIES } from "../../categories";
       </ul>
     </div>
   `,
-  styleUrls: ["./categories-list.component.scss"],
+    styleUrls: ["./categories-list.component.scss"],
+    standalone: false
 })
 export class CategoriesListComponent implements OnInit {
   @Output() filterByCategory = new EventEmitter<string>();

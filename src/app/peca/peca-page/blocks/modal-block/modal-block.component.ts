@@ -20,8 +20,8 @@ import { Subscription } from 'rxjs';
 declare var $: any;
 
 @Component({
-  selector: 'modal-block',
-  template: `
+    selector: 'modal-block',
+    template: `
     <div class="modal fade" [id]="settings.modalCode + '-modal'">
       <div class="modal-dialog modal-dialog-scrollable modal-dialog-centered">
         <div [class.color]="settings.modalCode === 'dataModalEstadisticasLectura' ||settings.modalCode === 'dataModalEstadisticasMatematica' || settings.modalCode === 'dataModalEstadisticasAmbiente'" class="modal-content">
@@ -37,7 +37,8 @@ declare var $: any;
       </div>
     </div>
   `,
-  styleUrls: ['./modal-block.component.scss'],
+    styleUrls: ['./modal-block.component.scss'],
+    standalone: false
 })
 export class ModalBlockComponent implements StructuralBlockComponent, OnInit, OnDestroy {
   @ViewChildren('modalContainer', { read: ViewContainerRef }) modalContainer: QueryList<

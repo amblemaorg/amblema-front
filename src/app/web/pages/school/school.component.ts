@@ -7,9 +7,10 @@ import { Router } from "@angular/router";
 import { SetIsLoadingPage } from "src/app/store/actions/web/web.actions";
 
 @Component({
-  selector: "app-school",
-  templateUrl: "./school.component.html",
-  styleUrls: ["./school.component.scss"],
+    selector: "app-school",
+    templateUrl: "./school.component.html",
+    styleUrls: ["./school.component.scss"],
+    standalone: false
 })
 export class SchoolComponent implements OnInit, AfterViewInit, OnDestroy {
   constructor(public globalService: GlobalService, private seo: SeoService, private store: Store, private router: Router) {

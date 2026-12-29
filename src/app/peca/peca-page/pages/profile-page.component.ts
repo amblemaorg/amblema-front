@@ -26,8 +26,9 @@ import { first } from "rxjs/internal/operators/first";
 declare var $: any;
 
 @Component({
-  selector: "peca-profile",
-  templateUrl: "../peca-page.component.html",
+    selector: "peca-profile",
+    templateUrl: "../peca-page.component.html",
+    standalone: false
 })
 export class ProfilePageComponent extends PecaPageComponent implements AfterViewInit, OnDestroy {
   @ViewChild("blocksContainer", { read: ViewContainerRef, static: false })

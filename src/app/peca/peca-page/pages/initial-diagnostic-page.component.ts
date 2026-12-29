@@ -30,8 +30,9 @@ import { ToastrService } from "ngx-toastr";
 declare var $: any;
 
 @Component({
-  selector: "peca-initial-diagnostic",
-  templateUrl: "../peca-page.component.html",
+    selector: "peca-initial-diagnostic",
+    templateUrl: "../peca-page.component.html",
+    standalone: false
 })
 export class InitialDiagnosticPageComponent
   extends PecaPageComponent

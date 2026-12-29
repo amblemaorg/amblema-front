@@ -15,9 +15,10 @@ import { ChartComponentFactory } from './chart-component-factory';
 declare var $: any;
 
 @Component({
-  selector: 'charts-switcher',
-  templateUrl: './charts-switcher.component.html',
-  styleUrls: ['./charts-switcher.component.scss'],
+    selector: 'charts-switcher',
+    templateUrl: './charts-switcher.component.html',
+    styleUrls: ['./charts-switcher.component.scss'],
+    standalone: false
 })
 export class ChartsSwitcherComponent implements OnInit {
   @Input() options: ChartsSwitcherOptions;

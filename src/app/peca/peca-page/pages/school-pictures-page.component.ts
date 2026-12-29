@@ -17,8 +17,9 @@ import { Observable, Subscription } from "rxjs";
 import { distinctUntilChanged } from "rxjs/internal/operators/distinctUntilChanged";
 
 @Component({
-  selector: "peca-school-pictures",
-  templateUrl: "../peca-page.component.html",
+    selector: "peca-school-pictures",
+    templateUrl: "../peca-page.component.html",
+    standalone: false
 })
 export class SchoolPicturesPageComponent extends PecaPageComponent implements OnDestroy {
   @ViewChild("blocksContainer", { read: ViewContainerRef, static: false })

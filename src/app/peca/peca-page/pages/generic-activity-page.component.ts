@@ -23,8 +23,9 @@ import {
 } from "../blocks/peca-permissology";
 
 @Component({
-  selector: "peca-generic-activity",
-  templateUrl: "../peca-page.component.html",
+    selector: "peca-generic-activity",
+    templateUrl: "../peca-page.component.html",
+    standalone: false
 })
 export class GenericActivityPageComponent
   extends PecaPageComponent

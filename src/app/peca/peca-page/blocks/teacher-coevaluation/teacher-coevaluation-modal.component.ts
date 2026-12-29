@@ -21,9 +21,10 @@ interface ItemRow {
 }
 
 @Component({
-  selector: 'peca-teacher-coevaluation-modal',
-  templateUrl: './teacher-coevaluation-modal.component.html',
-  styleUrls: ['./teacher-coevaluation-modal.component.scss'],
+    selector: 'peca-teacher-coevaluation-modal',
+    templateUrl: './teacher-coevaluation-modal.component.html',
+    styleUrls: ['./teacher-coevaluation-modal.component.scss'],
+    standalone: false
 })
 export class TeacherCoevaluationModalComponent implements OnInit, OnDestroy {
   readonly modalId = 'teacher-coevaluation-modal';

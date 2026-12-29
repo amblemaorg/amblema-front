@@ -21,9 +21,10 @@ interface ItemRow {
  * coevaluación una sola vez. Nunca recibe los puntajes del coordinador.
  */
 @Component({
-  selector: 'app-teacher-coevaluation',
-  templateUrl: './teacher-coevaluation.component.html',
-  styleUrls: ['./teacher-coevaluation.component.scss'],
+    selector: 'app-teacher-coevaluation',
+    templateUrl: './teacher-coevaluation.component.html',
+    styleUrls: ['./teacher-coevaluation.component.scss'],
+    standalone: false
 })
 export class TeacherCoevaluationComponent implements OnInit {
   token = '';

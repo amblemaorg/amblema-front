@@ -2,9 +2,10 @@ import { Component, OnInit } from "@angular/core";
 import { PresentationalBlockComponent } from "../../page-block.component";
 
 @Component({
-  selector: "app-summary-block",
-  templateUrl: "./summary-block.component.html",
-  styleUrls: ["./summary-block.component.scss"],
+    selector: "app-summary-block",
+    templateUrl: "./summary-block.component.html",
+    styleUrls: ["./summary-block.component.scss"],
+    standalone: false
 })
 export class SummaryBlockComponent implements OnInit, PresentationalBlockComponent {
   type: "presentational";

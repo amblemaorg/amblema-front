@@ -4,7 +4,8 @@ import { Directive, EventEmitter, Input, OnDestroy, Output } from '@angular/core
  * Own replacement for angular2-counto with the same selector, inputs, outputs and cadence.
  */
 @Directive({
-  selector: '[counto]',
+    selector: '[counto]',
+    standalone: false
 })
 export class CountUpDirective implements OnDestroy {
   @Output() countoChange = new EventEmitter<number>();

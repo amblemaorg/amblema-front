@@ -17,8 +17,8 @@ import { ToastrService } from "ngx-toastr";
 import { isNullOrUndefined } from "src/app/services/type-guards";
 
 @Component({
-  selector: "web-implemented-forms",
-  template: `
+    selector: "web-implemented-forms",
+    template: `
     <ng-container [ngSwitch]="form">
       <web-form-wizard
         #formWizard
@@ -49,7 +49,8 @@ import { isNullOrUndefined } from "src/app/services/type-guards";
       </web-form-wizard>
     </ng-container>
   `,
-  styleUrls: ["./implemented-forms.component.scss"],
+    styleUrls: ["./implemented-forms.component.scss"],
+    standalone: false
 })
 export class ImplementedFormsComponent implements OnInit {
   @ViewChild("formWizard", { static: false }) formWizard: FormWizardComponent;

@@ -17,8 +17,9 @@ import { isNullOrUndefined } from "src/app/services/type-guards";
 import { ClearInitialWorkshopRequestData } from "src/app/store/actions/peca/peca.actions";
 import { distinctUntilChanged } from "rxjs/internal/operators/distinctUntilChanged";
 @Component({
-  selector: "peca-initial-workshop",
-  templateUrl: "../peca-page.component.html",
+    selector: "peca-initial-workshop",
+    templateUrl: "../peca-page.component.html",
+    standalone: false
 })
 export class InitialWorkshopPageComponent
   extends PecaPageComponent

@@ -13,9 +13,10 @@ import { PdfYearbookService } from '../../services/peca/pdf-yearbook.service';
 import { ToastrService } from 'ngx-toastr';
 
 @Component({
-  selector: 'peca-page',
-  templateUrl: './peca-page.component.html',
-  styleUrls: ['./peca-page.component.scss'],
+    selector: 'peca-page',
+    templateUrl: './peca-page.component.html',
+    styleUrls: ['./peca-page.component.scss'],
+    standalone: false
 })
 export class PecaPageComponent {
   protected pageBlockFactory: PageBlockFactory;

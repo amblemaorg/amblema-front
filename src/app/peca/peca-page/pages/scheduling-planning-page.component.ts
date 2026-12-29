@@ -17,8 +17,9 @@ import { Router, NavigationEnd, Event } from "@angular/router";
 import { distinctUntilChanged } from "rxjs/operators";
 
 @Component({
-  selector: "peca-scheduling-planning",
-  templateUrl: "../peca-page.component.html",
+    selector: "peca-scheduling-planning",
+    templateUrl: "../peca-page.component.html",
+    standalone: false
 })
 export class SchedulingPlanningPageComponent
   extends PecaPageComponent

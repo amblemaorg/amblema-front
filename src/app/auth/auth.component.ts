@@ -5,9 +5,9 @@ import { ActivatedRoute, Router } from "@angular/router";
 import { Subscription } from "rxjs";
 
 @Component({
-  selector: "app-auth",
-  styleUrls: ["./auth.component.scss"],
-  template: `
+    selector: "app-auth",
+    styleUrls: ["./auth.component.scss"],
+    template: `
     <nb-layout>
       <nb-layout-column>
         <nb-card>
@@ -32,6 +32,7 @@ import { Subscription } from "rxjs";
       </nb-layout-column>
     </nb-layout>
   `,
+    standalone: false
 })
 export class AuthComponent extends NbAuthComponent {
   activatedRout: Subscription;

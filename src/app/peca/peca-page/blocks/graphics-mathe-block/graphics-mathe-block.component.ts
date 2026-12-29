@@ -13,9 +13,10 @@ import { PecaState } from "src/app/store/states/peca/peca.state";
 import { Observable, Subscription } from "rxjs";
 
 @Component({
-  selector: "app-graphics-mathe-block",
-  templateUrl: "./graphics-mathe-block.component.html",
-  styleUrls: ["./graphics-mathe-block.component.scss"],
+    selector: "app-graphics-mathe-block",
+    templateUrl: "./graphics-mathe-block.component.html",
+    styleUrls: ["./graphics-mathe-block.component.scss"],
+    standalone: false
 })
 export class GraphicsMatheBlockComponent
   implements PresentationalBlockComponent, OnInit, AfterViewInit

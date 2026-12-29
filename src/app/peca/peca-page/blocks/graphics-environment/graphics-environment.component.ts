@@ -6,9 +6,10 @@ if (registerables) {
 import { PresentationalBlockComponent } from '../page-block.component';
 
 @Component({
-  selector: 'app-graphics-environment',
-  templateUrl: './graphics-environment.component.html',
-  styleUrls: ['./graphics-environment.component.scss']
+    selector: 'app-graphics-environment',
+    templateUrl: './graphics-environment.component.html',
+    styleUrls: ['./graphics-environment.component.scss'],
+    standalone: false
 })
 export class GraphicsEnvironmentComponent
   implements PresentationalBlockComponent, OnInit, AfterViewInit, OnDestroy {

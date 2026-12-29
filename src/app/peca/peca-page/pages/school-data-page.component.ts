@@ -42,8 +42,9 @@ import { sectionsAndStudentsDataToSectionsFormMapper } from "../mappers/sections
 import { ToastrService } from "ngx-toastr";
 
 @Component({
-  selector: "peca-school-data",
-  templateUrl: "../peca-page.component.html",
+    selector: "peca-school-data",
+    templateUrl: "../peca-page.component.html",
+    standalone: false
 })
 export class SchoolDataPageComponent
   extends PecaPageComponent

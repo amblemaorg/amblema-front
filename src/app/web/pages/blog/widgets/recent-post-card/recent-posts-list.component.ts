@@ -5,8 +5,8 @@ import { environment } from "src/environments/environment";
 import { WebContentService } from "src/app/services/web/web-content.service";
 
 @Component({
-  selector: "recent-posts-list",
-  template: `
+    selector: "recent-posts-list",
+    template: `
     <div class="recent-posts">
       <p class="recent-posts-title">Artículos recientes</p>
       <ul class="recent-posts-list">
@@ -16,7 +16,8 @@ import { WebContentService } from "src/app/services/web/web-content.service";
       </ul>
     </div>
   `,
-  styleUrls: ["./recent-posts-list.component.scss"],
+    styleUrls: ["./recent-posts-list.component.scss"],
+    standalone: false
 })
 export class RecentPostsListComponent implements OnInit {
   @Input() posts = [

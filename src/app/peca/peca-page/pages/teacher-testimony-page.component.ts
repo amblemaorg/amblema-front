@@ -15,8 +15,9 @@ import { distinctUntilChanged } from "rxjs/internal/operators/distinctUntilChang
 import { teacherTestimonialPermissions } from './../blocks/peca-permissology';
 
 @Component({
-  selector: "peca-teacher-testimony",
-  templateUrl: "../peca-page.component.html",
+    selector: "peca-teacher-testimony",
+    templateUrl: "../peca-page.component.html",
+    standalone: false
 })
 export class TeacherTestimonyPageComponent
   extends PecaPageComponent

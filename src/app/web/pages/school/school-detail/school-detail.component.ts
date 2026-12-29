@@ -33,9 +33,10 @@ import {
 } from '@fortawesome/free-brands-svg-icons';
 
 @Component({
-  selector: 'app-school-detail',
-  templateUrl: './school-detail.component.html',
-  styleUrls: ['./school-detail.component.scss'],
+    selector: 'app-school-detail',
+    templateUrl: './school-detail.component.html',
+    styleUrls: ['./school-detail.component.scss'],
+    standalone: false
 })
 export class SchoolDetailComponent implements OnInit, AfterViewInit, OnDestroy {
   @ViewChild('schoolDetails', { static: false }) schoolSection: ElementRef;

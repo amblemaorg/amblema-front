@@ -15,8 +15,8 @@ import { PageBlockFactory } from "../page-block-factory";
 import { GlobalService } from "src/app/services/global.service";
 
 @Component({
-  selector: "peca-tabs-block",
-  template: `
+    selector: "peca-tabs-block",
+    template: `
     <nb-tabset fullWidth>
       <nb-tab
         [class.tabs-padding-escuela]="
@@ -37,7 +37,8 @@ import { GlobalService } from "src/app/services/global.service";
       </nb-tab>
     </nb-tabset>
   `,
-  styleUrls: ["./tabs-block.component.scss"],
+    styleUrls: ["./tabs-block.component.scss"],
+    standalone: false
 })
 export class TabsBlockComponent
   implements StructuralBlockComponent, OnInit, AfterViewInit

@@ -10,8 +10,9 @@ import { PecaPageComponent } from "../peca-page.component";
 import { previousScholarYearStudentsConfigMapper } from "./previous-scholar-year-enrollment-config";
 
 @Component({
-  selector: "peca-school-pictures",
-  templateUrl: "../peca-page.component.html",
+    selector: "peca-school-pictures",
+    templateUrl: "../peca-page.component.html",
+    standalone: false
 })
 export class PreviousScholarYearEnrollmentPageComponent extends PecaPageComponent {
   @ViewChild("blocksContainer", { read: ViewContainerRef, static: false })

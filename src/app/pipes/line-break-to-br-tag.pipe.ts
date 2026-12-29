@@ -2,7 +2,10 @@ import { Pipe } from '@angular/core';
 /**
  * pipe to convert the \r\n into <br />
  */
-@Pipe({ name: 'br' })
+@Pipe({
+    name: 'br',
+    standalone: false
+})
 export class BreakLinePipe {
   transform(value: string): string {
     if (value == undefined) {

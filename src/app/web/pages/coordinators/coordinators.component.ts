@@ -24,9 +24,10 @@ import { Store } from "@ngxs/store";
 import { SetIsLoadingPage } from "src/app/store/actions/web/web.actions";
 
 @Component({
-  selector: "app-coordinators",
-  templateUrl: "./coordinators.component.html",
-  styleUrls: ["./coordinators.component.scss"],
+    selector: "app-coordinators",
+    templateUrl: "./coordinators.component.html",
+    styleUrls: ["./coordinators.component.scss"],
+    standalone: false
 })
 export class CoordinatorsComponent implements OnInit, OnDestroy {
   @ViewChild("stepsList", { static: true }) stepsList: ElementRef;

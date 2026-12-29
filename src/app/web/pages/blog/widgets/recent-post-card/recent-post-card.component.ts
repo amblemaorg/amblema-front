@@ -6,8 +6,8 @@ import localeEs from "@angular/common/locales/es-VE";
 registerLocaleData(localeEs, "es");
 
 @Component({
-  selector: "recent-post-card",
-  template: `
+    selector: "recent-post-card",
+    template: `
     <div class="recent-post-card">
       <div class="image-wrapper">
         <img [src]="post.mainImage" [alt]="post.title + ' image'" loading="lazy" />
@@ -23,7 +23,8 @@ registerLocaleData(localeEs, "es");
       </div>
     </div>
   `,
-  styleUrls: ["./recent-post-card.component.scss"],
+    styleUrls: ["./recent-post-card.component.scss"],
+    standalone: false
 })
 export class RecentPostCardComponent implements OnInit {
   @Input() post: {

@@ -30,9 +30,10 @@ export const VIDEO_PTTRN =
   /^(?:http(s)?:\/\/)?[\w.-]+(?:\.[\w\.-]+)+[\w\-\._~:/?#[\]@!\$&'\(\)\*\+,;=.]+$/;
 
 @Component({
-  selector: "app-steps-forms",
-  templateUrl: "./steps-forms.component.html",
-  styleUrls: ["./steps-forms.component.scss"],
+    selector: "app-steps-forms",
+    templateUrl: "./steps-forms.component.html",
+    styleUrls: ["./steps-forms.component.scss"],
+    standalone: false
 })
 export class StepsFormsComponent implements OnInit, OnDestroy {
   @ViewChild("schoolAddressMap", { read: ElementRef, static: false })

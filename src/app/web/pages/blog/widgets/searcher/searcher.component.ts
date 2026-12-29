@@ -3,8 +3,8 @@ import { faSearch } from "@fortawesome/free-solid-svg-icons";
 import { UntypedFormControl } from "@angular/forms";
 
 @Component({
-  selector: "searcher",
-  template: `
+    selector: "searcher",
+    template: `
     <div class="searcher">
       <input
         class="searcher-input"
@@ -18,7 +18,8 @@ import { UntypedFormControl } from "@angular/forms";
       </button>
     </div>
   `,
-  styleUrls: ["./searcher.component.scss"],
+    styleUrls: ["./searcher.component.scss"],
+    standalone: false
 })
 export class SearcherComponent implements OnInit {
   @Output() search = new EventEmitter<string>();

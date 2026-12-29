@@ -1,8 +1,8 @@
 import { Component, Input } from '@angular/core';
 
 @Component({
-  selector: 'web-cover-slide-content',
-  template: `
+    selector: 'web-cover-slide-content',
+    template: `
     <div
       class="web-cover__stripe"
       [ngClass]="{
@@ -38,6 +38,7 @@ import { Component, Input } from '@angular/core';
       </div>
     </div>
   `,
+    standalone: false
 })
 export class CoverSlideContentComponent {
   @Input() title: string;

@@ -16,8 +16,9 @@ import { distinctUntilChanged } from "rxjs/internal/operators/distinctUntilChang
 import { scan } from "rxjs/internal/operators/scan";
 
 @Component({
-  selector: "peca-annual-convention",
-  templateUrl: "../peca-page.component.html",
+    selector: "peca-annual-convention",
+    templateUrl: "../peca-page.component.html",
+    standalone: false
 })
 export class AnnualConventionPreparationPageComponent
   extends PecaPageComponent

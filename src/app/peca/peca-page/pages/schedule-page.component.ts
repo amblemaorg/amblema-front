@@ -10,8 +10,9 @@ import { PecaPageComponent } from "../peca-page.component";
 import { SCHEDULE_CONFIG as config } from "./schedule-config";
 
 @Component({
-  selector: "peca-schedule",
-  templateUrl: "../peca-page.component.html",
+    selector: "peca-schedule",
+    templateUrl: "../peca-page.component.html",
+    standalone: false
 })
 export class SchedulePageComponent extends PecaPageComponent implements AfterViewInit {
   @ViewChild("blocksContainer", { read: ViewContainerRef, static: false })

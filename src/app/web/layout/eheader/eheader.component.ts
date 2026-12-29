@@ -15,9 +15,10 @@ import { UpdateStepsProgress } from "../../../store/actions/steps/project.action
 import { StepsService } from "../../../services/steps/steps.service";
 
 @Component({
-  selector: "app-eheader",
-  templateUrl: "./eheader.component.html",
-  styleUrls: ["./eheader.component.scss"],
+    selector: "app-eheader",
+    templateUrl: "./eheader.component.html",
+    styleUrls: ["./eheader.component.scss"],
+    standalone: false
 })
 export class EheaderComponent implements OnInit {
   isBrowser;

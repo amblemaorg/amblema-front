@@ -76,9 +76,10 @@ const SPANISH_WEEKDAYS = [
 ];
 
 @Component({
-  selector: "app-schedule-block",
-  templateUrl: "./schedule-block.component.html",
-  styleUrls: ["./schedule-block.component.scss"],
+    selector: "app-schedule-block",
+    templateUrl: "./schedule-block.component.html",
+    styleUrls: ["./schedule-block.component.scss"],
+    standalone: false
 })
 export class ScheduleBlockComponent
   implements PresentationalBlockComponent, OnInit, OnDestroy {

@@ -4,9 +4,10 @@ import { JOIN_INVITATIONS, JoinFormId } from '../join-invitations';
 export type MenuVariant = 'desktop' | 'mobile';
 
 @Component({
-  selector: 'web-menu',
-  templateUrl: './menu.component.html',
-  styleUrls: ['./menu.component.scss'],
+    selector: 'web-menu',
+    templateUrl: './menu.component.html',
+    styleUrls: ['./menu.component.scss'],
+    standalone: false
 })
 export class MenuComponent {
   /** `desktop`: barra horizontal. `mobile`: capa a pantalla completa controlada por el header. */

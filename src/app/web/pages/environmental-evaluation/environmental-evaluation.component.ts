@@ -22,9 +22,10 @@ export interface IndicatorSection {
 }
 
 @Component({
-  selector: 'app-environmental-evaluation',
-  templateUrl: './environmental-evaluation.component.html',
-  styleUrls: ['./environmental-evaluation.component.scss']
+    selector: 'app-environmental-evaluation',
+    templateUrl: './environmental-evaluation.component.html',
+    styleUrls: ['./environmental-evaluation.component.scss'],
+    standalone: false
 })
 export class EnvironmentalEvaluationComponent implements OnInit {
   token: string = '';

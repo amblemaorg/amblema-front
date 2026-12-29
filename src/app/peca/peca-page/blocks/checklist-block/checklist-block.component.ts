@@ -13,9 +13,10 @@ import { PecaState } from "src/app/store/states/peca/peca.state";
 import { NavigationEnd, Router, Event } from "@angular/router";
 
 @Component({
-  selector: "checklist-block",
-  templateUrl: "./checklist-block.component.html",
-  styleUrls: ["./checklist-block.component.scss"],
+    selector: "checklist-block",
+    templateUrl: "./checklist-block.component.html",
+    styleUrls: ["./checklist-block.component.scss"],
+    standalone: false
 })
 export class ChecklistBlockComponent
   implements PresentationalBlockComponent, OnInit, OnDestroy

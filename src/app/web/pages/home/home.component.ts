@@ -20,9 +20,10 @@ import { SetIsLoadingPage } from "src/app/store/actions/web/web.actions";
 import { Store } from "@ngxs/store";
 
 @Component({
-  selector: "app-home",
-  templateUrl: "./home.component.html",
-  styleUrls: ["./home.component.scss"],
+    selector: "app-home",
+    templateUrl: "./home.component.html",
+    styleUrls: ["./home.component.scss"],
+    standalone: false
 })
 export class HomeComponent implements OnInit, OnDestroy {
   @ViewChild("pillarsCarousel", { static: true }) pillarsCarousel: CarouselComponent;

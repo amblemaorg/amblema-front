@@ -41,9 +41,10 @@ type TemplatePages = Array<
 
 
 @Component({
-  selector: 'app-yearbook-pdf-template',
-  templateUrl: './yearbook-pdf-template.component.html',
-  styleUrls: ['./yearbook-pdf-template.component.scss'],
+    selector: 'app-yearbook-pdf-template',
+    templateUrl: './yearbook-pdf-template.component.html',
+    styleUrls: ['./yearbook-pdf-template.component.scss'],
+    standalone: false
 })
 export class YearbookPdfTemplateComponent implements OnInit, AfterViewInit {
   creatingPdf = false;

@@ -10,9 +10,10 @@ import {
 import { disableBodyScroll, enableBodyScroll } from "body-scroll-lock";
 
 @Component({
-  selector: "web-offcanvas",
-  templateUrl: "./offcanvas.component.html",
-  styleUrls: ["./offcanvas.component.scss"],
+    selector: "web-offcanvas",
+    templateUrl: "./offcanvas.component.html",
+    styleUrls: ["./offcanvas.component.scss"],
+    standalone: false
 })
 export class OffcanvasComponent implements OnInit {
   @ViewChild("ref", { read: ElementRef, static: true }) ref: ElementRef;

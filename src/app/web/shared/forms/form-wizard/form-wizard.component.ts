@@ -26,9 +26,10 @@ import { GoogleMapsLoaderService } from "src/app/services/web/google-maps-loader
 declare var $: any;
 
 @Component({
-  selector: "web-form-wizard",
-  templateUrl: "./form-wizard.component.html",
-  styleUrls: ["./form-wizard.component.scss"],
+    selector: "web-form-wizard",
+    templateUrl: "./form-wizard.component.html",
+    styleUrls: ["./form-wizard.component.scss"],
+    standalone: false
 })
 export class FormWizardComponent implements OnInit, OnDestroy {
   @ViewChild("googleMap", { read: ElementRef, static: false })

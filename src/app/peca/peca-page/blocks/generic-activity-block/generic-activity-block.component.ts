@@ -15,15 +15,16 @@ import { PageBlockFactory } from "../page-block-factory";
 import { GlobalService } from "src/app/services/global.service";
 
 @Component({
-  selector: "generic-activity-block",
-  template: `
+    selector: "generic-activity-block",
+    template: `
     <div *ngFor="let item of settings.items; index as i">
       <div class="g-a-content">
         <ng-template #genericActivityContainer></ng-template>
       </div>
     </div>
   `,
-  styleUrls: ["./generic-activity-block.component.scss"],
+    styleUrls: ["./generic-activity-block.component.scss"],
+    standalone: false
 })
 export class GenericActivityBlockComponent
   implements StructuralBlockComponent, OnInit, AfterViewInit

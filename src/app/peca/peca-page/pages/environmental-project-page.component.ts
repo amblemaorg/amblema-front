@@ -17,8 +17,9 @@ import { PecaState } from "src/app/store/states/peca/peca.state";
 import { Select } from "@ngxs/store";
 
 @Component({
-  selector: "peca-environmental-project",
-  templateUrl: "../peca-page.component.html",
+    selector: "peca-environmental-project",
+    templateUrl: "../peca-page.component.html",
+    standalone: false
 })
 export class EnvironmentalProjectPageComponent
   extends PecaPageComponent

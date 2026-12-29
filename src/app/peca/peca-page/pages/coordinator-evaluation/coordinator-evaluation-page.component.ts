@@ -11,9 +11,10 @@ import {
 } from '../../../../services/peca/coordinator-evaluation.service';
 
 @Component({
-  selector: 'peca-coordinator-evaluation-page',
-  templateUrl: './coordinator-evaluation-page.component.html',
-  styleUrls: ['./coordinator-evaluation-page.component.scss'],
+    selector: 'peca-coordinator-evaluation-page',
+    templateUrl: './coordinator-evaluation-page.component.html',
+    styleUrls: ['./coordinator-evaluation-page.component.scss'],
+    standalone: false
 })
 export class CoordinatorEvaluationPageComponent implements OnInit, OnDestroy {
   @Select(PecaState.getActivePecaContent) pecaContent$: Observable<any>;

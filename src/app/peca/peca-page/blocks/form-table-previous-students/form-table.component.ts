@@ -10,9 +10,10 @@ import { Store } from "@ngxs/store";
 import { FetchPecaContent } from "../../../../store/actions/peca/peca.actions";
 
 @Component({
-  selector: "app-form-table",
-  templateUrl: "./form-table.component.html",
-  styleUrls: ["./form-table.component.scss"],
+    selector: "app-form-table",
+    templateUrl: "./form-table.component.html",
+    styleUrls: ["./form-table.component.scss"],
+    standalone: false
 })
 export class FormTableComponent
   implements OnInit, AfterViewChecked, PresentationalBlockComponent

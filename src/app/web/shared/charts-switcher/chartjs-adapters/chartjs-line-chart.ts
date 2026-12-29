@@ -8,8 +8,8 @@ if (Chart && Chart.register && annotationPlugin) {
 }
 
 @Component({
-  selector: "line-chart",
-  template: `
+    selector: "line-chart",
+    template: `
     <canvas
       baseChart
       [datasets]="lineChartData"
@@ -21,7 +21,8 @@ if (Chart && Chart.register && annotationPlugin) {
     >
     </canvas>
   `,
-  styleUrls: ["./chartjs-theme.scss"],
+    styleUrls: ["./chartjs-theme.scss"],
+    standalone: false
 })
 export class ChartJSLineChart extends LineChartComponent {
   lineChartData: ChartDataset<"line">[];

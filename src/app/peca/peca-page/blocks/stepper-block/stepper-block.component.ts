@@ -5,9 +5,10 @@ import {
 } from "../page-block.component";
 
 @Component({
-  selector: "stepper-block",
-  templateUrl: "./stepper-block.component.html",
-  styleUrls: ["./stepper-block.component.scss"],
+    selector: "stepper-block",
+    templateUrl: "./stepper-block.component.html",
+    styleUrls: ["./stepper-block.component.scss"],
+    standalone: false
 })
 export class StepperBlockComponent
   implements PresentationalBlockComponent, OnInit {

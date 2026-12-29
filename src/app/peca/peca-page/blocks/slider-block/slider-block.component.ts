@@ -7,9 +7,10 @@ import { NgbDateStruct } from '@ng-bootstrap/ng-bootstrap';
 import { toNgbDateStruct } from '../../../../services/ngb-date-config';
 
 @Component({
-  selector: 'slider-block',
-  templateUrl: './slider-block.component.html',
-  styleUrls: ['./slider-block.component.scss']
+    selector: 'slider-block',
+    templateUrl: './slider-block.component.html',
+    styleUrls: ['./slider-block.component.scss'],
+    standalone: false
 })
 
 export class SliderBlockComponent implements PresentationalBlockComponent, OnInit {

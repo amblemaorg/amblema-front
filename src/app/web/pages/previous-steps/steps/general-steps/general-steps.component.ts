@@ -24,9 +24,10 @@ import { ConvenioPdfService } from "../convenio-pdf.service";
 declare var $: any;
 
 @Component({
-  selector: "app-general-steps",
-  templateUrl: "./general-steps.component.html",
-  styleUrls: ["./general-steps.component.scss"],
+    selector: "app-general-steps",
+    templateUrl: "./general-steps.component.html",
+    styleUrls: ["./general-steps.component.scss"],
+    standalone: false
 })
 export class GeneralStepsComponent implements OnInit {
   @ViewChildren("stepFormTemplate", { read: StepsFormsComponent })
@@ -552,8 +553,8 @@ export class GeneralStepsComponent implements OnInit {
 }
 
 @Component({
-  selector: "status-selector",
-  template: `
+    selector: "status-selector",
+    template: `
     <div class="form-group" [formGroup]="statusForm">
       <label [for]="step.devName">Modificar estatus:</label>
       <ng-select
@@ -578,7 +579,8 @@ export class GeneralStepsComponent implements OnInit {
       </ng-select>
     </div>
   `,
-  styleUrls: ["./general-steps.component.scss"],
+    styleUrls: ["./general-steps.component.scss"],
+    standalone: false
 })
 export class StatusSelectorComponent implements OnInit {
   @Input() step: Step;

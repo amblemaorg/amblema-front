@@ -21,9 +21,10 @@ import { saveAs } from "file-saver";
 import XLSX from "xlsx";
 
 @Component({
-  selector: "peca-format-block",
-  templateUrl: "./format-block.component.html",
-  styleUrls: ["./format-block.component.scss"],
+    selector: "peca-format-block",
+    templateUrl: "./format-block.component.html",
+    styleUrls: ["./format-block.component.scss"],
+    standalone: false
 })
 export class FormatDownloadBlock
   implements StructuralBlockComponent, OnInit, AfterViewInit

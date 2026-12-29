@@ -19,8 +19,9 @@ import { scan } from "rxjs/internal/operators/scan";
 import { previousScholarYearStudentsConfigMapper } from "./previous-scholar-year-enrollment-config";
 
 @Component({
-  selector: "peca-maths-olympics",
-  templateUrl: "../peca-page.component.html",
+    selector: "peca-maths-olympics",
+    templateUrl: "../peca-page.component.html",
+    standalone: false
 })
 export class MathOlympicsPageComponent
   extends PecaPageComponent

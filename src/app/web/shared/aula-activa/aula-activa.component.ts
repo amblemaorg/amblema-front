@@ -26,9 +26,10 @@ export type AulaActivaTheme = "green" | "blue";
  * prefers-reduced-motion, se muestra sin animación.
  */
 @Component({
-  selector: "web-aula-activa",
-  templateUrl: "./aula-activa.component.html",
-  styleUrls: ["./aula-activa.component.scss"],
+    selector: "web-aula-activa",
+    templateUrl: "./aula-activa.component.html",
+    styleUrls: ["./aula-activa.component.scss"],
+    standalone: false
 })
 export class AulaActivaComponent implements OnChanges, AfterViewInit, OnDestroy {
   @Input() text = "";

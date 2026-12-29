@@ -10,8 +10,8 @@ import {
 import paginate from "jw-paginate";
 
 @Component({
-  selector: "jw-pagination",
-  template: `<ul *ngIf="pager.pages && pager.pages.length" class="pagination">
+    selector: "jw-pagination",
+    template: `<ul *ngIf="pager.pages && pager.pages.length" class="pagination">
   <li [ngClass]="{disabled:pager.currentPage === 1}" class="page-item first-item">
       <a (click)="setPage(1)" class="page-link">First</a>
   </li>
@@ -28,6 +28,7 @@ import paginate from "jw-paginate";
       <a (click)="setPage(pager.totalPages)" class="page-link">Last</a>
   </li>
 </ul>`,
+    standalone: false
 })
 export class JwPaginationComponent implements OnInit, OnChanges {
   @Input() items: Array<any>;

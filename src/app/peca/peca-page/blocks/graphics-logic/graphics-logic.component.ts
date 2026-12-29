@@ -13,9 +13,10 @@ import { PecaState } from "src/app/store/states/peca/peca.state";
 import { Subscription, Observable } from "rxjs";
 
 @Component({
-  selector: "app-graphics-logic",
-  templateUrl: "./graphics-logic.component.html",
-  styleUrls: ["./graphics-logic.component.scss"],
+    selector: "app-graphics-logic",
+    templateUrl: "./graphics-logic.component.html",
+    styleUrls: ["./graphics-logic.component.scss"],
+    standalone: false
 })
 export class GraphicsLogicComponent
   implements PresentationalBlockComponent, OnInit, AfterViewInit

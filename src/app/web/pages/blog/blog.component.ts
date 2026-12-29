@@ -10,9 +10,10 @@ import { environment } from "src/environments/environment";
 import { SetIsLoadingPage } from "src/app/store/actions/web/web.actions";
 
 @Component({
-  selector: "app-blog",
-  templateUrl: "./blog.component.html",
-  styleUrls: ["./blog.component.scss"],
+    selector: "app-blog",
+    templateUrl: "./blog.component.html",
+    styleUrls: ["./blog.component.scss"],
+    standalone: false
 })
 export class BlogComponent implements OnInit {
   isBlogArchive: boolean = true;

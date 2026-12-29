@@ -14,9 +14,10 @@ import { UpdateStates, UpdateMunicipalities } from '../../store/actions/steps/re
 import { environment } from 'src/environments/environment';
 
 @Component({
-  selector: "app-school-selection",
-  templateUrl: "./school-selection.component.html",
-  styleUrls: ["./school-selection.component.scss"],
+    selector: "app-school-selection",
+    templateUrl: "./school-selection.component.html",
+    styleUrls: ["./school-selection.component.scss"],
+    standalone: false
 })
 export class SchoolSelectionComponent implements OnInit {
   backIcon = faArrowLeft;
