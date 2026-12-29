@@ -15,7 +15,7 @@ import { ActivatedRoute, Router, NavigationEnd } from '@angular/router';
 import { CarouselComponent, OwlOptions } from 'ngx-owl-carousel-o';
 import { ChartService } from 'src/app/services/web/chart.service';
 import { GlobalService } from 'src/app/services/global.service';
-import { SeoService } from "src/app/services/seo.service";
+import { SeoService, ORGANIZATION_SCHEMA, SITE_URL } from "src/app/services/seo.service";
 import { METADATA, toSeoPage } from "src/app/web/web-pages-metadata";
 import { ApiWebContentService } from 'src/app/services/web/api-web-content.service';
 import { WebContentService } from 'src/app/services/web/web-content.service';
@@ -266,10 +266,7 @@ export class SchoolDetailComponent implements OnInit, AfterViewInit, OnDestroy {
       this.routerSubscription.unsubscribe();
     }
 
-    const script = this.document.getElementById('json-ld-school-detail-schema');
-    if (script) {
-      script.remove();
-    }
+    this.seo.setJsonLd("json-ld-school-detail-schema", null);
 
     // El componente padre (/escuelas) no se vuelve a construir al salir de la ficha
     this.seo.setPage(toSeoPage(METADATA.schoolsPage));
@@ -565,9 +562,10 @@ export class SchoolDetailComponent implements OnInit, AfterViewInit, OnDestroy {
     if (!data || !data.name) {
       return;
     }
-    const parts = [`${data.name}: escuela de la red AmbLeMa`];
+    const cleanName = String(data.name).trim();
+    const parts = [`${cleanName}: escuela de la red AmbLeMa`];
     if (data.address) {
-      parts[0] += ` en ${data.address}`;
+      parts[0] += ` en ${String(data.address).trim()}`;
     }
     if (data.nStudents) {
       parts.push(`${data.nStudents} estudiantes`);
@@ -575,41 +573,44 @@ export class SchoolDetailComponent implements OnInit, AfterViewInit, OnDestroy {
     parts.push('Proyectos de Ambiente, Lectura y Matemática, diagnósticos y olimpíadas.');
     const firstImage = (data.slider || []).map((slide) => slide.image).find((image) => !!image);
     this.seo.setPage({
-      title: `${data.name} | Escuelas AmbLeMa`,
+      title: `${cleanName} | Escuelas AmbLeMa`,
       description: parts.join('. '),
       path: `/escuelas/${this.slug}`,
       image: firstImage,
-      imageAlt: data.name,
+      imageAlt: cleanName,
     });
   }
 
   injectSchema() {
     if (!this.school || !this.school.name) return;
 
-    const schema = {
+    const cleanName = String(this.school.name).trim();
+    const encodedSlug = encodeURI(decodeURI(this.slug || ""));
+    const schema: Record<string, any> = {
       "@context": "https://schema.org",
       "@type": "School",
-      "name": this.school.name,
-      "address": {
+      name: cleanName,
+      url: `${SITE_URL}/escuelas/${encodedSlug}`,
+      inLanguage: "es-VE",
+      address: {
         "@type": "PostalAddress",
-        "addressLocality": this.school.direction,
-        "addressCountry": "VE"
+        addressLocality: this.school.direction ? String(this.school.direction).trim() : undefined,
+        addressCountry: "VE",
       },
-      "sponsor": this.school.sponsor ? {
-        "@type": "Organization",
-        "name": this.school.sponsor
-      } : undefined
+      parentOrganization: {
+        "@type": "EducationalOrganization",
+        "@id": ORGANIZATION_SCHEMA["@id"],
+        name: ORGANIZATION_SCHEMA.name,
+        url: ORGANIZATION_SCHEMA.url,
+      },
     };
-
-    let script = this.document.getElementById('json-ld-school-detail-schema');
-    if (script) {
-      script.text = JSON.stringify(schema);
-    } else {
-      script = this.document.createElement('script');
-      script.type = 'application/ld+json';
-      script.id = 'json-ld-school-detail-schema';
-      script.text = JSON.stringify(schema);
-      this.document.head.appendChild(script);
+    if (this.school.sponsor) {
+      schema.sponsor = {
+        "@type": "Organization",
+        name: String(this.school.sponsor).trim(),
+      };
     }
+
+    this.seo.setJsonLd("json-ld-school-detail-schema", schema);
   }
 }

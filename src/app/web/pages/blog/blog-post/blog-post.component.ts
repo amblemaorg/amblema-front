@@ -10,7 +10,7 @@ import { StaticWebContentService } from "src/app/services/web/static-web-content
 import { BLOG_CONTENT } from "../blog-static-content";
 import { registerLocaleData } from "@angular/common";
 import localeEs from "@angular/common/locales/es-VE";
-import { SeoService } from "src/app/services/seo.service";
+import { SeoService, ORGANIZATION_SCHEMA, SITE_URL } from "src/app/services/seo.service";
 import { Store } from "@ngxs/store";
 import { SetIsLoadingPage } from "src/app/store/actions/web/web.actions";
 registerLocaleData(localeEs, "es");
@@ -28,6 +28,7 @@ export class BlogPostComponent implements OnInit, OnDestroy {
     title: "",
     content: "",
     date: "",
+    updatedAt: "",
     //tags: [],
     status: "",
   };
@@ -117,6 +118,7 @@ export class BlogPostComponent implements OnInit, OnDestroy {
       title: data.title,
       content: data.text,
       date: data.createdAt,
+      updatedAt: data.updatedAt || data.createdAt,
       //tags: record.tag,
       status: data.status,
     };
@@ -154,43 +156,36 @@ export class BlogPostComponent implements OnInit, OnDestroy {
   injectSchema() {
     if (!this.post || !this.post.title) return;
 
-    // Remove HTML tags from content excerpt for description
-    const rawContent = this.post.content || '';
-    const cleanContent = rawContent.replace(/<[^>]*>/g, '').slice(0, 150);
+    const cleanContent = SeoService.toDescription(this.post.content || "", 160);
+    const postUrl = `${SITE_URL}/blog/post/${this.post.slug}`;
 
     const schema = {
       "@context": "https://schema.org",
       "@type": "BlogPosting",
-      "headline": this.post.title,
-      "image": [
-        this.post.mainImage,
-        this.post.secondaryImage
-      ].filter(Boolean),
-      "datePublished": this.post.date,
-      "description": cleanContent,
-      "publisher": {
+      headline: this.post.title.trim(),
+      inLanguage: "es-VE",
+      mainEntityOfPage: {
+        "@type": "WebPage",
+        "@id": postUrl,
+      },
+      url: postUrl,
+      image: [this.post.mainImage, this.post.secondaryImage].filter(Boolean),
+      datePublished: this.post.date,
+      dateModified: this.post.updatedAt || this.post.date,
+      description: cleanContent,
+      author: {
         "@type": "EducationalOrganization",
-        "name": "AmbLeMa",
-        "url": "https://amblema.org"
-      }
+        "@id": ORGANIZATION_SCHEMA["@id"],
+        name: ORGANIZATION_SCHEMA.name,
+        url: ORGANIZATION_SCHEMA.url,
+      },
+      publisher: ORGANIZATION_SCHEMA,
     };
 
-    let script = this.document.getElementById('json-ld-blog-post-schema');
-    if (script) {
-      script.text = JSON.stringify(schema);
-    } else {
-      script = this.document.createElement('script');
-      script.type = 'application/ld+json';
-      script.id = 'json-ld-blog-post-schema';
-      script.text = JSON.stringify(schema);
-      this.document.head.appendChild(script);
-    }
+    this.seo.setJsonLd("json-ld-blog-post-schema", schema);
   }
 
   ngOnDestroy() {
-    const script = this.document.getElementById('json-ld-blog-post-schema');
-    if (script) {
-      script.remove();
-    }
+    this.seo.setJsonLd("json-ld-blog-post-schema", null);
   }
 }

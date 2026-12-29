@@ -12,7 +12,7 @@ import { ActivatedRoute, Router, ParamMap } from "@angular/router";
 import { JwPaginationComponent } from "src/app/web/shared/jw-angular-pagination/lib/jw-pagination.component";
 import { BLOG_CATEGORIES } from "../categories";
 import { METADATA, toSeoPage } from "src/app/web/web-pages-metadata";
-import { SeoService } from "src/app/services/seo.service";
+import { SeoService, ORGANIZATION_SCHEMA, SITE_URL } from "src/app/services/seo.service";
 import { GlobalService } from "src/app/services/global.service";
 import { Store } from "@ngxs/store";
 import { SetIsLoadingPage } from "src/app/store/actions/web/web.actions";
@@ -185,29 +185,18 @@ export class BlogArchiveComponent implements OnInit, OnDestroy {
     const schema = {
       "@context": "https://schema.org",
       "@type": "Blog",
-      "name": "Blog | AmbLeMa",
-      "description": "En nuestro Blog compartimos nuestras experiencias, noticias, innovaciones, actividades y aprendizajes.",
-      "publisher": {
-        "@type": "EducationalOrganization",
-        "name": "AmbLeMa",
-        "url": "https://amblema.org"
-      }
+      url: `${SITE_URL}/blog`,
+      inLanguage: "es-VE",
+      name: "Blog | AmbLeMa",
+      description:
+        "Noticias, experiencias y resultados de nuestras escuelas en Ambiente, Lectura, Matemática y Olimpíadas Recreativas en Venezuela.",
+      publisher: ORGANIZATION_SCHEMA,
     };
 
-    let script = this.document.getElementById('json-ld-blog-archive-schema');
-    if (!script) {
-      script = this.document.createElement('script');
-      script.type = 'application/ld+json';
-      script.id = 'json-ld-blog-archive-schema';
-      script.text = JSON.stringify(schema);
-      this.document.head.appendChild(script);
-    }
+    this.seo.setJsonLd("json-ld-blog-archive-schema", schema);
   }
 
   ngOnDestroy() {
-    const script = this.document.getElementById('json-ld-blog-archive-schema');
-    if (script) {
-      script.remove();
-    }
+    this.seo.setJsonLd("json-ld-blog-archive-schema", null);
   }
 }

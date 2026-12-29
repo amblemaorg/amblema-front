@@ -8,6 +8,32 @@ export const SITE_URL = "https://amblema.org";
 export const SITE_NAME = "AmbLeMa";
 export const DEFAULT_SHARE_IMAGE = `${SITE_URL}/assets/images/og-amblema.jpg`;
 
+export const ORGANIZATION_SCHEMA = {
+  "@type": "EducationalOrganization",
+  "@id": `${SITE_URL}/#organization`,
+  name: SITE_NAME,
+  alternateName: "Fundación AmbLeMa",
+  url: SITE_URL,
+  logo: `${SITE_URL}/assets/images/amblema-logo.png`,
+  foundingDate: "2012",
+  description:
+    "Herramienta socio-educativa sin fines de lucro que fortalece Ambiente, Lectura y Matemática en escuelas públicas de Venezuela.",
+  email: "amblemaoficial@gmail.com",
+  telephone: "+58-414-1000456",
+  address: {
+    "@type": "PostalAddress",
+    addressCountry: "VE",
+  },
+  areaServed: {
+    "@type": "Country",
+    name: "Venezuela",
+  },
+  sameAs: [
+    "https://www.instagram.com/amblema.ve/",
+    "https://x.com/amblemave",
+  ],
+};
+
 const DESCRIPTION_MAX = 160;
 
 export interface SeoPage {
@@ -58,6 +84,27 @@ export class SeoService {
     this.setName("twitter:description", description);
     this.setName("twitter:image", image);
     this.setName("twitter:image:alt", page.imageAlt || page.title);
+  }
+
+  /** Inyecta o actualiza un bloque JSON-LD por id; si schema es null lo elimina. */
+  setJsonLd(id: string, schema: Record<string, any> | null): void {
+    const existing = this.document.getElementById(id);
+    if (!schema) {
+      if (existing) {
+        existing.remove();
+      }
+      return;
+    }
+    const serialized = JSON.stringify(schema);
+    if (existing) {
+      existing.textContent = serialized;
+    } else {
+      const script = this.document.createElement("script");
+      script.type = "application/ld+json";
+      script.id = id;
+      script.text = serialized;
+      this.document.head.appendChild(script);
+    }
   }
 
   /** Texto plano para meta description: sin HTML ni entidades, espacios colapsados y recortado por palabra. */

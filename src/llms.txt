@@ -1,0 +1,25 @@
+# AmbLeMa — Fundación AmbLeMa
+
+> AmbLeMa (Ambiente, Lectura y Matemática) es una organización sin fines de lucro y herramienta socio-educativa creada en Venezuela en 2012. Su misión es motivar y capacitar a docentes de escuelas públicas para elevar la calidad educativa mediante actividades diarias y proyectos medibles, financiados a través de inversión social de padrinos (empresas, fincas y familias) y acompañados por coordinadores comunitarios.
+
+## Pilares del Programa
+- **Ambiente**: Proyectos ambientales escolares con impacto en la comunidad.
+- **Lectura**: Diagnósticos de lectura y estrategias diarias para mejorar fluidez y comprensión lectora.
+- **Matemática**: Fortalecimiento del razonamiento lógico-matemático y participación en las Olimpíadas Recreativas de Matemática y Lengua.
+- **Aula Activa AmbLeMa**: Espacios y rutinas de trabajo estructuradas dentro del salón de clases que complementan el currículo oficial del Ministerio del Poder Popular para la Educación en Venezuela.
+
+## Páginas Principales
+- [Inicio](https://amblema.org/): Resumen de la herramienta socio-educativa, indicadores clave de impacto, Olimpíadas Recreativas y testimonios de fundadores.
+- [Nosotros](https://amblema.org/nosotros): Historia desde 2012, misión, metodología, reconocimientos y equipo de Fundación AmbLeMa.
+- [Padrinos](https://amblema.org/padrinos): Cómo una empresa, finca o familia puede apadrinar una escuela pública en Venezuela con seguimiento medible.
+- [Coordinadores](https://amblema.org/coordinadores): Rol del coordinador comunitario que acompaña la implementación de AmbLeMa en las escuelas.
+- [Escuelas](https://amblema.org/escuelas): Directorio y mapa de las escuelas de la red AmbLeMa en Venezuela, con fichas de resultados y proyectos por plantel, además de cómo postular una escuela.
+- [Blog](https://amblema.org/blog): Noticias, encuentros de coordinadores, resultados académicos y experiencias de la red AmbLeMa.
+
+## Contacto y Perfiles Oficiales
+- Sitio web: https://amblema.org
+- Correo electrónico: amblemaoficial@gmail.com
+- Teléfono (Venezuela): +58 414 1000456
+- Instagram: https://www.instagram.com/amblema.ve/
+- X (Twitter): https://x.com/amblemave
+- Sitemap XML: https://amblema.org/sitemap.xml

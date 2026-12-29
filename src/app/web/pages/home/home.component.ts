@@ -15,7 +15,7 @@ import { ApiWebContentService } from "src/app/services/web/api-web-content.servi
 import { Subscription, fromEvent } from "rxjs";
 import { SvgIconRegistryService } from "angular-svg-icon";
 import { METADATA, toSeoPage } from "../../web-pages-metadata";
-import { SeoService } from "src/app/services/seo.service";
+import { SeoService, ORGANIZATION_SCHEMA, SITE_URL, SITE_NAME } from "src/app/services/seo.service";
 import { SetIsLoadingPage } from "src/app/store/actions/web/web.actions";
 import { Store } from "@ngxs/store";
 
@@ -471,29 +471,20 @@ export class HomeComponent implements OnInit, OnDestroy {
   injectSchema() {
     const schema = {
       "@context": "https://schema.org",
-      "@type": "EducationalOrganization",
-      "name": "AmbLeMa",
-      "url": "https://amblema.org",
-      "logo": "https://amblema.org/assets/images/amblema-logo.png",
-      "description": "Herramienta socio-educativa para motivar a docentes y alcanzar educación de calidad.",
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "VE"
-      },
-      "areaServed": {
-        "@type": "Country",
-        "name": "Venezuela"
-      }
+      "@graph": [
+        ORGANIZATION_SCHEMA,
+        {
+          "@type": "WebSite",
+          "@id": `${SITE_URL}/#website`,
+          url: SITE_URL,
+          name: SITE_NAME,
+          inLanguage: "es-VE",
+          publisher: { "@id": ORGANIZATION_SCHEMA["@id"] },
+        },
+      ],
     };
 
-    let script = this.document.getElementById('json-ld-schema');
-    if (!script) {
-      script = this.document.createElement('script');
-      script.type = 'application/ld+json';
-      script.id = 'json-ld-schema';
-      script.text = JSON.stringify(schema);
-      this.document.head.appendChild(script);
-    }
+    this.seo.setJsonLd("json-ld-schema", schema);
   }
 
   ngOnDestroy() {
@@ -502,9 +493,6 @@ export class HomeComponent implements OnInit, OnDestroy {
     if (this.scrollSubscription) {
       this.scrollSubscription.unsubscribe();
     }
-    const script = this.document.getElementById('json-ld-schema');
-    if (script) {
-      script.remove();
-    }
+    this.seo.setJsonLd("json-ld-schema", null);
   }
 }

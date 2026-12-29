@@ -6,7 +6,7 @@ export const METADATA = {
       {
         name: "description",
         content:
-          "AmbLeMa es una herramienta socio-educativa, que busca motivar a muchos docentes para alcanzar una educación de calidad en toda Venezuela con aportes de empresas y particulares que asumen una eficaz inversión social.",
+          "Herramienta socio-educativa que motiva a docentes y eleva la educación en Ambiente, Lectura y Matemática en escuelas públicas de Venezuela.",
       },
     ],
   },
@@ -17,7 +17,7 @@ export const METADATA = {
       {
         name: "description",
         content:
-          "Damos herramientas eficaces que motivan a los docentes de calidad para mejorar los indicadores clave de gestión docente con actividades diarias y actividades especiales, a lo largo del año escolar.",
+          "Conoce la misión y el método de Fundación AmbLeMa: herramientas prácticas que impulsan la gestión docente y el aprendizaje en escuelas de Venezuela.",
       },
     ],
   },
@@ -28,7 +28,7 @@ export const METADATA = {
       {
         name: "description",
         content:
-          "El padrino es una empresa, finca o familia que patrocina AmbLeMa en una escuela pública de su comunidad. Esta inversión social rinde beneficios tangibles e intangibles como las mejoras en la calidad de su comunidad y a la vez el país.",
+          "Apadrina una escuela pública en Venezuela con AmbLeMa. Empresas, fincas y familias generan inversión social medible en su comunidad.",
       },
     ],
   },
@@ -39,7 +39,7 @@ export const METADATA = {
       {
         name: "description",
         content:
-          "El coordinador AmbLeMa es una persona de la comunidad donde se encuentra la escuela y desea aportar su valioso grano de arena para ayudar a implementar AmbLeMa en una escuela. ¿Estás interesado en transformar tu comunidad?",
+          "Sé coordinador AmbLeMa en tu comunidad y acompaña la implementación de Ambiente, Lectura y Matemática en una escuela pública de Venezuela.",
       },
     ],
   },
@@ -50,7 +50,7 @@ export const METADATA = {
       {
         name: "description",
         content:
-          "Para formar parte de la red AmbLeMa de escuelas, la fundación AmbLeMa te ayuda y orienta para identificar un posible padrino en tu comunidad, hacer el primer contacto y presentación, para comenzar a aplicar la herramienta al inicio del año escolar.",
+          "Explora las escuelas de la red AmbLeMa en Venezuela y conoce cómo postular tu plantel para aplicar nuestra herramienta socio-educativa.",
       },
     ],
   },
@@ -61,7 +61,7 @@ export const METADATA = {
       {
         name: "description",
         content:
-          "Conoce los detalles de todas nuestras actividades en Ambiente, Lectura y Matemática a través de las noticias de nuestro blog.",
+          "Noticias, experiencias y resultados de nuestras escuelas en Ambiente, Lectura, Matemática y Olimpíadas Recreativas en Venezuela.",
       },
     ],
   },

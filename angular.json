@@ -27,6 +27,7 @@
               "src/favicon.ico",
               "src/assets",
               "src/robots.txt",
+              "src/llms.txt",
               "src/assets/icons",
               "src/sitemap.xml",
               "src/assets/fonts"

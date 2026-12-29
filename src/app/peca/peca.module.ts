@@ -41,6 +41,7 @@ import { FontAwesomeModule } from '@fortawesome/angular-fontawesome'
 import { NgxImageCompressService } from 'ngx-image-compress'
 // COMPONENTS
 import { PecaComponent } from './peca.component'
+import { PecaVendorStylesComponent } from './peca-vendor-styles.component'
 import { PecaPageComponent } from './peca-page/peca-page.component'
 // Page Components
 import { InitialDiagnosticPageComponent } from './peca-page/pages/initial-diagnostic-page.component'
@@ -92,6 +93,7 @@ import { StoreLineOptionsBlockComponent } from './peca-page/blocks/store-line-op
 @NgModule({
   declarations: [
     PecaComponent,
+    PecaVendorStylesComponent,
     // Page Components
     PecaPageComponent,
     InitialWorkshopPageComponent,
