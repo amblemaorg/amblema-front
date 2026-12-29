@@ -3,7 +3,7 @@
 Copia versionada del estado de ejecución del plan
 [`2026-12-17-angular-21-phase-5.md`](2026-12-17-angular-21-phase-5.md).
 
-**Actualizado:** 2026-12-29. **Estado:** **EN CURSO** — Tareas 1–8 cerradas (Angular `21.2.28`); ejecutando Tarea 9 (punto de control de la fase 5).
+**Actualizado:** 2026-12-29. **Estado:** **CERRADO** — Tareas 1–9 cerradas (Angular `21.2.28`, Node `22.23.4-bookworm`, rama local `angular21`).
 
 ## Tareas
 
@@ -31,7 +31,9 @@ Copia versionada del estado de ejecución del plan
 - [x] **Tarea 8 — Angular `20.3 → 21.2`, Nebular 17, NGXS 21 y `angular2-smart-table@4.2.0`:** cerrada el 2026-12-29.
   - Hecho: actualización exacta a Angular `21.2.28`, CLI/`build-angular`/`@angular/ssr` `21.2.34`, CDK `21.0.6` (Nebular 17 importa `_VIEW_REPEATER_STRATEGY`, retirado en CDK `21.1+`), Nebular `17.0.0`, `@ngxs/{store,storage-plugin}@21.0.0`, `ngx-quill@30.1.3`, `ng2-charts@10.0.0`, `angular2-smart-table@4.2.0` + `lodash-es@4.18.1`, `ng-recaptcha-2@21.0.1`, `@ng-bootstrap/ng-bootstrap@20.0.0`, `@ng-select/ng-select@21.8.2`, `ngx-owl-carousel-o@21.0.3`, `@fortawesome/angular-fontawesome@4.0.0` + `@fortawesome/fontawesome-svg-core@7.3.1`, `ngx-toastr@20.0.5`, `rxjs@7.8.2`, `@angular-eslint/*@21.4.0` + migraciones `--migrate-only` (aceptado `provideZoneChangeDetection()` en `src/main.ts` y limpieza de `lib` en `tsconfig.json`; revertida la migración automática de control flow en `src/app/` por alcance). Adaptaciones: `provideZoneChangeDetection()` en `src/app/app.server.module.ts`; 4 `@HostListener('window:resize')` sin argumento `['']`; `cdr.markForCheck()` en `form-review.component.ts` para `ngx-quill@30`; `:root { --fa-width: auto; }` en `src/styles.scss` (conserva ancho natural de FA 6 con 0 diffs en `<fa-icon>`); `ngb-modal-window.modal { z-index: 1060; }` en `src/styles.scss` (corrige el `style="z-index: 1055"` inline de `ngb-modal-backdrop` sobre `.modal { z-index: 1050 }` de Bootstrap 4.6.2); 9 SCSS adaptados al nuevo DOM `.owl-carousel-inner` de `ngx-owl-carousel-o@21.0.3`; prueba `school detail carousel navigation` en `700×500` (`items: 1 < 3`) con click real tras cerrar el modal «Aceptar».
   - Verificación: `npm ls --depth=0` limpio; `build:dist` (23M) y `build:prerender` (51M, 8 rutas) OK (`dist/` intacto); 7 PNG y 4 JSON de prerender (sin pérdida SEO) registrados en `docs/superpowers/specs/2026-12-08-angular-21-visual-changes.md` y regenerados con doble verificación: `verify:dist` **71/71 × 2** (`amblema_qa unchanged (23 collections)`), `verify:mutating:dist` **31/31** (373 s, **0 diffs de payload**, incluido `quill-editor.spec.ts` en 9.7 s).
-- [ ] **Tarea 9 — Punto de control de la fase 5 y rama local `angular21`:** en curso.
+- [x] **Tarea 9 — Punto de control de la fase 5 y rama local `angular21`:** cerrada el 2026-12-29 (rama local `angular21`).
+  - Verificación en limpio (`ng cache clean`): `npm ls --depth=0` limpio (0 errores de peers, sin `--force` ni `--legacy-peer-deps`); `ng serve` OK (`HTTP 200 OK` en `:2007`); `ng lint` (`@angular-eslint/*@21.4.0`) **1489 problemas** (`1469` errores, `20` warnings; `43` errores y `20` warnings autofixables; salto esperado desde `284` por las nuevas reglas recomendadas `prefer-standalone` y `prefer-inject`); `build:dist` `43.7 s` (`23M`), `build:prerender` `54.5 s` (`51M`, 8 rutas), `dist/` intacto; `E2E_WORKERS=4 npm run verify:dist` **71/71 × 2** (`147 s`, `137 s`, `amblema_qa unchanged (23 collections)`, 10/10 prerender SEO sin pérdida); `npm run verify:mutating:dist` **31/31 × 2** (`485 s`, `477 s`, **0 diffs de payload**).
+  - Documentación actualizada: `docs/superpowers/specs/2026-12-08-angular-21-dependency-inventory.md`, `e2e-playwright/README.md`, `handoff.md` y este archivo.
 
 ## Decisiones aprobadas (2026-12-29)
 

@@ -87,15 +87,15 @@ contenedor del front, Playwright, builds y verificación), ver [`SETUP.md`](SETU
 
 ## Duración de una verificación completa
 
-Medido el 2026-12-29 en el host de 16 cores / 62 GiB RAM (Angular 17.3.12, builder `application` / esbuild, `@angular/ssr@17.3.17`, Node 18.20.8, Dart Sass `1.69.7`, `NG_BUILD_MAX_WORKERS=12`, `NODE_OPTIONS=--max-old-space-size=12288`, `E2E_WORKERS=8`):
+Medido el 2026-12-29 en el host de 16 cores / 62 GiB RAM (Angular 21.2.28, builder `application` / esbuild, `@angular/ssr@21.2.34`, Node 22.23.4, Dart Sass `1.69.7`, `NG_BUILD_MAX_WORKERS=12`, `NODE_OPTIONS=--max-old-space-size=12288`, `E2E_WORKERS=4`):
 
 | Paso | Duración (reloj) | Resultado |
 | --- | --- | --- |
-| `npm run build:dist` + `npm run build:prerender` (caché limpio) | ~33 s + ~45 s (~1 min 18 s total) | `.dist/` (23M) y `.prerender/` (52M, 8 rutas), `dist/` intacto |
-| `E2E_WORKERS=8 npm run verify:dist` | ~1 min 33 s – 1 min 45 s | 71 pruebas en verde, `amblema_qa` sin cambios |
-| `npm run verify:mutating:dist` | ~6 min 19 s – 6 min 22 s | 30 pruebas en verde |
+| `npm run build:dist` + `npm run build:prerender` (caché limpio) | ~44 s + ~55 s (~1 min 39 s total) | `.dist/` (23M) y `.prerender/` (51M, 8 rutas), `dist/` intacto |
+| `E2E_WORKERS=4 npm run verify:dist` | ~2 min 17 s – 2 min 27 s | 71 pruebas en verde, `amblema_qa` sin cambios |
+| `npm run verify:mutating:dist` | ~7 min 57 s – 8 min 05 s | 31 pruebas en verde (incluida `quill-editor.spec.ts`) |
 
-Referencia histórica: Angular 15.2.10 / Node 16 (`build:dist + build:prerender` ~2 min 26 s caliente / ~5 min frío, `.dist/` 28M, `.prerender/` 63M, `verify:dist` ~1 min 17 s, `verify:mutating:dist` ~5 min 47 s); Angular 12.2.17 / Node 14 (`build:dist + build:prerender` ~4 min 30 s – 6 min, `verify:dist` ~1 min 16 s, `verify:mutating:dist` ~5 min 35 s); Angular 11 en máquina de 7,8 GB de RAM / 4 workers (2026-12-08: `build:dist` 2 min 47 s, `build:prerender` 5 min 14 s, `verify:dist` ~6 min con 66 pruebas, `verify:mutating` ~16 min con 28 pruebas).
+Referencia histórica: Angular 17.3.12 / Node 18 (`build:dist + build:prerender` ~33 s + ~45 s, `.dist/` 23M, `.prerender/` 52M, `verify:dist` ~1 min 33 s – 1 min 45 s con 71 pruebas, `verify:mutating:dist` ~6 min 19 s – 6 min 22 s con 30 pruebas); Angular 15.2.10 / Node 16 (`build:dist + build:prerender` ~2 min 26 s caliente / ~5 min frío, `.dist/` 28M, `.prerender/` 63M, `verify:dist` ~1 min 17 s, `verify:mutating:dist` ~5 min 47 s); Angular 12.2.17 / Node 14 (`build:dist + build:prerender` ~4 min 30 s – 6 min, `verify:dist` ~1 min 16 s, `verify:mutating:dist` ~5 min 35 s); Angular 11 en máquina de 7,8 GB de RAM / 4 workers (2026-12-08: `build:dist` 2 min 47 s, `build:prerender` 5 min 14 s, `verify:dist` ~6 min con 66 pruebas, `verify:mutating` ~16 min con 28 pruebas).
 
 ## Qué cubre y qué no
 
