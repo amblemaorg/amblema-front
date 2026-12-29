@@ -152,3 +152,12 @@ tomada.
   - Regenerado (1 JSON de `mutating`): `e2e-playwright/tests/mutating/yearbook.spec.ts-snapshots/yearbook-save-linux.json` (`fe724a6b`, PR #182: preserva `activities[].description: null` al fusionar solicitudes pendientes, incluye `updatedAt` y `logic/math/readingDiagnosticAnalysis: ""` en lapsos 2–3, y omite `groupedSectionsContent` y `environmentalDiagnosticAnalysis` vacíos).
 - **Causa:** 6 commits de `origin/master` (`2cea2832`, `a6c2d3b3`, `f70be8ef`, `f555e6a8`, `15a51bd4`, `fe724a6b`) integrados en el punto de control de fases 1 y 2. Además, se retiraron de `peca-vendor-styles.component.ts` los 11 CSS de Syncfusion/Quill ya incluidos globalmente en `angular.json` para evitar conflicto con Angular 12 / webpack 5.
 - **Decisión:** aceptado (cambios funcionales/SEO ya en `master`, ajenos a la subida); referencias regeneradas con doble verificación posterior.
+
+### 2026-12-29 — Plan 4, Tarea 2: sustitución de `@syncfusion/ej2-angular-schedule` por calendario propio
+
+- **Fecha:** 2026-12-29
+- **Fase:** 4 (plan 4, tarea 2, en Angular 15.2 / Node 18, antes de retirar `ngcc` en Angular 16)
+- **Pantalla:** `/peca/agenda-page` (agenda de actividades de la PECA, vista mensual de diciembre de 2026)
+- **Captura antes / después:** `e2e-playwright/tests/private-lapse.spec.ts-snapshots/schedule-linux.png` (antes: `<ejs-schedule>` de Syncfusion `19.4.55`, 1366×975 px) → la misma regenerada (después: `ScheduleBlockComponent` propio de solo lectura con la misma paleta `#00809a`/`#00353a`, cabecera `< > Diciembre 2026` + `HOY | MES | LISTADO`, cuadrícula mensual de 7 columnas con badge del día actual y chip `9:00 Reunión de padrinos QA`, 1366×1005 px). El resto de las 70 pruebas `readonly` no tuvieron ningún diff tras retirar los 9 CSS globales de Syncfusion (`styles.css` bajó de 1,91 MB a 195,9 kB y el chunk de PECA de 8,33 MB a 6,19 MB).
+- **Causa:** `@syncfusion/ej2-angular-schedule@19.4.55` es View Engine (`ngcc`) y bloquea Angular 16; desde v20+ muestra banner de licencia si no se registra clave comercial/Community. Se sustituyó por un componente propio liviano de solo lectura (`Mes` + `Listado` + detalle de evento) y se retiraron `@syncfusion/ej2-angular-schedule`, `cldr-data` y los 9 CSS de `@syncfusion/*` de `angular.json`.
+- **Decisión:** aceptado por el Ing. Fidel el 2026-12-29 (Opción B); referencia regenerada con doble verificación posterior (`verify:dist` × 2).

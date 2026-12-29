@@ -36,7 +36,6 @@ import { Angular2SmartTableModule } from 'angular2-smart-table'
 import { NgSelectModule } from '@ng-select/ng-select'
 import { CarouselModule } from 'ngx-owl-carousel-o'
 import { QuillModule } from 'ngx-quill'
-import { ScheduleModule } from '@syncfusion/ej2-angular-schedule'
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome'
 import { NgxImageCompressService } from 'ngx-image-compress'
 // COMPONENTS
@@ -166,7 +165,6 @@ import { StoreLineOptionsBlockComponent } from './peca-page/blocks/store-line-op
         NbButtonModule,
         CarouselModule,
         NbCheckboxModule,
-        ScheduleModule,
         FontAwesomeModule,
         NgbDatepickerModule,
         PipesModule,

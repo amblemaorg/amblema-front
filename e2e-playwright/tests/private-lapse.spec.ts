@@ -137,12 +137,10 @@ test.describe('private area: other sections', () => {
     await openPrivate(page, '/peca/agenda-page', page.getByText('Diciembre 2026'));
     await expect(page.getByText('Agenda de actividades', { exact: true }).first()).toBeVisible();
     // The seed puts a punctual event on 10 December at 09:00 through the PECA schedule endpoint.
-    const event = page.locator('.e-appointment', { hasText: 'Reunión de padrinos QA' });
+    const event = page.locator('.schedule-event', { hasText: 'Reunión de padrinos QA' });
     await expect(event).toHaveCount(1);
     await expect(event).toHaveAttribute('aria-label', /jueves, 10 de diciembre de 2026/);
-    await expect(page.locator('td.e-work-cells', { has: event })).toHaveCount(1);
-    // No mask on purpose: a Syncfusion trial/licence banner (shown by v20.1+ without a registered key)
-    // is what real users would see, so it must break this capture and force a decision.
+    await expect(page.locator('td.schedule-day-cell', { has: event })).toHaveCount(1);
     await capture(page, 'schedule.png');
   });
 

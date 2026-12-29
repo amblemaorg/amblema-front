@@ -1,15 +1,161 @@
-<div style="padding: 1.5rem;">
-    <ejs-schedule width='100%' height='550px' locale='es' [eventSettings]='eventSettings' [currentView]='currentView' [readonly]="isReadOnly">
-        <e-views>
-            <e-view option='Month'></e-view>
-            <e-view option='Agenda' [allowVirtualScrolling]="allowVirtualScroll">
-                <ng-template #eventTemplate let-data>
-                    <div class="template-wrap">
-                        <div class="subject">{{data.Subject}}</div>
-                        <div class="time">{{getTimeString(data.StartTime)}} - {{getTimeString(data.EndTime)}}</div>
-                    </div>
-                </ng-template>
-            </e-view>
-        </e-views>
-    </ejs-schedule>
+<div class="schedule-wrapper" (click)="closeEventDetail()">
+  <div class="schedule-container">
+    <div class="schedule-toolbar">
+      <div class="schedule-toolbar__left">
+        <button
+          type="button"
+          class="schedule-nav-btn"
+          aria-label="Mes anterior"
+          (click)="prevMonth()"
+        >
+          &#8249;
+        </button>
+        <button
+          type="button"
+          class="schedule-nav-btn"
+          aria-label="Mes siguiente"
+          (click)="nextMonth()"
+        >
+          &#8250;
+        </button>
+        <span class="schedule-title">{{ monthTitle }}</span>
+      </div>
+
+      <div class="schedule-toolbar__right">
+        <button type="button" class="schedule-tab-btn" (click)="goToToday()">
+          HOY
+        </button>
+        <span class="schedule-toolbar__divider"></span>
+        <button
+          type="button"
+          class="schedule-tab-btn"
+          [class.is-active]="currentView === 'Month'"
+          (click)="setView('Month')"
+        >
+          MES
+        </button>
+        <button
+          type="button"
+          class="schedule-tab-btn"
+          [class.is-active]="currentView === 'Agenda'"
+          (click)="setView('Agenda')"
+        >
+          LISTADO
+        </button>
+      </div>
+    </div>
+
+    <div *ngIf="currentView === 'Month'" class="schedule-month-view">
+      <table class="schedule-grid" role="grid">
+        <thead>
+          <tr>
+            <th
+              *ngFor="let day of weekDays; let i = index"
+              scope="col"
+              [class.is-current-day]="isCurrentWeekdayHeader(i)"
+            >
+              {{ day }}
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let week of monthWeeks">
+            <td
+              *ngFor="let cell of week"
+              class="schedule-day-cell"
+              [class.is-other-month]="!cell.isCurrentMonth"
+              [class.is-today]="cell.isToday"
+            >
+              <div class="schedule-day-number">
+                <span class="schedule-day-badge">{{ cell.dayLabel }}</span>
+              </div>
+              <div class="schedule-events">
+                <button
+                  *ngFor="let ev of cell.events"
+                  type="button"
+                  class="schedule-event"
+                  [attr.aria-label]="formatEventAriaLabel(ev)"
+                  [attr.title]="ev.Subject"
+                  (click)="selectEvent(ev, $event)"
+                >
+                  <span class="schedule-event__time" *ngIf="!ev.IsAllDay">{{
+                    getTimeString(ev.StartTime)
+                  }}</span>
+                  <span class="schedule-event__subject">{{ ev.Subject }}</span>
+                </button>
+              </div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div *ngIf="currentView === 'Agenda'" class="schedule-agenda-view">
+      <div *ngIf="agendaGroups.length === 0" class="schedule-agenda-empty">
+        No hay eventos programados para este mes.
+      </div>
+      <div *ngFor="let group of agendaGroups" class="schedule-agenda-group">
+        <div class="schedule-agenda-date">{{ group.dateLabel }}</div>
+        <div
+          *ngFor="let ev of group.events"
+          class="schedule-agenda-item"
+          (click)="selectEvent(ev, $event)"
+        >
+          <div class="schedule-agenda-item__subject">{{ ev.Subject }}</div>
+          <div class="schedule-agenda-item__time">
+            {{ getTimeString(ev.StartTime) }} - {{ getTimeString(ev.EndTime) }}
+          </div>
+          <div
+            *ngIf="ev.Description"
+            class="schedule-agenda-item__description"
+          >
+            {{ ev.Description }}
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      *ngIf="selectedEvent"
+      class="schedule-event-popover"
+      role="dialog"
+      [attr.aria-label]="selectedEvent.Subject"
+      (click)="$event.stopPropagation()"
+    >
+      <div class="schedule-event-popover__header">
+        <span class="schedule-event-popover__title">{{
+          selectedEvent.Subject
+        }}</span>
+        <button
+          type="button"
+          class="schedule-event-popover__close"
+          aria-label="Cerrar"
+          (click)="closeEventDetail()"
+        >
+          &times;
+        </button>
+      </div>
+      <div class="schedule-event-popover__body">
+        <div class="schedule-event-popover__date">
+          {{ formatLongDate(selectedEvent.StartTime) }} &middot;
+          {{ getTimeString(selectedEvent.StartTime) }}
+          <span
+            *ngIf="
+              getTimeString(selectedEvent.EndTime) &&
+              getTimeString(selectedEvent.EndTime) !==
+                getTimeString(selectedEvent.StartTime)
+            "
+          >
+            - {{ getTimeString(selectedEvent.EndTime) }}
+          </span>
+        </div>
+        <p
+          *ngIf="selectedEvent.Description"
+          class="schedule-event-popover__description"
+        >
+          {{ selectedEvent.Description }}
+        </p>
+      </div>
+    </div>
+  </div>
 </div>
