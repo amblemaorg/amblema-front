@@ -3,7 +3,7 @@
 Copia versionada del estado de ejecución del plan
 [`2026-12-17-angular-21-phase-5.md`](2026-12-17-angular-21-phase-5.md).
 
-**Actualizado:** 2026-12-29. **Estado:** **EN CURSO** — Tareas 1–6 cerradas (rama local `angular19`); ejecutando Tarea 7 (Angular `19.2 → 20.3`).
+**Actualizado:** 2026-12-29. **Estado:** **EN CURSO** — Tareas 1–7 cerradas (rama local `angular20`); ejecutando Tarea 8 (Angular `20.3 → 21.2`).
 
 ## Tareas
 
@@ -25,8 +25,10 @@ Copia versionada del estado de ejecución del plan
 - [x] **Tarea 6 — Angular `18.2 → 19.2`, Nebular 15, NGXS 19 y rama local `angular19`:** cerrada el 2026-12-29 (rama local `angular19`).
   - Hecho: actualización exacta a Angular `19.2.25`, CLI/`build-angular`/`@angular/ssr` `19.2.27`, CDK `19.2.19`, Nebular `15.0.0`, `@ngxs/{store,storage-plugin}@19.0.0`, `ngx-quill@27.1.2`, `ng2-charts@8.0.0`, `ng-recaptcha-2@15.0.3`, `@ng-bootstrap/ng-bootstrap@18.0.0`, `@ng-select/ng-select@14.9.0`, `ngx-owl-carousel-o@19.0.2`, `@fortawesome/angular-fontawesome@1.0.0`, `angular-svg-icon@19.1.1`, `@angular-eslint/*@19.8.1`, `typescript@5.8.3`, `zone.js@0.15.1` + migraciones `--migrate-only` (`standalone: false`); sustituido `BrowserModule.withServerTransition` por `APP_ID` y fijado `ngSelectConfig.fixedPlaceholder = true` en `app.module.ts` para conservar los placeholders de `@ng-select` ≤ 13 en controles inicializados con `""`.
   - Verificación: `npm ls --depth=0` limpio; `build:dist` (23M) y `build:prerender` (52M, 8 rutas) OK (`dist/` intacto); `verify:dist` **71/71** (`amblema_qa unchanged (23 collections)`, **0 regeneraciones**, 10/10 prerender SEO exacto); `verify:mutating:dist` **31/31** (438 s, **0 diffs de payload**).
-- [ ] **Tarea 7 — Angular `19.2 → 20.3`, Nebular 16, NGXS 20 y rama local `angular20`:** en curso.
-- [ ] **Tarea 8 — Angular `20.3 → 21.2`, Nebular 17, NGXS 21 y `angular2-smart-table@4.2.0`:** pendiente.
+- [x] **Tarea 7 — Angular `19.2 → 20.3`, Nebular 16, NGXS 20 y rama local `angular20`:** cerrada el 2026-12-29 (rama local `angular20`).
+  - Hecho: actualización exacta a Angular `20.3.36`, CLI/`build-angular`/`@angular/ssr` `20.3.43`, CDK `20.2.14`, Nebular `16.0.0`, `@ngxs/{store,storage-plugin}@20.1.0`, `ngx-quill@28.0.2`, `ng2-charts@9.0.0`, `ng-recaptcha-2@16.0.1`, `@ng-bootstrap/ng-bootstrap@19.0.1`, `@ng-select/ng-select@20.7.0`, `ngx-owl-carousel-o@20.0.1`, `@fortawesome/angular-fontawesome@2.0.1` (mantiene Font Awesome 6 en Angular 20; FA 7 y `ngx-owl-carousel-o` `21.x` se abordan en Tarea 8), `@angular-eslint/*@20.7.0`, `typescript@5.9.3` + migraciones `--migrate-only` (`DOCUMENT` desde `@angular/core`, `TestBed.inject`, `moduleResolution: bundler`). Sustituido `<noscript><style>.page-loader { display: none !important; }</style></noscript>` en `src/index.html` por `<script>document.documentElement.classList.add('js');</script>` + `<style>html:not(.js) .page-loader { display: none !important; }</style>` porque Domino en `@angular/platform-server@20.3.36` escapa el contenido textual de `<noscript>`.
+  - Verificación: `npm ls --depth=0` limpio; `ng serve` OK; `build:dist` y `build:prerender` (52M, 8 rutas) OK (`dist/` intacto); **0 PNG regenerados**; 2 JSON de prerender (`home-linux.json`, `nosotros-linux.json`) regenerados sin pérdida SEO (segundo clon del primer slide en `<web-cover>` de `ngx-owl-carousel-o@20.0.1`) y anotados en `docs/superpowers/specs/2026-12-08-angular-21-visual-changes.md`; `verify:dist` **71/71 × 2** (`amblema_qa unchanged (23 collections)`), `verify:mutating:dist` **31/31** (403 s, **0 diffs de payload**).
+- [ ] **Tarea 8 — Angular `20.3 → 21.2`, Nebular 17, NGXS 21 y `angular2-smart-table@4.2.0`:** en curso.
 - [ ] **Tarea 9 — Punto de control de la fase 5 y rama local `angular21`:** pendiente.
 
 ## Decisiones aprobadas (2026-12-29)

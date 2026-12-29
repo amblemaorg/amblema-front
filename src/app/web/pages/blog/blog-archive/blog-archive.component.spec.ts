@@ -160,12 +160,12 @@ describe("BlogArchiveComponent", () => {
   }
 
   it(`should have meta title tag with content ${METADATA.blogPage.title}`, () => {
-    testHelpers.testMetaTitle(TestBed.get(Title), METADATA.blogPage.title);
+    testHelpers.testMetaTitle(TestBed.inject(Title), METADATA.blogPage.title);
   });
 
   METADATA.blogPage.metatags.map((metatag) => {
     it(`should have meta ${metatag.name} with content`, () => {
-      testHelpers.testMetaTag(TestBed.get(Meta), `name="${metatag.name}"`, metatag.content);
+      testHelpers.testMetaTag(TestBed.inject(Meta), `name="${metatag.name}"`, metatag.content);
     });
   });
 });

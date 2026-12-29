@@ -1,5 +1,5 @@
-import { Component, OnInit, OnDestroy, Inject } from "@angular/core";
-import { Location, DOCUMENT } from "@angular/common";
+import { Component, OnInit, OnDestroy, Inject, DOCUMENT } from "@angular/core";
+import { Location } from "@angular/common";
 import { ActivatedRoute, Router } from "@angular/router";
 import { Post } from "src/app/models/web/blog.model";
 import { ApiWebContentService } from "src/app/services/web/api-web-content.service";

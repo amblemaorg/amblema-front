@@ -6,9 +6,10 @@ import {
   ElementRef,
   NgZone,
   Inject,
+  DOCUMENT
 } from "@angular/core";
 import { HttpClient } from "@angular/common/http";
-import { DOCUMENT } from "@angular/common";
+
 import { OwlOptions } from "ngx-owl-carousel-o";
 import { WebContentService } from "src/app/services/web/web-content.service";
 import { ApiWebContentService } from "src/app/services/web/api-web-content.service";

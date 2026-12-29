@@ -8,8 +8,9 @@ import {
   NgZone,
   OnDestroy,
   Inject,
+  DOCUMENT
 } from '@angular/core';
-import { DOCUMENT } from '@angular/common';
+
 import { SchoolService } from 'src/app/services/web/school.service';
 import { ActivatedRoute, Router, NavigationEnd } from '@angular/router';
 import { CarouselComponent, OwlOptions } from 'ngx-owl-carousel-o';

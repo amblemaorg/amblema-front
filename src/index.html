@@ -24,8 +24,9 @@
       }
       gtag('config', 'G-2V3026X7L8', gaConfig);
     </script>
-    <!-- Sin JS, el loader prerenderizado nunca se ocultaría -->
-    <noscript><style>.page-loader { display: none !important; }</style></noscript>
+    <!-- Sin JS, el loader prerenderizado nunca se ocultaría (sin <noscript>: Domino >= 20.3 escapa su texto y rompe <head>) -->
+    <script>document.documentElement.classList.add('js');</script>
+    <style>html:not(.js) .page-loader { display: none !important; }</style>
     <script>
       // Respaldo: si Angular no arrancó en 10 s (p. ej. falla un bundle JS), se oculta el loader
       // prerenderizado. Angular borra los style[ng-transition] del servidor al arrancar; si siguen

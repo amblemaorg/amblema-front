@@ -1,4 +1,4 @@
-import { Component, OnInit, OnDestroy, ViewChild, Inject } from '@angular/core'
+import { Component, OnInit, OnDestroy, ViewChild, Inject, DOCUMENT } from '@angular/core'
 import {
   PECA_MENU_DEFAULT_CONFIG,
   PECA_LAPSE_OPTIONS_CONFIG,
@@ -15,7 +15,7 @@ import { PecaState } from '../store/states/peca/peca.state'
 import { Observable, Subscription } from 'rxjs'
 import cloneDeep from 'lodash/cloneDeep'
 import { ActivatedRoute, Router, Event, NavigationEnd } from '@angular/router'
-import { DOCUMENT } from '@angular/common'
+
 import {
   genericActivityPermissionsI,
   genericActivityPermissions,

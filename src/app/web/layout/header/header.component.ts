@@ -8,8 +8,9 @@ import {
   OnDestroy,
   Output,
   EventEmitter,
+  DOCUMENT
 } from '@angular/core';
-import { isPlatformBrowser, DOCUMENT } from '@angular/common';
+import { isPlatformBrowser } from '@angular/common';
 import { NavigationStart, Router } from '@angular/router';
 import { SvgIconRegistryService } from 'angular-svg-icon';
 import { disableBodyScroll, enableBodyScroll } from 'body-scroll-lock';

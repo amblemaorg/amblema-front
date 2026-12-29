@@ -1,5 +1,5 @@
-import { Component, OnInit, ViewChild, HostListener, Inject } from '@angular/core';
-import { DOCUMENT } from "@angular/common";
+import { Component, OnInit, ViewChild, HostListener, Inject, DOCUMENT } from '@angular/core';
+
 import { DomSanitizer, SafeHtml } from '@angular/platform-browser';
 import { VideoEmbedService } from 'src/app/services/video-embed.service';
 import { CarouselComponent, OwlOptions } from 'ngx-owl-carousel-o';

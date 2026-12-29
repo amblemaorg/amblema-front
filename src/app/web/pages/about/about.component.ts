@@ -8,9 +8,10 @@ import {
   QueryList,
   ElementRef,
   Inject,
+  DOCUMENT
 } from "@angular/core";
 import { HttpClient } from "@angular/common/http";
-import { DOCUMENT } from "@angular/common";
+
 import { CarouselComponent, OwlOptions } from "ngx-owl-carousel-o";
 import { AboutUsPage } from "src/app/models/web/web-about-us.model";
 import { WebContentService } from "src/app/services/web/web-content.service";

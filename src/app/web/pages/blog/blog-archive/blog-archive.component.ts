@@ -1,5 +1,5 @@
-import { Component, OnInit, OnDestroy, ViewChild, Inject } from "@angular/core";
-import { Location, DOCUMENT } from "@angular/common";
+import { Component, OnInit, OnDestroy, ViewChild, Inject, DOCUMENT } from "@angular/core";
+import { Location } from "@angular/common";
 import { HttpClient } from "@angular/common/http";
 import { WebContentService } from "src/app/services/web/web-content.service";
 import { ApiWebContentService } from "src/app/services/web/api-web-content.service";

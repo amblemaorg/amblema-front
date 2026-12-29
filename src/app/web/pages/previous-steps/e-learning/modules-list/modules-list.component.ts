@@ -1,5 +1,5 @@
-import { Component, OnInit, DoCheck, Inject } from '@angular/core';
-import { DOCUMENT } from "@angular/common";
+import { Component, OnInit, DoCheck, Inject, DOCUMENT } from '@angular/core';
+
 import { faAngleLeft, faAngleRight, faPlay, faCheck } from '@fortawesome/free-solid-svg-icons';
 import { faEye } from '@fortawesome/free-regular-svg-icons';
 import { ModulesService } from '../../../../../services/steps/modules.service';

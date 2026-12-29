@@ -6,10 +6,11 @@ import {
   Inject,
   HostListener,
   AfterViewInit,
+  DOCUMENT
 } from '@angular/core';
 import { Router, NavigationEnd, NavigationStart, NavigationCancel } from '@angular/router';
 import { disableBodyScroll, enableBodyScroll } from 'body-scroll-lock';
-import { DOCUMENT } from '@angular/common';
+
 import { GlobalService } from '../services/global.service';
 import { Observable } from 'rxjs';
 import { WebState } from '../store/states/web/web.state';

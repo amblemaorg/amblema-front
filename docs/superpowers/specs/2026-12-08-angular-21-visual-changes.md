@@ -170,3 +170,12 @@ tomada.
 - **Captura antes / después:** 3 PNG regenerados (`web.spec.ts-snapshots/{home-desktop,home-mobile,school-detail}-linux.png`). Revisados visualmente lado a lado: barras, colores, leyendas, línea punteada y texto «Valor esperado» y «Año Escolar 2026 - 2027» idénticos; cambia únicamente 1–2 px la posición vertical del eje inferior y de la línea/etiqueta de anotación por el motor de trazado de `chart.js@4.6.4` + `chartjs-plugin-annotation@3.1.0` (`label.enabled` → `label.display`).
 - **Causa:** subida `chart.js` `3.9.1 → 4.6.4`, `ng2-charts` `6.0.1 → 7.0.0` y `chartjs-plugin-annotation` `1.4.0 → 3.1.0`.
 - **Decisión:** aceptado como cambio legítimo de librería según la política de diffs del plan 5 (mismo fenómeno aceptado en `amblema-backoffice` `3f8e7a4c`); referencias regeneradas con doble verificación posterior (`verify:dist` × 2).
+
+### 2026-12-29 — Plan 5, Tarea 7: clon extra de `ngx-owl-carousel-o` 20.0.1 en el prerender de `/` y `/nosotros`
+
+- **Fecha:** 2026-12-29
+- **Fase:** 5 (plan 5, tarea 7, en Angular 20.3 / Node 22)
+- **Pantallas:** HTML prerenderizado de `/` y `/nosotros` (`<web-cover>` con `slides.length > 1`, `loop: true, lazyLoad: true`). 0 diffs visuales en las 71 capturas/pruebas restantes.
+- **Captura antes / después:** 2 JSON de prerender regenerados (`prerender.spec.ts-snapshots/{home,nosotros}-linux.json`). Sin pérdida de contenido SEO: `title`, `lang`, `meta`, `canonical` y todo el contenido textual permanecen idénticos; únicamente `ngx-owl-carousel-o@20.0.1` (migrado a signals) renderiza también el segundo clon del primer slide en `<web-cover>` (`Escuelas que crecen juntas` y `Quiénes somos` pasan de 2 a 3 repeticiones en el stage clonado).
+- **Causa:** subida `ngx-owl-carousel-o` `19.0.2 → 20.0.1` (mismo comportamiento ya documentado en Fase 2, Tarea 7). Además se sustituyó `<noscript><style>.page-loader { display: none !important; }</style></noscript>` en `src/index.html` por `<script>document.documentElement.classList.add('js');</script>` + `<style>html:not(.js) .page-loader { display: none !important; }</style>` porque el Domino parcheado de `@angular/platform-server@20.3.36` escapa el contenido textual dentro de `<noscript>` a `&lt;style&gt;...&lt;/style&gt;`.
+- **Decisión:** aceptado como cambio legítimo de librería sin pérdida SEO; referencias regeneradas con doble verificación posterior (`verify:dist` × 2).

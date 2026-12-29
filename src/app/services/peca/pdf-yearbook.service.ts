@@ -3,8 +3,8 @@ import {
   RespYearbookPrintOptions,
   QueryYearbookPrintOptions,
 } from './../../resp-interfaces/printoptions.interface';
-import { Injectable, Inject, Output, EventEmitter } from '@angular/core';
-import { DOCUMENT } from '@angular/common';
+import { Injectable, Inject, Output, EventEmitter, DOCUMENT } from '@angular/core';
+
 import {
   PdfMakeWrapper,
   Img,

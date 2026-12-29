@@ -4,10 +4,11 @@ import {
   ViewContainerRef,
   ComponentFactoryResolver,
   Inject,
+  DOCUMENT
 } from '@angular/core';
 import { PageBlockFactory } from './blocks/page-block-factory';
 import { PageBlockComponent } from './blocks/page-block.component';
-import { Location, DOCUMENT } from '@angular/common';
+import { Location } from '@angular/common';
 import { ActivatedRoute } from '@angular/router';
 import { PdfYearbookService } from '../../services/peca/pdf-yearbook.service';
 import { ToastrService } from 'ngx-toastr';

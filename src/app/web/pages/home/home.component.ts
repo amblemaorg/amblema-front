@@ -1,6 +1,6 @@
-import { Component, OnInit, OnDestroy, HostListener, ViewChild, ElementRef, NgZone, Inject, TemplateRef } from "@angular/core";
+import { Component, OnInit, OnDestroy, HostListener, ViewChild, ElementRef, NgZone, Inject, TemplateRef, DOCUMENT } from "@angular/core";
 import { HttpClient } from "@angular/common/http";
-import { DOCUMENT } from "@angular/common";
+
 import { CarouselComponent, OwlOptions } from "ngx-owl-carousel-o";
 import { NgbModalRef } from "@ng-bootstrap/ng-bootstrap";
 import { ChartService } from "src/app/services/web/chart.service";

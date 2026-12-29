@@ -1,7 +1,7 @@
-import { Component, OnInit, ViewChild, Inject } from '@angular/core';
+import { Component, OnInit, ViewChild, Inject, DOCUMENT } from '@angular/core';
 import { PageBlockComponent, PresentationalBlockComponent } from '../page-block.component';
 import { CarouselComponent, OwlOptions } from 'ngx-owl-carousel-o';
-import { DOCUMENT } from "@angular/common";
+
 import { GlobalService } from '../../../../services/global.service';
 import { NgbDateStruct } from '@ng-bootstrap/ng-bootstrap';
 import { toNgbDateStruct } from '../../../../services/ngb-date-config';

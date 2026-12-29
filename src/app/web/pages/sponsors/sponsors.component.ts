@@ -1,6 +1,6 @@
-import { Component, OnInit, OnDestroy, HostListener, ViewChild, NgZone, ElementRef, Inject } from "@angular/core";
+import { Component, OnInit, OnDestroy, HostListener, ViewChild, NgZone, ElementRef, Inject, DOCUMENT } from "@angular/core";
 import { HttpClient } from "@angular/common/http";
-import { DOCUMENT } from "@angular/common";
+
 import { CarouselComponent, OwlOptions } from "ngx-owl-carousel-o";
 import { WebContentService } from "src/app/services/web/web-content.service";
 import { ApiWebContentService } from "src/app/services/web/api-web-content.service";
