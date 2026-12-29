@@ -10,7 +10,7 @@ import {
   QueryList,
 } from "@angular/core";
 import { isPlatformBrowser } from "@angular/common";
-import { EmbedVideoService } from "ngx-embed-video";
+import { VideoEmbedService } from "src/app/services/video-embed.service";
 import { FormBuilder } from "@angular/forms";
 import { faChevronDown } from "@fortawesome/free-solid-svg-icons";
 import { DomSanitizer } from "@angular/platform-browser";
@@ -60,7 +60,7 @@ export class GeneralStepsComponent implements OnInit {
 
   constructor(
     @Inject(PLATFORM_ID) private platformId,
-    private embedService: EmbedVideoService,
+    private embedService: VideoEmbedService,
     private sanitizer: DomSanitizer,
     private stepsService: StepsService,
     private globals: GlobalService,

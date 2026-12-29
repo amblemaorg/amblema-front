@@ -5,11 +5,11 @@ import { CarouselModule } from "ngx-owl-carousel-o";
 import { HomeRoutingModule } from "./home-routing.module";
 import { HomeComponent } from "./home.component";
 import { ChartsSwitcherModule } from "../../shared/charts-switcher/charts-switcher.module";
-import { CountoModule } from "angular2-counto";
+import { CountUpDirective } from "../../shared/count-up/count-up.directive";
 import { AngularSvgIconModule } from "angular-svg-icon";
 
 @NgModule({
-  declarations: [HomeComponent],
+  declarations: [HomeComponent, CountUpDirective],
   imports: [
     CommonModule,
     HomeRoutingModule,
@@ -17,7 +17,6 @@ import { AngularSvgIconModule } from "angular-svg-icon";
     CarouselModule,
     ChartsSwitcherModule,
     AngularSvgIconModule,
-    CountoModule,
   ],
 })
 export class HomeModule {}

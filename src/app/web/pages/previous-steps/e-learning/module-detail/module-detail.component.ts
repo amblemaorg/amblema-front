@@ -1,7 +1,7 @@
 import { Component, OnInit, ViewChild, HostListener, Inject } from '@angular/core';
 import { DOCUMENT } from "@angular/common";
 import { DomSanitizer, SafeHtml } from '@angular/platform-browser';
-import { EmbedVideoService } from 'ngx-embed-video';
+import { VideoEmbedService } from 'src/app/services/video-embed.service';
 import { CarouselComponent, OwlOptions } from 'ngx-owl-carousel-o';
 import { faArrowLeft, faTimes, faCheck, faPlay, faExclamationTriangle } from '@fortawesome/free-solid-svg-icons';
 import { ModulesService } from '../../../../../services/steps/modules.service';
@@ -89,7 +89,7 @@ export class ModuleDetailComponent implements OnInit {
     private route: ActivatedRoute,
     private router: Router,
     private sanitizer: DomSanitizer,
-    private embedService: EmbedVideoService
+    private embedService: VideoEmbedService
   ) { 
     this.isBrowser = globals.isBrowser;    
     this.moduleInfo = {

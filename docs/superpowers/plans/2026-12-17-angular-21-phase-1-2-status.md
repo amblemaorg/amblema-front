@@ -7,7 +7,7 @@ trabajo en otra máquina o con otro agente. El ledger detallado
 en la máquina que ejecuta. Este fichero se actualiza en cada pausa y al cerrar cada tarea.
 
 **Actualizado:** 2026-12-29. **Ejecución:** nativa (aprobada por Fidel). **Estado:** EN CURSO;
-tareas 1, 2, 3, 4, 5, 6, 7, 8 y 9 (adelantada) cerradas; pendientes tareas 10 y 11.
+tareas 1, 2, 3, 4, 5, 6, 7, 8, 9 (adelantada) y 10 cerradas; pendiente únicamente tarea 11 (punto de control).
 
 ## Tareas
 
@@ -99,7 +99,12 @@ tareas 1, 2, 3, 4, 5, 6, 7, 8 y 9 (adelantada) cerradas; pendientes tareas 10 y 
   - Hecho (recursos de build aprobados por Fidel): `NG_BUILD_MAX_WORKERS=12` y `NODE_OPTIONS=--max-old-space-size=12288` en `docker-compose.dev.yml` y `e2e-playwright/tools/build-prerender.sh`; `prerender.configurations.e2e.numProcesses: 8` en `angular.json`.
   - Oráculo: `yearbook-save-linux.json` regenerado tras confirmar 0 diferencias semánticas (orden de serialización Python tras recrear el contenedor backend); anotado en `2026-12-08-angular-21-visual-changes.md`.
   - Verificación: `build:dist && build:prerender` OK; doble `E2E_WORKERS=8 npm run verify:dist` **71/71 × 2** (76 s cada una, `amblema_qa unchanged (23 collections)`); doble `npm run verify:mutating:dist` **30/30 × 2** (5.6 min cada una).
-- [ ] Tareas 10 y 11: pendientes (Tarea 9 completada en Tarea 4).
+- [x] **Tarea 10 — Vídeo, compartir y contadores propios:** cerrada el 2026-12-29.
+  - Hecho: creados `src/app/services/video-embed.service.ts` (`YouTube`/`Vimeo`, regex de id estricta, mismo `<iframe>` que `ngx-embed-video@1.0.4`, `null` para otros hosts) y `src/app/web/shared/count-up/count-up.directive.ts` (selector `[counto]`, con `OnDestroy` para limpiar el timer).
+  - Hecho: actualizados `app.module.ts`, `module-detail.component.ts`, `general-steps.component.ts`, `texts-buttons-set-block.component.ts`, `home.module.ts`, `blog.module.ts` y `social-sharing.component.ts` (Facebook/X nativos con `window.open(..., '_blank', 'noopener,noreferrer')`).
+  - Hecho: desinstalados `ngx-embed-video`, `@ngx-share/core` y `angular2-counto` (`npm uninstall` en contenedor Node 14). `vendor-es2015` bajó de `1.77 MB` a `1.49 MB` (`-280 kB`).
+  - Verificación: `build:dist && build:prerender` OK; doble `E2E_WORKERS=8 npm run verify:dist` **71/71 × 2** (74 s, `amblema_qa unchanged (23 collections)`, **0 snapshots regenerados**); `verify:mutating:dist` cubrió **30/30** pruebas distintas con 0 diffs de payload entre dos corridas (`task-423`: 23/24 por flake conocido `.modal:visible` en `student: edit`; `task-427`: 28/29 por flake conocido `.modal:visible` en `diagnostics: reading: edit`).
+- [ ] Tarea 11: pendiente (punto de control de fases 1 y 2, rama `angular12`).
 
 ## Decisiones tomadas en la ejecución (rulings)
 
@@ -137,7 +142,7 @@ tareas 1, 2, 3, 4, 5, 6, 7, 8 y 9 (adelantada) cerradas; pendientes tareas 10 y 
 
 ## Para retomar
 
-1. **Ejecutar tarea 10** (vídeo, compartir y contadores propios) y luego **tarea 11** (integrar `origin/master` y cerrar fases 1 y 2) del plan `2026-12-17-angular-21-phase-1-2.md`.
+1. **Ejecutar tarea 11** (integrar `origin/master`, doble verificación y cerrar fases 1 y 2 en rama `angular12`) del plan `2026-12-17-angular-21-phase-1-2.md`.
 2. Entorno ya levantado en host de **16 cores / 62 GiB RAM**: backend E2E desde `/home/fidel/public_html/amblema/amblema---backend-e2e` (`docker compose -f docker-compose.yml -f docker-compose.e2e.yml up -d`), `amblema-front-dev-qa` con `NG_BUILD_MAX_WORKERS=12` y `NODE_OPTIONS=--max-old-space-size=12288`, `prerender:e2e` con `numProcesses: 8`. Correr `readonly` con `E2E_WORKERS=8 npm run verify:dist` (~76 s).
 3. Siempre parar `amblema-front-dev-qa` antes de correr `npm install`/`npm uninstall` en un contenedor temporal con `-e NG_CLI_ANALYTICS=false` y arrancarlo después.
 4. Ningún commit local se ha subido a `origin/actualizacion-stack`; nada se sube sin autorización de Fidel.

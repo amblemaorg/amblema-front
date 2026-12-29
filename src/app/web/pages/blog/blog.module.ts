@@ -14,7 +14,6 @@ import { RecentPostCardComponent } from "./widgets/recent-post-card/recent-post-
 import { RecentPostsListComponent } from "./widgets/recent-post-card/recent-posts-list.component";
 import { SocialSharingComponent } from "./widgets/social-sharing/social-sharing.component";
 import { ReactiveFormsModule, FormsModule } from "@angular/forms";
-import { ShareModule } from "@ngx-share/core";
 
 @NgModule({
   declarations: [
@@ -35,7 +34,6 @@ import { ShareModule } from "@ngx-share/core";
     FontAwesomeModule,
     ReactiveFormsModule,
     FormsModule,
-    ShareModule,
   ],
 })
 export class BlogModule {}

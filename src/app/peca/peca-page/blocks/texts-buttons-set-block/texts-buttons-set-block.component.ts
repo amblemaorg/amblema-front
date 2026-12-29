@@ -9,7 +9,7 @@ import { take } from "rxjs/operators";
 import { Select, Store } from "@ngxs/store";
 import { PecaState } from "../../../../store/states/peca/peca.state";
 import { textsAndButtonsAdaptBody } from "./tb-body-adapter";
-import { EmbedVideoService } from "ngx-embed-video";
+import { VideoEmbedService } from "src/app/services/video-embed.service";
 import { DomSanitizer } from "@angular/platform-browser";
 import { FormBuilder } from "@angular/forms";
 import { NgbDateStruct } from "@ng-bootstrap/ng-bootstrap";
@@ -215,7 +215,7 @@ export class TextsButtonsSetBlockComponent
     private fetcher: HttpFetcherService,
     private store: Store,
     private toastr: ToastrService,
-    private embedService: EmbedVideoService,
+    private embedService: VideoEmbedService,
     private sanitizer: DomSanitizer,
     private fb: FormBuilder,
     private location: Location

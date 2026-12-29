@@ -28,14 +28,13 @@ const faXTwitter: IconDefinition = {
         >
           <fa-icon
             mat-fab
-            shareButton="copy"
             [icon]="copied ? checkIcon : copyIcon"
             [class.copied]="copied"
           ></fa-icon>
           <span class="copied-tooltip" *ngIf="copied">¡Copiado!</span>
         </span>
-        <fa-icon mat-fab shareButton="facebook" title="Compartir en Facebook" [icon]="facebookIcon"></fa-icon>
-        <fa-icon mat-fab shareButton="twitter" title="Compartir en X" [icon]="twitterIcon"></fa-icon>
+        <fa-icon mat-fab (click)="shareFacebook()" title="Compartir en Facebook" [icon]="facebookIcon"></fa-icon>
+        <fa-icon mat-fab (click)="shareTwitter()" title="Compartir en X" [icon]="twitterIcon"></fa-icon>
       </span>
     </div>
   `,
@@ -67,5 +66,19 @@ export class SocialSharingComponent implements OnInit {
     this.copyTimeout = setTimeout(() => {
       this.copied = false;
     }, 2500);
+  }
+
+  shareFacebook() {
+    if (typeof window !== "undefined") {
+      const url = encodeURIComponent(window.location.href);
+      window.open(`https://www.facebook.com/sharer/sharer.php?u=${url}`, "_blank", "noopener,noreferrer");
+    }
+  }
+
+  shareTwitter() {
+    if (typeof window !== "undefined") {
+      const url = encodeURIComponent(window.location.href);
+      window.open(`https://twitter.com/intent/tweet?url=${url}`, "_blank", "noopener,noreferrer");
+    }
   }
 }
