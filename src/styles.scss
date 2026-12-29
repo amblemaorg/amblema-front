@@ -20,6 +20,17 @@
 }
 
 /* You can add global styles to this file, and also import other style files */
+// Font Awesome 7 establece --fa-width: 1.25em por defecto; se conserva el ancho natural de FA 6.
+:root {
+  --fa-width: auto;
+}
+
+// @ng-bootstrap/ng-bootstrap (Bootstrap 5) fija style="z-index: 1055" inline en ngb-modal-backdrop,
+// por encima del z-index: 1050 de .modal en bootstrap@4.6.2.
+ngb-modal-window.modal {
+  z-index: 1060;
+}
+
 html.smooth-scrolling {
   scroll-behavior: smooth;
 }
@@ -164,10 +175,7 @@ section.pillars {
 .owl-carousel {
   position: relative;
 
-  .owl-nav {
-    position: absolute;
-    top: 45%;
-
+  .owl-carousel-inner {
     button {
       &:focus {
         outline: none;
@@ -179,6 +187,7 @@ section.pillars {
         margin: 0;
         padding: 0;
         position: absolute;
+        top: 45%;
         transform: scaleY(1.5);
 
         &:hover {
@@ -211,7 +220,7 @@ section.pillars {
       }
 
       &.owl-next {
-        right: -100vw;
+        right: calc(100% - 100vw);
         &:before {
           content: '\2192';
         }
@@ -219,18 +228,27 @@ section.pillars {
     }
   }
   @media (max-width: 768px) {
-    .owl-nav {
-      top: 35%;
+    .owl-carousel-inner {
+      button.owl-prev,
+      button.owl-next {
+        top: 35%;
+      }
     }
   }
   @media (min-width: 400px) and (max-width: 576px) {
-    .owl-nav {
-      top: 50%;
+    .owl-carousel-inner {
+      button.owl-prev,
+      button.owl-next {
+        top: 50%;
+      }
     }
   }
   @media (max-width: 399px) {
-    .owl-nav {
-      top: 60%;
+    .owl-carousel-inner {
+      button.owl-prev,
+      button.owl-next {
+        top: 60%;
+      }
     }
   }
   .owl-dots {
@@ -263,21 +281,19 @@ section.pillars {
 owl-carousel-o {
   // Founders owl carousel in Home page
   &.founders-carousel {
-    .owl-nav {
-      top: -40% !important;
-
-      @include breakpoint(small, landscape) {
-        top: 80% !important;
-        left: -37% !important;
-      }
-
-      @include breakpoint(medium) {
-        top: 80% !important;
-        left: -37% !important;
-      }
-
+    .owl-carousel-inner {
       .owl-prev,
       .owl-next {
+        top: -40% !important;
+
+        @include breakpoint(small, landscape) {
+          top: 80% !important;
+        }
+
+        @include breakpoint(medium) {
+          top: 80% !important;
+        }
+
         &:before {
           color: $white !important;
         }
@@ -285,16 +301,24 @@ owl-carousel-o {
 
       .owl-prev {
         left: 0 !important;
-      }
-      .owl-next {
-        right: -20vw !important;
 
         @include breakpoint(small, landscape) {
-          right: -8vw !important;
+          left: -37% !important;
         }
 
         @include breakpoint(medium) {
-          right: -8vw !important;
+          left: -37% !important;
+        }
+      }
+      .owl-next {
+        right: calc(100% - 20vw) !important;
+
+        @include breakpoint(small, landscape) {
+          right: calc(137% - 8vw) !important;
+        }
+
+        @include breakpoint(medium) {
+          right: calc(137% - 8vw) !important;
         }
       }
     }
@@ -306,15 +330,14 @@ owl-carousel-o {
   }
 
   .owl-theme {
-    .owl-nav {
-      position: absolute;
-      top: 45%;
+    .owl-carousel-inner {
       .owl-prev,
       .owl-next {
         background: transparent;
         margin: 0;
         padding: 0;
         position: absolute;
+        top: 45%;
         transform: scaleY(1.5);
 
         &:hover {
@@ -348,7 +371,7 @@ owl-carousel-o {
       }
 
       .owl-next {
-        right: -100vw;
+        right: calc(100% - 100vw);
         &:before {
           content: '\2192';
         }

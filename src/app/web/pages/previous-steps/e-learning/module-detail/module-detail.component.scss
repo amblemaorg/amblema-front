@@ -653,19 +653,11 @@
     }
   }
 
-  owl-carousel-o ::ng-deep .owl-theme .owl-nav {
-    position: absolute;
-    top: 50%;
-    width: 100%;
-    height: 0%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin: 0;
-
+  owl-carousel-o ::ng-deep .owl-theme .owl-carousel-inner {
     .owl-prev,
     .owl-next {
-      transform: scale(2, 3);
+      top: 50%;
+      transform: translateY(-50%) scale(2, 3);
       height: fit-content;
       padding: 0 1% 0 1% !important;
       color: map-get($color_map, blue);
@@ -682,6 +674,7 @@
 
     .owl-prev {
       margin-left: 5%;
+      left: 0;
     }
 
     .owl-prev:hover,
@@ -693,10 +686,6 @@
     .owl-next:focus {
       outline: none;
     }
-  }
-
-  owl-carousel-o ::ng-deep .owl-theme .owl-nav.disabled {
-    display: none;
   }
 }
 

@@ -113,7 +113,7 @@ section.about-us {
       }
 
       .owl-next {
-        right: -90vw !important;
+        right: calc(100% - 90vw) !important;
       }
     }
   }
@@ -305,7 +305,7 @@ section.awards {
 
       .owl-next {
         @include breakpoint(large) {
-          right: -98vw !important;
+          right: calc(100% - 98vw) !important;
         }
       }
     }

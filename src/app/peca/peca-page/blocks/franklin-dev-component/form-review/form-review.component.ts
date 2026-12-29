@@ -1,4 +1,4 @@
-import { Component, OnInit, Output, EventEmitter } from '@angular/core';
+import { Component, OnInit, Output, EventEmitter, ChangeDetectorRef } from '@angular/core';
 import { PresentationalBlockComponent } from '../../page-block.component';
 import { UntypedFormGroup, UntypedFormControl, AbstractControl, ValidatorFn } from '@angular/forms';
 import smartTableImageConfig from './table-images-config.js';
@@ -268,6 +268,8 @@ export class FormReviewComponent
     this.quillEditor.on(
       'text-change',
       (delta: any, oldDelta: any, source: string) => {
+        // ngx-quill 30 no longer runs model updates in zone.run() with markForCheck().
+        this.cdr.markForCheck();
         if (source !== 'user') {
           return;
         }
@@ -317,7 +319,7 @@ export class FormReviewComponent
     };
   }
 
-  constructor() { }
+  constructor(private cdr: ChangeDetectorRef) { }
 
   ngOnInit() {
     /**

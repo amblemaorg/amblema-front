@@ -466,7 +466,7 @@ export class HomeComponent implements OnInit, OnDestroy {
     return `${leNumero}`.replace(/,/g, ".");
   }
 
-  @HostListener("window:resize", [""])
+  @HostListener("window:resize")
   onResize() {
     this.landscape = window.innerWidth > window.innerHeight;
   }

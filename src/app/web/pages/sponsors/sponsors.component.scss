@@ -56,19 +56,7 @@ owl-carousel-o {
         }
       }
 
-      .owl-nav {
-        position: absolute;
-        top: 50%;
-        left: 0;
-        right: 0;
-        width: 100%;
-        transform: translateY(-50%);
-        pointer-events: none;
-        display: flex;
-        justify-content: space-between;
-        margin: 0 !important;
-        z-index: 50;
-
+      .owl-carousel-inner {
         .owl-prev,
         .owl-next {
           pointer-events: auto;
@@ -203,10 +191,10 @@ owl-carousel-o {
       }
 
       .owl-next {
-        right: -88vw !important;
+        right: calc(100% - 88vw) !important;
 
         @include breakpoint(large) {
-          right: -79vw !important;
+          right: calc(100% - 79vw) !important;
         }
       }
     }

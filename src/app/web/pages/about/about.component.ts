@@ -216,7 +216,7 @@ export class AboutComponent implements OnInit, OnDestroy {
     this.carouselOptions = { ...this.carouselOptions };
   }
 
-  @HostListener("window:resize", [""])
+  @HostListener("window:resize")
   onResize() {
     const mobileItems = this.isMobile() && this.isPortrait() ? 1 : 2;
     if (

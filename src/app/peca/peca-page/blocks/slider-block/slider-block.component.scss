@@ -48,8 +48,8 @@
 	-webkit-transition: opacity .25s;
 	transition: opacity .25s;
 
-	.owl-nav button.owl-next {
-		right: -77vw;
+	.owl-carousel-inner button.owl-next {
+		right: calc(100% - 77vw);
 	}
 
 	@media (min-width:576px) and (max-width:768px){
@@ -79,19 +79,19 @@
 		}
 	}
 	@media (min-width:400px) and (max-width:576px){
-		.owl-nav button.owl-next {
-			right: -80vw;
+		.owl-carousel-inner button.owl-next {
+			right: calc(100% - 80vw);
 		}
 	}
 	@media (max-width:400px){
-		.owl-nav button.owl-prev{
+		.owl-carousel-inner button.owl-prev{
 			top: -3rem;
 		}
-		.owl-nav button.owl-next{
+		.owl-carousel-inner button.owl-next{
 			top: -3rem;
 		}
-		.owl-nav button.owl-next {
-			right: -80vw;
+		.owl-carousel-inner button.owl-next {
+			right: calc(100% - 80vw);
 		}
 	}
 }
@@ -392,12 +392,14 @@
 
 ::ng-deep .slider-component {
 	@media (max-width: 768px) {
-		.owl-carousel .owl-nav {
+		.owl-carousel .owl-carousel-inner button.owl-prev,
+		.owl-carousel .owl-carousel-inner button.owl-next {
 			top: 15rem;
 		}
 	}
 	@media (max-width: 576px) and (min-width: 400px) {
-		.owl-carousel .owl-nav {
+		.owl-carousel .owl-carousel-inner button.owl-prev,
+		.owl-carousel .owl-carousel-inner button.owl-next {
 			top: 17rem;
 		}
 	}

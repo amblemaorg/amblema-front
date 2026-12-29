@@ -40,7 +40,8 @@ owl-carousel-o {
 
   &.bg-carousel,
   &.testimonials-carousel {
-    .owl-nav {
+    .owl-prev,
+    .owl-next {
       display: none !important;
     }
   }

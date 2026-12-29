@@ -188,7 +188,7 @@ export class SponsorsComponent implements OnInit, OnDestroy {
     }
   }
 
-  @HostListener("window:resize", [""])
+  @HostListener("window:resize")
   onResize() {
     this.landscape = window.innerWidth > window.innerHeight;
     if (window.innerWidth < 768) {

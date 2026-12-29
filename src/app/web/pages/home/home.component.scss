@@ -110,7 +110,7 @@ section.about-us {
     // Three pillars owl carousel in home page
     &.pillars-carousel-home {
       .owl-next {
-        right: -90vw !important;
+        right: calc(100% - 90vw) !important;
       }
     }
   }

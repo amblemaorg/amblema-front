@@ -1,4 +1,4 @@
-import { Injectable, NgModule } from '@angular/core';
+import { Injectable, NgModule, provideZoneChangeDetection } from '@angular/core';
 import { ServerModule } from '@angular/platform-server';
 import { NoopAnimationsModule } from '@angular/platform-browser/animations';
 import { NbAuthToken, NbAuthTokenParceler, NbTokenStorage } from '@nebular/auth';
@@ -75,6 +75,7 @@ export function svgServerLoaderFactory(): SvgLoader {
     ToastrModule.forRoot(),
   ],
   providers: [
+    provideZoneChangeDetection(),
     {
       provide: SvgLoader,
       useFactory: svgServerLoaderFactory,

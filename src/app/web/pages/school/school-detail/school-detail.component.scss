@@ -240,28 +240,12 @@ section.school-details {
         }
       }
 
-      .owl-nav {
-        height: 10vw;
-        margin: auto;
-        position: relative;
-        top: -10vw;
-        width: 100%;
-
-        @include breakpoint(small, landscape) {
-          height: 4vw;
-          top: -4vw;
-        }
-
-        @include breakpoint(medium) {
-          height: 4vw;
-          top: -4vw;
-        }
-
+      .owl-carousel-inner {
         .owl-next,
         .owl-prev {
           position: absolute;
-          bottom: 0;
-          top: 0.3vw;
+          bottom: 0.3vw;
+          top: auto;
 
           &::before {
             display: flex;
@@ -775,26 +759,21 @@ section.activities {
 ::ng-deep {
   owl-carousel-o.activities-index-carousel {
     .owl-carousel {
-      .owl-nav {
-        display: none;
-        position: relative;
-        z-index: -1;
-
-        @include breakpoint(small, landscape) {
-          display: flex;
-          top: -4.5vw;
-        }
-
-        @include breakpoint(medium) {
-          display: flex;
-          top: -4.5vw;
-        }
-
+      .owl-carousel-inner {
         .owl-next,
         .owl-prev {
+          display: none;
           position: absolute;
-          bottom: 0;
-          top: 0;
+          top: 50%;
+          transform: translateY(-50%) scaleY(1.5);
+
+          @include breakpoint(small, landscape) {
+            display: flex;
+          }
+
+          @include breakpoint(medium) {
+            display: flex;
+          }
 
           &::before {
             display: flex;
@@ -1135,11 +1114,11 @@ section.other-schools {
 ::ng-deep {
   owl-carousel-o {
     &.activities-carousel {
-      .owl-nav {
-        top: 40% !important;
-
+      .owl-carousel-inner {
         .owl-prev,
         .owl-next {
+          top: 40% !important;
+
           &::before {
             color: $white !important;
           }
@@ -1158,22 +1137,25 @@ section.other-schools {
         }
 
         .owl-next {
-          right: -87vw !important;
+          right: calc(100% - 87vw) !important;
 
           @include breakpoint(small, landscape) {
-            right: -86vw !important;
+            right: calc(100% - 86vw) !important;
           }
 
           @include breakpoint(medium) {
-            right: -86vw !important;
+            right: calc(100% - 86vw) !important;
           }
         }
       }
     }
 
     &.other-schools-carousel {
-      .owl-nav {
-        top: 40% !important;
+      .owl-carousel-inner {
+        .owl-prev,
+        .owl-next {
+          top: 40% !important;
+        }
 
         .owl-prev {
           left: -8vw !important;
@@ -1184,10 +1166,10 @@ section.other-schools {
         }
 
         .owl-next {
-          right: -88vw !important;
+          right: calc(100% - 88vw) !important;
 
           @include breakpoint(large) {
-            right: -80vw !important;
+            right: calc(100% - 80vw) !important;
           }
         }
       }
@@ -1252,21 +1234,19 @@ section.other-schools {
         }
       }
 
-      .owl-nav {
-        top: -35% !important;
-
-        @include breakpoint(small, landscape) {
-          top: 80% !important;
-          left: -37% !important;
-        }
-
-        @include breakpoint(medium) {
-          top: 80% !important;
-          left: -37% !important;
-        }
-
+      .owl-carousel-inner {
         .owl-prev,
         .owl-next {
+          top: -35% !important;
+
+          @include breakpoint(small, landscape) {
+            top: 80% !important;
+          }
+
+          @include breakpoint(medium) {
+            top: 80% !important;
+          }
+
           &:before {
             color: $white !important;
           }
@@ -1274,17 +1254,25 @@ section.other-schools {
 
         .owl-prev {
           left: 0 !important;
-        }
-
-        .owl-next {
-          right: -20vw !important;
 
           @include breakpoint(small, landscape) {
-            right: -8vw !important;
+            left: -37% !important;
           }
 
           @include breakpoint(medium) {
-            right: -8vw !important;
+            left: -37% !important;
+          }
+        }
+
+        .owl-next {
+          right: calc(100% - 20vw) !important;
+
+          @include breakpoint(small, landscape) {
+            right: calc(137% - 8vw) !important;
+          }
+
+          @include breakpoint(medium) {
+            right: calc(137% - 8vw) !important;
           }
         }
       }

@@ -220,12 +220,18 @@ test.describe('web desktop', () => {
   });
 
   test('school detail carousel navigation', async ({ page, request }) => {
+    // ngx-owl-carousel-o 21 omits .owl-prev/.owl-next from the DOM when slides.length <= items.
+    // The QA seed has 3 special activities (3 <= 3 at >=768px); use landscape <768px (items: 1) so
+    // navigation arrows are active and exercised.
+    await page.setViewportSize({ width: 700, height: 500 });
     await openPage(page, `/escuelas/${await schoolSlug(request)}`);
+    const acceptButton = page.getByRole('button', { name: 'Aceptar' });
+    if (await acceptButton.isVisible()) {
+      await acceptButton.click();
+    }
     const carousel = page.locator('owl-carousel-o.activities-index-carousel');
     const firstActiveBefore = await carousel.locator('.owl-item.active').first().innerText();
-    // `.owl-nav` has `z-index: -1` and `top: 0; bottom: 0` in the existing SCSS, so its box height is 0
-    // while its `::before` pseudo-element is visible; dispatch click directly on `.owl-next`.
-    await carousel.locator('.owl-next').dispatchEvent('click');
+    await carousel.locator('.owl-next').click();
     await expect
       .poll(() => carousel.locator('.owl-item.active').first().innerText())
       .not.toBe(firstActiveBefore);
