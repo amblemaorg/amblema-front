@@ -1,4 +1,4 @@
-import { BrowserModule } from '@angular/platform-browser'
+import { BrowserModule, REMOVE_STYLES_ON_COMPONENT_DESTROY } from '@angular/platform-browser'
 import { NgModule } from '@angular/core'
 import { HttpClientModule, HTTP_INTERCEPTORS } from '@angular/common/http'
 import { AngularSvgIconModule } from 'angular-svg-icon'
@@ -64,6 +64,7 @@ import { YearBookState } from './store/yearbook/yearbook.action'
     }),
   ],
   providers: [
+    { provide: REMOVE_STYLES_ON_COMPONENT_DESTROY, useValue: false },
     AllowAuthenticatedGuard,
     DenyAuthenticatedGuard,
     {

@@ -60,7 +60,7 @@ export class SchoolDetailComponent implements OnInit, AfterViewInit, OnDestroy {
 
   scrollSubscription: Subscription;
   routerSubscription: Subscription;
-  landscape = window.innerWidth > window.innerHeight;
+  landscape = typeof window !== 'undefined' ? window.innerWidth > window.innerHeight : true;
 
   ACTIVITIES = {
     WITH_TEACHERS: 'withTeachers',
@@ -439,11 +439,13 @@ export class SchoolDetailComponent implements OnInit, AfterViewInit, OnDestroy {
   }
 
   subscribeScrollEvent() {
-    this.zone.runOutsideAngular(() => {
-      this.scrollSubscription = fromEvent(window, 'scroll').subscribe((event) => {
-        this.onScroll(event);
+    if (typeof window !== 'undefined') {
+      this.zone.runOutsideAngular(() => {
+        this.scrollSubscription = fromEvent(window, 'scroll').subscribe((event) => {
+          this.onScroll(event);
+        });
       });
-    });
+    }
   }
 
   onScroll($event) {

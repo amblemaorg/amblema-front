@@ -31,6 +31,9 @@ function autoplayCarousels(page: Page): Locator[] {
 async function openPage(page: Page, url: string): Promise<void> {
   await page.clock.install({ time: new Date('2026-12-01T10:00:00-04:00') });
   await page.goto(url);
+  // Under the esbuild application builder (<script type="module">), goto() can resolve before
+  // WebComponent renders .page-loader; wait for the loader to be present and hidden (or 404).
+  await expect(page.locator('.page-loader--hidden, app-error404')).toHaveCount(1);
   await expect(page.locator('.page-loader--visible')).toHaveCount(0);
   await loadLazyImages(page);
   await settle(page);

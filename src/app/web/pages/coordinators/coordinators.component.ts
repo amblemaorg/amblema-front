@@ -84,13 +84,15 @@ export class CoordinatorsComponent implements OnInit, OnDestroy {
     this.setApiService();
     this.getCoordinatorsData();
     this.injectSchema();
-    this.zone.runOutsideAngular(() => {
-      this.scrollSubscription = fromEvent(window, "scroll").subscribe(
-        (event) => {
-          this.onScroll(event);
-        }
-      );
-    });
+    if (typeof window !== "undefined") {
+      this.zone.runOutsideAngular(() => {
+        this.scrollSubscription = fromEvent(window, "scroll").subscribe(
+          (event) => {
+            this.onScroll(event);
+          }
+        );
+      });
+    }
   }
 
   setStaticService() {

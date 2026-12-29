@@ -25,7 +25,7 @@ export class SponsorsComponent implements OnInit, OnDestroy {
   @ViewChild("sponsorsCarousel", { static: false }) sponsorsCarousel: CarouselComponent;
   @ViewChild("listSteps", { static: true }) listSteps: ElementRef;
   scrollSubscription: Subscription;
-  landscape = window.innerWidth > window.innerHeight;
+  landscape = typeof window !== "undefined" ? window.innerWidth > window.innerHeight : true;
 
   coverCarouselOptions: OwlOptions = {
     autoplay: true,
@@ -107,11 +107,13 @@ export class SponsorsComponent implements OnInit, OnDestroy {
     this.setApiService();
     this.getSponsorsData();
     this.injectSchema();
-    this.zone.runOutsideAngular(() => {
-      this.scrollSubscription = fromEvent(window, "scroll").subscribe((event) => {
-        this.onScroll(event);
+    if (typeof window !== "undefined") {
+      this.zone.runOutsideAngular(() => {
+        this.scrollSubscription = fromEvent(window, "scroll").subscribe((event) => {
+          this.onScroll(event);
+        });
       });
-    });
+    }
   }
 
   setStaticService() {

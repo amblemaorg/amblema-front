@@ -51,10 +51,9 @@ cat > .prerender-routes.txt <<ROUTES
 ROUTES
 echo "== routes:"; cat .prerender-routes.txt
 
-# NODE_PATH: the server bundle lives in /tmp, outside /app, and requires `domino` (the DOM
-# polyfill of src/server-polyfills.ts) at runtime with a plain require: without it the
-# polyfills fail to load and every route renders an empty body.
-docker exec -e NODE_PATH=/app/node_modules -e NG_BUILD_MAX_WORKERS=12 -e NODE_OPTIONS=--max-old-space-size=12288 "$CONTAINER" sh -c 'cd /app && rm -rf /tmp/e2e-prerender && ng run amblema-web:prerender:e2e' | grep -vE "CommonJS|configuring-commonjs|^$"
+# Builds with the `application` builder (`e2e` + `e2e-prerender` configurations):
+# no fileReplacements, local API http://localhost:10505, routes from .prerender-routes.txt.
+docker exec -e NG_BUILD_MAX_WORKERS=12 -e NODE_OPTIONS=--max-old-space-size=12288 "$CONTAINER" sh -c 'cd /app && rm -rf /tmp/e2e-prerender && ng build --configuration=e2e,e2e-prerender --output-path=/tmp/e2e-prerender' | grep -vE "CommonJS|configuring-commonjs|^$"
 rm -rf .prerender
 docker cp "$CONTAINER:/tmp/e2e-prerender/browser" .prerender >/dev/null
 if grep -rlq 'amblema.org/api' .prerender --include='*.js'; then

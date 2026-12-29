@@ -91,7 +91,9 @@ export class SchoolsMapComponent implements AfterViewInit, OnInit {
         }
       },
       (reason) => {
-        sessionStorage.setItem("accepted-school-modal", DISMISS);
+        if (this.globalService.isBrowser) {
+          sessionStorage.setItem("accepted-school-modal", DISMISS);
+        }
       }
     );
   }

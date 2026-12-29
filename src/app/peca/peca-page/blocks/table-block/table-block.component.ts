@@ -28,7 +28,7 @@ import { ToastrService } from "ngx-toastr";
 registerLocaleData(localeEs, "es");
 declare var $: any;
 
-import * as ArraySort from "array-sort";
+import ArraySort from "array-sort";
 
 @Component({
   selector: "table-block",

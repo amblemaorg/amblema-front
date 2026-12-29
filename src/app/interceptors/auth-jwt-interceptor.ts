@@ -35,14 +35,16 @@ export class JwtInterceptor implements HttpInterceptor {
   ): Observable<HttpEvent<any>> {
     const url = request.url.replace(`${environment.baseUrl}`, '');
 
-    this.authService.getToken().subscribe((token: NbAuthOAuth2Token) => {
-        if (token.isValid()) {
-            let tokens = JSON.parse(token.getValue());
-            if (url === 'auth/refresh')
-                request = this.addToken(request, tokens.refresh_token);
-            else request = this.addToken(request, tokens.access_token);
-        }
-    });
+    if (isPlatformBrowser(this.platformId)) {
+      this.authService.getToken().subscribe((token: NbAuthOAuth2Token) => {
+          if (token.isValid()) {
+              let tokens = JSON.parse(token.getValue());
+              if (url === 'auth/refresh')
+                  request = this.addToken(request, tokens.refresh_token);
+              else request = this.addToken(request, tokens.access_token);
+          }
+      });
+    }
 
     return next.handle(request).pipe(
       catchError((error) => {

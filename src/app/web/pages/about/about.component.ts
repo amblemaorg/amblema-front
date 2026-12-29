@@ -233,15 +233,15 @@ export class AboutComponent implements OnInit, OnDestroy {
   }
 
   isMobile(): boolean {
-    return window.innerWidth < 768;
+    return typeof window !== "undefined" && window.innerWidth < 768;
   }
 
   isPortrait(): boolean {
-    return window.innerWidth < window.innerHeight;
+    return typeof window !== "undefined" && window.innerWidth < window.innerHeight;
   }
 
   isLandscape(): boolean {
-    return window.innerWidth > window.innerHeight;
+    return typeof window === "undefined" || window.innerWidth > window.innerHeight;
   }
 
   onAwardClick(index: number) {

@@ -22,13 +22,15 @@ export class BgHeadingComponent implements OnInit {
   constructor(private zone: NgZone) {}
 
   ngOnInit() {
-    this.zone.runOutsideAngular(() => {
-      this.scrollSubscription = fromEvent(window, "scroll").subscribe(
-        (event) => {
-          this.onScroll(event);
-        }
-      );
-    });
+    if (typeof window !== "undefined") {
+      this.zone.runOutsideAngular(() => {
+        this.scrollSubscription = fromEvent(window, "scroll").subscribe(
+          (event) => {
+            this.onScroll(event);
+          }
+        );
+      });
+    }
   }
 
   onScroll($event) {

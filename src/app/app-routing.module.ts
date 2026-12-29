@@ -113,7 +113,9 @@ export class AppRoutingModule {
             }),
           }
 
-          localStorage.setItem('auth_app_token', JSON.stringify(authAppToken))
+          if (typeof localStorage !== 'undefined') {
+            localStorage.setItem('auth_app_token', JSON.stringify(authAppToken))
+          }
           const response = await this.http
             .post<any>(`${environment.baseUrl}auth/refresh`, {}, {})
             .toPromise()
@@ -125,10 +127,12 @@ export class AppRoutingModule {
             ...authAppToken,
             value: JSON.stringify(newTokens),
           }
-          localStorage.setItem(
-            'auth_app_token',
-            JSON.stringify(newAuthAppToken),
-          )
+          if (typeof localStorage !== 'undefined') {
+            localStorage.setItem(
+              'auth_app_token',
+              JSON.stringify(newAuthAppToken),
+            )
+          }
           const decodedAccessToken = decodeJwtPayload(response.access_token)
           const res = await this.http
               .get<any>(`${environment.baseUrl}auth/me`)

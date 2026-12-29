@@ -30,7 +30,7 @@ export class HomeComponent implements OnInit, OnDestroy {
   @ViewChild("pillarsList", { static: true }) pillarsList: ElementRef;
   @ViewChild("statistics", { static: true }) statistics: ElementRef;
   scrollSubscription: Subscription;
-  landscape = window.innerWidth > window.innerHeight;
+  landscape = typeof window !== "undefined" ? window.innerWidth > window.innerHeight : true;
 
   coverData = {
     overlayImage: "./assets/images/cover-simbolos.png",
@@ -162,11 +162,13 @@ export class HomeComponent implements OnInit, OnDestroy {
     this.setApiService();
     this.getHomePageData();
     this.injectSchema();
-    this.zone.runOutsideAngular(() => {
-      this.scrollSubscription = fromEvent(window, "scroll").subscribe((event) => {
-        this.onScroll(event);
+    if (typeof window !== "undefined") {
+      this.zone.runOutsideAngular(() => {
+        this.scrollSubscription = fromEvent(window, "scroll").subscribe((event) => {
+          this.onScroll(event);
+        });
       });
-    });
+    }
   }
 
   setStaticService() {

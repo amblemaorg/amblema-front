@@ -7,7 +7,6 @@ import { ModuleDetailComponent } from './module-detail.component';
 import { CarouselModule } from 'ngx-owl-carousel-o';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 
-import { TransferHttpCacheModule } from '@nguniversal/common';
 
 
 @NgModule({
@@ -17,7 +16,6 @@ import { TransferHttpCacheModule } from '@nguniversal/common';
     ModuleDetailRoutingModule,
     CarouselModule,
     FontAwesomeModule,
-    TransferHttpCacheModule,
   ]
 })
 export class ModuleDetailModule { }

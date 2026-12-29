@@ -15,12 +15,14 @@
       "prefix": "app",
       "architect": {
         "build": {
-          "builder": "@angular-devkit/build-angular:browser",
+          "builder": "@angular-devkit/build-angular:application",
           "options": {
-            "outputPath": "dist/browser",
+            "outputPath": "dist",
             "index": "src/index.html",
-            "main": "src/main.ts",
-            "polyfills": "src/polyfills.ts",
+            "browser": "src/main.ts",
+            "polyfills": [
+              "src/polyfills.ts"
+            ],
             "tsConfig": "tsconfig.app.json",
             "aot": false,
             "assets": [
@@ -53,9 +55,7 @@
             "allowedCommonJsDependencies": [
               "chartjs-plugin-annotation"
             ],
-            "vendorChunk": true,
             "extractLicenses": false,
-            "buildOptimizer": false,
             "sourceMap": true,
             "optimization": false,
             "namedChunks": true
@@ -81,8 +81,6 @@
               "namedChunks": false,
               "aot": true,
               "extractLicenses": true,
-              "vendorChunk": false,
-              "buildOptimizer": true,
               "budgets": [
                 {
                   "type": "initial",
@@ -96,6 +94,14 @@
                 }
               ]
             },
+            "prerender": {
+              "server": "src/main.server.ts",
+              "prerender": {
+                "routesFile": "prerender-routes.txt",
+                "discoverRoutes": false
+              },
+              "ssr": false
+            },
             "e2e": {
               "aot": true,
               "optimization": {
@@ -106,7 +112,15 @@
                 },
                 "fonts": false
               },
-              "outputPath": "/tmp/e2e-prerender/browser"
+              "outputPath": "/tmp/e2e-prerender"
+            },
+            "e2e-prerender": {
+              "server": "src/main.server.ts",
+              "prerender": {
+                "routesFile": "e2e-playwright/.prerender-routes.txt",
+                "discoverRoutes": false
+              },
+              "ssr": false
             }
           },
           "defaultConfiguration": ""
@@ -114,19 +128,19 @@
         "serve": {
           "builder": "@angular-devkit/build-angular:dev-server",
           "options": {
-            "browserTarget": "amblema-web:build",
-            "proxyConfig": "proxy.conf.json"
+            "proxyConfig": "proxy.conf.json",
+            "buildTarget": "amblema-web:build"
           },
           "configurations": {
             "production": {
-              "browserTarget": "amblema-web:build:production"
+              "buildTarget": "amblema-web:build:production"
             }
           }
         },
         "extract-i18n": {
           "builder": "@angular-devkit/build-angular:extract-i18n",
           "options": {
-            "browserTarget": "amblema-web:build"
+            "buildTarget": "amblema-web:build"
           }
         },
         "test": {
@@ -152,62 +166,6 @@
               "includePaths": [
                 "src/assets/."
               ]
-            }
-          }
-        },
-        "server": {
-          "builder": "@angular-builders/custom-webpack:server",
-          "options": {
-            "outputPath": "dist/server",
-            "main": "src/main.server.ts",
-            "tsConfig": "tsconfig.server.json",
-            "customWebpackConfig": {
-              "path": "universal-webpack.server.config.js",
-              "mergeStrategies": {
-                "externals": "replace"
-              }
-            },
-            "stylePreprocessorOptions": {
-              "includePaths": [
-                "src/assets/."
-              ]
-            }
-          },
-          "configurations": {
-            "production": {
-              "fileReplacements": [
-                {
-                  "replace": "src/environments/environment.ts",
-                  "with": "src/environments/environment.prod.ts"
-                }
-              ],
-              "sourceMap": false,
-              "outputHashing": "media",
-              "optimization": {
-                "scripts": false,
-                "styles": true
-              }
-            },
-            "e2e": {
-              "outputPath": "/tmp/e2e-prerender/server"
-            }
-          }
-        },
-        "prerender": {
-          "builder": "@nguniversal/builders:prerender",
-          "options": {
-            "browserTarget": "amblema-web:build:production",
-            "serverTarget": "amblema-web:server:production",
-            "routesFile": "prerender-routes.txt",
-            "numProcesses": 5
-          },
-          "configurations": {
-            "production": {},
-            "e2e": {
-              "browserTarget": "amblema-web:build:e2e",
-              "serverTarget": "amblema-web:server:e2e",
-              "routesFile": "e2e-playwright/.prerender-routes.txt",
-              "numProcesses": 8
             }
           }
         },
