@@ -1,54 +1,53 @@
-@import '~@nebular/theme/styles/theming';
-@import '~@nebular/theme/styles/themes/default';
-@import '~@nebular/theme/styles/prebuilt/default';
-@import '~@nebular/theme/styles/globals';
-@import '~@nebular/auth/styles/globals';
+@use '@nebular/theme/styles/theming' as nb;
+@use '@nebular/theme/styles/themes/default';
+@use '@nebular/theme/styles/globals' as nb-globals;
+@use '@nebular/auth/styles/globals' as nb-auth-globals;
 // @import "scss/variables";
 @import 'fonts/amblema-icons/amblemaicons';
 @import 'scss/sharedheader';
 
+nb.$nb-enable-css-custom-properties: true;
+
+nb.$nb-themes: nb.nb-register-theme(
+  (
+    header-background-color: $blue,
+    footer-background-color: $blue,
+    sidebar-background-color: $blue,
+    sidebar-width: 12rem,
+    text-basic-color: $green,
+    // Menu theme variables
+      menu-text-color: #ffffff,
+    menu-item-icon-color: #ffffff,
+    menu-item-hover-text-color: #01474e,
+    menu-item-icon-hover-color: #01474e,
+    menu-item-active-text-color: #00353a,
+    menu-item-icon-active-color: #00353a,
+    menu-item-divider-width: 2px,
+    menu-item-divider-color: #367a92,
+    // General theme variables
+      color-primary-100: #f2f6ff,
+    color-primary-200: #d9e4ff,
+    color-primary-300: #a6c1ff,
+    color-primary-400: #598bff,
+    color-primary-500: #3366ff,
+    color-primary-600: #274bdb,
+    color-primary-700: #1a34b8,
+    color-primary-800: #102694,
+    color-primary-900: #091c7a,
+  ),
+  default,
+  default
+);
+
 ::ng-deep {
-  $nb-enable-css-custom-properties: true;
-
-  $nb-themes: nb-register-theme(
-    (
-      header-background-color: $blue,
-      footer-background-color: $blue,
-      sidebar-background-color: $blue,
-      sidebar-width: 12rem,
-      text-basic-color: $green,
-      // Menu theme variables
-        menu-text-color: #ffffff,
-      menu-item-icon-color: #ffffff,
-      menu-item-hover-text-color: #01474e,
-      menu-item-icon-hover-color: #01474e,
-      menu-item-active-text-color: #00353a,
-      menu-item-icon-active-color: #00353a,
-      menu-item-divider-width: 2px,
-      menu-item-divider-color: #367a92,
-      // General theme variables
-        color-primary-100: #f2f6ff,
-      color-primary-200: #d9e4ff,
-      color-primary-300: #a6c1ff,
-      color-primary-400: #598bff,
-      color-primary-500: #3366ff,
-      color-primary-600: #274bdb,
-      color-primary-700: #1a34b8,
-      color-primary-800: #102694,
-      color-primary-900: #091c7a,
-    ),
-    default,
-    default
-  );
-
-  @include nb-install() {
-    @include nb-theme-global();
-    @include nb-auth-global();
+  @include nb.nb-install() {
+    @include nb-globals.nb-theme-global();
+    @include nb-auth-globals.nb-auth-global();
   }
 
   body {
     font-family: 'Montserrat';
-    color: nb-theme(text-basic-color);
+    color: nb.nb-theme(text-basic-color);
   }
 
   @media (max-width: 1199px) {

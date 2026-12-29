@@ -25,7 +25,7 @@ async function openDiagnostic(page: Page, tab: string): Promise<void> {
  * :param name: First name of the student.
  */
 function studentRow(page: Page, grade: string, name: string) {
-  return page.locator('tr', { hasText: grade }).filter({ hasText: name });
+  return page.locator('nb-tab.content-active tr', { hasText: grade }).filter({ hasText: name });
 }
 
 test.describe('private area: initial diagnostic', () => {

@@ -18,7 +18,6 @@ import { Observable, Subscription } from "rxjs";
 import { PecaState } from "src/app/store/states/peca/peca.state";
 import { ImgHelper } from "src/app/helpers/img.helper";
 import { faUserAlt } from '@fortawesome/free-solid-svg-icons';
-import { ClassGetter } from "@angular/compiler/src/output/output_ast";
 
 @Component({
   selector: "peca-profile-block",

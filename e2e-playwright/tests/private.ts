@@ -108,6 +108,6 @@ export async function closeModal(page: Page): Promise<void> {
  * :param option: Visible text of the option to pick.
  */
 export async function pickOption(page: Page, label: string, option: string): Promise<void> {
-  await page.locator('.form-group', { hasText: label }).locator('ng-select').first().click();
+  await page.locator('.form-group', { hasText: label }).locator('ng-select:visible').first().click();
   await page.locator('.ng-dropdown-panel .ng-option', { hasText: option }).first().click();
 }

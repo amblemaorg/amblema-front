@@ -1,40 +1,88 @@
-@import "~@nebular/theme/styles/theming";
-@import "~@nebular/theme/styles/themes/default";
-@import "~@nebular/theme/styles/prebuilt/default";
-@import "~@nebular/theme/styles/globals";
-@import "~@nebular/auth/styles/globals";
-@import "~@nebular/auth/components/auth.component";
+@use "@nebular/theme/styles/theming" as nb;
+@use "@nebular/theme/styles/themes/default";
+@use "@nebular/theme/styles/globals" as nb-globals;
+@use "@nebular/auth/styles/globals" as nb-auth-globals;
 @import "scss/variables";
 
+// Inlined from @nebular/auth/components/auth.component.scss (not listed in package exports since Nebular 9).
+:host {
+  $auth-layout-padding: 2.5rem;
+
+  nb-card {
+    margin: 0;
+    height: calc(100vh - 2 * #{$auth-layout-padding});
+  }
+
+  .navigation .link {
+    display: inline-block;
+    text-decoration: none;
+
+    nb-icon {
+      font-size: 2rem;
+      vertical-align: middle;
+    }
+  }
+
+  .links nb-icon {
+    font-size: 2.5rem;
+  }
+
+  nb-card-body {
+    display: flex;
+    width: 100%;
+  }
+
+  nb-auth-block {
+    margin: auto;
+  }
+
+  @include nb-globals.media-breakpoint-down(sm) {
+    nb-card {
+      border-radius: 0;
+      height: 100vh;
+    }
+  }
+
+  ::ng-deep {
+    nb-layout .layout .layout-container .content .columns nb-layout-column {
+      padding: $auth-layout-padding;
+
+      @include nb-globals.media-breakpoint-down(sm) {
+        padding: 0;
+      }
+    }
+  }
+}
+
+nb.$nb-enable-css-custom-properties: true;
+
+nb.$nb-themes: nb.nb-register-theme(
+  (
+    text-basic-color: $blue,
+    // General theme variables
+      color-primary-100: #f2f6ff,
+    color-primary-200: #d9e4ff,
+    color-primary-300: #a6c1ff,
+    color-primary-400: #598bff,
+    color-primary-500: #3366ff,
+    color-primary-600: #274bdb,
+    color-primary-700: #1a34b8,
+    color-primary-800: #102694,
+    color-primary-900: #091c7a
+  ),
+  default,
+  default
+);
+
 ::ng-deep {
-  $nb-enable-css-custom-properties: true;
-
-  $nb-themes: nb-register-theme(
-    (
-      text-basic-color: $blue,
-      // General theme variables
-        color-primary-100: #f2f6ff,
-      color-primary-200: #d9e4ff,
-      color-primary-300: #a6c1ff,
-      color-primary-400: #598bff,
-      color-primary-500: #3366ff,
-      color-primary-600: #274bdb,
-      color-primary-700: #1a34b8,
-      color-primary-800: #102694,
-      color-primary-900: #091c7a
-    ),
-    default,
-    default
-  );
-
-  @include nb-install() {
-    @include nb-theme-global();
-    @include nb-auth-global();
+  @include nb.nb-install() {
+    @include nb-globals.nb-theme-global();
+    @include nb-auth-globals.nb-auth-global();
   }
 
   body {
-    font-family: nb-theme(font-family-primary);
-    color: nb-theme(text-basic-color);
+    font-family: nb.nb-theme(font-family-primary);
+    color: nb.nb-theme(text-basic-color);
   }
   .nb-theme-default {
     nb-card-header {
@@ -52,7 +100,7 @@
 
     @mixin nb-auth-theme() {
       nb-auth .navigation .link .icon {
-        font-weight: nb-theme(font-weight-bold);
+        font-weight: nb.nb-theme(font-weight-bold);
       }
     }
 

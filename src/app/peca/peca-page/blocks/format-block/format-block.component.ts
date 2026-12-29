@@ -17,7 +17,6 @@ import { Select } from "@ngxs/store";
 import { Observable, Subscription } from "rxjs";
 import { PecaState } from "src/app/store/states/peca/peca.state";
 import { faUserAlt } from "@fortawesome/free-solid-svg-icons";
-import { ClassGetter } from "@angular/compiler/src/output/output_ast";
 import { saveAs } from "file-saver";
 import XLSX from "xlsx";
 

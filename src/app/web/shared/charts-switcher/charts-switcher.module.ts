@@ -8,18 +8,13 @@ import { ChartJSLineChart as LineChart } from "./chartjs-adapters/chartjs-line-c
 import { ChartJSBarChart as BarChart } from "./chartjs-adapters/chartjs-bar-chart";
 
 @NgModule({
-  declarations: [
-    ChartsSwitcherComponent,
-    LineChart,
-    BarChart,
-    //PieChart,
-  ],
-  imports: [CommonModule, NgChartsModule],
-  exports: [ChartsSwitcherComponent],
-  entryComponents: [
-    LineChart,
-    BarChart,
-    //PieChart
-  ],
+    declarations: [
+        ChartsSwitcherComponent,
+        LineChart,
+        BarChart,
+        //PieChart,
+    ],
+    imports: [CommonModule, NgChartsModule],
+    exports: [ChartsSwitcherComponent]
 })
 export class ChartsSwitcherModule {}

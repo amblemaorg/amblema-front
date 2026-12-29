@@ -28,10 +28,8 @@ const DIST_FOLDER = join(process.cwd(), "dist/browser");
 
 // * NOTE :: leave this as require() since this file is built Dynamically from webpack
 const {
-  AppServerModuleNgFactory,
-  LAZY_MODULE_MAP,
+  AppServerModule,
   ngExpressEngine,
-  provideModuleMap,
 } = require("./dist/server/main");
 const domino = require("domino");
 const fs = require("fs");
@@ -78,8 +76,7 @@ process.env.NODE_TLS_REJECT_UNAUTHORIZED = "0";
 app.engine(
   "html",
   ngExpressEngine({
-    bootstrap: AppServerModuleNgFactory,
-    providers: [provideModuleMap(LAZY_MODULE_MAP)],
+    bootstrap: AppServerModule,
   })
 );
 
