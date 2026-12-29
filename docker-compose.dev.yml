@@ -1,9 +1,9 @@
-#USO-LOCAL - Use command docker compose -f docker-compose.dev.yml up -d to start the Angular 11 dev server (Node 14)
+#USO-LOCAL - Use command docker compose -f docker-compose.dev.yml up -d to start the Angular dev server (Node 16)
 version: "3.5"
 
 services:
   amblema_front_dev:
-    image: node:14.21.3-bullseye
+    image: node:16.20.2-bullseye
     container_name: amblema-front-dev-qa
     user: "1000:1000"
     working_dir: /app

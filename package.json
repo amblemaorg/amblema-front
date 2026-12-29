@@ -107,17 +107,22 @@
     "@typescript-eslint/eslint-plugin": "5.27.1",
     "@typescript-eslint/parser": "5.27.1",
     "eslint": "^8.17.0",
-    "jasmine-core": "~3.4.0",
-    "karma": "~5.1.1",
+    "jasmine-core": "3.10.1",
+    "karma": "6.4.4",
     "karma-chrome-launcher": "~2.2.0",
     "karma-coverage-istanbul-reporter": "~2.0.1",
     "karma-jasmine": "~2.0.1",
     "karma-jasmine-html-reporter": "^1.7.0",
     "karma-spec-reporter": "0.0.32",
-    "node-sass": "^4.13.1",
     "pdfmake-font-generator": "^1.0.1",
+    "sass": "1.69.7",
     "ts-loader": "^5.2.0",
     "typescript": "4.6.4",
-    "webpack-cli": "^3.1.0"
+    "webpack-cli": "4.10.0"
+  },
+  "overrides": {
+    "pdfmake-wrapper": {
+      "pdfmake": "$pdfmake"
+    }
   }
 }

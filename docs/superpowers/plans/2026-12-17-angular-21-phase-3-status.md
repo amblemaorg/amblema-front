@@ -3,7 +3,7 @@
 Copia versionada del estado de ejecución del plan
 [`2026-12-17-angular-21-phase-3.md`](2026-12-17-angular-21-phase-3.md).
 
-**Actualizado:** 2026-12-29. **Estado:** **EN CURSO (cierre de sesión tras Tarea 2)** — Tareas 1 y 2 cerradas (`angular13` en `3bb73d63`, ESLint en `ff09f93e`); Tarea 3 **desbloqueada** (aprobaciones recibidas del Ing. Fidel).
+**Actualizado:** 2026-12-29. **Estado:** **EN CURSO — Tareas 1, 2 y 3 cerradas** (`angular13` en `3bb73d63`, ESLint en `ff09f93e`, Node 16 + `sass` en el commit actual); lista para iniciar Tarea 4 (Angular `13.4 → 14.3`).
 
 ## Tareas
 
@@ -20,16 +20,19 @@ Copia versionada del estado de ejecución del plan
   - Hecho: desinstalados `tslint` y `codelyzer`; eliminado `tslint.json`.
   - Recuento inicial de ESLint (`npm run lint`, sin corregir errores según el plan): **284 problemas (264 errores, 20 warnings; 43 errores autofixables con `--fix`)**.
   - Verificación: `build:dist && build:prerender` OK; `E2E_WORKERS=8 npm run verify:dist` **71/71** en 77 s (`amblema_qa unchanged (23 collections)`, **0 regeneraciones**).
-- [ ] **Tarea 3 — Node 16 y `node-sass` → `sass`:** pendiente (**aprobada por el Ing. Fidel el 2026-12-29**):
-  1. Autorizado modificar `docker-compose.dev.yml` de `node:14.21.3-bullseye` → `node:16.20.2-bullseye` (etiquetando antes la imagen actual como `amblema-front-node14`).
-  2. **Opción B aprobada** para `pdfmake-wrapper@2.1.3` con npm 8: usar `overrides` en `package.json` (`"pdfmake-wrapper": { "pdfmake": "$pdfmake" }`), y resolver de igual forma o subiendo `jasmine-core@3.10.1` los peers legacy menores de `karma-jasmine-html-reporter@1.7.0` y `webpack-cli@3.3.12` si npm 8 los rechaza (sin `--legacy-peer-deps` ni `--force`).
+- [x] **Tarea 3 — Node 16 y `node-sass` → `sass`:** cerrada el 2026-12-29.
+  - Hecho: imagen `node:14.21.3-bullseye` etiquetada como `amblema-front-node14`; `docker-compose.dev.yml` actualizado a `node:16.20.2-bullseye` y contenedor `amblema-front-dev-qa` recreado (`v16.20.2`, npm `8.19.4`).
+  - Hecho: `node-sass` reemplazado por `sass@1.69.7` y purgada la entrada residual de peer opcional `node-sass@4.14.1` del lockfile (`package-lock.json` migrado a `lockfileVersion: 2`).
+  - Hecho (resolución estricta de npm 8 sin `--legacy-peer-deps` ni `--force`): añadido `overrides` (`"pdfmake-wrapper": { "pdfmake": "$pdfmake" }`) y actualizados `karma@6.4.4`, `jasmine-core@3.10.1` y `webpack-cli@4.10.0`. `npm ci` limpio en Node 16 OK.
+  - Hecho (Dart Sass): compilación de `build:dist`, `build:prerender` y `ng serve` sin errores ni advertencias de Sass (0 ajustes necesarios en `src/**/*.scss`).
+  - Verificación: `build:dist && build:prerender` OK (8 rutas, 60M, `dist/` intacto); `E2E_WORKERS=8 npm run verify:dist` **71/71** en 75 s (`amblema_qa unchanged (23 collections)`, **0 regeneraciones**); `npm run verify:mutating:dist` **30/30** en 346 s (**0 diffs de payload**, **0 regeneraciones**).
 - [ ] **Tarea 4 — Angular 13.4 → 14.3, RxJS 7, NGXS 3.8 y `ngx-quill` 20:** pendiente.
 - [ ] **Tarea 5 — Angular 14.3 → 15.2:** pendiente.
 - [ ] **Tarea 6 — Punto de control de la fase 3:** pendiente.
 
 ## Para retomar
 
-- Arrancar directo en **Tarea 3** (Node `16.20.2-bullseye` + `node-sass` → `sass` + `overrides` en `package.json`), ambas autorizaciones ya aprobadas por el Ing. Fidel el 2026-12-29.
-- Base actual: rama `actualizacion-stack` en `ff09f93e` (ESLint) y rama local `angular13` en `3bb73d63` (Angular `13.4.0` + Nebular `9.0.3`, ambas locales sin push).
-- Recordar: tras el cierre de la Tarea 2, `amblema-front-dev-qa` quedó corriendo con Node 14; antes de instalar `sass` / `overrides` y recrear el contenedor en Node 16, etiquetar primero la imagen `node:14.21.3-bullseye` como `amblema-front-node14`.
+- Arrancar directo en **Tarea 4** (Angular `13.4 → 14.3`, RxJS `7.8.1`, NGXS `3.8.2`, `ngx-quill@20.0.1`, `@ng-bootstrap/ng-bootstrap@13.1.1` + `@popperjs/core`, `ng2-charts@4.1.1`, `ngx-image-compress@18.1.7`).
+- Entorno ya en Node `16.20.2-bullseye` (npm `8.19.4`, lockfile v2) y Dart Sass `1.69.7`; respaldo local de imagen Node 14 etiquetado como `amblema-front-node14`.
+- Nota de shell no interactivo para Playwright en el host: usar Node 22 de nvm (`PATH="/home/fidel/.nvm/versions/node/v22.23.4/bin:$PATH"`) porque `/usr/bin/node` (v18) no tiene `Promise.withResolvers` para `pdfjs-dist`.
 - Host: 16 cores / 62 GiB RAM, `NG_BUILD_MAX_WORKERS=12`, `NODE_OPTIONS=--max-old-space-size=12288`, `E2E_WORKERS=8`.
