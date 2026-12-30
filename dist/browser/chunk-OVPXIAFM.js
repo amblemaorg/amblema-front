@@ -1,0 +1,1 @@
+var r={production:!0,recaptchaKey:"6LdGCLYrAAAAAH9-r2S9OXr6iXEXczuAJ5wZ5o45",recaptchaNonce:"0D3VrhyLft",baseUrl:"https://amblema.org/api/",googleMapsKey:"AIzaSyDTvLC-NQx9mMn4rpC0yQOjjLUmm3_uowI"};export{r as a};

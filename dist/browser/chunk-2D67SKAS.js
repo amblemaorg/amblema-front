@@ -1,0 +1,1 @@
+var n=(()=>{class e{static{this.type="[ELearning] UpdateUserInfo"}constructor(t,r){this.user_id=t,this.user_type=r}}return e})(),a=(()=>{class e{static{this.type="[Peca] SetCurrentUser"}constructor(t,r){this.user_id=t,this.user_type=r}}return e})(),i=(()=>{class e{static{this.type="[ELearning] ClearUserInfo"}}return e})();export{n as a,a as b,i as c};

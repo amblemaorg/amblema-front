@@ -1,8 +1,8 @@
 //@use "sass:map";
 
-@import '~bootstrap/scss/functions',
-        '~bootstrap/scss/variables',
-        '~bootstrap/scss/mixins';
+@import 'bootstrap/scss/functions',
+        'bootstrap/scss/variables',
+        'bootstrap/scss/mixins';
 
 $breakpoints: (
     "small": 320px,
